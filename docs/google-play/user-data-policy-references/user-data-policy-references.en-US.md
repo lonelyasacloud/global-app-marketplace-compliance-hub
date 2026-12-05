@@ -6,23 +6,27 @@ authority: regulatory
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: reference-compilation; not a Play policy; Privacy Shield is historical
 regions: [global]
 topics: [user-data, prominent-disclosure, cnil, gdpr, dpf, reference]
-snapshot_id: play.user-data-references
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-reference-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/10144311?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans"
-source_url_disclosure: "https://support.google.com/googleplay/android-developer/answer/11150561?hl=en"
-source_url_cnil_pdf: "https://www.cnil.fr/sites/cnil/files/2025-04/recommandation-applications-mobiles-modifiee.pdf"
-effective_date: "reference-compilation; not a Play policy; Privacy Shield is historical"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/10144311?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # External law and reference materials for User Data
 
-> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.user-data-references`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. This page is a reference compilation. It is not itself a Google Play rule, not legal advice, and not the official full text. The English User Data policy is the Play source of truth. The snapshot records the readable Simplified Chinese User Data route as `hl=zh-Hans`. The June 2017 announcement’s English route still returned HTTP 429; on 2026-10-24 the short Simplified Chinese `zh-Hans` body opened and is historical Privacy Shield text. CNIL’s English PDF is a courtesy translation; only the French text is legally binding. The snapshot does not record a checked Chinese official page for the CNIL, GDPR, EDPB, or Data Privacy Framework materials. The Chinese hub text for those external sources is the snapshot’s editorial paraphrase. Legifrance returned HTTP 403, and some CNIL tag pages returned HTTP 503. EUR-Lex robot checks and other fetch failures are access limits, not changes to the law or to Play policy. Privacy Shield was invalidated on 2020-07-16 and is historical. The EU–U.S. Data Privacy Framework adequacy decision of 2023-07-10 is the transfer mechanism recorded in the snapshot, not a future Play effective date. The session-replay consultation deadline of 2026-04-22 has passed in the source and is not a Play date. No 2027-01-27 date is recorded on this page. Play prominent-disclosure best practices are operational guidance; binding Play duties stay in the User Data policy (`normative` on that page). CNIL, GDPR, EDPB, and DPF materials are regulatory or transfer mechanisms and are not incorporated into Play policy by being linked.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](user-data-policy-references.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `regulatory` (Regulatory / legal source) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `reference-compilation; not a Play policy; Privacy Shield is historical` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-24.** This page follows direct links from the [User Data policy](../user-data/user-data.en-US.md) and explains each resource's scope, relationship to Play policy, and access limits. It is a bilingual paraphrase and index, not the official full text or legal advice.
 
@@ -348,3 +352,19 @@ The key distinction is source authority and scope: a legal example on a Google P
 4. For Google-provided identifying personal information from the EEA/UK/Switzerland or cross-border transfers, review the User Data clause, the actual contract, transfer mechanisms applicable to the Google service, and the developer's own duties. Check separately whether the relevant DPF organization/data scope and Controller Terms service acceptance apply.
 
 This page links with the [Android Privacy Checklist](../android-privacy-checklist/android-privacy-checklist.en-US.md), [Third-party SDK requirements](../sdk-requirements/sdk-requirements.en-US.md), [Data safety form](../data-safety/data-safety.en-US.md), and [Account deletion](../account-deletion/account-deletion.en-US.md). Destination and descendant access states are in the URL source ledger (snapshot: `../SOURCE_LEDGER-en.md`, not imported in this repository) and bilingual recursive link graph (snapshot: `../google-play-policy-link-graph-en.md`, not imported in this repository).
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.user-data-references`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. This page is a reference compilation. It is not itself a Google Play rule, not legal advice, and not the official full text. The English User Data policy is the Play source of truth. The snapshot records the readable Simplified Chinese User Data route as `hl=zh-Hans`. The June 2017 announcement’s English route still returned HTTP 429; on 2026-10-24 the short Simplified Chinese `zh-Hans` body opened and is historical Privacy Shield text. CNIL’s English PDF is a courtesy translation; only the French text is legally binding. The snapshot does not record a checked Chinese official page for the CNIL, GDPR, EDPB, or Data Privacy Framework materials. The Chinese hub text for those external sources is the snapshot’s editorial paraphrase. Legifrance returned HTTP 403, and some CNIL tag pages returned HTTP 503. EUR-Lex robot checks and other fetch failures are access limits, not changes to the law or to Play policy. Privacy Shield was invalidated on 2020-07-16 and is historical. The EU–U.S. Data Privacy Framework adequacy decision of 2023-07-10 is the transfer mechanism recorded in the snapshot, not a future Play effective date. The session-replay consultation deadline of 2026-04-22 has passed in the source and is not a Play date. No 2027-01-27 date is recorded on this page. Play prominent-disclosure best practices are operational guidance; binding Play duties stay in the User Data policy (`normative` on that page). CNIL, GDPR, EDPB, and DPF materials are regulatory or transfer mechanisms and are not incorporated into Play policy by being linked.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.user-data-references
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_disclosure`: [https://support.google.com/googleplay/android-developer/answer/11150561?hl=en](https://support.google.com/googleplay/android-developer/answer/11150561?hl=en)
+- `source_url_cnil_pdf`: [https://www.cnil.fr/sites/cnil/files/2025-04/recommandation-applications-mobiles-modifiee.pdf](https://www.cnil.fr/sites/cnil/files/2025-04/recommandation-applications-mobiles-modifiee.pdf)
+
+</details>
+<!-- kb-audit-end -->

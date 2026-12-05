@@ -6,18 +6,27 @@ authority: normative
 status: partial
 kb_checked_at: 2026-12-05
 review_due: 2027-02-05
-snapshot_package: 2026-11-10
 regions: [EU, US, CN, TW, JP, BR, global]
 topics: [regional, storefront, terms, payments, distribution]
 source_url: https://developer.apple.com/cn/support/apps-in-the-eu
 source_url_en: https://developer.apple.com/support/apps-in-the-eu
 source_ids: [apple.regional-terms]
-coverage_status: regional-index
+coverage_status: entry-map
 risk: high
 owner: regional
 ---
 
 # 地区条款与店面差异
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](terms-and-storefronts.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `partial` · **核查日：** `2026-12-05` · **下次复核：** `2027-02-05` · **官方入口：** [主来源](https://developer.apple.com/cn/support/apps-in-the-eu) · [英文原文](https://developer.apple.com/support/apps-in-the-eu)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 为什么是 partial
 
@@ -53,3 +62,14 @@ Apple 的付款、分发、税务、合规、年龄分级和开发者协议条�
 - [外部购买](../payments/external-purchase.zh-CN.md)
 
 启用地区支付或分发路径前，地区负责人必须重新打开官方来源核对。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

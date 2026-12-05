@@ -8,17 +8,23 @@ kb_checked_at: 2026-10-24
 review_due: 2027-01-24
 regions: [global]
 topics: [child-safety, reporting, regional-hotlines, csam, ocsea]
-snapshot_id: play.child-safety-regional-reporting
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "directory-summary"
-source_url: "https://support.google.com/websearch/answer/148666?hl=en"
-owner: platform-google
+source_url: https://support.google.com/websearch/answer/148666?hl=en
+coverage_status: editorial-index
 risk: medium
+owner: platform-google
 ---
 
 # Child safety regional reporting directory
 
-> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.child-safety-regional-reporting`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. The primary source recorded in the snapshot is the English Google Search Help article, opened in full on 2026-10-24. The snapshot does not record a checked Chinese official page for that directory. The Chinese hub text is the snapshot’s editorial paraphrase. Failed fetches of individual regional-organization sites are access limits, not policy changes, and no future-effective Play date is recorded. This directory is an operational route-finding aid. It is not a Google Play policy obligation, and inclusion of a third-party site does not establish that every Play developer is subject to that jurisdiction.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](child-safety-regional-reporting.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Official source:** [Primary Source](https://support.google.com/websearch/answer/148666?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: October 24, 2026.** Google's Search Help article [Report child sexual abuse imagery](https://support.google.com/websearch/answer/148666?hl=en) says that child sexual abuse material can be reported to NCMEC or to the listed regional organizations. If a child may be in immediate danger, contact the police. If a country is not listed, contact INHOPE. The page lists 48 country/region entries, 45 of which have linked regional organization websites; NCMEC and INHOPE are separate cross-regional routes. Some country entries list only an organization or phone number, with no website link.
 
@@ -91,3 +97,17 @@ The table records all 45 regional organization URLs linked from the Google Help 
 - These third-party reporting sites are operational resources, not additional Google Play policy duties. Their inclusion does not establish that every app developer is legally subject to that jurisdiction.
 
 Sources: Google's [Report child sexual abuse imagery](https://support.google.com/websearch/answer/148666?hl=en) (full body opened October 24, 2026), Play's [Child Endangerment policy](https://support.google.com/googleplay/android-developer/answer/9878809?hl=en), and [Child Safety Standards explainer](https://support.google.com/googleplay/android-developer/answer/14747720?hl=en).
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.child-safety-regional-reporting`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. The primary source recorded in the snapshot is the English Google Search Help article, opened in full on 2026-10-24. The snapshot does not record a checked Chinese official page for that directory. The Chinese hub text is the snapshot’s editorial paraphrase. Failed fetches of individual regional-organization sites are access limits, not policy changes, and no future-effective Play date is recorded. This directory is an operational route-finding aid. It is not a Google Play policy obligation, and inclusion of a third-party site does not establish that every Play developer is subject to that jurisdiction.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.child-safety-regional-reporting
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

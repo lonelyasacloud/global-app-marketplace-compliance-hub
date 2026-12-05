@@ -5,31 +5,32 @@ language: zh-CN
 authority: editorial
 status: current
 kb_checked_at: 2026-12-05
-review_due: 2027-02-05
+review_due: 2027-03-05
 regions: [EU, US, CN, BR, global]
 topics: [regions, storefront, legal, payments, distribution]
-source_url: https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub
-coverage_status: regional-index
+coverage_status: entry-map
 risk: high
 owner: regional
 ---
 
-# 地区要求
+# 重点国家与地区合规地图
 
-地区页面记录当地法律、监管来源、店面差异、受影响用户、生效日期和发布控制。地区例外不能推广为全球规则。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](README.en-US.md) · 📍 **导航：** [文档目录](../README.zh-CN.md) · [知识库总导航](../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../README.zh-CN.md)
+<!-- kb-nav-end -->
 
-## 覆盖情况
+本目录按司法辖区整理当地监管框架、应用商店店面特定条款、外部支付/分发计划与发布前证据边界。**切勿将单一地区的豁免或强监管要求外推为全球通用规则。**
 
-- [中国大陆 Apple 分发](china/apple-app-store-release.zh-CN.md)
-- [欧盟](eu/app-marketplace-release.zh-CN.md)
-- [美国](us/app-marketplace-release.zh-CN.md)
-- [巴西](brazil/app-marketplace-release.zh-CN.md)
-- Apple 地区条款与店面索引：[英文](../apple-app-store/regional/terms-and-storefronts.en-US.md) · [中文](../apple-app-store/regional/terms-and-storefronts.zh-CN.md)
+## 已收录司法辖区专题（4 对）
 
-## 必备字段
+| 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
+| --- | --- | --- | --- | --- | --- |
+| [巴西应用商店发布地图](brazil/app-marketplace-release.zh-CN.md) | `regulatory` | `partial` | `high` | `2026-12-05` | [English](brazil/app-marketplace-release.en-US.md) |
+| [Apple 中国大陆上架：ICP 备案与无备案例外申请](china/apple-app-store-release.zh-CN.md) | `operational` | `partial` | `medium` | `2026-11-27` | [English](china/apple-app-store-release.en-US.md) |
+| [欧盟应用商店发布地图](eu/app-marketplace-release.zh-CN.md) | `regulatory` | `partial` | `high` | `2026-12-05` | [English](eu/app-marketplace-release.en-US.md) |
+| [美国应用商店发布地图](us/app-marketplace-release.zh-CN.md) | `regulatory` | `partial` | `high` | `2026-12-05` | [English](us/app-marketplace-release.en-US.md) |
 
-每条地区记录应说明司法辖区、受影响店面、用户和 App 类别、义务或限制、生效日期/截止日期、官方来源、平台影响、证据、负责人、上次复核和下次复核。
+## 平台侧关联地区规则
 
-## 证据规则
-
-平台政策、当地法律、监管指引、社区证据和内部控制建议必须分开。启用地区支付、分发、年龄、隐私、许可或受监管类别变化前，要重新打开官方来源核对。
+- **Apple 店面与欧盟条款：** [Apple 地区条款与店面差异](../apple-app-store/regional/terms-and-storefronts.zh-CN.md) · [Apple 外部购买](../apple-app-store/payments/external-purchase.zh-CN.md)
+- **Google Play 地区计划：** [EEA 通用访问条件](../google-play/eea-general-conditions/eea-general-conditions.zh-CN.md) · [美国外部内容链接（ECL）](../google-play/us-external-content-links/us-external-content-links.zh-CN.md) · [特定国家/地区分发要求](../google-play/country-specific-distribution/country-specific-distribution.zh-CN.md)

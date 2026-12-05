@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: current-policy
 regions: [global]
 topics: [ads, app-promotion, ad-fraud, advertising-id, monetization, better-ads]
-snapshot_id: play.ads-and-advertising
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9857753?hl=en"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9857753?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 广告与推广
 
-> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.ads-and-advertising`，YAML `reviewed_on` 为 2026-10-23）。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照 YAML 记录了 Ads、App Promotion 和 Ad Fraud 的 `hl=zh-CN` 来源地址，以及 Advertising ID 帮助页和中文稿里 Better Ads Experiences 说明页的 `hl=zh-Hans` 地址；正文复核打开的是英文 Ads 帮助页。快照没有记录主 Ads 文章的 `hl=zh-CN` 抓取失败，也没有记录已逐行核对的中文官方 Ads 页面与英文页面的差异。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。Ads 政策本身没有记录未来生效日。Coalition for Better Ads 写明采纳者最早可于 2026-05-15 将其 2026 网页标准更新视为生效；该日期是外部行业安排，不是 Google Play 截止日期或 Play 政策变更。CBA 标准、研究、短视频“前 6 秒 / 前 5 秒”的材料差异，以及 IAB 指南，都是行业资料，不替代 Play Ads 条文，也不把网页广告密度阈值移植为原生应用规则。AdMob 无效流量和账户处置是另一套变现账户体系，不等于 Play 对应用的下架或暂停。本页 Play Ads 义务是 `normative`；Android/广告 SDK 实现和外部标准是实现或行业说明。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](ads-and-advertising.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9857753?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 来源与适用范围
 
@@ -141,3 +147,17 @@ CBA 标准入口列出 6 个桌面网页、10 个移动网页、3 个短视频�
 - CBA [联系](https://www.betterads.org/contact/)、[关于](https://www.betterads.org/about/)、[隐私](https://www.betterads.org/privacy/)和[站点地图](https://www.betterads.org/sitemap/)页面已打开；它们是组织/网站治理信息。广告发布者政策 [Google Publisher Policies](https://support.google.com/publisherpolicies/answer/11127848?hl=en)是另一套产品规则：它规定 Google-served ads 的发布者/页面要求，不应与 Play 应用审核规则混为一谈；其术语目录被反机器人限制。
 
 逐 URL 的打开、部分读取、缓存/登录/防机器人限制见来源审计表（快照：`../source-page-audit.csv`，未导入本仓库），链路关系与未闭合后代见递归链接图 §4.77（快照：`../google-play-policy-link-graph.md`，未导入本仓库）。CBA 站点其他博客、页眉页脚、注册者资料、搜索结果和第三方站点的全部导航仍不属于已穷尽范围。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.ads-and-advertising`，YAML `reviewed_on` 为 2026-10-23）。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照 YAML 记录了 Ads、App Promotion 和 Ad Fraud 的 `hl=zh-CN` 来源地址，以及 Advertising ID 帮助页和中文稿里 Better Ads Experiences 说明页的 `hl=zh-Hans` 地址；正文复核打开的是英文 Ads 帮助页。快照没有记录主 Ads 文章的 `hl=zh-CN` 抓取失败，也没有记录已逐行核对的中文官方 Ads 页面与英文页面的差异。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。Ads 政策本身没有记录未来生效日。Coalition for Better Ads 写明采纳者最早可于 2026-05-15 将其 2026 网页标准更新视为生效；该日期是外部行业安排，不是 Google Play 截止日期或 Play 政策变更。CBA 标准、研究、短视频“前 6 秒 / 前 5 秒”的材料差异，以及 IAB 指南，都是行业资料，不替代 Play Ads 条文，也不把网页广告密度阈值移植为原生应用规则。AdMob 无效流量和账户处置是另一套变现账户体系，不等于 Play 对应用的下架或暂停。本页 Play Ads 义务是 `normative`；Android/广告 SDK 实现和外部标准是实现或行业说明。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.ads-and-advertising
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

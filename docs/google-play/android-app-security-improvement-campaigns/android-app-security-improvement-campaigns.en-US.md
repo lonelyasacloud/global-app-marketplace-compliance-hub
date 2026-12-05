@@ -6,20 +6,26 @@ authority: historical
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: campaign table dates are historical start dates, not current universal deadlines; no 2027-01-27
 regions: [global]
 topics: [android-security, security-campaigns, remediation, app-integrity]
-snapshot_id: play.android-app-security-improvement-campaigns
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "partial-recursive-summary"
-source_url: "https://developer.android.com/privacy-and-security/googleplay-asi"
-effective_date: "campaign table dates are historical start dates, not current universal deadlines; no 2027-01-27"
-owner: platform-google
+source_url: https://developer.android.com/privacy-and-security/googleplay-asi
+coverage_status: partial-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play App Security Improvement campaigns and remediation guide
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-app-security-improvement-campaigns`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Of 35 distinct campaign support targets, 21 bodies were opened, 12 were partial official-index reads, and 2 remained unread: SQL Injection and the Vungle SDK page. SQL Injection stayed unread in English, Simplified Chinese, and Spanish. Vungle stopped on a Google verification page. No vulnerability or fix is inferred for unread pages. Campaign table dates are historical start dates, not current universal deadlines. No 2027-01-27 date is recorded. The program can still notify developers, and an account-specific Console deadline controls that app. Evidence level: Historical for campaign floors; Operational for the current notification program.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](android-app-security-improvement-campaigns.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `historical` (Historical archive) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `campaign table dates are historical start dates, not current universal deadlines; no 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/privacy-and-security/googleplay-asi)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope and how to interpret dates
 
@@ -98,3 +104,17 @@ On October 23, reopened five previously unread targets from their official Help 
 On October 23, 2026, the campaign directory and its 35 distinct support targets were reviewed: 21 bodies opened directly, 12 targets exposed partial body content through official Google search results, and 2 remained unread because of verification or Cache misses. One URL-credentials target was identified through official search, but its link mapping to the campaign row could not be recovered. Two rows have no support-page link. Per-URL access, summary, and child-link states are in the source audit (snapshot: `../source-page-audit.csv`, not imported in this repository).
 
 The remediation pages that opened also link to Android APIs/guides, Play Console operations, developer support, policy clauses, and third-party sites. Their grandchildren have not all been opened and summarized. Intent, WebView, TLS, storage, and dependency pages most relevant to Android security best practices are cross-referenced in the [Android privacy and security topic](../android-privacy-checklist/android-privacy-checklist.en-US.md) and recursive link graph §4.111 (snapshot: `../google-play-policy-link-graph-en.md`, not imported in this repository). This is a summary of campaigns and technical remediation, not the current full text of Play policy, and it does not claim infinite recursive closure of the external link tree.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-app-security-improvement-campaigns`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Of 35 distinct campaign support targets, 21 bodies were opened, 12 were partial official-index reads, and 2 remained unread: SQL Injection and the Vungle SDK page. SQL Injection stayed unread in English, Simplified Chinese, and Spanish. Vungle stopped on a Google verification page. No vulnerability or fix is inferred for unread pages. Campaign table dates are historical start dates, not current universal deadlines. No 2027-01-27 date is recorded. The program can still notify developers, and an account-specific Console deadline controls that app. Evidence level: Historical for campaign floors; Operational for the current notification program.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.android-app-security-improvement-campaigns
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

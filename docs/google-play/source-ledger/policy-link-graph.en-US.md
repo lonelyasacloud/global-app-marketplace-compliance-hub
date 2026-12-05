@@ -10,12 +10,22 @@ regions: [global]
 topics: [links, graph, audit, coverage]
 source_url: https://support.google.com/googleplay/android-developer/
 source_ids: [google-play.link-graph]
-coverage_status: graph-boundary-summary
+coverage_status: partial-summary
 risk: medium
 owner: docs-ops
 ---
 
 # Google Play Policy Link Graph
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](policy-link-graph.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-12-05` · **Review due:** `2027-01-05` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Purpose
 

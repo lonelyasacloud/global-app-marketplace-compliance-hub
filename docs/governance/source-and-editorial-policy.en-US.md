@@ -8,13 +8,16 @@ kb_checked_at: 2026-12-05
 review_due: 2027-01-05
 regions: [global]
 topics: [sources, editorial, translation, public-repository]
-source_url: https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub
-coverage_status: governance-policy
+coverage_status: governance-doc
 risk: high
 owner: docs-ops
 ---
 
 # Source and Editorial Policy
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](source-and-editorial-policy.zh-CN.md) · 📍 **Navigate:** [Docs Index](../README.en-US.md) · [Knowledge-Base Map](../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../README.en-US.md)
+<!-- kb-nav-end -->
 
 ## Evidence levels
 

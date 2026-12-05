@@ -6,18 +6,27 @@ authority: normative
 status: partial
 kb_checked_at: 2026-12-05
 review_due: 2027-02-05
-snapshot_package: 2026-11-10
 regions: [EU, US, KR, global]
 topics: [payments, external-purchase, entitlements, regional]
 source_url: https://developer.apple.com/cn/documentation/storekit/external-purchase
 source_url_en: https://developer.apple.com/documentation/storekit/external-purchase
 source_ids: [apple.external-purchase]
-coverage_status: regional-and-entitlement-summary
+coverage_status: detailed-summary
 risk: high
 owner: payments
 ---
 
 # 外部购买与替代支付路径
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](external-purchase.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `partial` · **核查日：** `2026-12-05` · **下次复核：** `2027-02-05` · **官方入口：** [主来源](https://developer.apple.com/cn/documentation/storekit/external-purchase) · [英文原文](https://developer.apple.com/documentation/storekit/external-purchase)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 证据边界
 
@@ -53,3 +62,14 @@ Apple 的外部购买 API、entitlement、协议和店面条款都具有范围�
 - [地区条款与店面](../regional/terms-and-storefronts.zh-CN.md)
 
 本页不构成资格批准。具体店面和协议路径必须由支付或法务负责人确认。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

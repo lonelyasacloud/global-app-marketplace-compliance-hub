@@ -8,28 +8,35 @@ kb_checked_at: 2026-12-05
 review_due: 2027-01-05
 regions: [global]
 topics: [deadlines, effective-date, release, maintenance]
-source_url: https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub
-coverage_status: operational-index
+source_url: https://support.google.com/googleplay/android-developer/table/12921780?hl=en
+coverage_status: editorial-index
 risk: high
 owner: release
 ---
 
-# 政策截止日期
+# 政策截止日期与预告管理
 
-每条日期都必须区分生效日期、强制截止日期、个案响应期限、迁移窗口、内部完成日期和下次复核日期。日期只有在记录来源、平台、地区、对象、触发条件和证据状态后，才可以进入发布计划。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](README.en-US.md) · 📍 **导航：** [文档目录](../../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
 
-## 当前入口
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-05` · **下次复核：** `2027-01-05` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/table/12921780?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
-- [Google Play 政策运营台账](../../google-play/google-play-policy-operations/google-play-policy-operations.zh-CN.md)
-- [Apple 新闻索引](../../apple-app-store/news/news-rss-index.zh-CN.md)
-- [Apple 审核流程](../../apple-app-store/review-workflow/review-workflow.zh-CN.md)
-- [Apple 地区条款](../../apple-app-store/regional/terms-and-storefronts.zh-CN.md)
+每条合规时间点都必须严格区分 **法规/政策生效日（`effective_date`）**、**强制整改截止日**、**个案申诉响应期限**、**控制台迁移窗口**、**团队内部封板日** 与 **知识库下次复核日（`review_due`）**。
 
-## 日期规则
+## 核心平台时间线入口
 
-- 将未来生效预告与当前义务分开。
-- 日期冲突要全部保留并说明，不能静默选择一个。
-- 日期进入发布计划前，重新打开官方来源核对。
-- 账户级或店面级日期应记录时区和负责人。
+- **Google Play 官方截止日期与预告：** [Google Play 政策执行控制总表](../../google-play/google-play-policy-operations/google-play-policy-operations.zh-CN.md) · [官方 Deadlines 表](https://support.google.com/googleplay/android-developer/table/12921780?hl=en)
+- **Google Play 2027-01-27 重点预告专题：** [联系人与前台位置权限](../../google-play/contacts-location-permissions/contacts-location-permissions.zh-CN.md) · [前台服务与地理围栏](../../google-play/foreground-services-and-geofencing/foreground-services-and-geofencing.zh-CN.md) · [SMS 与通话记录](../../google-play/sms-call-log/sms-call-log.zh-CN.md)
+- **Apple 官方动态与提审节奏：** [Apple Developer News 索引](../../apple-app-store/news/news-rss-index.zh-CN.md) · [审核材料与时间](../../apple-app-store/review-workflow/review-workflow.zh-CN.md) · [地区条款与店面](../../apple-app-store/regional/terms-and-storefronts.zh-CN.md) · [Apple 官方 News](https://developer.apple.com/news/)
 
-覆盖率报告会暴露缺少或即将到期的复核日期；来源健康工作流只检查可达性，不判断政策是否发生变化。
+## 日期治理红线
+
+- **严禁混写当前义务与未来预告**：未来生效的变更必须标注 `future-dated` 或明确写出未来生效日期。
+- **保留冲突记录**：若不同官方帮助页显示的日期不一致，必须同时保留并注明各自来源，不得静默删改。
+- **时区与账号级宽限期**：涉及账号专属宽限期（如 Target API 延期或 Play Console 整改通知）时，须记录精确时区与负责人。
+- **自动化巡检配合**：`scripts/build_coverage_report.py` 与 `scripts/watch_upstream.py` 会自动追踪即将到期的 `review_due` 队列及上游截止日期表更新。

@@ -6,17 +6,25 @@ authority: operational
 status: partial
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [news, change-history, deadlines, review]
-editorial_note: "Operational and historical news index, not an Apple policy rule. Checked 2026-11-09 (package 2026-11-10). RSS XML was not parsed; the feed boundary is unverified. This import did not re-open live news pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08. Chinese summaries of English-only notices are editorial summaries."
 source_url: https://developer.apple.com/news/
 coverage_status: partial-summary
-owner: platform-apple
 risk: medium
+owner: platform-apple
 ---
 
 # Apple Developer News 索引 / Apple Developer News Index
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](news-rss-index.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `partial` · **核查日：** `2026-11-09` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/news/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 这页是什么
 
@@ -113,3 +121,15 @@ risk: medium
 5. 以后的 RSS 更新按文章 ID 去重，并分开保留英文和中文的发布或更新日期。
 
 2026-07-09 的年龄分级公告也作为 2026-09-09 提交公告的关联目标，写在目标页分析里。它不代替、也不界定 RSS 的条目边界。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: Operational and historical news index, not an Apple policy rule. Checked 2026-11-09 (package 2026-11-10). RSS XML was not parsed; the feed boundary is unverified. This import did not re-open live news pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08. Chinese summaries of English-only notices are editorial summaries.
+
+</details>
+<!-- kb-audit-end -->

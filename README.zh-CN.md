@@ -1,44 +1,77 @@
-# 全球应用商店合规中心
+# 全球应用商店合规知识库（Global App Marketplace Compliance Hub）
 
-[English](README.en-US.md) · [双语根入口](README.md)
+🌐 **语言切换：** [English](README.en-US.md) · [双语总门面](README.md)
 
-面向全球移动应用发布的双语、来源支撑型合规知识库，覆盖 Apple App Store 与 Google Play。
+[![Validate knowledge base](https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/actions/workflows/validate-docs.yml/badge.svg)](https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/actions/workflows/validate-docs.yml)
+[![Policy radar & source health](https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/actions/workflows/source-health.yml/badge.svg)](https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/actions/workflows/source-health.yml)
+[![License: CC BY 4.0 & MIT](https://img.shields.io/badge/License-CC%20BY%204.0%20%26%20MIT-blue.svg)](LICENSE)
 
-## 从这里开始
+面向产品、研发、测试、法务、隐私和发版团队的 **Apple App Store 与 Google Play 双语合规知识库**。所有专题均支持在 GitHub 网页端直接阅读、一键中英互切、按业务域检索，并通过自动化门禁与上游政策雷达持续保鲜。
 
-- [双语知识库导航](docs/navigation/knowledge-base-map.zh-CN.md)
-- [提交前快速检查](docs/operations/pre-submission/quick-check.zh-CN.md)
-- [Apple App Store 地图](docs/apple-app-store/README.zh-CN.md)
-- [Google Play 地图](docs/google-play/README.zh-CN.md)
-- [共性控制](docs/shared/README.zh-CN.md)
-- [地区要求](docs/regions/README.zh-CN.md)
-- [拒审与申诉](docs/operations/rejection-and-appeals/README.zh-CN.md)
+> [!IMPORTANT]
+> **边界声明：** 本仓库提供原创合规运营摘要、发布前证据清单与官方来源导航，**不替代** Apple、Google、监管机构实时原文或正式法律意见，也**不承诺**应用审核通过。做出上架或商业化决策前，请务必点击页内官方链接核对最新原文。
 
-## 本仓库包含什么
+---
 
-- 原创运营摘要，不复制平台政策长文。
-- 官方来源导航和带日期的证据边界。
-- 发布清单、截止日期、来源记录和双语专题。
-- 自动校验、本地链接检查、覆盖率报告和定期来源健康检查。
+## 🚀 按场景快速进入
 
-当前内容包含 128 对本地化专题页面，以及已经本地化的设计和实施记录。快照只是证据清单，不保证实时政策不变；发布前必须重新打开当前官方来源。
+| 你的当前任务 | 推荐阅读入口 |
+| --- | --- |
+| 第一次了解全库内容 | [知识库总导航](docs/navigation/knowledge-base-map.zh-CN.md) · [文档根目录](docs/README.zh-CN.md) |
+| App 即将提审，做最后核查 | [提交前快速检查清单](docs/operations/pre-submission/quick-check.zh-CN.md) |
+| 同时发 iOS 与 Android，对比差异 | [跨平台共性控制与双端对照矩阵](docs/shared/README.zh-CN.md) |
+| 查询 Apple App Store 审核与合规规则 | [Apple App Store 分组专题地图](docs/apple-app-store/README.zh-CN.md) |
+| 查询 Google Play 政策、权限与表单 | [Google Play 7 大业务域专题地图](docs/google-play/README.zh-CN.md) |
+| 评估中国大陆、欧盟、美国、巴西上架要求 | [重点国家与地区合规地图](docs/regions/README.zh-CN.md) |
+| 收到拒审、下架、警告或需要申诉 | [拒审响应与申诉实操指南](docs/operations/rejection-and-appeals/README.zh-CN.md) |
+| 排查即将生效的新规与迁移截止日 | [政策截止日期与未来预告](docs/operations/deadlines/README.zh-CN.md) |
 
-## 治理文档
+---
 
-- [内容覆盖与缺口矩阵](docs/governance/content-coverage-and-gap-matrix.zh-CN.md)
-- [质量门禁与自动化](docs/governance/quality-gates-and-automation.zh-CN.md)
-- [发布就绪检查](docs/governance/release-readiness.zh-CN.md)
-- [来源与编辑政策](docs/governance/source-and-editorial-policy.zh-CN.md)
-- [运营升级设计](docs/superpowers/specs/2026-12-05-knowledge-base-operations-upgrade-design.zh-CN.md)
-- [按任务拆解的开发计划](docs/superpowers/plans/2026-12-05-knowledge-base-operations-upgrade.zh-CN.md)
+## 🗂️ 仓库目录导航
 
-## 质量门禁
+- **[docs/apple-app-store/](docs/apple-app-store/README.zh-CN.md)**：覆盖《App 审核指南》摘要、Privacy Manifest、Required Reason API、App 隐私详情、ATT、内购（IAP）、自动续期订阅、外部购买、账号删除、儿童与 UGC、年龄分级、地区店面条款及提审流程。
+- **[docs/google-play/](docs/google-play/README.zh-CN.md)**：按 7 大业务域收录开发者分发协议、合并版政策、用户数据（User Data）、Data Safety、敏感权限、Play 结算与外部链接、未成年人保护、Play Console 账号与提审、违规申诉及历史政策档案。
+- **[docs/shared/](docs/shared/README.zh-CN.md)**：跨平台隐私基线，以及双端隐私申报映射、双端账号删除对比、双端支付与外链合规对比矩阵。
+- **[docs/regions/](docs/regions/README.zh-CN.md)**：中国大陆（ICP 备案官方规则与无备案个案记录隔离）、欧盟（DMA/EEA）、美国、巴西发布合规地图。
+- **[docs/operations/](docs/operations/)**：提审前门禁检查、截止日期管理规则、拒审证据包与申诉路径。
+- **[docs/governance/](docs/governance/)**：[来源与编辑政策](docs/governance/source-and-editorial-policy.zh-CN.md)、[内容覆盖与缺口矩阵](docs/governance/content-coverage-and-gap-matrix.zh-CN.md)、[质量门禁与自动化](docs/governance/quality-gates-and-automation.zh-CN.md)、[发布就绪检查](docs/governance/release-readiness.zh-CN.md)。
+- **[data/](data/)**：[来源台账](data/sources/source-registry.md)、上游政策监控配置（`data/watch/`）及快照审计清单。
+- **[scripts/](scripts/)**：零第三方依赖的 Python 3.12 质量校验、全库链接/锚点检查、GitHub 阅读体验标准化、覆盖率报表与上游政策变更监控工具。
+
+---
+
+## 🏷️ 权威等级与阅读约定
+
+每篇专题成对维护 `.zh-CN.md` 与 `.en-US.md`，当官方中文页滞后于英文页时，页内会明确标注版本差距与编辑译文边界：
+
+- `normative`：现行官方强制规则或开发者协议
+- `operational`：官方控制台帮助、申报步骤或审核流程说明
+- `regulatory`：法律法规或监管机构指引
+- `implementation-note`：Android / Apple 技术实现建议（不自动构成政策审核豁免）
+- `community`：社区或从业者个案经验（仅作排查线索，绝不等同于官方规则）
+- `historical`：历史变更记录或已退役项目
+- `editorial`：导航地图、对照索引与仓库治理文档
+
+---
+
+## 🛡️ 本地验证与持续监控
+
+每次内容修改均需通过离线确定性检查：
 
 ```bash
-python3 scripts/validate_kb.py
-python3 scripts/check_links.py --root docs
 python3 -m unittest discover -s tests -v
-mkdocs build --strict
+python3 scripts/validate_kb.py
+python3 scripts/check_links.py --root .
+python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 ```
 
-新增或修改内容前请阅读 [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md)。本项目是运营指导，不是法律意见或上架通过保证。
+此外，仓库通过 `scripts/watch_upstream.py` 与定时工作流 `.github/workflows/source-health.yml` 持续监控 Apple Developer News RSS、App Review Guidelines、Google Play 政策公告与截止日期表的增量变化及本地到期复核队列，自动输出 GitHub Actions 可视化摘要并创建去重维护 Issue。
+
+参与贡献前请阅读 [贡献指南](CONTRIBUTING.zh-CN.md) 与 [安全及脱敏规范](SECURITY.md)。
+
+---
+
+## 关于 LonelyCloud Labs
+
+本项目由 **LonelyCloud Labs** 发起并维护，专注于隐私合规、监管研究与实用开发者工具。文档采用 CC BY 4.0 协议，脚本与工具代码采用 MIT 协议（详见 [LICENSE](LICENSE)）。

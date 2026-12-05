@@ -6,22 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: current-policy; Families new applications paused; no SDK-certification effective date
 regions: [global]
 topics: [sdk, third-party-code, families-ads-sdk, sdk-index, privacy]
-snapshot_id: play.sdk-requirements
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/13323374?hl=en"
-source_url_safe_use: "https://support.google.com/googleplay/android-developer/answer/13326895?hl=en"
-source_url_families_ads_sdk: "https://support.google.com/googleplay/android-developer/answer/12918983?hl=en"
-effective_date: "current-policy; Families new applications paused; no SDK-certification effective date"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/13323374?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 第三方 SDK 要求与安全集成
 
-> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.sdk-requirements`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 YAML 的 `reviewed_on` 是 2026-10-23。两种语言文件记录的主要 SDK 帮助地址都是英文。快照没有记录这些主要 SDK 要求文章的已核对中文官方页面。2026-10-24，源文件再核对了英文和 `zh-Hans` 的 Families 自认证广告 SDK 计划概览与政策、当前 SDK 版本清单和 Policy Deadlines 表。新申请仍然暂停。期限表中的 Families 一行是匿名聊天受众扩展，不是 SDK 认证或重新申请的截止日期。新版申请表返回 401，字段没有读到。水印与测试应用文章打开的是英文正文。这些访问限制不是政策变更。本仓库中文正文是快照的编辑改写，不是 Google 已发布的中文页面文本；源文件记录已经打开 `zh-Hans` 页面的 Families 计划材料除外。快照没有记录未来的 SDK 认证生效日。严重 SDK 问题的 90 天窗口是帮助页在临时发布之后的整改窗口，不是新的政策生效日。开发者对 SDK 行为仍负责任，这是 `normative` 的 Play 规则。Families 广告 SDK 计划是操作层面的计划要求，不替代 Families 政策。SDK Index、AGP 元数据和供应商集成指南是实现说明。Index 徽章或供应商声明不是 Play 批准。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](sdk-requirements.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `current-policy; Families new applications paused; no SDK-certification effective date` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/13323374?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** Google Play 将集成到应用中的 SDK/第三方代码视为应用合规责任的一部分。SDK 供应商的说明、SDK Index 的信号或自动扫描结果都不能替开发者核对最终 APK/AAB 中的版本、权限、数据流、用途和用户同意。
 
@@ -182,3 +186,19 @@ Android 构建文档补充了此索引如何进入发布流程：[AGP 会在构�
 - [广告与推广](../ads-and-advertising/ads-and-advertising.zh-CN.md)
 - [权限声明与审核](../permissions-declaration/permissions-declaration.zh-CN.md)
 - [官方 SDK Requirements](https://support.google.com/googleplay/android-developer/answer/13323374?hl=en)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.sdk-requirements`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 YAML 的 `reviewed_on` 是 2026-10-23。两种语言文件记录的主要 SDK 帮助地址都是英文。快照没有记录这些主要 SDK 要求文章的已核对中文官方页面。2026-10-24，源文件再核对了英文和 `zh-Hans` 的 Families 自认证广告 SDK 计划概览与政策、当前 SDK 版本清单和 Policy Deadlines 表。新申请仍然暂停。期限表中的 Families 一行是匿名聊天受众扩展，不是 SDK 认证或重新申请的截止日期。新版申请表返回 401，字段没有读到。水印与测试应用文章打开的是英文正文。这些访问限制不是政策变更。本仓库中文正文是快照的编辑改写，不是 Google 已发布的中文页面文本；源文件记录已经打开 `zh-Hans` 页面的 Families 计划材料除外。快照没有记录未来的 SDK 认证生效日。严重 SDK 问题的 90 天窗口是帮助页在临时发布之后的整改窗口，不是新的政策生效日。开发者对 SDK 行为仍负责任，这是 `normative` 的 Play 规则。Families 广告 SDK 计划是操作层面的计划要求，不替代 Families 政策。SDK Index、AGP 元数据和供应商集成指南是实现说明。Index 徽章或供应商声明不是 Play 批准。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.sdk-requirements
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_safe_use`: [https://support.google.com/googleplay/android-developer/answer/13326895?hl=en](https://support.google.com/googleplay/android-developer/answer/13326895?hl=en)
+- `source_url_families_ads_sdk`: [https://support.google.com/googleplay/android-developer/answer/12918983?hl=en](https://support.google.com/googleplay/android-developer/answer/12918983?hl=en)
+
+</details>
+<!-- kb-audit-end -->

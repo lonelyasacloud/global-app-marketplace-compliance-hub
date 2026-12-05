@@ -9,12 +9,22 @@ review_due: 2027-02-26
 regions: [global]
 topics: [privacy, sdk, consent, deletion]
 source_url: https://developer.apple.com/app-store/app-privacy-details/
-coverage_status: snapshot-summary
-owner: privacy
+coverage_status: detailed-summary
 risk: medium
+owner: privacy
 ---
 
 # Privacy and Data Protection Baseline
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](privacy-baseline.zh-CN.md) · 📍 **Navigate:** [Shared Controls](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-11-26` · **Review due:** `2027-02-26` · **Official source:** [Primary Source](https://developer.apple.com/app-store/app-privacy-details/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope
 

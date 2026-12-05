@@ -6,17 +6,25 @@ authority: operational
 status: current
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global, CN, EU, JP, BR, TW]
 topics: [agreement, payments, distribution, certificates, regional]
-editorial_note: "Snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. The supplied /cn/ license URL rendered English. The October 13, 2026 amendment notice said a translation would follow within one month. The paired Chinese page is an editorial summary, not Apple's published translation or legal advice. The separate App Review Guidelines gap (English 2026-10-16 vs Simplified Chinese 2026-06-08) is disclosed in the guidelines summary."
 source_url: https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/
-coverage_status: snapshot-summary
-owner: platform-apple
+coverage_status: detailed-summary
 risk: medium
+owner: platform-apple
 ---
 
 # Developer Program License Agreement Summary
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](license-agreement.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-11-09` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Version, language, and evidence level
 
@@ -131,3 +139,15 @@ The agreement lists discoverability factors such as text relevance, metadata, ra
 Submission checks: [pre-submission checklist](../pre-submission/submission-checklist.en-US.md). Age rating: [age-rating topic](../age-ratings/age-ratings.en-US.md).
 
 This page does not replace the [current English agreement](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/) or terms waiting in the account. The snapshot records that this `/cn/` path displayed English text on 2026-11-09.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: Snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. The supplied /cn/ license URL rendered English. The October 13, 2026 amendment notice said a translation would follow within one month. The paired Chinese page is an editorial summary, not Apple's published translation or legal advice. The separate App Review Guidelines gap (English 2026-10-16 vs Simplified Chinese 2026-06-08) is disclosed in the guidelines summary.
+
+</details>
+<!-- kb-audit-end -->

@@ -6,21 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current-policy
 regions: [global]
 topics: [user-data, privacy, sdk, consent, data-safety, account-deletion]
-snapshot_id: play.user-data
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/10144311?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/10144311?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # User Data
 
-> **Import note (Google batch 1).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot. It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the six topics in this batch now point at the hub files. The readable Simplified Chinese official route recorded in the snapshot is `hl=zh-Hans`. A retry on 2026-10-24 returned HTTP 429 for English and HTTP 500 for the Chinese route; the snapshot did not treat that failure as a content change, because an earlier full read the same day had succeeded. The prominent-disclosure best-practices child is labelled as guidance in the snapshot; the binding rules remain the User Data policy. Evidence level: `normative` for the policy. That best-practices child is operational guidance.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](user-data.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-24.** This page paraphrases the main sections of the current official article. It is not a replacement for the full policy. Technical links and deeper article descendants are still being added to the link inventory.
 
@@ -120,6 +126,9 @@ For personal information made available by Google that can directly or indirectl
 
 ## Direct body links and descendants
 
+<details>
+<summary>🔗 Click to expand direct body links & descendant audit table</summary>
+
 The table groups policy-relevant links in the current User Data article body. Repeated anchors remain separate source occurrences; generic Help sidebars and footer controls are tracked separately. Check the per-URL source ledger for exact access states and failure details.
 
 | Direct body link / destination | Relationship to User Data and descendant status |
@@ -145,13 +154,15 @@ The User Data Help page also has a seven-item policy navigation rail. Its parent
 | --- | --- | --- |
 | [User Data (current page)](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en) | This topic; current policy entry in the parent index. | Full body reviewed and summarized bilingually; body links are listed above. |
 | [Permissions and APIs that Access Sensitive Information](https://support.google.com/googleplay/android-developer/answer/16558241?hl=en) | Governs sensitive-permission access to user data; see [Sensitive Permissions](../sensitive-permissions/sensitive-permissions.en-US.md). | English body opened in full; the Contacts/Location preview and high-impact descendants are cross-linked. Other direct links and Android technical descendants remain partial. |
-| [Device and Network Abuse](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en) | Adds device, network, and data-abuse boundaries; see Device and Network Abuse. | Full body reviewed and 17 direct policy/technical targets inventoried; deeper Android implementation descendants remain partial. |
-| [Deceptive Behavior](https://support.google.com/googleplay/android-developer/answer/17006354?hl=en) | Covers deceptive interfaces, functionality, and data-use claims; see Deceptive Behavior. | Full body opened; 11 anchor occurrences/10 distinct targets inventoried. Descendants remain partial. |
-| [Misrepresentation](https://support.google.com/googleplay/android-developer/answer/9888689?hl=en) | Covers false claims about identity, functionality, origin, and relationships; see Misrepresentation. | Full body opened; no independent policy-body links were found, and its navigation rail is tracked separately. |
+| [Device and Network Abuse](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en) | Adds device, network, and data-abuse boundaries; see [Device and Network Abuse](../device-and-network-abuse/device-and-network-abuse.en-US.md). | Full body reviewed and 17 direct policy/technical targets inventoried; deeper Android implementation descendants remain partial. |
+| [Deceptive Behavior](https://support.google.com/googleplay/android-developer/answer/17006354?hl=en) | Covers deceptive interfaces, functionality, and data-use claims; see [Deceptive Behavior](../deceptive-behavior/deceptive-behavior.en-US.md). | Full body opened; 11 anchor occurrences/10 distinct targets inventoried. Descendants remain partial. |
+| [Misrepresentation](https://support.google.com/googleplay/android-developer/answer/9888689?hl=en) | Covers false claims about identity, functionality, origin, and relationships; see [Misrepresentation](../misrepresentation/misrepresentation.en-US.md). | Full body opened; no independent policy-body links were found, and its navigation rail is tracked separately. |
 | [Google Play's Target API Level Policy](https://support.google.com/googleplay/android-developer/answer/16561298?hl=en) | Platform API thresholds affect implementation under sensitive-permission rules; see [Target API requirements](../target-api/target-api-level.en-US.md). | English body and navigation reviewed. The Simplified Chinese endpoint was unreadable; API/form-factor descendants remain partial. |
-| [Preview: Permissions and APIs that Access Sensitive Information](https://support.google.com/googleplay/android-developer/answer/16909972?hl=en) | April 2026 policy preview; it marks Contacts and Location changes effective January 27, 2027, and should not be merged with current clauses; see Contacts and Location. | Preview body opened and summarized; Contact Picker, Location Button, and declaration/review relationships reviewed. Android API/sample descendants remain partial. |
+| [Preview: Permissions and APIs that Access Sensitive Information](https://support.google.com/googleplay/android-developer/answer/16909972?hl=en) | April 2026 policy preview; it marks Contacts and Location changes effective January 27, 2027, and should not be merged with current clauses; see [Contacts and Location](../contacts-location-permissions/contacts-location-permissions.en-US.md). | Preview body opened and summarized; Contact Picker, Location Button, and declaration/review relationships reviewed. Android API/sample descendants remain partial. |
 
 The parent index's other direct links were also checked: its [Google Play Policy video](https://www.youtube.com/watch?v=zMHv1yH7C4E) could not be fetched and no usable transcript was available; [Help Community](https://support.google.com/googleplay/android-developer/community?hl=en) opened as a dynamic community landing page whose posts change and are not authoritative policy; [Contact us](https://support.google.com/googleplay/android-developer/gethelp) redirects to account-only Play Console support and requires sign-in. These navigation/support routes are kept separate from policy text. Technical, course, dynamic legal-directory, and account-specific Console descendants continue to be checked within access limits; this does not claim infinite recursive closure.
+
+</details>
 
 ## Cross-check against the consolidated Developer Program Policy
 
@@ -168,14 +179,28 @@ Access note: the English and Simplified Chinese User Data bodies had been fully 
 ## Related pages
 
 - [Data safety form](../data-safety/data-safety.en-US.md)
-- Third-party SDK requirements and safe integration
+- [Third-party SDK requirements and safe integration](../sdk-requirements/sdk-requirements.en-US.md)
 - [Sensitive permissions and APIs](../sensitive-permissions/sensitive-permissions.en-US.md)
-- Health apps, health data, and Health Connect
+- [Health apps, health data, and Health Connect](../health-apps-and-health-connect/health-apps-and-health-connect.en-US.md)
 - [Account deletion](../account-deletion/account-deletion.en-US.md) · [Account deletion requirements](https://support.google.com/googleplay/android-developer/answer/13327111?hl=en)
-- External law and reference materials for User Data: prominent-disclosure practices, CNIL mobile-app recommendations, and the relationship/access limits of DPF and Google Controller Terms
+- [External law and reference materials for User Data](../user-data-policy-references/user-data-policy-references.en-US.md): prominent-disclosure practices, CNIL mobile-app recommendations, and the relationship/access limits of DPF and Google Controller Terms
 - [Consolidated Developer Program Policy](../developer-program-policy/developer-program-policy.en-US.md)
 - Official: [User Data (English)](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en) · [用户数据（简体中文）](https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans)
 
 ## Coverage note
 
 The main policy sections and high-relevance direct references are summarized; see the external references topic. General Android APIs, all non-policy details in the 98-page CNIL guide, the DPF JavaScript pages and participant verification, failed historical Controller Terms PDF targets, legal descendants, and deeper site links remain partly uncovered and are tracked in the URL ledger. Unread pages are not inferred from their titles.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 1).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot. It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the six topics in this batch now point at the hub files. The readable Simplified Chinese official route recorded in the snapshot is `hl=zh-Hans`. A retry on 2026-10-24 returned HTTP 429 for English and HTTP 500 for the Chinese route; the snapshot did not treat that failure as a content change, because an earlier full read the same day had succeeded. The prominent-disclosure best-practices child is labelled as guidance in the snapshot; the binding rules remain the User Data policy. Evidence level: `normative` for the policy. That best-practices child is operational guidance.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.user-data
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

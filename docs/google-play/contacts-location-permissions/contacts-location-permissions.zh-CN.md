@@ -6,22 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS date is 2027 with no exact day
 regions: [global]
 topics: [contacts, foreground-location, contact-picker, location-button, read-contacts, manage-contacts]
-snapshot_id: play.contacts-location-minimum-scope
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/16909972?hl=en"
-source_url_minimum_scope: "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"
-source_url_location: "https://support.google.com/googleplay/android-developer/answer/17033915?hl=en"
-effective_date: "preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS date is 2027 with no exact day"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/16909972?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # 联系人与前台位置权限：最小范围和替代方案
 
-> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.contacts-location-minimum-scope`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 中文源文件写明，简体中文是基于英文官方政策和 Android 开发者文档的结构化翻译与改写。两种语言文件记录的 Play 帮助政策地址都是英文 `hl=en`。快照没有记录已逐项核对的中文官方联系人或前台位置政策页面。本仓库中文正文是该快照改写，不是 Google 已发布的中文页面文本。如果中文预览页面措辞不同，快照要求以生效时的正式政策及 Console 要求为准。联系人与前台位置的最小范围规则是预定生效的政策预告，在快照核对日还不是已经生效的现行规则。正式政策预览和 Policy Deadlines 表都列 2027-01-27。2026 年 4、6、7 月 Play Developers Newsletter 另写 2026-10-28，快照称 Google 没有解释这两个日期的关系。精确位置的 Play Console 声明在快照中预计于 2026 年 11 月开放。最小范围帮助页 FAQ 另预计 2027 年 1 月下旬执行，并称时间线可能按开发者反馈再确定；该预期与精确的 2027-01-27 分开。写入联系人和 `MANAGE_CONTACTS` 是另一条分支：博客把 Play 声明和政策合规日期写成“2027 年，不早于即将发布的 Android 版本”，没有给出具体日历日，并把这项特殊访问权限安排在 Android 17 QPR2（2026 年第四季度）。不要把这些日期并入现行 `READ_CONTACTS` 或位置规则，也不要把抓取失败或未完成的抓取当成政策变更。Play 政策文本是 `normative`。Contact Picker、Location Button 和 People Directory 是 Android 实现说明。Manifest 声明或系统选择器不等于 Play 批准。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](contacts-location-permissions.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS date is 2027 with no exact day` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16909972?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本页归纳 2026 年 4 月公告涉及的联系人和前台位置新规则、官方替代 API 及实施时间。正式政策预览和 Policy Deadlines 表均列 **2027-01-27**；但 2026 年 4、6、7 月 Play Developers Newsletter 另写 **2026-10-28**，官方资料尚未解释两日期的关系。定位声明预计于 2026 年 11 月在 Play Console 开放。最小范围 Help 页 FAQ 另称预计在 2027 年 1 月下旬执行，并表示会根据开发者反馈进一步明确时间线；这是执行预期，不替代期限表中精确列出的 **2027-01-27**。日期差异和应对见下方时间线；还须查看账号内 Console 通知。
 
@@ -341,3 +345,19 @@ Android 17 Contact Picker 指南最后更新于 2026-10-16。正文三处示例�
 短信/通话政策预览 [answer/17225965](https://support.google.com/googleplay/android-developer/answer/17225965) 的直接目标页、替代 API 与状态见[SMS/通话权限专题](../sms-call-log/sms-call-log.zh-CN.md)和递归链接图（快照：`../google-play-policy-link-graph.md`，未导入本仓库）第 4.1 节；预览页、现行政策和 2027-01-27 生效差异均已分别登记。帮助页侧栏另有 Use of app permissions and APIs 主题 12 项导航；它们与正文直接链接分开记录，不能把侧栏数当作正文子链接数。
 
 本页是政策结构化改写，不是政策逐字副本。作为 Android 17/API 37 新规，执行日期前应再次核对官方页面，特别是 Console 声明开放时间、30 天延期资格和 Location Button Jetpack 库的稳定性。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.contacts-location-minimum-scope`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 中文源文件写明，简体中文是基于英文官方政策和 Android 开发者文档的结构化翻译与改写。两种语言文件记录的 Play 帮助政策地址都是英文 `hl=en`。快照没有记录已逐项核对的中文官方联系人或前台位置政策页面。本仓库中文正文是该快照改写，不是 Google 已发布的中文页面文本。如果中文预览页面措辞不同，快照要求以生效时的正式政策及 Console 要求为准。联系人与前台位置的最小范围规则是预定生效的政策预告，在快照核对日还不是已经生效的现行规则。正式政策预览和 Policy Deadlines 表都列 2027-01-27。2026 年 4、6、7 月 Play Developers Newsletter 另写 2026-10-28，快照称 Google 没有解释这两个日期的关系。精确位置的 Play Console 声明在快照中预计于 2026 年 11 月开放。最小范围帮助页 FAQ 另预计 2027 年 1 月下旬执行，并称时间线可能按开发者反馈再确定；该预期与精确的 2027-01-27 分开。写入联系人和 `MANAGE_CONTACTS` 是另一条分支：博客把 Play 声明和政策合规日期写成“2027 年，不早于即将发布的 Android 版本”，没有给出具体日历日，并把这项特殊访问权限安排在 Android 17 QPR2（2026 年第四季度）。不要把这些日期并入现行 `READ_CONTACTS` 或位置规则，也不要把抓取失败或未完成的抓取当成政策变更。Play 政策文本是 `normative`。Contact Picker、Location Button 和 People Directory 是 Android 实现说明。Manifest 声明或系统选择器不等于 Play 批准。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.contacts-location-minimum-scope
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_minimum_scope`: [https://support.google.com/googleplay/android-developer/answer/16935362?hl=en](https://support.google.com/googleplay/android-developer/answer/16935362?hl=en)
+- `source_url_location`: [https://support.google.com/googleplay/android-developer/answer/17033915?hl=en](https://support.google.com/googleplay/android-developer/answer/17033915?hl=en)
+
+</details>
+<!-- kb-audit-end -->

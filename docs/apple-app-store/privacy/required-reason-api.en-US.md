@@ -6,7 +6,6 @@ authority: normative
 status: current
 kb_checked_at: 2026-12-05
 review_due: 2027-03-05
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [privacy, required-reason-api, sdk, fingerprinting]
 source_url: https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api
@@ -18,6 +17,16 @@ owner: platform-apple
 ---
 
 # Required Reason API
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](required-reason-api.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-05` · **Review due:** `2027-03-05` · **Official source:** [Primary Source](https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api) · [Simplified Chinese](https://developer.apple.com/cn/documentation/bundleresources/describing-use-of-required-reason-api)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope and evidence
 
@@ -52,3 +61,14 @@ Keep a dependency scan, API-to-reason mapping, manifest diff, SDK vendor confirm
 - [App Tracking Transparency](app-tracking-transparency.en-US.md)
 
 This is a source-backed operational summary. The current Apple documentation controls the list of covered APIs and allowed reasons.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

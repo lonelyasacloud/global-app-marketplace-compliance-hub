@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current-policy
 regions: [global]
 topics: [muws, ad-fraud, hostile-downloader, social-engineering, invalid-traffic]
-snapshot_id: play.mobile-unwanted-software
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9970222?hl=en"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9970222?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Mobile Unwanted Software (MUwS), ad fraud, and deceptive behavior
 
-> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.mobile-unwanted-software`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The snapshot says the English MUwS body was opened and the Chinese URL returned a cache miss, so the Chinese summary is paraphrased from English. The Chinese Hostile Downloaders page could not be fetched. The Chinese URLs for Ad Fraud and system-functionality imitation returned cache misses. The Chinese Social Engineering URL was inaccessible. Those failed fetches are not a policy change. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded for this policy. The Android test-ads documentation is labeled updated 2026-10-20, and the AdMob behavioral-policy page is labeled 2024-08-16. Those are source-page dates, not new Play deadlines. Play’s MUwS and ad-fraud rules are `normative`. AdMob invalid traffic, placement guides, test ads, and account suspension or disablement are operational or implementation notes for a separate monetization-account system. They are not Play app removal or suspension. Google’s general Unwanted Software Policy and Software Principles are background principles, not an extra Play-specific procedure.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](mobile-unwanted-software.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9970222?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** Google's Mobile Unwanted Software (MUwS) policy applies its unwanted-software principles to the Android/Google Play ecosystem. It covers apps, binary code, framework modifications, and included SDKs. Software need not be a conventional virus: deception, stealth installation, hidden core functionality, insecure data handling, unexpected system effects, ad fraud, or interference with the user experience can also raise policy concerns.
 
@@ -138,3 +144,17 @@ AdMob's implementation Help Center lists eight related guides: [Implementation](
 5. Use test ads during development; monitor traffic by source, country, and ad unit; review downloader and ad-SDK supply chains.
 
 **Coverage boundary:** The MUwS and four sub-policy English bodies were opened. Most Simplified Chinese targets returned cache misses, so Chinese text is paraphrased from the English official sources. Related User Data, permissions, SDK, Spyware, and Ads pages are covered in other topics. The invalid-traffic branch includes AdMob invalid-traffic/prevention/enforcement guidance, the Google Resource Center, Android/iOS test ads, Firebase/Analytics references, all eight ad-format Help Center guides, and several Android/iOS SDK implementation pages; the recommended interstitial guide is now open. The invalid-traffic article's accidental-click video target URL was not returned by the browser; banner-overlap, unexpected-interstitial, and MUwS-training videos also remain unread. Analytics platform docs, iOS banner, SDK samples, and third-party technical descendants remain incomplete. This is not a claim of recursive closure.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.mobile-unwanted-software`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The snapshot says the English MUwS body was opened and the Chinese URL returned a cache miss, so the Chinese summary is paraphrased from English. The Chinese Hostile Downloaders page could not be fetched. The Chinese URLs for Ad Fraud and system-functionality imitation returned cache misses. The Chinese Social Engineering URL was inaccessible. Those failed fetches are not a policy change. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded for this policy. The Android test-ads documentation is labeled updated 2026-10-20, and the AdMob behavioral-policy page is labeled 2024-08-16. Those are source-page dates, not new Play deadlines. Play’s MUwS and ad-fraud rules are `normative`. AdMob invalid traffic, placement guides, test ads, and account suspension or disablement are operational or implementation notes for a separate monetization-account system. They are not Play app removal or suspension. Google’s general Unwanted Software Policy and Software Principles are background principles, not an extra Play-specific procedure.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.mobile-unwanted-software
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

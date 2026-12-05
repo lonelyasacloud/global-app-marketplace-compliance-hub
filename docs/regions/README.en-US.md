@@ -5,31 +5,32 @@ language: en-US
 authority: editorial
 status: current
 kb_checked_at: 2026-12-05
-review_due: 2027-02-05
+review_due: 2027-03-05
 regions: [EU, US, CN, BR, global]
 topics: [regions, storefront, legal, payments, distribution]
-source_url: https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub
-coverage_status: regional-index
+coverage_status: entry-map
 risk: high
 owner: regional
 ---
 
-# Regional Requirements
+# Regional Compliance Maps
 
-Regional pages record local laws, regulator sources, storefront differences, affected users, effective dates, and release controls. A regional exception must not be generalized into a global rule.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](README.zh-CN.md) · 📍 **Navigate:** [Docs Index](../README.en-US.md) · [Knowledge-Base Map](../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../README.en-US.md)
+<!-- kb-nav-end -->
 
-## Coverage
+This directory maps jurisdiction-specific regulatory frameworks, storefront terms, alternative billing/distribution rules, and release evidence boundaries. **Never generalize a regional exception or local mandate into a global rule.**
 
-- [China mainland Apple distribution](china/apple-app-store-release.en-US.md)
-- [European Union](eu/app-marketplace-release.en-US.md)
-- [United States](us/app-marketplace-release.en-US.md)
-- [Brazil](brazil/app-marketplace-release.en-US.md)
-- Apple regional terms and storefront index: [English](../apple-app-store/regional/terms-and-storefronts.en-US.md) · [中文](../apple-app-store/regional/terms-and-storefronts.zh-CN.md)
+## Jurisdictional Maps (4 pairs)
 
-## Required fields
+| Topic | Authority | Status | Risk | Checked | 中文对照 |
+| --- | --- | --- | --- | --- | --- |
+| [Brazil App Marketplace Release Map](brazil/app-marketplace-release.en-US.md) | `regulatory` | `partial` | `high` | `2026-12-05` | [简体中文](brazil/app-marketplace-release.zh-CN.md) |
+| [Apple China Mainland Distribution: ICP Filing and a No-Filing Support Request](china/apple-app-store-release.en-US.md) | `operational` | `partial` | `medium` | `2026-11-27` | [简体中文](china/apple-app-store-release.zh-CN.md) |
+| [European Union App Marketplace Release Map](eu/app-marketplace-release.en-US.md) | `regulatory` | `partial` | `high` | `2026-12-05` | [简体中文](eu/app-marketplace-release.zh-CN.md) |
+| [United States App Marketplace Release Map](us/app-marketplace-release.en-US.md) | `regulatory` | `partial` | `high` | `2026-12-05` | [简体中文](us/app-marketplace-release.zh-CN.md) |
 
-Every regional record should state jurisdiction, affected storefront, covered users and app categories, obligation or restriction, effective date/deadline, official source, platform impact, evidence, owner, last review, and next review.
+## Related Platform Regional Rules
 
-## Evidence rule
-
-Keep platform policy, local law, regulator guidance, community evidence, and internal control recommendations separate. Re-open the official source before shipping a region-specific payment, distribution, age, privacy, permit, or regulated-category change.
+- **Apple Storefronts & EU Terms:** [Apple Regional Terms & Storefronts](../apple-app-store/regional/terms-and-storefronts.en-US.md) · [Apple External Purchase](../apple-app-store/payments/external-purchase.en-US.md)
+- **Google Play Regional Programs:** [EEA General Conditions](../google-play/eea-general-conditions/eea-general-conditions.en-US.md) · [US External Content Links (ECL)](../google-play/us-external-content-links/us-external-content-links.en-US.md) · [Country & Region Distribution](../google-play/country-specific-distribution/country-specific-distribution.en-US.md)

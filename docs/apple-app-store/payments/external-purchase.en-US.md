@@ -6,18 +6,27 @@ authority: normative
 status: partial
 kb_checked_at: 2026-12-05
 review_due: 2027-02-05
-snapshot_package: 2026-11-10
 regions: [EU, US, KR, global]
 topics: [payments, external-purchase, entitlements, regional]
 source_url: https://developer.apple.com/documentation/storekit/external-purchase
 source_url_zh: https://developer.apple.com/cn/documentation/storekit/external-purchase
 source_ids: [apple.external-purchase]
-coverage_status: regional-and-entitlement-summary
+coverage_status: detailed-summary
 risk: high
 owner: payments
 ---
 
 # External Purchase and Alternative Payment Paths
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](external-purchase.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `partial` · **Checked:** `2026-12-05` · **Review due:** `2027-02-05` · **Official source:** [Primary Source](https://developer.apple.com/documentation/storekit/external-purchase) · [Simplified Chinese](https://developer.apple.com/cn/documentation/storekit/external-purchase)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Evidence boundary
 
@@ -53,3 +62,14 @@ Before enabling an external purchase flow, record:
 - [Regional terms and storefronts](../regional/terms-and-storefronts.en-US.md)
 
 Do not treat this page as an eligibility approval. A payment or legal owner must sign off on the exact storefront and agreement path.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

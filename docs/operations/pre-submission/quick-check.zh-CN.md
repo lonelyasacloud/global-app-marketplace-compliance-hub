@@ -9,12 +9,22 @@ review_due: 2027-02-26
 regions: [global]
 topics: [pre-submission, quick-check]
 source_url: https://developer.apple.com/app-store/review/guidelines/
-coverage_status: snapshot-summary
-owner: privacy
-risk: medium
+coverage_status: detailed-summary
+risk: high
+owner: release
 ---
 
 # 提交前快速检查 / Pre-submission Quick Check
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](quick-check.en-US.md) · 📍 **导航：** [文档目录](../../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-11-26` · **下次复核：** `2027-02-26` · **官方入口：** [主来源](https://developer.apple.com/app-store/review/guidelines/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 这是一个快速门禁，不是完整审核保证。任何不适用项都要写明原因。
 

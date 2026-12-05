@@ -8,17 +8,23 @@ kb_checked_at: 2026-10-23
 review_due: 2027-01-23
 regions: [global]
 topics: [enforcement, appeals, account-termination, dormant-account, eea, mediation, policy-status]
-snapshot_id: play.enforcement-and-appeals
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9899234?hl=en"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9899234?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 执行处置、申诉与 EEA 调解
 
-> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.enforcement-and-appeals`，核对日 2026-10-23），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照 YAML 的 `reviewed_on` 是 2026-10-23。两种语言的开篇都写核对日 2026-10-22，部分所链英文帮助正文于 2026-10-23 重开。这些快照日期不是政策变更。快照记录已打开英文帮助正文，没有记录执行类文章的已核对中文官方页面。本中文页是快照的编辑改写。CEDR 材料通常为英文。本页没有记录未来生效的 Play 政策日期。申诉步骤、Policy status 和 EEA 调解方案是 `operational`。它们不替代开发者分发协议或开发者计划政策；后两者仍是执行权限的 normative 来源，并保留在各自页面。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](enforcement-and-appeals.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9899234?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** 本专题解释 Google Play 对应用/账号的主要处置类型、申诉和外围流程。具体案件以开发者账号收到的邮件、Play Console 当前状态与相关合同/政策为准。
 
@@ -123,3 +129,17 @@ CEDR 的调解协议要求双方预先签署，规定调解员角色、保密、
 | [My app has been removed from Google Play](https://support.google.com/googleplay/android-developer/answer/2477981?hl=en)、[Prepare your app for review](https://support.google.com/googleplay/android-developer/answer/9859455?hl=en) | 两页正文已打开。前者详述拒绝/下架/暂停/警告的用户、评分、订阅和重提影响；后者说明审核准备。重新提交必须逐轨道停用违规 app bundle。页面中的培训视频抓取失败，账号级联系入口和 Console 状态需登录。 |
 
 **覆盖边界：** 执行、申诉、终止期限、不活跃账号、Play Protect 分类申诉、EEA GPMS 直链和 Manage policy violations 目录的 11 个目标均已核对并概括。Play Console Requirements 当前 Enforcement 导航的四个同级目标见其专题；32 项 Policy education 导航属于 Payments Help，见付款专题。Help Center 通用目录、动态联系表单字段、用户账号实际通知、个案证据及完整 DDA 条款不在本页重复复制；YouTube 视频失败抓取，EUR-Lex PDF 文本解析不完整。本页不把政策申诉、用户举报、身份验证和 Play Protect 误报申诉混为一谈。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.enforcement-and-appeals`，核对日 2026-10-23），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照 YAML 的 `reviewed_on` 是 2026-10-23。两种语言的开篇都写核对日 2026-10-22，部分所链英文帮助正文于 2026-10-23 重开。这些快照日期不是政策变更。快照记录已打开英文帮助正文，没有记录执行类文章的已核对中文官方页面。本中文页是快照的编辑改写。CEDR 材料通常为英文。本页没有记录未来生效的 Play 政策日期。申诉步骤、Policy status 和 EEA 调解方案是 `operational`。它们不替代开发者分发协议或开发者计划政策；后两者仍是执行权限的 normative 来源，并保留在各自页面。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.enforcement-and-appeals
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

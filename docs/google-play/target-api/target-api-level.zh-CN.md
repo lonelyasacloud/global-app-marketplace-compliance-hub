@@ -8,18 +8,24 @@ kb_checked_at: 2026-10-24
 review_due: 2027-01-24
 regions: [global]
 topics: [target-api, target-sdk, android-migration, release-deadline]
-snapshot_id: play.target-api-level
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/11926878?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/11926878?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 目标 API 级别要求与 Android 迁移
 
-> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.target-api-level`，核对日 2026-10-24），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照记录 Play Help 的 `?hl=zh-CN` 页面仍无法读取，因此 Play 规则的中文摘要依据可读的英文正文。抓取失败不表示政策已经变更。Android 迁移指南的英文和简体中文视图都已阅读且仍然一致；页脚分别显示 2026-10-16 与“最后更新时间 (UTC)：2026-10-17”，快照没有记录对应的政策内容差异。本页 Play 提交与可见性要求的证据等级是 `normative`。Android 迁移和行为变更指南是 implementation note，不能单独证明 Play 分发资格。不同设备形态的门槛保持分开，本页不把规则收成单一 API 级别。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](target-api-level.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** Google Play 用目标 API 规则推动新应用和更新适配近期 Android 版本。它有两种不同后果：新应用/更新可能被阻止提交；旧应用可能对运行较新 Android 版本的新用户不可见。具体门槛按外形设备不同，不能只看一张“API 36”表。
 
@@ -183,3 +189,17 @@ risk: medium
 - [Google Play：取消发布应用](https://support.google.com/googleplay/android-developer/answer/9859350?hl=en)
 
 相关知识库：[敏感权限与 API](../sensitive-permissions/sensitive-permissions.zh-CN.md)、[权限声明与审核](../permissions-declaration/permissions-declaration.zh-CN.md)、联系人与前台位置（[联系人与前台位置权限：最小范围和替代方案](../contacts-location-permissions/contacts-location-permissions.zh-CN.md)）、[照片/视频权限](../photo-video-permissions/photo-video-permissions.zh-CN.md)、[后台位置](../background-location/background-location.zh-CN.md)。本页是双语结构化摘要，不是政策逐字全文；账户专属状态须登录 Console 核验。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.target-api-level`，核对日 2026-10-24），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照记录 Play Help 的 `?hl=zh-CN` 页面仍无法读取，因此 Play 规则的中文摘要依据可读的英文正文。抓取失败不表示政策已经变更。Android 迁移指南的英文和简体中文视图都已阅读且仍然一致；页脚分别显示 2026-10-16 与“最后更新时间 (UTC)：2026-10-17”，快照没有记录对应的政策内容差异。本页 Play 提交与可见性要求的证据等级是 `normative`。Android 迁移和行为变更指南是 implementation note，不能单独证明 Play 分发资格。不同设备形态的门槛保持分开，本页不把规则收成单一 API 级别。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.target-api-level
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

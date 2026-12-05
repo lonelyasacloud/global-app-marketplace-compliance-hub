@@ -8,19 +8,24 @@ kb_checked_at: 2026-10-24
 review_due: 2027-01-24
 regions: [global]
 topics: [developer-program-policy, consolidated-policy]
-snapshot_id: play.developer-program-policy
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/18258653?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans"
-effective_on: 2026-09-30
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/18258653?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 开发者计划政策（合并版）
 
-> **导入说明（Google batch 1）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写摘要，不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向本批六个专题的相对链接已改到本仓库路径。 合并版 Developer Program Policy 除官方页面另有说明外自 **2026-09-30** 起生效；不要把更早措辞当作现行规则。快照记录：英文正文与可读的 `hl=zh-Hans` 简体中文正文已于 2026-10-24 打开，`hl=zh-CN` 入口返回抓取错误。本页中文是编辑改写。证据等级：`normative`。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](developer-program-policy.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/18258653?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 来源、效力与范围
 
@@ -79,3 +84,18 @@ risk: medium
 5. 一般 Android API 文档、Google 服务条款、付款/广告/游戏等专项计划和第三方 SDK 条款只纳入与 Play 政策直接相关的材料，不递归爬取整个 Google/Android 站点。
 
 因此，本库可帮助定位规则、期限和实操指南，但不能据此推断某个应用已合规或已获审核批准。请以具体账号 Console 通知和当前官方全文作最终判定。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 1）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写摘要，不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向本批六个专题的相对链接已改到本仓库路径。 合并版 Developer Program Policy 除官方页面另有说明外自 **2026-09-30** 起生效；不要把更早措辞当作现行规则。快照记录：英文正文与可读的 `hl=zh-Hans` 简体中文正文已于 2026-10-24 打开，`hl=zh-CN` 入口返回抓取错误。本页中文是编辑改写。证据等级：`normative`。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.developer-program-policy
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `effective_on`: 2026-09-30
+
+</details>
+<!-- kb-audit-end -->

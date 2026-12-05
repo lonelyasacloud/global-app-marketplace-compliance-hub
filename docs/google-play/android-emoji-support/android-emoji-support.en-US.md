@@ -6,25 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27
 regions: [global]
 topics: [emoji, unicode, android, accessibility, compatibility]
-snapshot_id: play.android-emoji
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/11190644?hl=en"
-source_url_unicode_index: "https://www.unicode.org/emoji/techindex.html"
-source_url_unicode_charts: "https://www.unicode.org/emoji/charts/"
-source_url_unicode_standard: "https://www.unicode.org/reports/tr51/"
-source_url_android_guide: "https://developer.android.com/develop/ui/views/text-and-emoji/emoji2"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-CN"
-effective_date: "current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/11190644?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Android Emoji support policy
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-emoji`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-22. The Chinese file records the policy URL as `hl=zh-CN`. The snapshot does not record a line-by-line check of that Chinese official page or a failed fetch of the route. The Chinese hub text is an editorial paraphrase. Unicode charts and UTS #51 were opened in English. The Play rule requires latest Unicode Emoji support on Android 12+, with a four-month window for custom implementations. UTS #51 dates Unicode Emoji 18.0 to 2026-08-28. A four-month window counted from that date falls around 2026-12-28. That date is a derived reminder, not an account-specific Play deadline and not 2027-01-27. The Emoji2 guide, last updated 2026-10-16, is an implementation note. Its examples stopping at Unicode 16.0 do not lower the Play requirement. Evidence level: Normative for the Play emoji policy; Implementation note for Android Emoji2; Unicode is the standards source for “latest Unicode Emoji.”
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](android-emoji-support.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/11190644?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** Google Play's Android Emoji policy requires all apps running on Android 12 or later to support the latest Unicode Emoji. Apps using the default Android Emoji implementation without customization automatically support the latest version on Android 12+. Apps with custom Emoji implementations, including third-party libraries, must fully support a new Unicode Emoji release within four months.
 
@@ -66,3 +68,21 @@ This topic paraphrases the Play policy and implementation guidance; it is not a 
 - [UTS #51: Unicode Emoji](https://www.unicode.org/reports/tr51/)
 - [Android: Support modern emoji](https://developer.android.com/develop/ui/views/text-and-emoji/emoji2)
 - [Google Play target API and Android migration](../target-api/target-api-level.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-emoji`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-22. The Chinese file records the policy URL as `hl=zh-CN`. The snapshot does not record a line-by-line check of that Chinese official page or a failed fetch of the route. The Chinese hub text is an editorial paraphrase. Unicode charts and UTS #51 were opened in English. The Play rule requires latest Unicode Emoji support on Android 12+, with a four-month window for custom implementations. UTS #51 dates Unicode Emoji 18.0 to 2026-08-28. A four-month window counted from that date falls around 2026-12-28. That date is a derived reminder, not an account-specific Play deadline and not 2027-01-27. The Emoji2 guide, last updated 2026-10-16, is an implementation note. Its examples stopping at Unicode 16.0 do not lower the Play requirement. Evidence level: Normative for the Play emoji policy; Implementation note for Android Emoji2; Unicode is the standards source for “latest Unicode Emoji.”
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.android-emoji
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_unicode_index`: [https://www.unicode.org/emoji/techindex.html](https://www.unicode.org/emoji/techindex.html)
+- `source_url_unicode_charts`: [https://www.unicode.org/emoji/charts/](https://www.unicode.org/emoji/charts/)
+- `source_url_unicode_standard`: [https://www.unicode.org/reports/tr51/](https://www.unicode.org/reports/tr51/)
+- `source_url_android_guide`: [https://developer.android.com/develop/ui/views/text-and-emoji/emoji2](https://developer.android.com/develop/ui/views/text-and-emoji/emoji2)
+
+</details>
+<!-- kb-audit-end -->

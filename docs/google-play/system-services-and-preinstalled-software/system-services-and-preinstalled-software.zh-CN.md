@@ -6,22 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27
 regions: [global]
 topics: [system-services, preinstalled, OEM, carrier, SoC, exemption]
-snapshot_id: play.system-services
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-CN"
-source_url_partner_center: "https://docs.partner.android.com/partners/guides/system-services"
-source_url_en: "https://support.google.com/googleplay/android-developer/answer/12085265?hl=en"
-effective_date: "public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-CN
+source_url_en: https://support.google.com/googleplay/android-developer/answer/12085265?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 系统服务与预装软件豁免入口
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.system-services`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-22。中文文件把帮助 URL 记为 `hl=zh-CN`。快照没有记录该路由抓取失败，也没有记录与英文的逐行对照。中文是对这篇短公开页面的编辑改写。Partner Center 指南返回缓存未命中并需要合作伙伴访问，因此不记录内部资格条件。帮助社区返回缓存未命中。联系支持遇到反自动化页面。这些访问限制不是一项豁免。没有 2027-01-27。公开页点名的是有预装或捆绑软件的运营商、SoC 供应商和 OEM。它不是普通第三方应用的通用豁免，也不替代 Managed Google Play 私有应用、Android 开发者验证或目标 API 要求。证据等级：Operational。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](system-services-and-preinstalled-software.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **生效日：** `public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-CN) · [英文原文](https://support.google.com/googleplay/android-developer/answer/12085265?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** 公开帮助页正文很短，本专题覆盖其全部公开政策说明，并记录它链接到的 Partner Center 页面及其访问边界；不把不可见的合作伙伴规则补写成公开要求。
 
@@ -67,3 +72,18 @@ Google 将 System services 描述为**支持系统核心功能的预装软件**�
 - [Google Play System services Help](https://support.google.com/googleplay/android-developer/answer/12085265?hl=en)
 - [Partner Center system-services guide](https://docs.partner.android.com/partners/guides/system-services)（合作伙伴访问）
 - [Play Console 要求](../play-console-requirements/play-console-requirements.zh-CN.md) · [Android 开发者验证](../android-developer-verification/android-developer-verification.zh-CN.md) · [目标 API 要求](../target-api/target-api-level.zh-CN.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.system-services`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-22。中文文件把帮助 URL 记为 `hl=zh-CN`。快照没有记录该路由抓取失败，也没有记录与英文的逐行对照。中文是对这篇短公开页面的编辑改写。Partner Center 指南返回缓存未命中并需要合作伙伴访问，因此不记录内部资格条件。帮助社区返回缓存未命中。联系支持遇到反自动化页面。这些访问限制不是一项豁免。没有 2027-01-27。公开页点名的是有预装或捆绑软件的运营商、SoC 供应商和 OEM。它不是普通第三方应用的通用豁免，也不替代 Managed Google Play 私有应用、Android 开发者验证或目标 API 要求。证据等级：Operational。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.system-services
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_partner_center`: [https://docs.partner.android.com/partners/guides/system-services](https://docs.partner.android.com/partners/guides/system-services)
+
+</details>
+<!-- kb-audit-end -->

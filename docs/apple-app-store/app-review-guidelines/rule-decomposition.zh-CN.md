@@ -6,17 +6,25 @@ authority: implementation-note
 status: current
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, evidence, safety, performance, business, design, legal]
-editorial_note: "Editorial and analytical model from the snapshot checked 2026-11-09 (package 2026-11-10). It is not Apple source text and does not add Apple policy. This import did not re-check live pages. English App Review Guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08. Chinese titles that are not Apple's published translation must be marked editorial translation."
 source_url: https://developer.apple.com/app-store/review/guidelines/
-coverage_status: snapshot-summary
-owner: platform-apple
+coverage_status: detailed-summary
 risk: medium
+owner: platform-apple
 ---
 
 # 审核规则拆解模型 / App Review Rule Decomposition Model
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](rule-decomposition.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `implementation-note`（工程实现参考） · **状态：** `current` · **核查日：** `2026-11-09` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/app-store/review/guidelines/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 这页是什么
 
@@ -137,3 +145,15 @@ risk: medium
 3. **变更层 / Change。** Apple Developer News、RSS、公告正文直链及目标页。见[新闻索引](../news/news-rss-index.zh-CN.md)。新闻不是政策规则。
 4. **经验层 / Experience。** Apple Developer Forums、Reddit、CSDN 等社区内容只用于发现测试场景，不改变规则优先级。见[社区经验](../community-evidence/community-evidence.zh-CN.md)。
 5. **历史层 / Historical。** 旧版中文指南、旧协议公告、旧新闻和已失效要求。只用于追溯，不得作为当前条款依据。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: Editorial and analytical model from the snapshot checked 2026-11-09 (package 2026-11-10). It is not Apple source text and does not add Apple policy. This import did not re-check live pages. English App Review Guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08. Chinese titles that are not Apple's published translation must be marked editorial translation.
+
+</details>
+<!-- kb-audit-end -->

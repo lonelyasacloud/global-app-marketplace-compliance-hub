@@ -8,35 +8,33 @@ kb_checked_at: 2026-12-05
 review_due: 2027-01-05
 regions: [global]
 topics: [coverage, gaps, risk, ownership]
-source_url: https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub
-coverage_status: governance-summary
+coverage_status: governance-doc
 risk: high
 owner: docs-ops
 ---
 
-# Content Coverage and Gap Matrix
+# Content Coverage & Gap Matrix
 
-## Baseline
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](content-coverage-and-gap-matrix.zh-CN.md) · 📍 **Navigate:** [Docs Index](../README.en-US.md) · [Knowledge-Base Map](../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../README.en-US.md)
+<!-- kb-nav-end -->
 
-The repository currently has 132 localized page pairs: 128 topic pairs plus 4 internal design/implementation-record pairs. The content breakdown is 23 Apple page pairs, 89 Google Play page pairs, 16 shared/operations page pairs (including the internal records), and 4 regional map pairs. Coverage means that a page exists; it does not mean that the topic is complete or live-verified.
+## Current Coverage Baseline
 
-## Priority order
+Every reader-facing compliance topic, cross-platform matrix, regional map, and governance document in `docs/` is maintained as a **100% paired `.zh-CN.md` / `.en-US.md` set** with controlled metadata and GitHub navigation bars. Exact live counts and 30-day review queues are generated deterministically by `scripts/build_coverage_report.py` in CI Job Summaries.
 
-- **P0:** source traceability, bilingual metadata, dates, local links, reports, and CI safety.
-- **P1:** platform obligations involving privacy, payments, permissions, safety, account deletion, SDKs, regional distribution, and enforcement.
-- **P2:** breadth, historical indexing, convenience navigation, and future product interfaces.
+> [!NOTE]
+> Having a topic page means a source-backed summary and checklist entry exist—it does not mean every local sub-regulation is exhausted or that live pre-submission verification can be skipped.
 
-## Closed or improved in this cycle
+## Covered Core Domains
 
-- Apple high-risk standalone topics: privacy manifest, Required Reason API, App Privacy Details, ATT, IAP, subscriptions, external purchase, account deletion, children/UGC, and regional terms.
-- Deterministic metadata/date parity, local-link checking, coverage reporting, and weekly source-health checking.
-- Localized pairs for platform maps, operations indexes, and governance pages.
+- **Apple App Store core & high-risk capabilities:** App Review Guidelines summary, Privacy Manifest, Required Reason API, App Privacy Details, ATT, In-App Purchase, auto-renewable subscriptions, external purchase, account deletion, children/UGC, age ratings, regional terms, submission checklist, and review workflow.
+- **Google Play 7-domain inventory:** Developer Distribution Agreement, Consolidated Policy, User Data, Data Safety, sensitive permissions family, Play Billing & external links, child safety & Families, Play Console & release workflows, appeals, and policy archives.
+- **Cross-platform comparison matrices (`docs/shared/`):** Privacy baseline, App Privacy Details ↔ Data Safety crosswalk, dual-store account deletion comparison, and dual-store billing/external-purchase comparison.
+- **Regional release maps (`docs/regions/`):** China mainland (separating official Apple ICP rules from community case paths), European Union (DMA/EEA), United States, and Brazil.
 
-## Remaining gaps
+## Ongoing Expansion Priorities
 
-- Add stable source records and owners to legacy pages that still lack front-matter `source_url`, `coverage_status`, or `owner`.
-- Expand the existing partial regional maps for the EU, US, and Brazil into business-specific regulatory topics.
-- Keep Google Play snapshot pages aligned with live policy and separate current rules from future previews.
-- Decide whether a future app/workbench should consume the generated JSON report or a versioned catalog.
-
-The machine-generated report is the measurement source; this page is the editorial interpretation and priority list.
+1. **Rolling live refresh of snapshot topics:** Refresh older snapshot-dated pages as prioritized by `review_due` queues and `watch_upstream.py` change signals.
+2. **Focused Apple rejection playbooks:** Add standalone deep dives for Guideline 4.2 (minimum functionality), 4.8 (login services / Sign in with Apple), and generative AI moderation.
+3. **Additional regional storefronts:** Expand beyond CN/EU/US/BR into UK Age Appropriate Design, Japan, South Korea, and Southeast Asia as needed.

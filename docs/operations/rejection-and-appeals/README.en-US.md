@@ -9,12 +9,22 @@ review_due: 2027-01-05
 regions: [global]
 topics: [review, rejection, appeals, evidence]
 source_url: https://developer.apple.com/app-store/review/
-coverage_status: operational-index
+coverage_status: editorial-index
 risk: high
 owner: release
 ---
 
 # Rejection and Appeals
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](README.zh-CN.md) · 📍 **Navigate:** [Docs Index](../../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-05` · **Review due:** `2027-01-05` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## First response
 

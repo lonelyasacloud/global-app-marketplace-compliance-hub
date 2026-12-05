@@ -9,12 +9,22 @@ review_due: 2027-02-26
 regions: [global]
 topics: [review, metadata, demo-account, privacy, payments]
 source_url: https://developer.apple.com/app-store/review/guidelines/
-coverage_status: snapshot-summary
-owner: platform-apple
+coverage_status: detailed-summary
 risk: medium
+owner: platform-apple
 ---
 
 # Apple Review Readiness
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](review-readiness.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-11-26` · **Review due:** `2027-02-26` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Before review
 

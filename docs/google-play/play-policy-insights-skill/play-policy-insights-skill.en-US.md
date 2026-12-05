@@ -6,20 +6,26 @@ authority: implementation-note
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: official developer tool updated 2026-07-13; not Play policy text
 regions: [global]
 topics: [play-policy-insights, developer-tool, static-analysis]
-snapshot_id: android.play-policy-insights-skill
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-reference-summary"
-source_url: "https://github.com/android/skills/tree/main/play/play-policy-insights"
-effective_date: "official developer tool updated 2026-07-13; not Play policy text"
-owner: platform-google
+source_url: https://github.com/android/skills/tree/main/play/play-policy-insights
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Android Play Policy Insights Skill: Code-Review Aid, Resources, and Scope
 
-> **Import note (Google batch 9).** The body is the paraphrased tool summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`android.play-policy-insights-skill`, reviewed 2026-10-23). It is not a verbatim copy of the repository and it is not Play policy text. The English files in Google's android/skills repository are the source of truth for what the tool contained on the review date. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live repository. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. **This page describes an official Android/Play developer tool. The skill metadata names Google LLC as author and lists July 13, 2026 as its update date. GitHub `main` is mutable. The tool is not Google Play policy text, not a Play review result, and not a compliance certification.** The reviewed repository content is English. The snapshot does not record a Chinese official skill page. The Chinese hub text is an editorial paraphrase. The configuration links to the Contacts policy preview. That preview’s 2027-01-27 date lives on the contacts topic and is not a rule stated by this tool. Evidence level: Implementation note.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](play-policy-insights-skill.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `implementation-note` (Technical implementation note) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `official developer tool updated 2026-07-13; not Play policy text` · **Official source:** [Primary Source](https://github.com/android/skills/tree/main/play/play-policy-insights)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Official Android/Play developer tool.** This page describes the Play Policy Insights skill in Google's [android/skills](https://github.com/android/skills/tree/main/play/play-policy-insights) repository. It is not Play policy text.
 
@@ -93,3 +99,17 @@ This pass reviewed the skill and its public resources for the policy library; it
 The skill metadata names a LICENSE.txt file; the [relative LICENSE.txt path inside the skill directory](https://github.com/android/skills/blob/main/play/play-policy-insights/LICENSE.txt) returned 404; the repository-root [LICENSE.txt](https://github.com/android/skills/blob/main/LICENSE.txt) contains the Apache License 2.0 text. The root license includes conditions on redistribution, notices, marking modified files, and disclaimers. This entry records the license text supplied by the repository; verify its scope, any NOTICE file, and file-level headers before copying or redistributing a specific script or resource.
 
 GitHub's main branch is mutable; the directory and page inventory here is the October 23, 2026 snapshot. Scripts were reviewed at module level, not through a line-by-line security audit. GitHub's generic navigation and unrelated skills elsewhere in the repository were not enumerated. This is engineering reference material and is not part of the policy-text catalog.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 9).** The body is the paraphrased tool summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`android.play-policy-insights-skill`, reviewed 2026-10-23). It is not a verbatim copy of the repository and it is not Play policy text. The English files in Google's android/skills repository are the source of truth for what the tool contained on the review date. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live repository. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. **This page describes an official Android/Play developer tool. The skill metadata names Google LLC as author and lists July 13, 2026 as its update date. GitHub `main` is mutable. The tool is not Google Play policy text, not a Play review result, and not a compliance certification.** The reviewed repository content is English. The snapshot does not record a Chinese official skill page. The Chinese hub text is an editorial paraphrase. The configuration links to the Contacts policy preview. That preview’s 2027-01-27 date lives on the contacts topic and is not a rule stated by this tool. Evidence level: Implementation note.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: android.play-policy-insights-skill
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

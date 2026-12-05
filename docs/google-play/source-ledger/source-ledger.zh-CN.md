@@ -11,12 +11,22 @@ topics: [sources, ledger, snapshot, coverage, language]
 source_url: https://play.google.com/about/developer-content-policy/
 source_url_en: https://play.google.com/about/developer-content-policy/
 source_ids: [google-play.policy-center, google-play.snapshot.2026-10-24]
-coverage_status: comparison-summary
+coverage_status: comparison-matrix
 risk: high
 owner: platform-google
 ---
 
 # Google Play 来源台账
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](source-ledger.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `partial` · **核查日：** `2026-12-05` · **下次复核：** `2027-01-05` · **官方入口：** [主来源](https://play.google.com/about/developer-content-policy/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 本页记录什么
 

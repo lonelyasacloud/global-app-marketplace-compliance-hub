@@ -8,19 +8,24 @@ kb_checked_at: 2026-10-24
 review_due: 2027-01-24
 regions: [global]
 topics: [developer-agreement, distribution, contract]
-snapshot_id: play.developer-distribution-agreement
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://play.google.com/about/developer-distribution-agreement.html"
-source_url_zh: "https://play.google/intl/ALL_cn/developer-distribution-agreement.html"
-effective_on: 2025-09-15
-owner: platform-google
+source_url: https://play.google.com/about/developer-distribution-agreement.html
+source_url_zh: https://play.google/intl/ALL_cn/developer-distribution-agreement.html
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Developer Distribution Agreement
 
-> **Import note (Google batch 1).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot. It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the six topics in this batch now point at the hub files. The English official page says the agreement is effective **September 15, 2025**. The snapshot records the Simplified Chinese date line as the malformed “2025 年92 月 15 日”. The Chinese page is the locale path `https://play.google/intl/ALL_cn/developer-distribution-agreement.html`. Section 16.1 says the English text controls and translations are for reference. The agreement body was viewed on 2026-10-22; the source file `reviewed_on` is 2026-10-24. This page is an editorial summary, not the agreement text or legal advice. Evidence level: `normative`. Archived versions are historical comparisons. The snapshot's Chinese and English files are not section-identical: the Chinese file also has operational points, a clause index, and a short project checklist, while the English file keeps a shorter summary plus “Sections” and “Related program terms.” Each snapshot body is preserved.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](developer-distribution-agreement.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Official source:** [Primary Source](https://play.google.com/about/developer-distribution-agreement.html) · [Simplified Chinese](https://play.google/intl/ALL_cn/developer-distribution-agreement.html)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Source
 
@@ -141,3 +146,18 @@ Sections 1–16 cover definitions, commercial terms, licenses, promotion, remova
 ## Related program terms
 
 The [External Content Links Developer Terms of Service](https://support.google.com/googleplay/android-developer/answer/16471405), effective December 9, 2025, supplements the DDA for US ECL participation. If they conflict about ECL participation, the ECL-specific terms prevail. See the bilingual [US ECL topic](../us-external-content-links/us-external-content-links.en-US.md) for the reporting, payment, tax, support, and audit summary.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 1).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot. It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the six topics in this batch now point at the hub files. The English official page says the agreement is effective **September 15, 2025**. The snapshot records the Simplified Chinese date line as the malformed “2025 年92 月 15 日”. The Chinese page is the locale path `https://play.google/intl/ALL_cn/developer-distribution-agreement.html`. Section 16.1 says the English text controls and translations are for reference. The agreement body was viewed on 2026-10-22; the source file `reviewed_on` is 2026-10-24. This page is an editorial summary, not the agreement text or legal advice. Evidence level: `normative`. Archived versions are historical comparisons. The snapshot's Chinese and English files are not section-identical: the Chinese file also has operational points, a clause index, and a short project checklist, while the English file keeps a shorter summary plus “Sections” and “Related program terms.” Each snapshot body is preserved.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.developer-distribution-agreement
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `effective_on`: 2025-09-15
+
+</details>
+<!-- kb-audit-end -->

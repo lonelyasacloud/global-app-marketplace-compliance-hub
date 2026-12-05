@@ -6,21 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: operational guide; 2024-08-28 announcement is historical context; no 2027-01-27
 regions: [global]
 topics: [publishing, app-review, metadata, testing, release-readiness]
-snapshot_id: play.app-publishing-readiness
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/15191715?hl=en"
-announcement_url: "https://support.google.com/googleplay/android-developer/answer/15327688?hl=en"
-effective_date: "operational guide; 2024-08-28 announcement is historical context; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/15191715?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play App Publishing Readiness and Best Practices
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.app-publishing-readiness`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-23. Both language files cite the English publishing-tips article and the 2024-08-28 announcement, both `hl=en`. The snapshot does not record a Chinese official URL or a checked Chinese official publishing-tips page. The Chinese hub text is an editorial paraphrase. The 2024-08-28 announcement is historical context for the same tips. The Play Academy credential course is labeled 2026-06-05 and is training, not a policy. Its lesson body requires sign-in. No 2027-01-27 date is recorded. This page is an operational cross-topic guide. It is not a standalone policy. Binding requirements stay on the policy pages it links. Closed testing after 2023-11-13 applies to the Personal-account cohort named on the linked testing article, not to every account.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](app-publishing-readiness.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `operational guide; 2024-08-28 announcement is historical context; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/15191715?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope and use
 
@@ -75,3 +80,18 @@ The next-level pages point to existing bilingual topics so that the same rule is
 - [ ] After rejection, fix and retest first; distinguish rejection, removal, suspension, or warning from the notice before resubmitting or appealing.
 
 This page is a bilingual paraphrase and relationship index, not a verbatim copy. The official tips article and all 13 body-link targets were reopened on October 23, 2026. Academy lesson content, dynamic community discussions, account-only Console pages, and deeper Android technical descendants remain subject to access limits. See the source access audit (snapshot: `source-page-audit.csv`, not imported in this repository) and coverage ledger (snapshot: `SOURCE_LEDGER-en.md`, not imported in this repository) for per-URL status.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.app-publishing-readiness`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-23. Both language files cite the English publishing-tips article and the 2024-08-28 announcement, both `hl=en`. The snapshot does not record a Chinese official URL or a checked Chinese official publishing-tips page. The Chinese hub text is an editorial paraphrase. The 2024-08-28 announcement is historical context for the same tips. The Play Academy credential course is labeled 2026-06-05 and is training, not a policy. Its lesson body requires sign-in. No 2027-01-27 date is recorded. This page is an operational cross-topic guide. It is not a standalone policy. Binding requirements stay on the policy pages it links. Closed testing after 2023-11-13 applies to the Personal-account cohort named on the linked testing article, not to every account.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.app-publishing-readiness
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `announcement_url`: [https://support.google.com/googleplay/android-developer/answer/15327688?hl=en](https://support.google.com/googleplay/android-developer/answer/15327688?hl=en)
+
+</details>
+<!-- kb-audit-end -->

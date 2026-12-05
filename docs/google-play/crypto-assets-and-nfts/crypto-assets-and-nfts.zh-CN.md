@@ -6,30 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current rules; Liechtenstein, Iceland, and Norway “Starting July 2026” has passed; no 2027-01-27 on this page
 regions: [global]
 topics: [crypto-assets, nft, blockchain, software-wallet, financial-features]
-snapshot_id: play.crypto-assets-and-nfts
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url_country_requirements: "https://support.google.com/googleplay/android-developer/answer/16329703?hl=en"
-source_url_blockchain_policy: "https://support.google.com/googleplay/android-developer/answer/13607354?hl=en"
-source_url_financial_declaration: "https://support.google.com/googleplay/android-developer/answer/13849271?hl=en"
-source_url_gambling: "https://support.google.com/googleplay/android-developer/answer/9877032?hl=en"
-source_url_gambling_pilots: "https://support.google.com/googleplay/android-developer/answer/12918670?hl=en"
-source_url_one_time_products: "https://support.google.com/googleplay/android-developer/answer/16430488?hl=en"
-source_url_metadata: "https://support.google.com/googleplay/android-developer/answer/9898842?hl=en"
-source_url_country_distribution: "https://support.google.com/googleplay/android-developer/answer/7550024?hl=en"
-source_url_country_requirements_zh: "https://support.google.com/googleplay/android-developer/answer/16329703?hl=zh-CN"
-source_url_country_distribution_zh: "https://support.google.com/googleplay/android-developer/answer/7550024?hl=zh-CN"
-effective_date: "current rules; Liechtenstein, Iceland, and Norway “Starting July 2026” has passed; no 2027-01-27 on this page"
 source_url: https://support.google.com/googleplay/android-developer/answer/16329703?hl=en
-owner: platform-google
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # 加密资产交易所、软件钱包与 NFT
 
-> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.crypto-assets-and-nfts`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-22。快照重新打开了英文交易所/软件钱包地区页和英文按国家分发指南。对应的简体中文 Help URL 无法读取。中文摘要依据这些英文正文，不是对中文页面的逐行复核。该访问失败不是政策变更。中文 YAML 仍列出相关政策的 `hl=zh-CN` 地址；链接表记录为已打开的正文是英文。来源把列支敦士登、冰岛和挪威标为“Starting July 2026”起纳入。该日期在核对时已经过去。真钱游戏试点页的生效日 2026-06-04 已经过去，且该页写明当时没有活跃试点。这些日期不是 2027-01-27 预告。本页没有记录 2027-01-27。交易所与钱包资格、金融功能申报和 Blockchain-based Content 是各自独立的 `normative` 要求。非托管钱包不在特殊交易所/软件钱包政策范围内，也不因此豁免其他规则。国家表列出的是 Play 写明的资质，不是当地法律的完整表述。测试轨道的国家目标是 operational 说明，不替代牌照。**
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](crypto-assets-and-nfts.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **生效日：** `current rules; Liechtenstein, Iceland, and Norway “Starting July 2026” has passed; no 2027-01-27 on this page` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16329703?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** Google Play 将加密货币交易/软件钱包的地区资格、金融功能申报、区块链代币化内容和 NFT 游戏分别规定。国家表格是 Play 当前列出的申报/资质条件摘要，不等于所有适用法律的完整清单，也不证明某开发者或应用已获许可。
 
@@ -131,3 +127,27 @@ NFT 玩法须与 [Real-Money Gambling, Games, and Contests](https://support.goog
 6. 登录 Play Console 核实申报状态、国家表单、审核通知和当前资格；公开网页无法证明账号或应用的实际批准状态。
 
 本页是截至 2026-10-22 的官方政策改写摘要。加密资产牌照、MiCA/各地实施、Console 字段与游戏试点可能变化；按每个发行市场重新核验官方页面及主管机关要求。本页不构成法律意见，也不是逐字转载。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.crypto-assets-and-nfts`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-22。快照重新打开了英文交易所/软件钱包地区页和英文按国家分发指南。对应的简体中文 Help URL 无法读取。中文摘要依据这些英文正文，不是对中文页面的逐行复核。该访问失败不是政策变更。中文 YAML 仍列出相关政策的 `hl=zh-CN` 地址；链接表记录为已打开的正文是英文。来源把列支敦士登、冰岛和挪威标为“Starting July 2026”起纳入。该日期在核对时已经过去。真钱游戏试点页的生效日 2026-06-04 已经过去，且该页写明当时没有活跃试点。这些日期不是 2027-01-27 预告。本页没有记录 2027-01-27。交易所与钱包资格、金融功能申报和 Blockchain-based Content 是各自独立的 `normative` 要求。非托管钱包不在特殊交易所/软件钱包政策范围内，也不因此豁免其他规则。国家表列出的是 Play 写明的资质，不是当地法律的完整表述。测试轨道的国家目标是 operational 说明，不替代牌照。**
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.crypto-assets-and-nfts
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_country_requirements`: [https://support.google.com/googleplay/android-developer/answer/16329703?hl=en](https://support.google.com/googleplay/android-developer/answer/16329703?hl=en)
+- `source_url_blockchain_policy`: [https://support.google.com/googleplay/android-developer/answer/13607354?hl=en](https://support.google.com/googleplay/android-developer/answer/13607354?hl=en)
+- `source_url_financial_declaration`: [https://support.google.com/googleplay/android-developer/answer/13849271?hl=en](https://support.google.com/googleplay/android-developer/answer/13849271?hl=en)
+- `source_url_gambling`: [https://support.google.com/googleplay/android-developer/answer/9877032?hl=en](https://support.google.com/googleplay/android-developer/answer/9877032?hl=en)
+- `source_url_gambling_pilots`: [https://support.google.com/googleplay/android-developer/answer/12918670?hl=en](https://support.google.com/googleplay/android-developer/answer/12918670?hl=en)
+- `source_url_one_time_products`: [https://support.google.com/googleplay/android-developer/answer/16430488?hl=en](https://support.google.com/googleplay/android-developer/answer/16430488?hl=en)
+- `source_url_metadata`: [https://support.google.com/googleplay/android-developer/answer/9898842?hl=en](https://support.google.com/googleplay/android-developer/answer/9898842?hl=en)
+- `source_url_country_distribution`: [https://support.google.com/googleplay/android-developer/answer/7550024?hl=en](https://support.google.com/googleplay/android-developer/answer/7550024?hl=en)
+- `source_url_country_requirements_zh`: [https://support.google.com/googleplay/android-developer/answer/16329703?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/16329703?hl=zh-CN)
+- `source_url_country_distribution_zh`: [https://support.google.com/googleplay/android-developer/answer/7550024?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/7550024?hl=zh-CN)
+
+</details>
+<!-- kb-audit-end -->

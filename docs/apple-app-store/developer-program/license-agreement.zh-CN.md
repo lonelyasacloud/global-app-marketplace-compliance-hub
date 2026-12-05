@@ -6,17 +6,25 @@ authority: operational
 status: current
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global, CN, EU, JP, BR, TW]
 topics: [agreement, payments, distribution, certificates, regional]
-editorial_note: "Snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. The supplied /cn/ license URL rendered English. The October 13, 2026 amendment notice said a translation would follow within one month. This Chinese page is an editorial summary, not Apple's published translation or legal advice. The separate App Review Guidelines gap (English 2026-10-16 vs Simplified Chinese 2026-06-08) is disclosed in the guidelines summary."
 source_url: https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/
-coverage_status: snapshot-summary
-owner: platform-apple
+coverage_status: detailed-summary
 risk: medium
+owner: platform-apple
 ---
 
 # Developer Program 许可协议摘要 / License Agreement Summary
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](license-agreement.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-11-09` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 版本、语言与证据等级
 
@@ -131,3 +139,15 @@ risk: medium
 上架勾选见[上架前检查清单](../pre-submission/submission-checklist.zh-CN.md)。年龄分级见[年龄分级主题](../age-ratings/age-ratings.zh-CN.md)。
 
 本页不代替[当前英文协议](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)或账户中的待接受条款。快照记录该 `/cn/` 路径在 2026-11-09 显示的是英文正文。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: Snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. The supplied /cn/ license URL rendered English. The October 13, 2026 amendment notice said a translation would follow within one month. This Chinese page is an editorial summary, not Apple's published translation or legal advice. The separate App Review Guidelines gap (English 2026-10-16 vs Simplified Chinese 2026-06-08) is disclosed in the guidelines summary.
+
+</details>
+<!-- kb-audit-end -->

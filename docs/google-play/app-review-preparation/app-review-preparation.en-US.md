@@ -6,20 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: operational preparation; 2026-10-27 Contacts/Location tool date kept separate from the 2027-01-27 policy preview; Watch Face Format requirement since January 2026 has passed
 regions: [global]
 topics: [app-content, app-review, declarations, sign-in-details, publishing]
-snapshot_id: play.app-review-preparation
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9859455?hl=en"
-effective_date: "operational preparation; 2026-10-27 Contacts/Location tool date kept separate from the 2027-01-27 policy preview; Watch Face Format requirement since January 2026 has passed"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9859455?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Play Console App content and app review preparation
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.app-review-preparation`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-24. Both language files cite the English Prepare-your-app-for-review article `hl=en`. The snapshot does not record a checked Chinese official page for that article. The Chinese hub text is an editorial paraphrase. The linked Shorts guide’s Chinese locale was unavailable, and its safe-zone document and pitch deck returned a cache miss. Those limits belong to the Shorts topic, which is not imported in this repository. The Chinese source says an older high-risk-permissions Help route redirected and could not be read, and an older User Data route redirected and could not be read. Current rules stay on the sensitive-permissions and User Data topics. The snapshot records Contacts and Location tool checks scheduled for 2026-10-27. That is a tool rollout date, not a policy deadline, and the generic Help article does not confirm that those checks launched. It is not the 2027-01-27 permissions preview. Watch Face Format has been required for installing watch faces on Wear OS since January 2026. That date has passed. No 2027-01-27 date is a rule of this page. This page is operational App content and review-preparation guidance. Declarations do not replace Developer Program Policies. Signed-in Console state cannot be verified from the public article.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](app-review-preparation.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `operational preparation; 2026-10-27 Contacts/Location tool date kept separate from the 2027-01-27 policy preview; Watch Face Format requirement since January 2026 has passed` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9859455?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope and review method
 
@@ -151,3 +157,17 @@ Asset formats and form-factor quality rules can have review/distribution consequ
 ## Coverage limits
 
 The article, its 30 numbered navigation entries, and the separate unnumbered Shorts guide link are recorded. Some destinations cannot be fully read publicly because of sign-in, redirects, or anti-bot protection. Deeper links on the numbered targets, dynamic Help directories, and account-only forms have not all been recursively closed. This page helps prepare review materials; it does not prove approval or compliance.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.app-review-preparation`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-24. Both language files cite the English Prepare-your-app-for-review article `hl=en`. The snapshot does not record a checked Chinese official page for that article. The Chinese hub text is an editorial paraphrase. The linked Shorts guide’s Chinese locale was unavailable, and its safe-zone document and pitch deck returned a cache miss. Those limits belong to the Shorts topic, which is not imported in this repository. The Chinese source says an older high-risk-permissions Help route redirected and could not be read, and an older User Data route redirected and could not be read. Current rules stay on the sensitive-permissions and User Data topics. The snapshot records Contacts and Location tool checks scheduled for 2026-10-27. That is a tool rollout date, not a policy deadline, and the generic Help article does not confirm that those checks launched. It is not the 2027-01-27 permissions preview. Watch Face Format has been required for installing watch faces on Wear OS since January 2026. That date has passed. No 2027-01-27 date is a rule of this page. This page is operational App content and review-preparation guidance. Declarations do not replace Developer Program Policies. Signed-in Console state cannot be verified from the public article.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.app-review-preparation
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

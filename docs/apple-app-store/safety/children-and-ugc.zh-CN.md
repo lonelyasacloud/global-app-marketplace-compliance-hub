@@ -6,7 +6,6 @@ authority: normative
 status: current
 kb_checked_at: 2026-12-05
 review_due: 2027-03-05
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [safety, children, kids, ugc, ai]
 source_url: https://developer.apple.com/cn/app-store/review/guidelines/
@@ -18,6 +17,16 @@ owner: trust-safety
 ---
 
 # 儿童、Kids Category 与用户生成内容
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](children-and-ugc.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-05` · **下次复核：** `2027-03-05` · **官方入口：** [主来源](https://developer.apple.com/cn/app-store/review/guidelines/) · [英文原文](https://developer.apple.com/app-store/review/guidelines/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 范围
 
@@ -50,3 +59,14 @@ Apple 将 UGC、创作者内容、AI 内容创作、面向儿童的体验和年�
 - [Apple 关于 UGC 与安全的更新](https://developer.apple.com/cn/news/?id=92th7e5i)
 - [年龄分级](../age-ratings/age-ratings.zh-CN.md)
 - [App Privacy Details](../privacy/app-privacy-details.zh-CN.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

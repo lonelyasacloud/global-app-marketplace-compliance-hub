@@ -6,21 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current-policy
 regions: [global]
 topics: [ugc, moderation, social, child-safety, ai-content, content-rating]
-snapshot_id: play.user-generated-content
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9876937?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9876937?hl=zh-Hans"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9876937?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9876937?hl=zh-Hans
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # User-Generated Content (UGC) and Moderation
 
-> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.user-generated-content`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. On 2026-10-24 the snapshot reread the English and official Simplified Chinese (`zh-Hans`) UGC policy and moderation-guidance bodies. Google warns that the Chinese text may be AI-translated and inaccurate, so material requirements were cross-checked against the current English policy. The exact `hl=zh-CN` route was inaccessible. That failure is not a policy change. The Chinese hub text is the snapshot paraphrase, not Google’s published Chinese page text. No future-effective date is recorded for this UGC policy. The UGC policy is `normative`. The moderation best-practices article is operational guidance and does not waive the policy’s interaction examples. AI-generated content is a related but separate rule. This topic stays separate from Inappropriate Content, age restrictions, and content ratings.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](user-generated-content.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9876937?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9876937?hl=zh-Hans)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-24.** This page summarizes Google Play's UGC policy and moderation best practices. On October 24, the English and official Simplified Chinese (`zh-Hans`) bodies were reread. Google warns that the Chinese text may be AI-translated and inaccurate, so material requirements were cross-checked against the current English policy and applicable Play Console rules. UGC is content users contribute that is visible or accessible to at least some app users. The policy also covers specialized browsers or clients that direct users to a UGC platform. This is a bilingual paraphrase, not a verbatim mirror of the policy.
 
@@ -144,3 +150,17 @@ Official Chinese UGC entry: [Simplified Chinese](https://support.google.com/goog
 - [AI-Generated Content](https://support.google.com/googleplay/android-developer/answer/13985936?hl=en) · [AI safety best practices](https://support.google.com/googleplay/android-developer/answer/16353813?hl=en)
 - [Policy Coverage](https://support.google.com/googleplay/android-developer/answer/10146128?hl=en) · [Inappropriate Content](https://support.google.com/googleplay/android-developer/answer/9878810?hl=en) · [Content Ratings](https://support.google.com/googleplay/android-developer/answer/9898843?hl=en)
 - [Age restrictions and child safety](../age-restricted-child-safety/age-restricted-child-safety.en-US.md) · Third-party SDK requirements ([Google Play third-party SDK requirements and safe integration](../sdk-requirements/sdk-requirements.en-US.md)) · [User Data](../user-data/user-data.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.user-generated-content`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. On 2026-10-24 the snapshot reread the English and official Simplified Chinese (`zh-Hans`) UGC policy and moderation-guidance bodies. Google warns that the Chinese text may be AI-translated and inaccurate, so material requirements were cross-checked against the current English policy. The exact `hl=zh-CN` route was inaccessible. That failure is not a policy change. The Chinese hub text is the snapshot paraphrase, not Google’s published Chinese page text. No future-effective date is recorded for this UGC policy. The UGC policy is `normative`. The moderation best-practices article is operational guidance and does not waive the policy’s interaction examples. AI-generated content is a related but separate rule. This topic stays separate from Inappropriate Content, age restrictions, and content ratings.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.user-generated-content
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

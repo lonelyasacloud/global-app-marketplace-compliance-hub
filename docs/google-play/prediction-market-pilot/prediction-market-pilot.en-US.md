@@ -6,21 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: pilot; 2026-06-01 deadline for apps already on Play has passed; no recorded end date; no 2027-01-27
 regions: [global]
 topics: [prediction-markets, real-money, licensing, pilot, financial-features]
-snapshot_id: play.prediction-market-pilot
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/16902027?hl=en"
-source_url_application: "https://support.google.com/googleplay/android-developer/contact/Application_Pilot_Program_for_Prediction_Market_Apps"
-effective_date: "pilot; 2026-06-01 deadline for apps already on Play has passed; no recorded end date; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/16902027?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Prediction Market Real-Money Pilot
 
-> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.prediction-market-pilot`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-22. Both language files cite the English Help page `hl=en`. The snapshot does not record a Chinese official URL or a checked Chinese official pilot page. The Chinese hub text is an editorial paraphrase of the English source. The 2026-06-01 deadline for apps already on Play has passed. The Help page does not state the pilot’s end date. Google may modify, suspend, or terminate it. No 2027-01-27 date is recorded. This pilot is operational program guidance. It does not replace the Real-Money Gambling policy. Apps offered under a gambling or gaming license are excluded from this pilot and follow that policy. A global announcement is not current eligibility for every market. As of this review, the Help page accepted only U.S. financial or equivalent licenses for apps targeting the United States.**
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](prediction-market-pilot.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `pilot; 2026-06-01 deadline for apps already on Play has passed; no recorded end date; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16902027?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Current status
 
@@ -75,3 +80,18 @@ On October 22, 2026, all **11 body-link occurrences across 9 unique targets** on
 - [Real-Money Gambling, Games, and Contests](../real-money-gambling/real-money-gambling.en-US.md) · [Financial services and loans](../financial-services-and-loans/financial-services-and-loans.en-US.md)
 - [Crypto assets and NFTs](../crypto-assets-and-nfts/crypto-assets-and-nfts.en-US.md) · [Age restrictions and child safety](../age-restricted-child-safety/age-restricted-child-safety.en-US.md)
 - [Play Console requirements](../play-console-requirements/play-console-requirements.en-US.md) · April 15, 2026 announcement and direct links ([announcement resources](../google-play-announcement-resources/google-play-announcement-resources.en-US.md))
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.prediction-market-pilot`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-22. Both language files cite the English Help page `hl=en`. The snapshot does not record a Chinese official URL or a checked Chinese official pilot page. The Chinese hub text is an editorial paraphrase of the English source. The 2026-06-01 deadline for apps already on Play has passed. The Help page does not state the pilot’s end date. Google may modify, suspend, or terminate it. No 2027-01-27 date is recorded. This pilot is operational program guidance. It does not replace the Real-Money Gambling policy. Apps offered under a gambling or gaming license are excluded from this pilot and follow that policy. A global announcement is not current eligibility for every market. As of this review, the Help page accepted only U.S. financial or equivalent licenses for apps targeting the United States.**
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.prediction-market-pilot
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_application`: [https://support.google.com/googleplay/android-developer/contact/Application_Pilot_Program_for_Prediction_Market_Apps](https://support.google.com/googleplay/android-developer/contact/Application_Pilot_Program_for_Prediction_Market_Apps)
+
+</details>
+<!-- kb-audit-end -->

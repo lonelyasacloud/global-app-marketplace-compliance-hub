@@ -8,26 +8,34 @@ kb_checked_at: 2026-12-05
 review_due: 2027-03-05
 regions: [global]
 topics: [shared, privacy, account, ugc, sdk, payments]
-source_url: https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub
-coverage_status: editorial-platform-map
+coverage_status: entry-map
 risk: high
 owner: privacy
 ---
 
-# Shared Controls
+# Shared Controls & Cross-Platform Comparison Matrices
 
-Shared pages describe cross-platform control objectives. They do not replace Apple or Google’s platform-specific conditions, Console declarations, or local law.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](README.zh-CN.md) · 📍 **Navigate:** [Docs Index](../README.en-US.md) · [Knowledge-Base Map](../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../README.en-US.md)
+<!-- kb-nav-end -->
 
-## Core controls
+For teams shipping on both iOS and Android, this directory provides unified control baselines and **side-by-side Apple App Store ↔ Google Play crosswalk matrices**.
 
-- [Privacy and data protection baseline](privacy-data-protection/privacy-baseline.en-US.md)
-- [Apple Privacy Manifest](../apple-app-store/privacy/privacy-manifest.en-US.md), [App Privacy Details](../apple-app-store/privacy/app-privacy-details.en-US.md), and [ATT](../apple-app-store/privacy/app-tracking-transparency.en-US.md)
-- [Google Play User Data](../google-play/user-data/user-data.en-US.md) and [Data Safety](../google-play/data-safety/data-safety-baseline.en-US.md)
-- [Account lifecycle](../google-play/account-deletion/account-deletion.en-US.md) and [Apple account deletion](../apple-app-store/privacy/account-deletion.en-US.md)
-- [UGC and moderation](../google-play/user-generated-content/user-generated-content.en-US.md) and [Apple children/UGC](../apple-app-store/safety/children-and-ugc.en-US.md)
-- [Payments and subscriptions](../google-play/payments/payments-and-subscriptions.en-US.md) and [Apple IAP](../apple-app-store/payments/in-app-purchase.en-US.md)
-- [Third-party SDK and supply chain](../google-play/sdk-requirements/sdk-requirements.en-US.md)
+> [!NOTE]
+> Passing review on one store never automatically satisfies the other. Use these crosswalks to unify engineering and privacy data-flow intake, then verify store-specific rules in each platform topic.
 
-## Control-to-evidence rule
+## Cross-Platform Baselines & Matrices (4 pairs)
 
-Start with the actual data flow, product behavior, SDK inventory, release artifact, and user journey. Map that evidence separately to each platform form and policy. A passing result on one platform does not satisfy the other automatically.
+| Topic | Authority | Status | Risk | Checked | 中文对照 |
+| --- | --- | --- | --- | --- | --- |
+| [Dual-Store Account & Data Deletion Matrix (Apple 5.1.1(v) ↔ Google Play)](account-lifecycle/account-deletion-matrix.en-US.md) | `operational` | `current` | `high` | `2026-12-05` | [简体中文](account-lifecycle/account-deletion-matrix.zh-CN.md) |
+| [Dual-Store Billing, Subscriptions & External Links Matrix (Apple IAP ↔ Google Play Billing)](payments-and-links/billing-and-external-links-matrix.en-US.md) | `operational` | `current` | `high` | `2026-12-05` | [简体中文](payments-and-links/billing-and-external-links-matrix.zh-CN.md) |
+| [Privacy and Data Protection Baseline](privacy-data-protection/privacy-baseline.en-US.md) | `normative` | `current` | `medium` | `2026-11-26` | [简体中文](privacy-data-protection/privacy-baseline.zh-CN.md) |
+| [Apple App Privacy Details ↔ Google Play Data Safety Crosswalk](privacy-data-protection/privacy-labels-vs-data-safety.en-US.md) | `operational` | `current` | `high` | `2026-12-05` | [简体中文](privacy-data-protection/privacy-labels-vs-data-safety.zh-CN.md) |
+
+## Platform-Specific Deep Dives
+
+- **Privacy disclosures & manifests:** [Apple App Privacy Details](../apple-app-store/privacy/app-privacy-details.en-US.md) · [Apple Privacy Manifest](../apple-app-store/privacy/privacy-manifest.en-US.md) ↔ [Google Play User Data](../google-play/user-data/user-data.en-US.md) · [Google Play Data Safety](../google-play/data-safety/data-safety.en-US.md)
+- **Account & data deletion:** [Apple Account Deletion](../apple-app-store/privacy/account-deletion.en-US.md) ↔ [Google Play Account Deletion](../google-play/account-deletion/account-deletion.en-US.md)
+- **Billing, subscriptions & external links:** [Apple IAP](../apple-app-store/payments/in-app-purchase.en-US.md) · [Subscriptions](../apple-app-store/payments/subscriptions.en-US.md) · [External Purchase](../apple-app-store/payments/external-purchase.en-US.md) ↔ [Google Play Payments & Subscriptions](../google-play/payments/payments-and-subscriptions.en-US.md) · [EEA Conditions](../google-play/eea-general-conditions/eea-general-conditions.en-US.md) · [US ECL](../google-play/us-external-content-links/us-external-content-links.en-US.md)
+- **Children & UGC moderation:** [Apple Children & UGC](../apple-app-store/safety/children-and-ugc.en-US.md) ↔ [Google Play UGC](../google-play/user-generated-content/user-generated-content.en-US.md) · [Child Safety](../google-play/age-restricted-child-safety/age-restricted-child-safety.en-US.md)

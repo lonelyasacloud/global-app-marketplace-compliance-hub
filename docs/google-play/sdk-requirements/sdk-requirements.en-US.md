@@ -6,22 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: current-policy; Families new applications paused; no SDK-certification effective date
 regions: [global]
 topics: [sdk, third-party-code, families-ads-sdk, sdk-index, privacy]
-snapshot_id: play.sdk-requirements
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/13323374?hl=en"
-source_url_safe_use: "https://support.google.com/googleplay/android-developer/answer/13326895?hl=en"
-source_url_families_ads_sdk: "https://support.google.com/googleplay/android-developer/answer/12918983?hl=en"
-effective_date: "current-policy; Families new applications paused; no SDK-certification effective date"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/13323374?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play third-party SDK requirements and safe integration
 
-> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.sdk-requirements`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. YAML `reviewed_on` is 2026-10-23. The primary SDK Help URLs recorded in both files are English. The snapshot does not record a checked Chinese official page for those primary SDK requirements articles. On 2026-10-24 the source rechecked the English and `zh-Hans` Families Self-Certified Ads SDK program overview and policy, the current SDK version list, and the Policy Deadlines table. New applications were still paused. The deadline table’s Families row is the anonymous-chat audience expansion, not an SDK-certification or reapplication deadline. The new interest form returned 401, so its fields were not read. The watermark and test-app article was opened in English. Those access limits are not a policy change. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text, except for the Families program material where the source records that `zh-Hans` pages were opened. No future SDK-certification effective date is recorded. The 90-day window for a critical SDK issue is the Help article’s remediation window after a temporary release, not a new policy effective date. Play’s rule that the developer remains responsible for SDK behavior is `normative`. The Families ads-SDK program is an operational program requirement and does not replace the Families policy. The SDK Index, AGP metadata, and vendor integration guides are implementation notes. An Index badge or a vendor statement is not Play approval.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](sdk-requirements.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `current-policy; Families new applications paused; no SDK-certification effective date` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/13323374?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 23, 2026.** Google Play treats SDKs and third-party code integrated into an app as part of the app’s policy responsibility. A vendor statement, an SDK Index signal, or an automated scan does not replace checking the version, permissions, data flows, purposes, and user choices in the final APK/AAB.
 
@@ -182,3 +186,19 @@ This is a structured paraphrase, not a verbatim policy copy. SDK versions, the F
 - [Ads and promotion](../ads-and-advertising/ads-and-advertising.en-US.md)
 - [Permissions declaration and review](../permissions-declaration/permissions-declaration.en-US.md)
 - [Official SDK Requirements](https://support.google.com/googleplay/android-developer/answer/13323374?hl=en)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.sdk-requirements`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. YAML `reviewed_on` is 2026-10-23. The primary SDK Help URLs recorded in both files are English. The snapshot does not record a checked Chinese official page for those primary SDK requirements articles. On 2026-10-24 the source rechecked the English and `zh-Hans` Families Self-Certified Ads SDK program overview and policy, the current SDK version list, and the Policy Deadlines table. New applications were still paused. The deadline table’s Families row is the anonymous-chat audience expansion, not an SDK-certification or reapplication deadline. The new interest form returned 401, so its fields were not read. The watermark and test-app article was opened in English. Those access limits are not a policy change. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text, except for the Families program material where the source records that `zh-Hans` pages were opened. No future SDK-certification effective date is recorded. The 90-day window for a critical SDK issue is the Help article’s remediation window after a temporary release, not a new policy effective date. Play’s rule that the developer remains responsible for SDK behavior is `normative`. The Families ads-SDK program is an operational program requirement and does not replace the Families policy. The SDK Index, AGP metadata, and vendor integration guides are implementation notes. An Index badge or a vendor statement is not Play approval.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.sdk-requirements
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_safe_use`: [https://support.google.com/googleplay/android-developer/answer/13326895?hl=en](https://support.google.com/googleplay/android-developer/answer/13326895?hl=en)
+- `source_url_families_ads_sdk`: [https://support.google.com/googleplay/android-developer/answer/12918983?hl=en](https://support.google.com/googleplay/android-developer/answer/12918983?hl=en)
+
+</details>
+<!-- kb-audit-end -->

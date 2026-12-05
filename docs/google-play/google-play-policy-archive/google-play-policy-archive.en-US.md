@@ -6,21 +6,27 @@ authority: historical
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: historical PDFs labeled 2016-03 through 2026-08-26; not current policy
 regions: [global]
 topics: [policy-archive, historical-pdf, change-history]
-snapshot_id: policy-archive-snapshots
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-archive-index"
-source_url: "https://support.google.com/googleplay/android-developer/answer/13386702?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/13386702?hl=zh-CN"
-effective_date: "historical PDFs labeled 2016-03 through 2026-08-26; not current policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/13386702?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/13386702?hl=zh-CN
+coverage_status: historical-record
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Policy Archive and Historical Version Index
 
-> **Import note (Google batch 9).** The body is the paraphrased historical-version index from the already separated 2026-10-24 Google Play knowledge-base snapshot (`policy-archive-snapshots`, reviewed 2026-10-22). It is not a verbatim copy of the archived PDFs. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. The English source URL is `hl=en`. The Chinese source URL is `hl=zh-CN`. Both indexes are recorded as listing the same 56 PDF date labels, from 2026-08-26 back to 2016-03. The snapshot does not record a failed fetch of the `hl=zh-CN` index or a line-by-line comparison beyond that shared inventory. The Chinese hub text is an editorial paraphrase. Of 56 PDF targets, 39 returned a PDF body, 2 timed out, 4 exceeded the reader size limit, and 11 were not accessible through the browser tool. A returned body was not summarized version by version. These PDFs are historical. They are not current policy, and none of them is the 2027-01-27 preview. Evidence level: Historical.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](google-play-policy-archive.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `historical` (Historical archive) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `historical PDFs labeled 2016-03 through 2026-08-26; not current policy` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/13386702?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/13386702?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 On the review date, the official [Policy Archive index](https://support.google.com/googleplay/android-developer/answer/13386702?hl=en) listed 56 dated Developer Program Policy PDF snapshots, from 2026-08-26 back to 2016-03. This page records each displayed date, official PDF target, and fetch status.
 
@@ -96,3 +102,17 @@ On the review date, the official [Policy Archive index](https://support.google.c
 ## Source relationship
 
 The archive index identifies historical version dates; it does not explain each policy change. For version-difference analysis, first select snapshots based on the announcement, deadline, and dispute date, then compare adjacent versions and record additions, removals, and effective dates.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 9).** The body is the paraphrased historical-version index from the already separated 2026-10-24 Google Play knowledge-base snapshot (`policy-archive-snapshots`, reviewed 2026-10-22). It is not a verbatim copy of the archived PDFs. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. The English source URL is `hl=en`. The Chinese source URL is `hl=zh-CN`. Both indexes are recorded as listing the same 56 PDF date labels, from 2026-08-26 back to 2016-03. The snapshot does not record a failed fetch of the `hl=zh-CN` index or a line-by-line comparison beyond that shared inventory. The Chinese hub text is an editorial paraphrase. Of 56 PDF targets, 39 returned a PDF body, 2 timed out, 4 exceeded the reader size limit, and 11 were not accessible through the browser tool. A returned body was not summarized version by version. These PDFs are historical. They are not current policy, and none of them is the 2027-01-27 preview. Evidence level: Historical.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: policy-archive-snapshots
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

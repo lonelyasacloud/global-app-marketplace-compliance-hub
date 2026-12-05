@@ -6,27 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: current policy; Thailand existing-app date 2026-03-04 has passed; no 2027-01-27 on this page
 regions: [global]
 topics: [financial-services, personal-loans, earned-wage-access, financial-features-declaration, sensitive-permissions]
-snapshot_id: play.financial-services
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9876821?hl=en"
-source_url_declaration: "https://support.google.com/googleplay/android-developer/answer/13849271?hl=en"
-source_url_india: "https://support.google.com/googleplay/android-developer/answer/16604194?hl=en"
-source_url_update_line_of_credit: "https://support.google.com/googleplay/android-developer/answer/15899442?hl=en"
-source_url_update_short_term_loans: "https://support.google.com/googleplay/android-developer/answer/16296680?hl=en"
-source_url_update_thailand: "https://support.google.com/googleplay/android-developer/answer/16797260?hl=en"
-source_url_update_ewa: "https://support.google.com/googleplay/android-developer/answer/17134731?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9876821?hl=zh-CN"
-effective_date: "current policy; Thailand existing-app date 2026-03-04 has passed; no 2027-01-27 on this page"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9876821?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9876821?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Financial features declaration, personal loans, and earned wage access
 
-> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.financial-services`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. The snapshot YAML `reviewed_on` is 2026-10-23. The opening line says reviewed October 22, 2026. Those snapshot dates are not a policy change. The Chinese source file records `hl=zh-CN` Help URLs. The English source file and the link tables use `hl=en`. The snapshot does not record a failed `hl=zh-CN` fetch and does not record a line-by-line check of a Chinese official Financial Services page. The Chinese hub text is the snapshot’s editorial paraphrase. The Thailand compliance date of 2026-03-04 for existing apps has passed. RBI directory dates are regulatory context, not Play effective dates. The prediction-market 2026-06-01 deadline has passed and stays on that topic. No 2027-01-27 date is recorded on this page. The Financial Services policy is `normative`. The declaration Help article and Console steps are operational. A Play declaration is not a local financial license. Personal-loan permission limits stay separate from the general finance-security exception on the sensitive-permissions page.**
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](financial-services-and-loans.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `current policy; Thailand existing-app date 2026-03-04 has passed; no 2027-01-27 on this page` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9876821?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9876821?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** Google Play's Financial Services policy covers financial products tied to managing or investing money and crypto assets, personalized financial advice, and lending. Every app with financial features must complete the Financial features declaration in Play Console. Personal-loan, loan-facilitation, and Earned Wage Access (EWA) apps also face store-listing, licensing, sensitive-permission, and target-market requirements. A Play declaration is not a local financial license and does not prove Google has approved operation in every market.
 
@@ -166,3 +166,23 @@ RBI rules and other local laws remain external country-law scope and require mar
 6. Sign in to confirm the current declaration, review feedback, and policy status. Public Help pages cannot establish a specific app's approval or local-law compliance.
 
 This is a policy summary snapshot based on official pages available on October 23, 2026. Country tables, regulations, and Console forms change; recheck official sources and obtain appropriate local legal/compliance review before distribution.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.financial-services`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. The snapshot YAML `reviewed_on` is 2026-10-23. The opening line says reviewed October 22, 2026. Those snapshot dates are not a policy change. The Chinese source file records `hl=zh-CN` Help URLs. The English source file and the link tables use `hl=en`. The snapshot does not record a failed `hl=zh-CN` fetch and does not record a line-by-line check of a Chinese official Financial Services page. The Chinese hub text is the snapshot’s editorial paraphrase. The Thailand compliance date of 2026-03-04 for existing apps has passed. RBI directory dates are regulatory context, not Play effective dates. The prediction-market 2026-06-01 deadline has passed and stays on that topic. No 2027-01-27 date is recorded on this page. The Financial Services policy is `normative`. The declaration Help article and Console steps are operational. A Play declaration is not a local financial license. Personal-loan permission limits stay separate from the general finance-security exception on the sensitive-permissions page.**
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.financial-services
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_declaration`: [https://support.google.com/googleplay/android-developer/answer/13849271?hl=en](https://support.google.com/googleplay/android-developer/answer/13849271?hl=en)
+- `source_url_india`: [https://support.google.com/googleplay/android-developer/answer/16604194?hl=en](https://support.google.com/googleplay/android-developer/answer/16604194?hl=en)
+- `source_url_update_line_of_credit`: [https://support.google.com/googleplay/android-developer/answer/15899442?hl=en](https://support.google.com/googleplay/android-developer/answer/15899442?hl=en)
+- `source_url_update_short_term_loans`: [https://support.google.com/googleplay/android-developer/answer/16296680?hl=en](https://support.google.com/googleplay/android-developer/answer/16296680?hl=en)
+- `source_url_update_thailand`: [https://support.google.com/googleplay/android-developer/answer/16797260?hl=en](https://support.google.com/googleplay/android-developer/answer/16797260?hl=en)
+- `source_url_update_ewa`: [https://support.google.com/googleplay/android-developer/answer/17134731?hl=en](https://support.google.com/googleplay/android-developer/answer/17134731?hl=en)
+
+</details>
+<!-- kb-audit-end -->

@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: consolidated-policy-2026-09-30-current; Help 2021/2022 timeline is historical
 regions: [global]
 topics: [advertising-id, aaid, app-set-id, identifiers, privacy, ads]
-snapshot_id: play.advertising-id
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/6048248?hl=en"
-effective_date: "consolidated-policy-2026-09-30-current; Help 2021/2022 timeline is historical"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/6048248?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 广告 ID（AAID）与设备标识符
 
-> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.advertising-id`）。YAML `reviewed_on` 是 2026-10-23，开篇写核对日 2026-10-22。这两个快照日期不表示政策已经变更。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用 YAML 记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。中文源文件的 Advertising ID 帮助页地址是 `hl=zh-Hans`。快照没有记录该主帮助页的 `hl=zh-CN` 抓取失败，也没有记录已核对的中文官方页面与英文页面之间的差异。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。现行 Play 规则在快照中以 2026-09-30 生效的合并版 Developer Program Policy 为准；该日期已经过去，是现行条文。帮助页上的 2021/2022 推出时间线是历史日期，不是待完成的新期限。Android 唯一标识符指南标注最后更新 2026-10-16，App Set ID 指南标注 2026-10-21，`AdvertisingIdClient.Info` 标注 2026-01-27 更新。这些是 Android 或 API 参考的页面日期，不是未来的 Play 生效日。本页没有记录未来的 Play AAID 截止日期。Play 对 AAID 的目的、关联、重置、退出和披露要求是 `normative`。AdvertisingIdClient、Manifest 合并、App Set ID、Firebase 和 Play Integrity 的 API 材料是实现说明，不单独构成 Play 资格或审核批准。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](advertising-id.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `consolidated-policy-2026-09-30-current; Help 2021/2022 timeline is historical` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/6048248?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** 本页把 Play 的 AAID 使用规则与 Android API 实现建议分开整理。现行规则以 [2026-09-30 生效的合并版 Developer Program Policy](https://support.google.com/googleplay/android-developer/answer/18258653?hl=en) 为准；[Advertising ID 帮助页](https://support.google.com/googleplay/android-developer/answer/6048248?hl=zh-Hans)仍保留 2021/2022 年推出时间线，不能把那些历史日期当成待完成的新期限。
 
@@ -138,3 +144,17 @@ Families 的限制须单独检查：儿童专用应用不得传输儿童标识�
 5. 保留 SDK 版本、权限结果、同意状态、测试记录和 Play Console 通知，便于申诉或复审。
 
 相关专题：[广告与推广](../ads-and-advertising/ads-and-advertising.zh-CN.md) · [用户数据](../user-data/user-data.zh-CN.md) · Android 隐私清单（[Android 隐私清单、权限最小化与数据保护](../android-privacy-checklist/android-privacy-checklist.zh-CN.md)） · [年龄限制与儿童安全](../age-restricted-child-safety/age-restricted-child-safety.zh-CN.md) · 第三方 SDK（[Google Play 第三方 SDK 要求与安全集成](../sdk-requirements/sdk-requirements.zh-CN.md)）
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.advertising-id`）。YAML `reviewed_on` 是 2026-10-23，开篇写核对日 2026-10-22。这两个快照日期不表示政策已经变更。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用 YAML 记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。中文源文件的 Advertising ID 帮助页地址是 `hl=zh-Hans`。快照没有记录该主帮助页的 `hl=zh-CN` 抓取失败，也没有记录已核对的中文官方页面与英文页面之间的差异。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。现行 Play 规则在快照中以 2026-09-30 生效的合并版 Developer Program Policy 为准；该日期已经过去，是现行条文。帮助页上的 2021/2022 推出时间线是历史日期，不是待完成的新期限。Android 唯一标识符指南标注最后更新 2026-10-16，App Set ID 指南标注 2026-10-21，`AdvertisingIdClient.Info` 标注 2026-01-27 更新。这些是 Android 或 API 参考的页面日期，不是未来的 Play 生效日。本页没有记录未来的 Play AAID 截止日期。Play 对 AAID 的目的、关联、重置、退出和披露要求是 `normative`。AdvertisingIdClient、Manifest 合并、App Set ID、Firebase 和 Play Integrity 的 API 材料是实现说明，不单独构成 Play 资格或审核批准。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.advertising-id
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

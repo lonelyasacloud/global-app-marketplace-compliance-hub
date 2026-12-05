@@ -6,21 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current-as-reviewed
 regions: [global]
 topics: [play-console, permissions, declaration, review, release]
-snapshot_id: play.permissions-declaration
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9214102?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9214102?hl=zh-CN"
-effective_date: "current-as-reviewed"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9214102?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9214102?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Play Console permissions declaration and review
 
-> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.permissions-declaration`, reviewed 2026-10-22). It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot records that the English Help body and the Simplified Chinese page were both opened, and that the substantive body links match. It does not record a failed fetch of this primary article. The linked Sensitive Permissions page announces location and contacts changes effective 2027-01-27; those future changes are not current declaration-form rules and stay dated separately. The Play Academy course link returned Cache miss, and the snapshot does not infer course content from the title. This page describes Play Console declaration and review steps. Evidence level: `operational`. It does not replace the applicable permission policies.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](permissions-declaration.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `current-as-reviewed` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9214102?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9214102?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-22.** High-risk or sensitive permissions (such as SMS, Call Log, and background location) are reviewed in the release workflow. Technical eligibility does not mean approval; submit materials required by the current Console form and the applicable permission policy.
 
@@ -137,3 +143,17 @@ The page shows 29 navigation items including itself; all 28 other destinations w
 This page organizes the Chinese and English source articles' form trigger, all seven steps, testing-track effects, review timing, urgent-release path, and Publishing API flow. It also records the 11 unique external body targets, one same-page anchor, and 28 peer destinations in the sidebar. Body targets were opened, redirect-checked, or explicitly marked as a course cache miss. Four sidebar clicks errored, but those targets have independent full-body audit records. **Descendant links are not infinitely closed**: remaining priorities include the background-location form/best-practice branch, Android App Bundle technical descendants, and the Play Games directory. Sign-in-only pages, courses, and deeper API examples retain explicit access limits.
 
 This is a structured bilingual paraphrase, not a verbatim copy. The official source and current Console form control.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.permissions-declaration`, reviewed 2026-10-22). It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot records that the English Help body and the Simplified Chinese page were both opened, and that the substantive body links match. It does not record a failed fetch of this primary article. The linked Sensitive Permissions page announces location and contacts changes effective 2027-01-27; those future changes are not current declaration-form rules and stay dated separately. The Play Academy course link returned Cache miss, and the snapshot does not infer course content from the title. This page describes Play Console declaration and review steps. Evidence level: `operational`. It does not replace the applicable permission policies.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.permissions-declaration
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

@@ -6,40 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: publisher policy; EAA product changes recorded from 2025-06-28; not an Android app-review policy; no 2027-01-27
 regions: [global]
 topics: [google-play-books, publisher-content, copyright, child-safety, appeals]
-snapshot_id: play.books-content-policies
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/books/partner/answer/1067634?hl=en"
-source_url_publisher_program: "https://support.google.com/books/partner/answer/166501?hl=en"
-source_url_settings: "https://support.google.com/books/partner/answer/3250426?hl=en"
-source_url_appeals: "https://support.google.com/books/partner/answer/13821225?hl=en"
-source_url_appeal_form: "https://support.google.com/books/partner/contact/reactivate_request"
-source_url_dmca: "https://support.google.com/legal/answer/1120734?hl=en"
-source_url_play_terms: "https://play.google.com/about/play-terms/index.html"
-source_url_audiobook_program: "https://support.google.com/books/partner/answer/7626222?hl=en"
-source_url_auto_narrated: "https://support.google.com/books/partner/answer/10013009?hl=en"
-source_url_auto_narrated_learning_center: "https://support.google.com/books/partner/answer/14160094?hl=en"
-source_url_audio_fetching: "https://support.google.com/books/partner/answer/7504302"
-source_url_eaa_publishers: "https://support.google.com/books/partner/answer/16349906?hl=en"
-source_url_sell_books_checklist: "https://support.google.com/books/partner/checklist/4489282?hl=en"
-source_url_service_providers: "https://support.google.com/books/partner/answer/3323299?hl=en"
-source_url_partner_center: "https://play.google.com/books/publish/"
-source_url_ebook_fetching: "https://support.google.com/books/partner/answer/2763162"
-source_url_onix_3: "https://support.google.com/books/partner/answer/6374180"
-source_url_onix_2_1: "https://support.google.com/books/partner/answer/3413452"
-source_url_file_protection: "https://support.google.com/books/partner/answer/170679?hl=en"
-source_url_add_single_book: "https://support.google.com/books/partner/answer/3289675"
-source_url_narrator_library: "https://support.google.com/books/partner/table/10957334"
-effective_date: "publisher policy; EAA product changes recorded from 2025-06-28; not an Android app-review policy; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/books/partner/answer/1067634?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Books 出版内容政策
 
-> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.books-content-policies`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-23。两种语言文件记录的都是英文 `hl=en` Books Partner 帮助地址。快照没有记录中文官方 Books 内容政策 URL，没有记录已核对的中文官方页面，也没有记录 `hl=zh-CN` 抓取失败。本仓库中文正文是英文来源的编辑改写。欧洲无障碍法案 FAQ 把产品变更记为自 2025-06-28 起全球适用。该日期已经过去。它是产品说明，不替代欧盟成员国法律。本页没有记录 2027-01-27。自动旁白有声书仍标为 Beta。这是 Google Play Books 的 `normative` 出版内容政策。它不是 Android 应用审核政策，也不替代开发者分发协议或移动应用政策。申诉步骤是 operational。EAA FAQ 是监管背景加上产品说明。旁白声音数量是 2026-10-23 的快照，不是冻结目录。核对时不接受新的 Client Services Agreement 申请。快照记录的消费者 Play 条款页标注 2026-07-29，并称计划于 2026-11-17 更新。本次导入没有重新打开该页，因此不把这个计划日期当成已经确认的变更，也不把它当作 Play Books 政策生效日。**
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](google-play-books-content-policies.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `publisher policy; EAA product changes recorded from 2025-06-28; not an Android app-review policy; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/books/partner/answer/1067634?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** 本专题针对通过 Google Play Books Partner Center 提交的电子书和有声书内容及出版者账号。它是独立的出版内容政策体系，不是 Android 应用审核政策，也不取代移动应用开发者协议或政策。出版者资料、目录、预览、定价和销售报告等操作还受 Publisher Program Policies 与各自协议约束。
 
@@ -183,3 +169,37 @@ Books 主内容政策、申诉、出版者计划、关键 Partner Center 设置�
 - [ ] 申诉按通知提交可核验材料；确认该项处置是否可申诉及是否已使用一次申诉机会。
 
 相关知识库：[知识产权政策](../intellectual-property/intellectual-property.zh-CN.md)、[内容分级](../content-ratings/content-ratings.zh-CN.md)、[执行处置与申诉](../enforcement-and-appeals/enforcement-and-appeals.zh-CN.md)。本页是对 Google Play Books 出版政策的双语改写，不是政策全文镜像；正式发布前应核对 Partner Center 中的当前原文及账号通知。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.books-content-policies`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-23。两种语言文件记录的都是英文 `hl=en` Books Partner 帮助地址。快照没有记录中文官方 Books 内容政策 URL，没有记录已核对的中文官方页面，也没有记录 `hl=zh-CN` 抓取失败。本仓库中文正文是英文来源的编辑改写。欧洲无障碍法案 FAQ 把产品变更记为自 2025-06-28 起全球适用。该日期已经过去。它是产品说明，不替代欧盟成员国法律。本页没有记录 2027-01-27。自动旁白有声书仍标为 Beta。这是 Google Play Books 的 `normative` 出版内容政策。它不是 Android 应用审核政策，也不替代开发者分发协议或移动应用政策。申诉步骤是 operational。EAA FAQ 是监管背景加上产品说明。旁白声音数量是 2026-10-23 的快照，不是冻结目录。核对时不接受新的 Client Services Agreement 申请。快照记录的消费者 Play 条款页标注 2026-07-29，并称计划于 2026-11-17 更新。本次导入没有重新打开该页，因此不把这个计划日期当成已经确认的变更，也不把它当作 Play Books 政策生效日。**
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.books-content-policies
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_publisher_program`: [https://support.google.com/books/partner/answer/166501?hl=en](https://support.google.com/books/partner/answer/166501?hl=en)
+- `source_url_settings`: [https://support.google.com/books/partner/answer/3250426?hl=en](https://support.google.com/books/partner/answer/3250426?hl=en)
+- `source_url_appeals`: [https://support.google.com/books/partner/answer/13821225?hl=en](https://support.google.com/books/partner/answer/13821225?hl=en)
+- `source_url_appeal_form`: [https://support.google.com/books/partner/contact/reactivate_request](https://support.google.com/books/partner/contact/reactivate_request)
+- `source_url_dmca`: [https://support.google.com/legal/answer/1120734?hl=en](https://support.google.com/legal/answer/1120734?hl=en)
+- `source_url_play_terms`: [https://play.google.com/about/play-terms/index.html](https://play.google.com/about/play-terms/index.html)
+- `source_url_audiobook_program`: [https://support.google.com/books/partner/answer/7626222?hl=en](https://support.google.com/books/partner/answer/7626222?hl=en)
+- `source_url_auto_narrated`: [https://support.google.com/books/partner/answer/10013009?hl=en](https://support.google.com/books/partner/answer/10013009?hl=en)
+- `source_url_auto_narrated_learning_center`: [https://support.google.com/books/partner/answer/14160094?hl=en](https://support.google.com/books/partner/answer/14160094?hl=en)
+- `source_url_audio_fetching`: [https://support.google.com/books/partner/answer/7504302](https://support.google.com/books/partner/answer/7504302)
+- `source_url_eaa_publishers`: [https://support.google.com/books/partner/answer/16349906?hl=en](https://support.google.com/books/partner/answer/16349906?hl=en)
+- `source_url_sell_books_checklist`: [https://support.google.com/books/partner/checklist/4489282?hl=en](https://support.google.com/books/partner/checklist/4489282?hl=en)
+- `source_url_service_providers`: [https://support.google.com/books/partner/answer/3323299?hl=en](https://support.google.com/books/partner/answer/3323299?hl=en)
+- `source_url_partner_center`: [https://play.google.com/books/publish/](https://play.google.com/books/publish/)
+- `source_url_ebook_fetching`: [https://support.google.com/books/partner/answer/2763162](https://support.google.com/books/partner/answer/2763162)
+- `source_url_onix_3`: [https://support.google.com/books/partner/answer/6374180](https://support.google.com/books/partner/answer/6374180)
+- `source_url_onix_2_1`: [https://support.google.com/books/partner/answer/3413452](https://support.google.com/books/partner/answer/3413452)
+- `source_url_file_protection`: [https://support.google.com/books/partner/answer/170679?hl=en](https://support.google.com/books/partner/answer/170679?hl=en)
+- `source_url_add_single_book`: [https://support.google.com/books/partner/answer/3289675](https://support.google.com/books/partner/answer/3289675)
+- `source_url_narrator_library`: [https://support.google.com/books/partner/table/10957334](https://support.google.com/books/partner/table/10957334)
+
+</details>
+<!-- kb-audit-end -->

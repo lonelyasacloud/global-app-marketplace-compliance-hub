@@ -6,23 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: API terms and implementation guidance; not a Play content-policy effective date; no 2027-01-27
 regions: [global]
 topics: [play-integrity, anti-abuse, user-data, privacy, device-recall]
-snapshot_id: play.play-integrity-api
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://developer.android.com/google/play/integrity"
-source_url_overview: "https://developer.android.com/google/play/integrity/overview"
-source_url_terms: "https://developer.android.com/google/play/integrity/terms"
-source_url_device_recall: "https://developer.android.com/google/play/integrity/device-recall"
-effective_date: "API terms and implementation guidance; not a Play content-policy effective date; no 2027-01-27"
-owner: platform-google
+source_url: https://developer.android.com/google/play/integrity
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Integrity API: data boundaries, anti-abuse, and implementation practices
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.play-integrity-api`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Both language files use unlocalized `developer.android.com` URLs. The snapshot does not record a checked Chinese official terms page or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. The Device Recall beta form could not be read by the fetch tool. The Go client API was only opened as a large reference. No 2027-01-27 date is recorded. The API is optional anti-abuse infrastructure. The terms forbid using it to fingerprint or track individual users or devices. Those terms are a contract for API use. They are not a Play content policy and do not complete the app’s Data safety form. Evidence level: Implementation note for integration guidance; the API Terms are a contract for callers.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](play-integrity-api.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `API terms and implementation guidance; not a Play content-policy effective date; no 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/google/play/integrity)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 23, 2026.** This topic summarizes the API terms, the Data safety explanation on the Terms page, and Android integration guidance. The API is an optional app-security and anti-abuse signal. It is not a requirement for every Play app, a policy waiver, or review approval.
 
@@ -102,3 +105,20 @@ The official docs also link to test responses, device activity/environment signa
 - [Device and Network Abuse](../device-and-network-abuse/device-and-network-abuse.en-US.md): integrity signals may support server-side abuse prevention; integration alone does not prove compliance with all device/network rules.
 
 This is a bilingual paraphrase of official English documentation, not a full copy of the terms or an API reference mirror. Policy-purpose restrictions are separated from implementation guidance. Large API pages, Console states, version differences, and documentation descendants still need further review.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.play-integrity-api`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Both language files use unlocalized `developer.android.com` URLs. The snapshot does not record a checked Chinese official terms page or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. The Device Recall beta form could not be read by the fetch tool. The Go client API was only opened as a large reference. No 2027-01-27 date is recorded. The API is optional anti-abuse infrastructure. The terms forbid using it to fingerprint or track individual users or devices. Those terms are a contract for API use. They are not a Play content policy and do not complete the app’s Data safety form. Evidence level: Implementation note for integration guidance; the API Terms are a contract for callers.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.play-integrity-api
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_overview`: [https://developer.android.com/google/play/integrity/overview](https://developer.android.com/google/play/integrity/overview)
+- `source_url_terms`: [https://developer.android.com/google/play/integrity/terms](https://developer.android.com/google/play/integrity/terms)
+- `source_url_device_recall`: [https://developer.android.com/google/play/integrity/device-recall](https://developer.android.com/google/play/integrity/device-recall)
+
+</details>
+<!-- kb-audit-end -->

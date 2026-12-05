@@ -6,7 +6,6 @@ authority: normative
 status: current
 kb_checked_at: 2026-12-05
 review_due: 2027-03-05
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [safety, children, kids, ugc, ai]
 source_url: https://developer.apple.com/app-store/review/guidelines/
@@ -18,6 +17,16 @@ owner: trust-safety
 ---
 
 # Children, Kids Category, and User-Generated Content
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](children-and-ugc.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-05` · **Review due:** `2027-03-05` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/) · [Simplified Chinese](https://developer.apple.com/cn/app-store/review/guidelines/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope
 
@@ -50,3 +59,14 @@ Keep the moderation policy, classifier/filter configuration, report queue metric
 - [Apple update on UGC and safety](https://developer.apple.com/news/?id=92th7e5i)
 - [Age ratings](../age-ratings/age-ratings.en-US.md)
 - [App Privacy Details](../privacy/app-privacy-details.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

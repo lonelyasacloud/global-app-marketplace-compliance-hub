@@ -6,46 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: requirements article effective 2026-09-30; target-API extension 2026-11-01 was still ahead of the 2026-10-24 review and is not 2027-01-27; fee rollout includes 2027-09-30 for other regions
 regions: [global]
 topics: [play-console, developer-account, package-registration, app-content, account-transfer]
-snapshot_id: play.console-requirements
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/10788890?hl=en"
-source_url_identity_verification: "https://support.google.com/googleplay/android-developer/answer/10841920?hl=en"
-source_url_account_transfer: "https://support.google.com/googleplay/android-developer/answer/16909862?hl=en"
-source_url_app_transfer: "https://support.google.com/googleplay/android-developer/answer/6230247?hl=en"
-source_url_transfer_orders_api: "https://developers.google.com/android-publisher/api-ref/rest/v3/orders?hl=en"
-source_url_transfer_order_refund: "https://developers.google.com/android-publisher/api-ref/rest/v3/orders/refund?hl=en"
-source_url_voided_purchases: "https://developers.google.com/android-publisher/voided-purchases?hl=en"
-source_url_voided_purchases_list: "https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=en"
-source_url_release_workflow: "https://support.google.com/googleplay/android-developer/answer/9859348?hl=en"
-source_url_account_group: "https://support.google.com/googleplay/android-developer/answer/10627869"
-source_url_service_fees: "https://support.google.com/googleplay/android-developer/answer/112622?hl=en"
-source_url_lower_service_fees: "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"
-source_url_payments_profile: "https://support.google.com/googleplay/android-developer/answer/3092739"
-source_url_create_payments_profile: "https://support.google.com/googleplay/android-developer/answer/7161426"
-source_url_supported_locations: "https://support.google.com/googleplay/android-developer/answer/9306917"
-source_url_linked_services: "https://support.google.com/googleplay/android-developer/answer/6110967"
-source_url_private_apps: "https://support.google.com/googleplay/android-developer/answer/9874937"
-source_url_private_apps_verification: "https://support.google.com/work/android/answer/17266330?hl=en"
-source_url_account_type: "https://support.google.com/googleplay/android-developer/answer/13634885"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10788890?hl=zh-CN"
-source_url_identity_verification_zh: "https://support.google.com/googleplay/android-developer/answer/10841920?hl=zh-CN"
-source_url_account_transfer_zh: "https://support.google.com/googleplay/android-developer/answer/16909862?hl=zh-CN"
-source_url_app_transfer_zh: "https://support.google.com/googleplay/android-developer/answer/6230247?hl=zh-CN"
-source_url_transfer_orders_api_zh: "https://developers.google.com/android-publisher/api-ref/rest/v3/orders?hl=zh-CN"
-source_url_transfer_order_refund_zh: "https://developers.google.com/android-publisher/api-ref/rest/v3/orders/refund?hl=zh-CN"
-source_url_voided_purchases_zh: "https://developers.google.com/android-publisher/voided-purchases?hl=zh-CN"
-source_url_voided_purchases_list_zh: "https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=zh-CN"
-effective_date: "requirements article effective 2026-09-30; target-API extension 2026-11-01 was still ahead of the 2026-10-24 review and is not 2027-01-27; fee rollout includes 2027-09-30 for other regions"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/10788890?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/10788890?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Play Console 要求
 
-> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.console-requirements`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。英文要求文章于 2026-10-24 重新打开。中文源文件把要求文章、身份核验、账号转移、应用转移和若干 Developer API 路由记为 `hl=zh-CN`。身份核验一节写明当时可读的是英文帮助页，中文 URL 未能稳定打开。本仓库中文正文是编辑改写。中文开篇写核对日 2026-10-23，YAML 的 `reviewed_on` 是 2026-10-24。这些快照日期不是政策变更。要求文章自 2026-09-30 起生效，与快照记录的合并版开发者计划政策日期相同。截至 2026-10-24 的核对，年度目标 API 截止日 2026-08-31 已经过去。受影响的应用可从 Console 警告申请延期到 2026-11-01。该延期日在核对日仍未到来。它是目标 API 日期，不是 2027-01-27 预告。本页记录的费率推出日是：EEA、英国和美国 2026-06-30；澳大利亚和日本 2026-09-30；韩国 2026-12-31；其他地区 2027-09-30。2021 年 15% 费率页是历史材料。2026-12-31 和 2027-09-30 的费率日期都不是 2027-01-27 的权限预告。官方账号所有权功能自 2026-05-27 起必须使用，该日期在核对时已经过去。公告中的“至少 30 天”与这个功能切换日保持分开。标注为 Preview: Play Console Requirements 的 `answer/17125096` 会重定向到本文，不是另一份未来政策。本页是 operational 的 Console 说明。它不替代开发者分发协议或开发者计划政策。Android 与 Play Developer API 材料是 implementation note。D-U-N-S 查询页不是 Play 政策页。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](play-console-requirements.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `requirements article effective 2026-09-30; target-API extension 2026-11-01 was still ahead of the 2026-10-24 review and is not 2027-01-27; fee rollout includes 2027-09-30 for other regions` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/10788890?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/10788890?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 来源与版本
 
@@ -303,3 +284,42 @@ Managed Google Play 私有应用不在面向消费者的公开 Play 商店展示
 - [开发者身份信息验证](https://support.google.com/googleplay/android-developer/answer/10841920)
 - [商店详情与素材最佳实践](../store-listing-best-practices/store-listing-best-practices.zh-CN.md)
 - [测试、审核与发布流程](../publishing/play-release-workflow.zh-CN.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.console-requirements`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。英文要求文章于 2026-10-24 重新打开。中文源文件把要求文章、身份核验、账号转移、应用转移和若干 Developer API 路由记为 `hl=zh-CN`。身份核验一节写明当时可读的是英文帮助页，中文 URL 未能稳定打开。本仓库中文正文是编辑改写。中文开篇写核对日 2026-10-23，YAML 的 `reviewed_on` 是 2026-10-24。这些快照日期不是政策变更。要求文章自 2026-09-30 起生效，与快照记录的合并版开发者计划政策日期相同。截至 2026-10-24 的核对，年度目标 API 截止日 2026-08-31 已经过去。受影响的应用可从 Console 警告申请延期到 2026-11-01。该延期日在核对日仍未到来。它是目标 API 日期，不是 2027-01-27 预告。本页记录的费率推出日是：EEA、英国和美国 2026-06-30；澳大利亚和日本 2026-09-30；韩国 2026-12-31；其他地区 2027-09-30。2021 年 15% 费率页是历史材料。2026-12-31 和 2027-09-30 的费率日期都不是 2027-01-27 的权限预告。官方账号所有权功能自 2026-05-27 起必须使用，该日期在核对时已经过去。公告中的“至少 30 天”与这个功能切换日保持分开。标注为 Preview: Play Console Requirements 的 `answer/17125096` 会重定向到本文，不是另一份未来政策。本页是 operational 的 Console 说明。它不替代开发者分发协议或开发者计划政策。Android 与 Play Developer API 材料是 implementation note。D-U-N-S 查询页不是 Play 政策页。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.console-requirements
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_identity_verification`: [https://support.google.com/googleplay/android-developer/answer/10841920?hl=en](https://support.google.com/googleplay/android-developer/answer/10841920?hl=en)
+- `source_url_account_transfer`: [https://support.google.com/googleplay/android-developer/answer/16909862?hl=en](https://support.google.com/googleplay/android-developer/answer/16909862?hl=en)
+- `source_url_app_transfer`: [https://support.google.com/googleplay/android-developer/answer/6230247?hl=en](https://support.google.com/googleplay/android-developer/answer/6230247?hl=en)
+- `source_url_transfer_orders_api`: [https://developers.google.com/android-publisher/api-ref/rest/v3/orders?hl=en](https://developers.google.com/android-publisher/api-ref/rest/v3/orders?hl=en)
+- `source_url_transfer_order_refund`: [https://developers.google.com/android-publisher/api-ref/rest/v3/orders/refund?hl=en](https://developers.google.com/android-publisher/api-ref/rest/v3/orders/refund?hl=en)
+- `source_url_voided_purchases`: [https://developers.google.com/android-publisher/voided-purchases?hl=en](https://developers.google.com/android-publisher/voided-purchases?hl=en)
+- `source_url_voided_purchases_list`: [https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=en](https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=en)
+- `source_url_release_workflow`: [https://support.google.com/googleplay/android-developer/answer/9859348?hl=en](https://support.google.com/googleplay/android-developer/answer/9859348?hl=en)
+- `source_url_account_group`: [https://support.google.com/googleplay/android-developer/answer/10627869](https://support.google.com/googleplay/android-developer/answer/10627869)
+- `source_url_service_fees`: [https://support.google.com/googleplay/android-developer/answer/112622?hl=en](https://support.google.com/googleplay/android-developer/answer/112622?hl=en)
+- `source_url_lower_service_fees`: [https://support.google.com/googleplay/android-developer/answer/16954621?hl=en](https://support.google.com/googleplay/android-developer/answer/16954621?hl=en)
+- `source_url_payments_profile`: [https://support.google.com/googleplay/android-developer/answer/3092739](https://support.google.com/googleplay/android-developer/answer/3092739)
+- `source_url_create_payments_profile`: [https://support.google.com/googleplay/android-developer/answer/7161426](https://support.google.com/googleplay/android-developer/answer/7161426)
+- `source_url_supported_locations`: [https://support.google.com/googleplay/android-developer/answer/9306917](https://support.google.com/googleplay/android-developer/answer/9306917)
+- `source_url_linked_services`: [https://support.google.com/googleplay/android-developer/answer/6110967](https://support.google.com/googleplay/android-developer/answer/6110967)
+- `source_url_private_apps`: [https://support.google.com/googleplay/android-developer/answer/9874937](https://support.google.com/googleplay/android-developer/answer/9874937)
+- `source_url_private_apps_verification`: [https://support.google.com/work/android/answer/17266330?hl=en](https://support.google.com/work/android/answer/17266330?hl=en)
+- `source_url_account_type`: [https://support.google.com/googleplay/android-developer/answer/13634885](https://support.google.com/googleplay/android-developer/answer/13634885)
+- `source_url_identity_verification_zh`: [https://support.google.com/googleplay/android-developer/answer/10841920?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/10841920?hl=zh-CN)
+- `source_url_account_transfer_zh`: [https://support.google.com/googleplay/android-developer/answer/16909862?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/16909862?hl=zh-CN)
+- `source_url_app_transfer_zh`: [https://support.google.com/googleplay/android-developer/answer/6230247?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/6230247?hl=zh-CN)
+- `source_url_transfer_orders_api_zh`: [https://developers.google.com/android-publisher/api-ref/rest/v3/orders?hl=zh-CN](https://developers.google.com/android-publisher/api-ref/rest/v3/orders?hl=zh-CN)
+- `source_url_transfer_order_refund_zh`: [https://developers.google.com/android-publisher/api-ref/rest/v3/orders/refund?hl=zh-CN](https://developers.google.com/android-publisher/api-ref/rest/v3/orders/refund?hl=zh-CN)
+- `source_url_voided_purchases_zh`: [https://developers.google.com/android-publisher/voided-purchases?hl=zh-CN](https://developers.google.com/android-publisher/voided-purchases?hl=zh-CN)
+- `source_url_voided_purchases_list_zh`: [https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=zh-CN](https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=zh-CN)
+
+</details>
+<!-- kb-audit-end -->

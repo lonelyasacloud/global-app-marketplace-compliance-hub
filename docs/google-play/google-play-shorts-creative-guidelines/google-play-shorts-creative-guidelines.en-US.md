@@ -6,21 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: creative and review guidance; built-in captions planned for the end of 2026; manage-guide display was US-only on the review date; no 2027-01-27
 regions: [global]
 topics: [play-shorts, promotional-content, creative-assets, app-discovery]
-snapshot_id: play.google-play-shorts
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/18611720?hl=en"
-source_url_2: "https://support.google.com/googleplay/android-developer/answer/17165227?hl=en"
-effective_date: "creative and review guidance; built-in captions planned for the end of 2026; manage-guide display was US-only on the review date; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/18611720?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Shorts Creative, Content Review, and Technical Guide
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.google-play-shorts`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-24. The English article was reopened from the unnumbered link on the Target API Help page. The `?hl=zh-CN` variant was inaccessible, so the Chinese hub text is an editorial paraphrase of the English body. That access failure is not a policy change. The safe-zones document and the third-party pitch presentation returned cache misses on 2026-10-23. Their contents are unknown. Built-in captions are described as planned for the end of 2026. That plan is not 2027-01-27. The separate manage guide, read 2026-10-23, said access was limited to selected partners and display was US-only. A 30–90 second story mention does not override the 60-second upload cap. This is operational creative and review guidance. It does not replace the Developer Program Policy, store-listing rules, or content ratings, and it is not a Target API requirement. Evidence level: Operational.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](google-play-shorts-creative-guidelines.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `creative and review guidance; built-in captions planned for the end of 2026; manage-guide display was US-only on the review date; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/18611720?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope and availability
 
@@ -86,3 +91,18 @@ For upload navigation, language metadata, file verification, and policy-ingestio
 ## Coverage limits
 
 This topic summarizes the English Help body, visible technical table, creative recommendations, and content-review sections. The unavailable safe-zone document, pitch presentation, and internal image remain unresolved. Eligibility, geography, language, and Console workflow are changeable; this is not a universal store-listing requirement and does not establish that a creative or app was approved. Deeper descendants of the linked materials and Help sidebar have not all been recursively closed.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.google-play-shorts`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-24. The English article was reopened from the unnumbered link on the Target API Help page. The `?hl=zh-CN` variant was inaccessible, so the Chinese hub text is an editorial paraphrase of the English body. That access failure is not a policy change. The safe-zones document and the third-party pitch presentation returned cache misses on 2026-10-23. Their contents are unknown. Built-in captions are described as planned for the end of 2026. That plan is not 2027-01-27. The separate manage guide, read 2026-10-23, said access was limited to selected partners and display was US-only. A 30–90 second story mention does not override the 60-second upload cap. This is operational creative and review guidance. It does not replace the Developer Program Policy, store-listing rules, or content ratings, and it is not a Target API requirement. Evidence level: Operational.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.google-play-shorts
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_2`: [https://support.google.com/googleplay/android-developer/answer/17165227?hl=en](https://support.google.com/googleplay/android-developer/answer/17165227?hl=en)
+
+</details>
+<!-- kb-audit-end -->

@@ -6,21 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: directory only; zh-CN latest card April 2026 and English July 2026 kept separate; no 2027-01-27 on this page
 regions: [global]
 topics: [policy-center, policy-index, navigation]
-snapshot_id: play.policy-center
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://play.google/developer-content-policy/"
-source_url_zh: "https://play.google/intl/zh-CN/developer-content-policy/"
-effective_date: "directory only; zh-CN latest card April 2026 and English July 2026 kept separate; no 2027-01-27 on this page"
-owner: platform-google
+source_url: https://play.google/developer-content-policy/
+source_url_zh: https://play.google/intl/zh-CN/developer-content-policy/
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 开发者政策中心
 
-> **导入说明（Google batch 9）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.policy-center`，核对日 2026-10-23）的改写目录，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–8 或本批八个专题的相对链接改为本仓库文件。核对日 2026-10-23。快照重新打开了英文目录和简体中文 `intl/zh-CN` 目录。中文目录有 51 个正文入口，英文目录有 52 个。Android XR 只出现在英文目录。两页“最新信息”卡片不一致：简体中文显示 2026 年 4 月 PolicyBytes，英文显示 2026 年 7 月。这一语言页滞后予以保留，不表示政策变更。中文正文是编辑改写。本目录是操作导航。所链政策正文仍以各专题页上的规范文本为准。本目录没有记录 2027-01-27。证据等级：Operational。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](google-play-developer-policy-center.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `directory only; zh-CN latest card April 2026 and English July 2026 kept separate; no 2027-01-27 on this page` · **官方入口：** [主来源](https://play.google/developer-content-policy/) · [中文官方页](https://play.google/intl/zh-CN/developer-content-policy/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 来源与范围
 
@@ -136,3 +142,17 @@ risk: medium
 Google 现另提供自 2026-09-30 生效的[开发者计划政策合并版](../developer-program-policy/developer-program-policy.zh-CN.md)（[English](../developer-program-policy/developer-program-policy.zh-CN.md)），集中呈现政策全文。判断当前要求时优先核对合并版、关联专项政策和 Play Console 实时申报；本目录仍用于按主题导航。
 
 发布和运营检查项另汇总在[Google Play 政策执行控制总表](../google-play-policy-operations/google-play-policy-operations.zh-CN.md)（[English](../google-play-policy-operations/google-play-policy-operations.zh-CN.md)）。该表把 51 个主题映射到数据、权限、地区、计费、审核和期限控制，并标记通用网页无法封闭的账户/司法辖区范围。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 9）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.policy-center`，核对日 2026-10-23）的改写目录，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–8 或本批八个专题的相对链接改为本仓库文件。核对日 2026-10-23。快照重新打开了英文目录和简体中文 `intl/zh-CN` 目录。中文目录有 51 个正文入口，英文目录有 52 个。Android XR 只出现在英文目录。两页“最新信息”卡片不一致：简体中文显示 2026 年 4 月 PolicyBytes，英文显示 2026 年 7 月。这一语言页滞后予以保留，不表示政策变更。中文正文是编辑改写。本目录是操作导航。所链政策正文仍以各专题页上的规范文本为准。本目录没有记录 2027-01-27。证据等级：Operational。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.policy-center
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

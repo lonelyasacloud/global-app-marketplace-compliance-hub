@@ -8,18 +8,24 @@ kb_checked_at: 2026-10-23
 review_due: 2027-01-23
 regions: [global]
 topics: [background-location, location-permission, disclosure, permissions-declaration, foreground-service]
-snapshot_id: play.background-location
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9799150?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9799150?hl=zh-CN"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9799150?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9799150?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # 后台位置访问与声明审核
 
-> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.background-location`，核对日 2026-10-23），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照记录现行英文正文已经打开。它没有把这篇主帮助页记为 `hl=zh-CN` 抓取失败，也没有记录中英文内容滞后。本中文页是快照中的结构化改写。后代路由上的抓取错误，包括一条旧 User Data URL，是正文里记录的访问限制，不是政策变更。Play 将地理围栏移出获批前台服务用例的日期是 2027-01-27，正文单独标注，不并入当前后台位置规则。本页 Play 位置规则的证据等级是 `normative`。Android 位置、前台服务和闹钟材料是 implementation note，不能单独证明 Play 分发资格。系统权限授权不等于 Play 政策批准。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](background-location.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9799150?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9799150?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** Google Play 把设备位置视为个人和敏感数据。后台位置只适用于对用户有明显价值、且与应用核心功能直接相关的场景；需要在 Play Console 完成权限申报并通过审核。Android 系统运行时授权与 Play 审核是两层要求，拿到系统授权不代表通过 Play 政策审核。
 
@@ -181,3 +187,17 @@ Android 17/API 37 的前台精确位置最小范围要求另见联系人与前�
 | 六个位置样例目录：[权限](https://github.com/android/platform-samples/tree/main/samples/location/src/main/java/com/example/platform/location/permission)、[当前位置](https://github.com/android/platform-samples/tree/main/samples/location/src/main/java/com/example/platform/location/currentLocation)、[持续更新](https://github.com/android/platform-samples/tree/main/samples/location/src/main/java/com/example/platform/location/locationupdates)、[后台访问](https://github.com/android/platform-samples/tree/main/samples/location/src/main/java/com/example/platform/location/bglocationaccess)、[地理围栏](https://github.com/android/platform-samples/tree/main/samples/location/src/main/java/com/example/platform/location/geofencing)、[活动识别](https://github.com/android/platform-samples/tree/main/samples/location/src/main/java/com/example/platform/location/useractivityrecog) | 六个目录均已逐个尝试。地理围栏目录及三个 Kotlin 文件已在图谱 §4.37（快照：`../google-play-policy-link-graph.md`，未导入本仓库）分析；后台目录可见，但 Kotlin 文件未逐项读；权限、当前位置、持续更新和活动识别目录本轮只返回 GitHub 加载错误，未推断文件或代码内容。各仓库路径/访问结果见逐 URL 台账。 |
 
 这次补的是 Android 定位总览的直接后代，不等于闭合它们的全部 API、Maps/Places 服务文档、codelab 源码、仓库 README/许可证/Issue 与 GitHub 动态树。Android 实现示例只能帮助检查实际权限流；Google Play 的核心功能必要性、最小范围、披露、申报和审核仍以现行 Play 政策正文为准。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.background-location`，核对日 2026-10-23），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照记录现行英文正文已经打开。它没有把这篇主帮助页记为 `hl=zh-CN` 抓取失败，也没有记录中英文内容滞后。本中文页是快照中的结构化改写。后代路由上的抓取错误，包括一条旧 User Data URL，是正文里记录的访问限制，不是政策变更。Play 将地理围栏移出获批前台服务用例的日期是 2027-01-27，正文单独标注，不并入当前后台位置规则。本页 Play 位置规则的证据等级是 `normative`。Android 位置、前台服务和闹钟材料是 implementation note，不能单独证明 Play 分发资格。系统权限授权不等于 Play 政策批准。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.background-location
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

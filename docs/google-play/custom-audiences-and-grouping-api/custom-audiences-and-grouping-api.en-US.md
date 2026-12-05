@@ -6,22 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: operational-help; no future Play policy date
 regions: [global]
 topics: [custom-audiences, grouping-api, store-listing, promotional-content, privacy]
-snapshot_id: play.custom-audiences-and-grouping-api
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/15854918?hl=en"
-source_url_custom_listings: "https://support.google.com/googleplay/android-developer/answer/9867158?hl=en"
-source_url_grouping_api: "https://support.google.com/googleplay/android-developer/answer/14840298?hl=en"
-effective_date: "operational-help; no future Play policy date"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/15854918?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Custom Audiences and Grouping API
 
-> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.custom-audiences-and-grouping-api`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. The snapshot uses the readable English Help bodies. The corresponding `?hl=zh-CN` pages were inaccessible in that fetch. The Chinese hub text is a paraphrase of the English source, not a verified Google Chinese translation and not a checked Chinese official page. That access failure is not a policy change. No future-effective Play policy date is recorded. The 5,000-address threshold, about 24-hour matching, 90-day audience expiry, 30-day token TTL, and 90-day tag TTL are product parameters recorded in the Help articles; the integration guide says values may change. They are not Play policy effective dates, and a CSV threshold is not a legal basis to collect or upload email addresses. These pages describe growth tools for eligible developers. They are operational Console guidance, not a Developer Program Policy exemption and not a guarantee that every account can use the feature. User Data and Data safety obligations stay on their own pages and remain `normative` there.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](custom-audiences-and-grouping-api.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `operational-help; no future Play policy date` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/15854918?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 23, 2026.** This page summarizes Play Console Help for custom store listings and custom audiences. These documents describe growth tools and workflows for eligible developers; they are not a general policy exemption or a guarantee that every app can use the feature.
 
@@ -88,3 +92,19 @@ The [Premium growth tools eligibility page](https://google.play/business/guides/
 | Play Console setup, reports, Help Community, and support | Configure project association/permissions, inspect reports, or request assistance. | Console routes require sign-in; some dynamic report links did not expose readable content; community/support fetches failed. |
 
 **Scope boundary:** This topic covers policy-relevant body links from the reviewed pages and key privacy/security descendants of the Grouping API. It does not recursively capture shared footers, site navigation, every Google Cloud/Play Games API reference, or account-only screens. Per-URL states for existing and restricted targets are in the source-page audit (snapshot: `../source-page-audit.csv`, not imported in this repository) and recursive link graph (snapshot: `../google-play-policy-link-graph-en.md`, not imported in this repository).
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.custom-audiences-and-grouping-api`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. The snapshot uses the readable English Help bodies. The corresponding `?hl=zh-CN` pages were inaccessible in that fetch. The Chinese hub text is a paraphrase of the English source, not a verified Google Chinese translation and not a checked Chinese official page. That access failure is not a policy change. No future-effective Play policy date is recorded. The 5,000-address threshold, about 24-hour matching, 90-day audience expiry, 30-day token TTL, and 90-day tag TTL are product parameters recorded in the Help articles; the integration guide says values may change. They are not Play policy effective dates, and a CSV threshold is not a legal basis to collect or upload email addresses. These pages describe growth tools for eligible developers. They are operational Console guidance, not a Developer Program Policy exemption and not a guarantee that every account can use the feature. User Data and Data safety obligations stay on their own pages and remain `normative` there.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.custom-audiences-and-grouping-api
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_custom_listings`: [https://support.google.com/googleplay/android-developer/answer/9867158?hl=en](https://support.google.com/googleplay/android-developer/answer/9867158?hl=en)
+- `source_url_grouping_api`: [https://support.google.com/googleplay/android-developer/answer/14840298?hl=en](https://support.google.com/googleplay/android-developer/answer/14840298?hl=en)
+
+</details>
+<!-- kb-audit-end -->

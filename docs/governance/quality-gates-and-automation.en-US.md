@@ -2,45 +2,44 @@
 id: governance.quality-gates-automation
 platform: shared
 language: en-US
-authority: operational
+authority: editorial
 status: current
 kb_checked_at: 2026-12-05
 review_due: 2027-01-05
 regions: [global]
 topics: [quality-gates, ci, source-health, coverage, automation]
-source_url: https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub
-coverage_status: governance-summary
+coverage_status: governance-doc
 risk: high
 owner: docs-ops
 ---
 
-# Quality Gates and Automation
+# Quality Gates & Upstream Policy Watch
 
-## Deterministic PR gates
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](quality-gates-and-automation.zh-CN.md) · 📍 **Navigate:** [Docs Index](../README.en-US.md) · [Knowledge-Base Map](../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../README.en-US.md)
+<!-- kb-nav-end -->
 
-Run these without network access:
+This document defines the repository's offline deterministic PR gates and scheduled upstream policy watch pipeline. Guiding principle: **automation enforces structural parity, link integrity, and upstream change detection; human reviewers decide policy meaning, scope, and legal boundaries.**
+
+## 1. Deterministic Offline PR Gates
+
+Every push and pull request runs `.github/workflows/validate-docs.yml` on Python 3.12 without network access:
 
 ```bash
 python3 -m unittest discover -s tests -v
 python3 scripts/validate_kb.py
-python3 scripts/check_links.py --root docs
+python3 scripts/check_links.py --root .
 python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 ```
 
-The CI workflows use Python 3.12 and upload the coverage artifact. `mkdocs build --strict` remains the site-rendering gate; it is not replaced by the Markdown link checker.
+- **`validate_kb.py`** enforces `.zh-CN.md` / `.en-US.md` pairing, globally unique topic `id`s, controlled vocabularies (`authority`, `status`, `risk`, `coverage_status`, `owner`), bilingual metadata parity, ISO date ordering, top in-page language switchers, and **zero orphan topic pages**.
+- **`check_links.py --root .`** verifies relative Markdown paths across root and `docs/`, GFM `#anchor` slugs, and locale-consistent cross-links.
+- **`build_coverage_report.py`** generates platform/status/risk counts and the 30-day review queue, publishing the Markdown table directly to GitHub Actions `$GITHUB_STEP_SUMMARY`.
 
-## Source health
+## 2. Upstream Policy Watch Pipeline
 
-`.github/workflows/source-health.yml` runs weekly and manually. `scripts/check_source_health.py` checks public URLs with bounded concurrency, preserves deterministic report order, and classifies HTTP errors, timeouts, network failures, and rate limits. It never rewrites content, logs in, or creates an issue automatically.
+`.github/workflows/source-health.yml` runs `scripts/watch_upstream.py` on a schedule and via manual dispatch:
 
-## Quality contract
-
-- Every localized page has a matching pair and stable core metadata.
-- New high-risk pages have a source, review date, scope, evidence boundary, owner, and risk label.
-- Future dates are not written as current obligations.
-- External reachability failures are review signals, not automatic policy changes.
-- Human review decides policy meaning, translation strength, regional applicability, and legal conclusions.
-
-## Current measurement gap
-
-As of 2026-12-05, the coverage report shows zero localized pages missing front-matter `source_url`, `coverage_status`, or `owner`. The remaining gap is a stable source-ID catalog, anchor semantics, and per-source content-change detection; those are intentionally deferred beyond this minimum gate.
+1. **Feed & normalized fingerprint tracking:** Compares live responses against `data/watch/sources.json` and `data/watch/baseline.json` across Apple Developer News RSS, Apple App Review Guidelines update dates and section hashes, Google Play Policy Announcements, Policy Deadlines, and Consolidated Policy sections.
+2. **Four-way signal classification:** Separates `CONTENT_CHANGED`, `NEW_ANNOUNCEMENT`, `REVIEW_DUE`, and transient `ACCESS_ISSUE` (HTTP 429/timeouts are never treated as policy changes).
+3. **Deduplicated GitHub Issue triage:** Publishes a visual Job Summary and opens/updates a single deduplicated maintenance Issue listing impacted `blob/main/...` files for human review.

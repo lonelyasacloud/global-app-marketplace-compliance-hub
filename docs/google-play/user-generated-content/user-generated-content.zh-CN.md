@@ -6,21 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current-policy
 regions: [global]
 topics: [ugc, moderation, social, child-safety, ai-content, content-rating]
-snapshot_id: play.user-generated-content
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9876937?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9876937?hl=zh-Hans"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9876937?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9876937?hl=zh-Hans
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # 用户生成内容（UGC）与内容审核
 
-> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.user-generated-content`，核对日 2026-10-24），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。2026-10-24 快照重读了英文和官方简体中文 `zh-Hans` 的 UGC 政策与审核指南正文。Google 提示中文可能由 AI 翻译且不准确，关键义务以英文现行政策交叉核对。精确 `hl=zh-CN` 路由不可读。该抓取失败不表示政策已经变更。本中文页是快照改写，不是 Google 已发布的中文页面文本。本 UGC 政策没有记录未来生效日。UGC 政策的证据等级是 `normative`。审核最佳实践是 operational 指南，不能豁免政策按交互形态给出的示例。AI 生成内容是相邻但独立的规则。本专题与不当内容、年龄限制和内容分级保持分开。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](user-generated-content.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9876937?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9876937?hl=zh-Hans)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本页按 Google Play 的 UGC 政策及审核最佳实践整理。2026-10-24 重读英文和官方简体中文 `zh-Hans` 正文；Google 页面提示中文可能由 AI 翻译且不准确，关键义务以英文现行政策和适用的 Play Console 规则交叉核对。UGC 不只包括社交网络帖子，也包括用户提交后可供至少一部分用户查看或访问的内容；把用户导向 UGC 平台的专用浏览器或客户端也在政策范围内。以下为双语改写摘要，不是政策全文镜像。
 
@@ -144,3 +150,17 @@ risk: medium
 - [AI-Generated Content](https://support.google.com/googleplay/android-developer/answer/13985936?hl=en) · [AI safety best practices](https://support.google.com/googleplay/android-developer/answer/16353813?hl=en)
 - [Policy Coverage](https://support.google.com/googleplay/android-developer/answer/10146128?hl=en) · [Inappropriate Content](https://support.google.com/googleplay/android-developer/answer/9878810?hl=en) · [Content Ratings](https://support.google.com/googleplay/android-developer/answer/9898843?hl=en)
 - [年龄限制与儿童安全专题](../age-restricted-child-safety/age-restricted-child-safety.zh-CN.md) · 第三方 SDK 专题（[Google Play 第三方 SDK 要求与安全集成](../sdk-requirements/sdk-requirements.zh-CN.md)） · [用户数据专题](../user-data/user-data.zh-CN.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.user-generated-content`，核对日 2026-10-24），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。2026-10-24 快照重读了英文和官方简体中文 `zh-Hans` 的 UGC 政策与审核指南正文。Google 提示中文可能由 AI 翻译且不准确，关键义务以英文现行政策交叉核对。精确 `hl=zh-CN` 路由不可读。该抓取失败不表示政策已经变更。本中文页是快照改写，不是 Google 已发布的中文页面文本。本 UGC 政策没有记录未来生效日。UGC 政策的证据等级是 `normative`。审核最佳实践是 operational 指南，不能豁免政策按交互形态给出的示例。AI 生成内容是相邻但独立的规则。本专题与不当内容、年龄限制和内容分级保持分开。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.user-generated-content
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

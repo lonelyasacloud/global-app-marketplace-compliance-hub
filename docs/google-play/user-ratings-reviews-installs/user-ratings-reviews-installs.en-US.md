@@ -6,27 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current developer policy; Chinese Help cache miss; no 2027-01-27
 regions: [global]
 topics: [store-listing, ratings, reviews, installs, ranking, in-app-review]
-snapshot_id: play.user-ratings-reviews-installs
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9898684?hl=en"
-source_url_zh_attempt: "https://support.google.com/googleplay/android-developer/answer/9898684?hl=zh-CN"
-source_url_store_listing_topic: "https://support.google.com/googleplay/android-developer/topic/9877064?hl=en"
-source_url_in_app_review_api: "https://developer.android.com/guide/playcore/in-app-review?hl=en"
-source_url_in_app_review_kotlin_java: "https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=en"
-source_url_store_listing_topic_zh: "https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN"
-source_url_in_app_review_api_zh: "https://developer.android.com/guide/playcore/in-app-review?hl=zh-cn"
-source_url_in_app_review_kotlin_java_zh: "https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=zh-cn"
-effective_date: "current developer policy; Chinese Help cache miss; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9898684?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Ratings, Reviews, and Installs Policy
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.user-ratings-reviews-installs`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-22. The English policy body and Key Considerations were opened. The Simplified Chinese Help URL returned a cache miss. The Chinese hub text is an editorial paraphrase and was not checked against a Chinese official body. That cache miss is not a policy change. The adjacent Content Ratings Chinese URL also returned a cache miss in this source; the Content Ratings topic records its own language gap. No 2027-01-27 date is recorded. This page is a `normative` developer policy. If an overview conflicts with the full policy, the full policy controls. The in-app review API is an implementation note and does not authorize rating prompts that the policy prohibits. The consumer posting policy is a separate topic.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](user-ratings-reviews-installs.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `current developer policy; Chinese Help cache miss; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9898684?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-22.** This page summarizes the English Play Console Help policy body and Key Considerations. The Simplified Chinese Help URL returned a cache miss in this review, so the Chinese version is a bilingual paraphrase of the opened English page; it was not independently verified against a Chinese body. The Help Center states that the full policy controls if an overview conflicts with it.
 
@@ -89,3 +88,24 @@ The Help Center policy page does not link from its body to the In-App Reviews AP
 6. When using the In-App Review API, follow its display design, timing, changing-quota, and normal-flow guidance.
 
 This is a bilingual paraphrase and link analysis of the English official page, not a mirror of the policy text. Ranking/review rules, API behavior, and Play Console enforcement may change; recheck the current official sources before release.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.user-ratings-reviews-installs`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-22. The English policy body and Key Considerations were opened. The Simplified Chinese Help URL returned a cache miss. The Chinese hub text is an editorial paraphrase and was not checked against a Chinese official body. That cache miss is not a policy change. The adjacent Content Ratings Chinese URL also returned a cache miss in this source; the Content Ratings topic records its own language gap. No 2027-01-27 date is recorded. This page is a `normative` developer policy. If an overview conflicts with the full policy, the full policy controls. The in-app review API is an implementation note and does not authorize rating prompts that the policy prohibits. The consumer posting policy is a separate topic.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.user-ratings-reviews-installs
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_zh_attempt`: [https://support.google.com/googleplay/android-developer/answer/9898684?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/9898684?hl=zh-CN)
+- `source_url_store_listing_topic`: [https://support.google.com/googleplay/android-developer/topic/9877064?hl=en](https://support.google.com/googleplay/android-developer/topic/9877064?hl=en)
+- `source_url_in_app_review_api`: [https://developer.android.com/guide/playcore/in-app-review?hl=en](https://developer.android.com/guide/playcore/in-app-review?hl=en)
+- `source_url_in_app_review_kotlin_java`: [https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=en](https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=en)
+- `source_url_store_listing_topic_zh`: [https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN](https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN)
+- `source_url_in_app_review_api_zh`: [https://developer.android.com/guide/playcore/in-app-review?hl=zh-cn](https://developer.android.com/guide/playcore/in-app-review?hl=zh-cn)
+- `source_url_in_app_review_kotlin_java_zh`: [https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=zh-cn](https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=zh-cn)
+
+</details>
+<!-- kb-audit-end -->

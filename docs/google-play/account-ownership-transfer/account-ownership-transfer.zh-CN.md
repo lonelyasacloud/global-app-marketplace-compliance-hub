@@ -6,27 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: official feature required from 2026-05-27, which has passed; announcement 30-day wording kept separate; no 2027-01-27
 regions: [global]
 topics: [account-transfer, developer-account, ownership, identity-verification, play-console]
-snapshot_id: play.account-ownership-transfer
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/10788890?hl=en"
-source_url_announcement: "https://support.google.com/googleplay/android-developer/answer/16926792?hl=en"
-source_url_announcement_alias: "https://support.google.com/googleplay/android-developer/answer/16911971?hl=en"
-source_url_owner_transfer: "https://support.google.com/googleplay/android-developer/answer/16909862?hl=en"
-source_url_identity_verification: "https://support.google.com/googleplay/android-developer/answer/10841920?hl=en"
-source_url_app_transfer: "https://support.google.com/googleplay/android-developer/answer/6230247?hl=en"
-source_url_policy_blog: "https://android-developers.googleblog.com/2026/04/giving-users-clearer-choice-and-everyone-a-safer-more-trusted-app-ecosystem.html"
-source_url_transfer_form: "https://support.google.com/googleplay/android-developer/contact/general_contact"
-effective_date: "official feature required from 2026-05-27, which has passed; announcement 30-day wording kept separate; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/10788890?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 开发者账号所有权转移
 
-> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.account-ownership-transfer`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-24。两种语言文件引用的都是英文 `hl=en` 帮助 URL。快照写明简体中文帮助路由无法访问。本仓库中文正文是编辑改写。该访问失败不是政策变更。政策于 2026-04-15 公告。官方博客写明自 2026-05-27 起，所有权变更必须使用官方功能。该日期已经过去。公告中的“至少 30 天”与博客的功能切换日保持分开。公告原来的目标 `answer/16911971` 重定向到 Play Console 要求。它不是另一份政策。本页没有记录 2027-01-27。本页是 operational 的所有权流程。它不替代单个应用转移。不能使用本流程的变现个人账号应改走应用转移。公开帮助页不能核验登录后的资格。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](account-ownership-transfer.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `official feature required from 2026-05-27, which has passed; announcement 30-day wording kept separate; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/10788890?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本页归纳账号所有权变更的政策边界与当前公开操作说明。它是[Play Console 要求](../play-console-requirements/play-console-requirements.zh-CN.md)中的独立导航专题，依据英文官方正文整理；本轮中文本地化帮助页抓取失败。它不是账号申请或转让表单，也不能替代登录后的 Play Console 对资格、验证进度或个案状态的判断。
 
@@ -85,3 +84,24 @@ Google Play 要求开发者账号的所有权保持透明、可追责。收购�
 - [Play Console 要求：账号资格、身份信息和应用迁移](../play-console-requirements/play-console-requirements.zh-CN.md)
 - Android 开发者验证[Android 开发者验证](../android-developer-verification/android-developer-verification.zh-CN.md)
 - [Google Play 开发者计划政策](../developer-program-policy/developer-program-policy.zh-CN.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.account-ownership-transfer`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-24。两种语言文件引用的都是英文 `hl=en` 帮助 URL。快照写明简体中文帮助路由无法访问。本仓库中文正文是编辑改写。该访问失败不是政策变更。政策于 2026-04-15 公告。官方博客写明自 2026-05-27 起，所有权变更必须使用官方功能。该日期已经过去。公告中的“至少 30 天”与博客的功能切换日保持分开。公告原来的目标 `answer/16911971` 重定向到 Play Console 要求。它不是另一份政策。本页没有记录 2027-01-27。本页是 operational 的所有权流程。它不替代单个应用转移。不能使用本流程的变现个人账号应改走应用转移。公开帮助页不能核验登录后的资格。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.account-ownership-transfer
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_announcement`: [https://support.google.com/googleplay/android-developer/answer/16926792?hl=en](https://support.google.com/googleplay/android-developer/answer/16926792?hl=en)
+- `source_url_announcement_alias`: [https://support.google.com/googleplay/android-developer/answer/16911971?hl=en](https://support.google.com/googleplay/android-developer/answer/16911971?hl=en)
+- `source_url_owner_transfer`: [https://support.google.com/googleplay/android-developer/answer/16909862?hl=en](https://support.google.com/googleplay/android-developer/answer/16909862?hl=en)
+- `source_url_identity_verification`: [https://support.google.com/googleplay/android-developer/answer/10841920?hl=en](https://support.google.com/googleplay/android-developer/answer/10841920?hl=en)
+- `source_url_app_transfer`: [https://support.google.com/googleplay/android-developer/answer/6230247?hl=en](https://support.google.com/googleplay/android-developer/answer/6230247?hl=en)
+- `source_url_policy_blog`: [https://android-developers.googleblog.com/2026/04/giving-users-clearer-choice-and-everyone-a-safer-more-trusted-app-ecosystem.html](https://android-developers.googleblog.com/2026/04/giving-users-clearer-choice-and-everyone-a-safer-more-trusted-app-ecosystem.html)
+- `source_url_transfer_form`: [https://support.google.com/googleplay/android-developer/contact/general_contact](https://support.google.com/googleplay/android-developer/contact/general_contact)
+
+</details>
+<!-- kb-audit-end -->

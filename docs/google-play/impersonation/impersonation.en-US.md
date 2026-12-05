@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current-policy
 regions: [global]
 topics: [impersonation, identity, trademark, brand-guidelines, store-listing]
-snapshot_id: play.impersonation
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9888374?hl=en"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9888374?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Impersonation policy
 
-> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.impersonation`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The Chinese source file records the impersonation policy and FAQ URLs as `hl=zh-CN`. The coverage note records the English Impersonation body, the English FAQ, and the Android Brand Guidelines as opened. The snapshot does not record a failed Chinese fetch of those primary articles, and it does not record a checked Chinese official Impersonation page. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective Play date is recorded. The Brand Guidelines page says last updated 2026-08-07, which is a source-page date. “Commonly at least one week” for brand review is a processing note in the guidelines, not a Play policy effective date. The Impersonation policy is `normative`. The Android brand guidelines are brand-use guidance and do not replace the Play policy. Copyright and trademark complaints use the legal process. They do not replace a Play policy report and do not decide ownership. The consumer reporting article is operational help, not a new developer policy clause.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](impersonation.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9888374?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** Google Play prohibits apps and developer accounts that impersonate others or misrepresent identity, ownership, or primary purpose. Coordination with others to mislead users is also prohibited. The developer name, app title, icon, description, interface, and store assets should accurately show who publishes the app, whether it is related to another brand/entity/app, and what it does.
 
@@ -76,3 +82,17 @@ Generic Brand Guidelines footers, social accounts, support community, survey, an
 - [Country and region distribution](../country-specific-distribution/country-specific-distribution.en-US.md): localized store content and market requirements.
 
 **Coverage boundary:** The English Impersonation body, FAQ, Android Brand Guidelines body, and readable reporting/brand targets above were opened or assigned an access limitation. Legal forms, account-gated Partner Marketing Hub assets, dynamic device lists, image files, and every technical/navigation descendant are not closed. The consumer reporting article is operational help, not a new developer policy requirement.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.impersonation`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The Chinese source file records the impersonation policy and FAQ URLs as `hl=zh-CN`. The coverage note records the English Impersonation body, the English FAQ, and the Android Brand Guidelines as opened. The snapshot does not record a failed Chinese fetch of those primary articles, and it does not record a checked Chinese official Impersonation page. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective Play date is recorded. The Brand Guidelines page says last updated 2026-08-07, which is a source-page date. “Commonly at least one week” for brand review is a processing note in the guidelines, not a Play policy effective date. The Impersonation policy is `normative`. The Android brand guidelines are brand-use guidance and do not replace the Play policy. Copyright and trademark complaints use the legal process. They do not replace a Play policy report and do not decide ownership. The consumer reporting article is operational help, not a new developer policy clause.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.impersonation
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

@@ -10,15 +10,24 @@ effective_date: 2026-03-17
 regions: [BR]
 topics: [regional, children, privacy, age-assurance, storefront]
 source_url: https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-monitoramento-lojas-de-aplicativos-sistemas-operacionais
-source_url_apple: https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions
 source_url_google: https://support.google.com/googleplay/android-developer/answer/9893335?hl=en
 source_ids: [regional.brazil.eca-digital, regional.brazil.apple, regional.brazil.google-play]
-coverage_status: regulatory-and-platform-entry-map
+coverage_status: entry-map
 risk: high
 owner: regional
 ---
 
 # Brazil App Marketplace Release Map
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](app-marketplace-release.zh-CN.md) · 📍 **Navigate:** [Regional Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `regulatory` (Regulatory / legal source) · **Status:** `partial` · **Checked:** `2026-12-05` · **Review due:** `2027-01-05` · **Effective:** `2026-03-17` · **Official source:** [Primary Source](https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-monitoramento-lojas-de-aplicativos-sistemas-operacionais)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope and boundary
 
@@ -52,3 +61,14 @@ Record likely child/adolescent access, age-sensitive features, age assurance, pa
 - [Google Play Families policy](https://support.google.com/googleplay/android-developer/answer/9893335?hl=en)
 
 The `partial` status is intentional: applicability depends on the product, audience, data flows, platform program, and current Brazilian guidance.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `source_url_apple`: [https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions](https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions)
+
+</details>
+<!-- kb-audit-end -->

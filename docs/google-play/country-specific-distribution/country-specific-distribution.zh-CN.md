@@ -6,28 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27
 regions: [global]
 topics: [country-requirements, distribution, age-signals, licensing, regional-compliance]
-snapshot_id: play.country-specific-distribution
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/6223646?hl=en"
-source_url_brazil_eca: "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm"
-source_url_age_signals: "https://developer.android.com/google/play/age-signals/overview"
-source_url_eu_geo_blocking: "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32018R0302"
-source_url_japan_fsa: "https://www.fsa.go.jp/common/about/pamphlet/2022purika.pdf"
-source_url_korea_grac: "https://www.grac.or.kr/english/"
-source_url_india_online_gaming_act: "https://www.meity.gov.in/static/uploads/2025/10/8a7f103cefc68ed8aaa2ebc9a2ed7c13.pdf"
-source_url_vietnam_game_licensing: "https://giayphep.abei.gov.vn/"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-CN"
-effective_date: "Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/6223646?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 特定国家/地区分发要求
 
-> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.country-specific-distribution`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-23。英文来源地址是 `hl=en`。中文来源地址是 `hl=zh-CN`。快照没有记录该 `hl=zh-CN` Play 帮助路由抓取失败，也没有记录中英文逐行对照。本仓库中文正文是快照的编辑改写。该差距不是政策变更。Play 帮助页写明它不是法律要求的完整清单。所链接的印度《Promotion and Regulation of Online Gaming Act, 2025》正文 §1(3) 写明，法律自中央政府另行公告的日期起施行。本页记录的是 Play 帮助页表述，不把该帮助页当作法律已经施行的证明。韩国 MOGEF 返回缓存未命中，KCC 请求超时，GRAC 指引页被拦截，日本 CAA 链接无法打开，越南 ABEI 主站返回内部错误。这些外部站点限制不是 Play 政策变更。本页没有记录 2027-01-27。本页是 operational 的 Play 帮助，加上 regulatory 引用。某一市场的一行不是全球 Play 许可，也不是完整的当地法律意见。Age Signals 材料是 implementation note。**
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](country-specific-distribution.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** Google Play 的[特定国家/地区帮助页](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en)明确说明，页面不是发布应用所需法律要求的完整清单，也不能单独用来判断法律或 Play 政策合规。以下是该页当前列出的重点市场快照；国家规则、Console 表单、许可证、费率、年龄工具和执法状态均可能变化。
 
@@ -78,3 +77,24 @@ Google Play Age Signals API 的 [Overview](https://developer.android.com/google/
 - [金融服务与贷款](../financial-services-and-loans/financial-services-and-loans.zh-CN.md) · [加密资产/NFT](../crypto-assets-and-nfts/crypto-assets-and-nfts.zh-CN.md) · [付款与订阅](../payments/payments-and-subscriptions.zh-CN.md)
 
 本轮覆盖 Google 国家/地区帮助页的列出内容、主要正文直链及年龄信号 API 子链；交易所公告、全套本地法规、每个外部站点的站内导航、Console 私有材料与所有更深孙链接仍需按具体市场/应用继续核查。动态名册及法律生效状态不能作为永久静态副本。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.country-specific-distribution`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-23。英文来源地址是 `hl=en`。中文来源地址是 `hl=zh-CN`。快照没有记录该 `hl=zh-CN` Play 帮助路由抓取失败，也没有记录中英文逐行对照。本仓库中文正文是快照的编辑改写。该差距不是政策变更。Play 帮助页写明它不是法律要求的完整清单。所链接的印度《Promotion and Regulation of Online Gaming Act, 2025》正文 §1(3) 写明，法律自中央政府另行公告的日期起施行。本页记录的是 Play 帮助页表述，不把该帮助页当作法律已经施行的证明。韩国 MOGEF 返回缓存未命中，KCC 请求超时，GRAC 指引页被拦截，日本 CAA 链接无法打开，越南 ABEI 主站返回内部错误。这些外部站点限制不是 Play 政策变更。本页没有记录 2027-01-27。本页是 operational 的 Play 帮助，加上 regulatory 引用。某一市场的一行不是全球 Play 许可，也不是完整的当地法律意见。Age Signals 材料是 implementation note。**
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.country-specific-distribution
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_brazil_eca`: [https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm)
+- `source_url_age_signals`: [https://developer.android.com/google/play/age-signals/overview](https://developer.android.com/google/play/age-signals/overview)
+- `source_url_eu_geo_blocking`: [https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32018R0302](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32018R0302)
+- `source_url_japan_fsa`: [https://www.fsa.go.jp/common/about/pamphlet/2022purika.pdf](https://www.fsa.go.jp/common/about/pamphlet/2022purika.pdf)
+- `source_url_korea_grac`: [https://www.grac.or.kr/english/](https://www.grac.or.kr/english/)
+- `source_url_india_online_gaming_act`: [https://www.meity.gov.in/static/uploads/2025/10/8a7f103cefc68ed8aaa2ebc9a2ed7c13.pdf](https://www.meity.gov.in/static/uploads/2025/10/8a7f103cefc68ed8aaa2ebc9a2ed7c13.pdf)
+- `source_url_vietnam_game_licensing`: [https://giayphep.abei.gov.vn/](https://giayphep.abei.gov.vn/)
+
+</details>
+<!-- kb-audit-end -->

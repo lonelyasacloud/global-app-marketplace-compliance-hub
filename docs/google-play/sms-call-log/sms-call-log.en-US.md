@@ -6,21 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: mixed-current-and-2027-01-27
 regions: [global]
 topics: [sms, call-log, permissions, verification, privacy, policy-declaration]
-snapshot_id: play.sms-call-log
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/10208820?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10208820?hl=zh-CN"
-effective_date: "mixed-current-and-2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/10208820?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/10208820?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # SMS and Call Log permissions
 
-> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.sms-call-log`, reviewed 2026-10-24). It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot says the Chinese article could not be reliably retrieved, so the Chinese hub page is an organized translation of the official English text, not a line-by-line check of a published Chinese page. Separately, the `hl=zh-Hans` article still showed the old exception table and did not show the English “Changes are coming to this article” notice or the newer Digital Credentials and Incoming Call Retriever alternatives. That omission is not evidence that the announced date changed. Current policy still lists general account verification by phone call. The preview removes that `READ_CALL_LOG` exception on 2027-01-27. The July 15, 2026 announcement’s general minimum 30-day window does not replace that clause-specific date. Banking and brokerage call-based authentication remains a separate use case in the source. A failed or incomplete Chinese fetch is not a policy change. Play permission rules on this page are `normative`. Android and Google Play services alternatives are implementation notes and do not grant a restricted-permission exception.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](sms-call-log.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `mixed-current-and-2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10208820?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/10208820?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-24.** This page organizes the official policy's current requirements, exceptions, alternatives, and declaration process. The source also presents a change effective January 27, 2027; dates are distinguished below.
 
@@ -369,3 +375,17 @@ The recursive policy link graph (snapshot: `../google-play-policy-link-graph-en.
 - Major policy targets are summarized above. The recursive link graph remains the page-level inventory for discovered body anchors, Help topics, and duplicate links. Substantive direct links from the Incoming Call Retriever API are grouped above by access form, alternatives, consent/call flow, result types, and receiver references. The full Android/Google Play services API catalogs, generic navigation, and every third-party provider descendant remain incomplete.
 - Android implementation documents may change. Verify SDK versions, service availability, and current Play Console requirements against official documentation when implementing or submitting.
 - This is a structured paraphrase, not a verbatim mirror. Official source links are retained for offline-library checks and updates.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.sms-call-log`, reviewed 2026-10-24). It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot says the Chinese article could not be reliably retrieved, so the Chinese hub page is an organized translation of the official English text, not a line-by-line check of a published Chinese page. Separately, the `hl=zh-Hans` article still showed the old exception table and did not show the English “Changes are coming to this article” notice or the newer Digital Credentials and Incoming Call Retriever alternatives. That omission is not evidence that the announced date changed. Current policy still lists general account verification by phone call. The preview removes that `READ_CALL_LOG` exception on 2027-01-27. The July 15, 2026 announcement’s general minimum 30-day window does not replace that clause-specific date. Banking and brokerage call-based authentication remains a separate use case in the source. A failed or incomplete Chinese fetch is not a policy change. Play permission rules on this page are `normative`. Android and Google Play services alternatives are implementation notes and do not grant a restricted-permission exception.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.sms-call-log
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

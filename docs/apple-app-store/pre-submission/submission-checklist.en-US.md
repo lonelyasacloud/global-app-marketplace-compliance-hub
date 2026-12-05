@@ -6,17 +6,25 @@ authority: operational
 status: current
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, metadata, privacy, payments, age-rating, submission]
-editorial_note: "Imported from the snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. Checklist items are implementation notes derived from Apple guidelines and Help. Chinese wording for post-2026-06-08 English guideline changes is an editorial translation. The shorter cross-platform gate remains docs/operations/pre-submission/quick-check."
 source_url: https://developer.apple.com/news/?id=yxkh08us
-coverage_status: snapshot-summary
-owner: platform-apple
+coverage_status: detailed-summary
 risk: medium
+owner: platform-apple
 ---
 
 # Pre-submission Checklist
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](submission-checklist.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-11-09` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/news/?id=yxkh08us)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 Check each item and record the evidence, owner, or review note in the team workflow. This checklist is an **implementation note**. It is not an Apple approval guarantee and it does not add Apple rules.
 
@@ -129,3 +137,15 @@ These fields are an implementation note to help a reviewer reproduce the app. Th
 - [App Privacy Details](https://developer.apple.com/app-store/app-privacy-details/), [Privacy Manifest](https://developer.apple.com/documentation/bundleresources/adding-a-privacy-manifest-to-your-app-or-third-party-sdk), and [Required Reason API](https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api)
 
 This checklist does not replace those official pages or the current App Store Connect configuration.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: Imported from the snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. Checklist items are implementation notes derived from Apple guidelines and Help. Chinese wording for post-2026-06-08 English guideline changes is an editorial translation. The shorter cross-platform gate remains docs/operations/pre-submission/quick-check.
+
+</details>
+<!-- kb-audit-end -->

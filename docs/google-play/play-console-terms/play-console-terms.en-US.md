@@ -6,22 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: 2020-04-29; English version controls; existing-user changes generally no sooner than 30 days after posting; no 2027-01-27
 regions: [global]
 topics: [play-console, terms-of-service, developer-account, usage-information, api-terms]
-snapshot_id: play.console-terms
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://play.google.com/console/terms-of-service/"
-source_url_daa: "https://play.google.com/developer-distribution-agreement.html"
-source_url_api_terms: "https://developers.google.com/android-publisher/terms"
-effective_date: "2020-04-29; English version controls; existing-user changes generally no sooner than 30 days after posting; no 2027-01-27"
-owner: platform-google
+source_url: https://play.google.com/console/terms-of-service/
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Console Terms of Service
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.console-terms`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-22. The terms are effective 2020-04-29. The English body was opened and states that the English version controls. Both files cite the same terms URL without a language parameter. The snapshot does not record a checked Chinese official Console Terms page. The Chinese hub text is an editorial paraphrase. No 2027-01-27 date is recorded. These Terms are a contract for individual Console users (`normative` for Console use). They supplement the Developer Distribution Agreement and, when Developer APIs are used, sit alongside the Developer API Terms. They do not replace Developer Program Policies and do not show that an app passed review. For existing users, changes generally take effect on the stated date no sooner than 30 days after posting. That notice period is a contract term, not a 2027-01-27 preview. Changes for new functions or required by law may take effect immediately.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](play-console-terms.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `2020-04-29; English version controls; existing-user changes generally no sooner than 30 days after posting; no 2027-01-27` · **Official source:** [Primary Source](https://play.google.com/console/terms-of-service/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-22.** The official English page says “Effective as of April 29, 2020” and the full body was opened. The Terms form a contract for use of Play Console and state that the English version controls. Check current in-Console notices for later changes and effective dates.
 
@@ -61,3 +65,19 @@ This relates to Console user permissions and Activity log. Account owners should
 The Console Terms govern individuals' use of Console, Console usage information, and service changes. The DDA governs the contract for distributing products through Play. Developer Program Policies govern app/account compliance. Developer API Terms add purpose restrictions to specific APIs. Accepting Console Terms or the DDA does not mean an app has passed review or waive policy declarations, privacy duties, or local laws.
 
 This is a bilingual paraphrase, not the contract text. The current in-Console notice and English Terms control.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.console-terms`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-22. The terms are effective 2020-04-29. The English body was opened and states that the English version controls. Both files cite the same terms URL without a language parameter. The snapshot does not record a checked Chinese official Console Terms page. The Chinese hub text is an editorial paraphrase. No 2027-01-27 date is recorded. These Terms are a contract for individual Console users (`normative` for Console use). They supplement the Developer Distribution Agreement and, when Developer APIs are used, sit alongside the Developer API Terms. They do not replace Developer Program Policies and do not show that an app passed review. For existing users, changes generally take effect on the stated date no sooner than 30 days after posting. That notice period is a contract term, not a 2027-01-27 preview. Changes for new functions or required by law may take effect immediately.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.console-terms
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_daa`: [https://play.google.com/developer-distribution-agreement.html](https://play.google.com/developer-distribution-agreement.html)
+- `source_url_api_terms`: [https://developers.google.com/android-publisher/terms](https://developers.google.com/android-publisher/terms)
+
+</details>
+<!-- kb-audit-end -->

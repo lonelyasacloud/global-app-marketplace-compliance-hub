@@ -6,21 +6,27 @@ authority: operational
 status: partial
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current-form
 regions: [global]
 topics: [data-safety, privacy, disclosure, sdk, play-console]
-snapshot_id: play.data-safety
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary-faq-and-direct-links-reviewed-partial-descendants"
-source_url: "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10787469?hl=zh-CN"
-effective_date: "current-form"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/10787469?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/10787469?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 数据安全表单
 
-> **导入说明（Google batch 1）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写摘要，不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向本批六个专题的相对链接已改到本仓库路径。 这是 Play Console 表单帮助页的操作摘要，不替代 User Data 政策、开发者分发协议或开发者计划政策。快照记录 `hl=zh-CN` 会重定向到 `hl=zh-Hans`，且中文帮助页提示内容可能使用 AI 翻译；字段歧义以英文正文和当前 Console 表单为准。两种语言都保留临时处理总则与较窄 FAQ 之间尚未解释的表单字段边界。技术、课程、媒体和登录后 Console 后代仍是部分覆盖，因此 `status` 为 `partial`。同目录 Phase 1 基线（核对日 2026-11-26，与本页不同）：[Data Safety 基线](data-safety-baseline.zh-CN.md)。证据等级：`operational`。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](data-safety.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `partial` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `current-form` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/10787469?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/10787469?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本页按官方英文帮助页完整复核适用范围、数据定义、申报类别、填报步骤、FAQ 和变更记录，并核对正文直接链接；同日也打开了简体中文入口最终重定向到的 `zh-Hans` 完整页面。2026-10-24 再次逐段对照两种语言的临时处理总则与特定 FAQ，确认措辞仍有未解释的字段边界。内容为双语结构化改写摘要，不是逐字副本；技术/API 后代、登录后 Console 页面、媒体和 Academy 课件仍有访问边界。
 
@@ -280,3 +286,17 @@ Data safety 帮助页侧栏列出 9 个相关条目，其中 1 个是本页自�
 ## 覆盖状态
 
 官方英文正文、FAQ 和变更记录于 2026-10-22 通读；简体中文 `zh-Hans` 正文于 2026-10-23 通读并完成关键定义/字段核对。两种语言的正文和 FAQ 均保留临时处理措辞差异；CSV 样例中的条件 ephemeral 字段也已核对，但不能据此推定官方冲突已经解决。相关直接子链接逐项打开或记录访问限制；学院互动指南在中英文页面均 Cache miss。更深层技术/API、法律、侧栏、课程和登录后资源仍未闭合。无穷递归不宣称已完成；刷新时优先复核表单 FAQ、变更记录和登录后提示。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 1）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写摘要，不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向本批六个专题的相对链接已改到本仓库路径。 这是 Play Console 表单帮助页的操作摘要，不替代 User Data 政策、开发者分发协议或开发者计划政策。快照记录 `hl=zh-CN` 会重定向到 `hl=zh-Hans`，且中文帮助页提示内容可能使用 AI 翻译；字段歧义以英文正文和当前 Console 表单为准。两种语言都保留临时处理总则与较窄 FAQ 之间尚未解释的表单字段边界。技术、课程、媒体和登录后 Console 后代仍是部分覆盖，因此 `status` 为 `partial`。同目录 Phase 1 基线（核对日 2026-11-26，与本页不同）：[Data Safety 基线](data-safety-baseline.zh-CN.md)。证据等级：`operational`。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.data-safety
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

@@ -6,24 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current FGS policy; geofencing FGS change 2027-01-27 kept separate; precise-location compliance 2027-01-27 kept separate
 regions: [global]
 topics: [foreground-service, geofencing, background-location, uidt, android-14]
-snapshot_id: play.foreground-services
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/16559646?hl=en"
-source_url_fgs: "https://support.google.com/googleplay/android-developer/answer/13392821?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/16559646?hl=zh-CN"
-source_url_fgs_zh: "https://support.google.com/googleplay/android-developer/answer/13392821?hl=zh-CN"
-source_url_preview: "https://support.google.com/googleplay/android-developer/answer/16965181?hl=en"
-effective_date: "current FGS policy; geofencing FGS change 2027-01-27 kept separate; precise-location compliance 2027-01-27 kept separate"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/16559646?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/16559646?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Foreground services and geofencing migration
 
-> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.foreground-services`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. YAML `reviewed_on` is 2026-10-24. The opening line says the foreground-service and Android system-behavior branch was rechecked on 2026-10-23. Those snapshot dates are not a policy change. The English file’s Play URLs use `hl=en`. The Chinese file’s YAML records `hl=zh-CN` Play Help URLs and `hl=zh-cn` Android URLs. The snapshot body does not record a line-by-line check of a Chinese official Play foreground-service page, and it does not record a failed fetch of those `hl=zh-CN` routes. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. Current foreground-service eligibility, declarations, and Android start rules stay separate from later dates. Geofencing stops being an approved foreground-service use case on 2027-01-27. That date is not current policy text. The separate foreground precise-location minimum-scope policy schedules the Play Console `ACCESS_FINE_LOCATION` declaration to open in November 2026 and compliance starting 2027-01-27. The Location Button does not replace background-location review and does not change the geofencing date. Android’s ability to start a foreground service from a geofencing event does not mean Play allows that use. The lack of a recorded Chinese-page check is not a policy change. Play foreground-service rules are `normative`. Android service types, UIDT, Doze, and the Geofence API are implementation notes. A manifest type or a system start exemption is not Play approval.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](foreground-services-and-geofencing.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `current FGS policy; geofencing FGS change 2027-01-27 kept separate; precise-location compliance 2027-01-27 kept separate` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16559646?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **FGS and Android system-behavior branch rechecked: 2026-10-23.** Google Play foreground service (FGS) compliance combines Android runtime conditions with Play policy review. Both layers matter: a manifest declaration is not Play approval, and a submitted Play form does not make an otherwise invalid Android service start legal.
 
@@ -258,3 +261,20 @@ The table records high-impact child pages opened from Android's permissions over
 | [Android permissions samples](https://github.com/android/platform-samples/tree/main/samples/privacy/permissions) | Official sample-repository entry for the permission workflow; sample code is not Play policy. | Repository directory opened; the dynamic file tree and each sample were not fully read. |
 
 This is a bilingual structured paraphrase, not a full-text mirror. Android API documentation changes more frequently; verify current Android docs and the live Play Console form before implementation. Related pages: [background location](../background-location/background-location.en-US.md), [sensitive permissions and APIs](../sensitive-permissions/sensitive-permissions.en-US.md), [target API migration](../target-api/target-api-level.en-US.md), and [contacts and foreground location minimum scope](../contacts-location-permissions/contacts-location-permissions.en-US.md).
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.foreground-services`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. YAML `reviewed_on` is 2026-10-24. The opening line says the foreground-service and Android system-behavior branch was rechecked on 2026-10-23. Those snapshot dates are not a policy change. The English file’s Play URLs use `hl=en`. The Chinese file’s YAML records `hl=zh-CN` Play Help URLs and `hl=zh-cn` Android URLs. The snapshot body does not record a line-by-line check of a Chinese official Play foreground-service page, and it does not record a failed fetch of those `hl=zh-CN` routes. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. Current foreground-service eligibility, declarations, and Android start rules stay separate from later dates. Geofencing stops being an approved foreground-service use case on 2027-01-27. That date is not current policy text. The separate foreground precise-location minimum-scope policy schedules the Play Console `ACCESS_FINE_LOCATION` declaration to open in November 2026 and compliance starting 2027-01-27. The Location Button does not replace background-location review and does not change the geofencing date. Android’s ability to start a foreground service from a geofencing event does not mean Play allows that use. The lack of a recorded Chinese-page check is not a policy change. Play foreground-service rules are `normative`. Android service types, UIDT, Doze, and the Geofence API are implementation notes. A manifest type or a system start exemption is not Play approval.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.foreground-services
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_fgs`: [https://support.google.com/googleplay/android-developer/answer/13392821?hl=en](https://support.google.com/googleplay/android-developer/answer/13392821?hl=en)
+- `source_url_fgs_zh`: [https://support.google.com/googleplay/android-developer/answer/13392821?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/13392821?hl=zh-CN)
+- `source_url_preview`: [https://support.google.com/googleplay/android-developer/answer/16965181?hl=en](https://support.google.com/googleplay/android-developer/answer/16965181?hl=en)
+
+</details>
+<!-- kb-audit-end -->

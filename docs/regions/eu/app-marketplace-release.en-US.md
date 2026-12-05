@@ -12,12 +12,22 @@ topics: [regional, payment, distribution, storefront, privacy, dsa]
 source_url: https://developer.apple.com/support/apps-in-the-eu
 source_url_google: https://support.google.com/googleplay/android-developer/answer/14659200?hl=en
 source_ids: [regional.eu.apple, regional.eu.google-play]
-coverage_status: platform-and-regulatory-entry-map
+coverage_status: entry-map
 risk: high
 owner: regional
 ---
 
 # European Union App Marketplace Release Map
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](app-marketplace-release.zh-CN.md) · 📍 **Navigate:** [Regional Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `regulatory` (Regulatory / legal source) · **Status:** `partial` · **Checked:** `2026-12-05` · **Review due:** `2027-01-05` · **Effective:** `2026-10-01` · **Official source:** [Primary Source](https://developer.apple.com/support/apps-in-the-eu)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope and boundary
 

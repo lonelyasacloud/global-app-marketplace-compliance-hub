@@ -6,18 +6,27 @@ authority: normative
 status: partial
 kb_checked_at: 2026-12-05
 review_due: 2027-02-05
-snapshot_package: 2026-11-10
 regions: [EU, US, CN, TW, JP, BR, global]
 topics: [regional, storefront, terms, payments, distribution]
 source_url: https://developer.apple.com/support/apps-in-the-eu
 source_url_zh: https://developer.apple.com/cn/support/apps-in-the-eu
 source_ids: [apple.regional-terms]
-coverage_status: regional-index
+coverage_status: entry-map
 risk: high
 owner: regional
 ---
 
 # Regional Terms and Storefront Differences
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](terms-and-storefronts.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `partial` · **Checked:** `2026-12-05` · **Review due:** `2027-02-05` · **Official source:** [Primary Source](https://developer.apple.com/support/apps-in-the-eu) · [Simplified Chinese](https://developer.apple.com/cn/support/apps-in-the-eu)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Why this page is partial
 
@@ -53,3 +62,14 @@ For each target storefront record:
 - [External Purchase](../payments/external-purchase.en-US.md)
 
 The regional owner must re-open the official source before enabling a region-specific payment or distribution path.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

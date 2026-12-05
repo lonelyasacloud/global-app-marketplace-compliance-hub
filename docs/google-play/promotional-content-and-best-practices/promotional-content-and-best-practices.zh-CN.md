@@ -6,32 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: operational promotional-content guidance; no 2027-01-27
 regions: [global]
 topics: [promotional-content, events, featuring, localization, deep-links, content-quality]
-snapshot_id: play.promotional-content-and-best-practices
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url_directory: "https://support.google.com/googleplay/android-developer/topic/12932623"
-source_url_understand: "https://support.google.com/googleplay/android-developer/answer/12929029"
-source_url_create: "https://support.google.com/googleplay/android-developer/answer/12932541"
-source_url_quality: "https://support.google.com/googleplay/android-developer/answer/12929944"
-source_url_review: "https://support.google.com/googleplay/android-developer/answer/12932123"
-source_url_dates: "https://support.google.com/googleplay/android-developer/answer/12932229"
-source_url_performance: "https://support.google.com/googleplay/android-developer/answer/12932124"
-source_url_deep_links: "https://support.google.com/googleplay/android-developer/answer/15322603"
-source_url_youtube: "https://support.google.com/googleplay/android-developer/answer/15501235"
-source_url_animation: "https://support.google.com/googleplay/android-developer/answer/16009268"
-source_url_dating: "https://support.google.com/googleplay/android-developer/answer/15678263"
-source_url_pdf: "https://services.google.com/fh/files/helpcenter/google_play_promotional_content_guidelines.pdf"
-effective_date: "operational promotional-content guidance; no 2027-01-27"
 source_url: https://support.google.com/googleplay/android-developer/answer/15322603
-owner: platform-google
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Promotional Content 与活动素材最佳实践
 
-> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.promotional-content-and-best-practices`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-23。英文帮助正文可读，目录中的十篇文章都已打开。对应的 `zh-CN` 帮助页未能稳定取得。本仓库中文正文是编辑改写，不是已核验的 Google 中文译文。该读取限制不是政策变更。本页没有记录 2027-01-27。预览窗口、字符上限和报表区间是产品参数，不是政策生效日。本页是 operational 的推广内容说明。通过质量审核不保证出现在首页或搜索中。约会类标题质量指南是内容质量文章，不是真钱赌博政策。自定义受众仍是独立的 Console 工具，不是政策豁免。账号专属 Console 页面和部分 API 后代仍只是部分覆盖。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](promotional-content-and-best-practices.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `operational promotional-content guidance; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/15322603)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** 本专题将 Google Play 帮助中心“Promotional content”目录中的 10 篇指南、创建流程、质量审查、深链、动画、YouTube 和效果评估资料汇总为可执行检查路径。它们主要是产品资格、提交流程和内容质量要求；是否能使用功能取决于应用/游戏类型、Premium growth tools 资格及账号权限。内容质量通过也不保证获得首页或搜索推荐。
 
@@ -115,3 +109,29 @@ Play 可定向所有人、潜在用户、流失/沉睡用户、购买状态用�
 Help 目录已打开并且 10/10 子页正文均被打开。创建页的 Premium growth tools、自定义受众、深链、商店详情、内容质量/素材要求和 Console 入口与本库主题交叉链接；内容质量、追踪修复、效果报表、YouTube 与动画页的重复侧栏均视为目录导航，不再将每次重复计为新目标。高价值新增孙页面（PDF、约会类规范、效果衡量、YouTube 展示）已摘要。Play Console、支持、云存储和账号设置需登录；外部 API、YouTube/云导出技术树、帮助侧栏之外的通用导航、所有图像附件及其下游链接没有全部递归审阅。原始 HTML 抽取的可见正文 URL 与图片/脚本链接并非同一范围。
 
 功能开放资格、推荐展示、国家/语言可见性和账号权限均需在开发者自身 Console 中复核。此专题不是政策合规审查或推荐保证。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.promotional-content-and-best-practices`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-23。英文帮助正文可读，目录中的十篇文章都已打开。对应的 `zh-CN` 帮助页未能稳定取得。本仓库中文正文是编辑改写，不是已核验的 Google 中文译文。该读取限制不是政策变更。本页没有记录 2027-01-27。预览窗口、字符上限和报表区间是产品参数，不是政策生效日。本页是 operational 的推广内容说明。通过质量审核不保证出现在首页或搜索中。约会类标题质量指南是内容质量文章，不是真钱赌博政策。自定义受众仍是独立的 Console 工具，不是政策豁免。账号专属 Console 页面和部分 API 后代仍只是部分覆盖。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.promotional-content-and-best-practices
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_directory`: [https://support.google.com/googleplay/android-developer/topic/12932623](https://support.google.com/googleplay/android-developer/topic/12932623)
+- `source_url_understand`: [https://support.google.com/googleplay/android-developer/answer/12929029](https://support.google.com/googleplay/android-developer/answer/12929029)
+- `source_url_create`: [https://support.google.com/googleplay/android-developer/answer/12932541](https://support.google.com/googleplay/android-developer/answer/12932541)
+- `source_url_quality`: [https://support.google.com/googleplay/android-developer/answer/12929944](https://support.google.com/googleplay/android-developer/answer/12929944)
+- `source_url_review`: [https://support.google.com/googleplay/android-developer/answer/12932123](https://support.google.com/googleplay/android-developer/answer/12932123)
+- `source_url_dates`: [https://support.google.com/googleplay/android-developer/answer/12932229](https://support.google.com/googleplay/android-developer/answer/12932229)
+- `source_url_performance`: [https://support.google.com/googleplay/android-developer/answer/12932124](https://support.google.com/googleplay/android-developer/answer/12932124)
+- `source_url_deep_links`: [https://support.google.com/googleplay/android-developer/answer/15322603](https://support.google.com/googleplay/android-developer/answer/15322603)
+- `source_url_youtube`: [https://support.google.com/googleplay/android-developer/answer/15501235](https://support.google.com/googleplay/android-developer/answer/15501235)
+- `source_url_animation`: [https://support.google.com/googleplay/android-developer/answer/16009268](https://support.google.com/googleplay/android-developer/answer/16009268)
+- `source_url_dating`: [https://support.google.com/googleplay/android-developer/answer/15678263](https://support.google.com/googleplay/android-developer/answer/15678263)
+- `source_url_pdf`: [https://services.google.com/fh/files/helpcenter/google_play_promotional_content_guidelines.pdf](https://services.google.com/fh/files/helpcenter/google_play_promotional_content_guidelines.pdf)
+
+</details>
+<!-- kb-audit-end -->

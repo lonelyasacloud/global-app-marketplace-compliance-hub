@@ -6,25 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: current policy; ended pilots are historical; no 2027-01-27 on this page
 regions: [global]
 topics: [gambling, licensing, age-rating, daily-fantasy-sports, contests]
-snapshot_id: play.real-money-gambling
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9877032?hl=en"
-source_url_application: "https://support.google.com/googleplay/android-developer/contact/gambling"
-source_url_dfs_application: "https://support.google.com/googleplay/android-developer/contact/dfsform"
-source_url_country_allowances: "https://support.google.com/googleplay/android-developer/answer/12256011?hl=en"
-source_url_common_violations: "https://support.google.com/googleplay/android-developer/answer/13381106?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9877032?hl=zh-CN"
-effective_date: "current policy; ended pilots are historical; no 2027-01-27 on this page"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9877032?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9877032?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Real-Money Gambling, Games, and Contests
 
-> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.real-money-gambling`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. The snapshot YAML `reviewed_on` is 2026-10-23. The policy-structure paragraph says reviewed October 22, 2026. The common-violations article was opened October 23, 2026. Those snapshot dates are not a policy change. The Chinese source file records the policy URL as `hl=zh-CN`. Its country-allowance and common-violations URLs are `hl=en`. The snapshot does not record a failed `hl=zh-CN` fetch or a line-by-line Chinese-versus-English check. The Chinese hub text is the snapshot’s editorial paraphrase. Ended pilots are historical and are not current listing exceptions: the India DFS/Rummy grace period ended 2026-01-22, the Mexico DFS pilot ended 2026-06-04, the real-money gaming pilot overview effective 2026-06-04 said there were no active pilots, and the Japan online-crane pilot ended 2023-07-11. No 2027-01-27 date is recorded. The gambling policy is `normative`. The common-violations article is an operational review checklist. Country allowances and a license are not worldwide Play permission. Prediction-market pilot enrollment is a separate program.**
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](real-money-gambling.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `current policy; ended pilots are historical; no 2027-01-27 on this page` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9877032?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9877032?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Policy structure
 
@@ -207,3 +209,21 @@ The body exposes 53 distinct targets, all individually attempted: one gambling a
 
 - [Ads and promotion](../ads-and-advertising/ads-and-advertising.en-US.md) · [Financial services and loans](../financial-services-and-loans/financial-services-and-loans.en-US.md)
 - [Crypto assets and NFTs](../crypto-assets-and-nfts/crypto-assets-and-nfts.en-US.md) · [Payments and subscriptions](../payments/payments-and-subscriptions.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.real-money-gambling`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. The snapshot YAML `reviewed_on` is 2026-10-23. The policy-structure paragraph says reviewed October 22, 2026. The common-violations article was opened October 23, 2026. Those snapshot dates are not a policy change. The Chinese source file records the policy URL as `hl=zh-CN`. Its country-allowance and common-violations URLs are `hl=en`. The snapshot does not record a failed `hl=zh-CN` fetch or a line-by-line Chinese-versus-English check. The Chinese hub text is the snapshot’s editorial paraphrase. Ended pilots are historical and are not current listing exceptions: the India DFS/Rummy grace period ended 2026-01-22, the Mexico DFS pilot ended 2026-06-04, the real-money gaming pilot overview effective 2026-06-04 said there were no active pilots, and the Japan online-crane pilot ended 2023-07-11. No 2027-01-27 date is recorded. The gambling policy is `normative`. The common-violations article is an operational review checklist. Country allowances and a license are not worldwide Play permission. Prediction-market pilot enrollment is a separate program.**
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.real-money-gambling
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_application`: [https://support.google.com/googleplay/android-developer/contact/gambling](https://support.google.com/googleplay/android-developer/contact/gambling)
+- `source_url_dfs_application`: [https://support.google.com/googleplay/android-developer/contact/dfsform](https://support.google.com/googleplay/android-developer/contact/dfsform)
+- `source_url_country_allowances`: [https://support.google.com/googleplay/android-developer/answer/12256011?hl=en](https://support.google.com/googleplay/android-developer/answer/12256011?hl=en)
+- `source_url_common_violations`: [https://support.google.com/googleplay/android-developer/answer/13381106?hl=en](https://support.google.com/googleplay/android-developer/answer/13381106?hl=en)
+
+</details>
+<!-- kb-audit-end -->

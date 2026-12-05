@@ -6,21 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current-snapshot
 regions: [global]
 topics: [families, child-directed-ads, self-certified-sdk, mediation, sdk]
-snapshot_id: play.families-self-certified-ads-program
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9900633?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9900633?hl=zh-Hans"
-effective_date: "current-snapshot"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9900633?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9900633?hl=zh-Hans
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Families 自认证广告 SDK 计划
 
-> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.families-self-certified-ads-program`，核对日 2026-10-24），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。2026-10-24 快照重开了英文和 `zh-Hans` 计划页。水印与测试应用文章的中文直接抓取返回 Internal Error；该文的英文正文已打开。该失败不表示政策已经变更。计划页写明暂停接受新申请，重新开放时间将在该页公布。快照没有记录重新开放日期，暂停也不是对重新开放的预测。现有参加者的要求记为不变。旧页面上关于被拒后三个月再申请的措辞，不能证明申请窗口已经打开。这些计划要求是 `operational`，适用于广告 SDK 向儿童投放广告的情形。它们不替代 Families 政策、User Data，也不转移发布者自己的责任。厂商与 SDK 版本表留在未导入的第三方 SDK 快照专题中，此处不复制。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](families-self-certified-ads-program.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `current-snapshot` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9900633?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9900633?hl=zh-Hans)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本专题把计划说明页的适用范围、SDK 提供商要求、发布者责任及正文直链放在一起。它是双语摘要和导航，不是 Google 原文，也不复制现有专题里的完整厂商版本表。2026-10-24 重开英文与 `zh-Hans` 计划页、英文 SDK 政策、现行版本清单和期限表：新申请仍暂停，现有参加者要求不变；清单仍为 14 个 Maven 行、13 个不同供应商目标。2026-10-23 的离线版本表快照未发现变化；它仍不是发布前资格证明。
 
@@ -108,3 +114,17 @@ SDK 提供商还须提交英文版服务条款、隐私政策和发布商集成�
 - [付款与订阅](../payments/payments-and-subscriptions.zh-CN.md)：Monetization and Ads Help 导航关系；广告 SDK 计划不会改变 Play Billing 或订阅义务。
 
 访问状态、重定向与更深页面边界见逐 URL 来源台账（快照：`../SOURCE_LEDGER.md`，未导入本仓库）和双语递归链接图 §4.114（快照：`../google-play-policy-link-graph.md`，未导入本仓库）。本轮覆盖可读的计划正文和重要直接目标，但不声称 Help 侧栏、课程、表单、厂商页面、GDPR 条文及所有外部后代已递归闭合。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.families-self-certified-ads-program`，核对日 2026-10-24），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。2026-10-24 快照重开了英文和 `zh-Hans` 计划页。水印与测试应用文章的中文直接抓取返回 Internal Error；该文的英文正文已打开。该失败不表示政策已经变更。计划页写明暂停接受新申请，重新开放时间将在该页公布。快照没有记录重新开放日期，暂停也不是对重新开放的预测。现有参加者的要求记为不变。旧页面上关于被拒后三个月再申请的措辞，不能证明申请窗口已经打开。这些计划要求是 `operational`，适用于广告 SDK 向儿童投放广告的情形。它们不替代 Families 政策、User Data，也不转移发布者自己的责任。厂商与 SDK 版本表留在未导入的第三方 SDK 快照专题中，此处不复制。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.families-self-certified-ads-program
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

@@ -6,7 +6,6 @@ authority: normative
 status: current
 kb_checked_at: 2026-12-05
 review_due: 2027-03-05
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [privacy, app-store-connect, data-disclosure, sdk]
 source_url: https://developer.apple.com/cn/app-store/app-privacy-details/
@@ -18,6 +17,16 @@ owner: privacy
 ---
 
 # App Privacy Details（App 隐私详情）
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](app-privacy-details.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-05` · **下次复核：** `2027-03-05` · **官方入口：** [主来源](https://developer.apple.com/cn/app-store/app-privacy-details/) · [英文原文](https://developer.apple.com/app-store/app-privacy-details/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 目的
 
@@ -53,3 +62,14 @@ App Privacy Details 是 App Store 中帮助用户了解 App 及其集成合作�
 - [Privacy Manifest](privacy-manifest.zh-CN.md)
 - [Required Reason API](required-reason-api.zh-CN.md)
 - [共享隐私基线](../../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

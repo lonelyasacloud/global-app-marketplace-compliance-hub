@@ -6,20 +6,26 @@ authority: historical
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: historical notices 2016-03 through 2026-07-15; four deadline rows effective 2027-01-27 are upcoming
 regions: [global]
 topics: [announcements, policy-history, deadlines]
-snapshot_id: play.policy-announcements
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "announcement-digest"
-source_url: "https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en"
-effective_date: "historical notices 2016-03 through 2026-07-15; four deadline rows effective 2027-01-27 are upcoming"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en
+coverage_status: historical-record
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Policy Announcements Digest
 
-> **Import note (Google batch 9).** The body is the paraphrased announcement digest from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.policy-announcements`, directory rechecked 2026-10-24). It is not a verbatim copy of official announcement text. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. The Help announcements directory was rechecked at `hl=en` and lists entries 1–58. Announcement 52 still returns HTTP 429 in English. Its official `zh-Hans` body was readable. The snapshot does not record a full `hl=zh-CN` body for announcement 52 or a line-by-line comparison of every announcement’s Chinese route. The Chinese digest is an editorial paraphrase. These notices are historical. The deadline snapshot’s four rows effective 2027-01-27 are upcoming previews, not current rules. Evidence level: Historical for the notices. The deadline rows are operational pointers to the live deadlines page, not a second policy.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](google-play-policy-announcements.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `historical` (Historical archive) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `historical notices 2016-03 through 2026-07-15; four deadline rows effective 2027-01-27 are upcoming` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Announcement directory rechecked: 2026-10-24**  
 **Coverage:** The current Google Play Developer Help “Announcements” directory numbers its entries 1–58, and the local index includes 58/58. The URL ledger also records all 58 corresponding announcement page bodies as opened in full through at least one official locale and manually summarized. Announcement 52 still returns HTTP 429 in English, but its official `zh-Hans` body is readable. This body count does not close all direct child targets or their descendants; the local library stores paraphrased summaries and source links, not official full-text copies, and other possible Play announcement channels are outside this denominator. Related policies, Help Center articles, courses, and resources are tracked in the [child-link inventory](../google-play-announcement-resources/google-play-announcement-resources.en-US.md) and recursive link graph (snapshot: `google-play-policy-link-graph-en.md`, not imported in this repository). The newest entry is dated July 15, 2026; the oldest is from March 2016.
@@ -133,3 +139,17 @@ These resources were explicitly recommended by announcements or are direct pract
 - Fixed dates, regional programs, and pilots are retained as historical facts. Reopen the relevant policy, Help Center article, and Play Console form before each release.
 - Recount the directory and add new entries during future maintenance; keep the Chinese version [google-play-policy-announcements.md](../google-play-policy-announcements/google-play-policy-announcements.en-US.md) in sync.
 - Related entries in this project: [Developer Policy Center](../google-play-developer-policy-center/google-play-developer-policy-center.en-US.md), [Play Console Requirements](../play-console-requirements/play-console-requirements.en-US.md), and [Android Developer Verification](../android-developer-verification/android-developer-verification.en-US.md).
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 9).** The body is the paraphrased announcement digest from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.policy-announcements`, directory rechecked 2026-10-24). It is not a verbatim copy of official announcement text. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. The Help announcements directory was rechecked at `hl=en` and lists entries 1–58. Announcement 52 still returns HTTP 429 in English. Its official `zh-Hans` body was readable. The snapshot does not record a full `hl=zh-CN` body for announcement 52 or a line-by-line comparison of every announcement’s Chinese route. The Chinese digest is an editorial paraphrase. These notices are historical. The deadline snapshot’s four rows effective 2027-01-27 are upcoming previews, not current rules. Evidence level: Historical for the notices. The deadline rows are operational pointers to the live deadlines page, not a second policy.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.policy-announcements
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

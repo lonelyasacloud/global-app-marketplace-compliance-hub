@@ -8,18 +8,24 @@ kb_checked_at: 2026-10-24
 review_due: 2027-01-24
 regions: [global]
 topics: [account-deletion, data-deletion, data-safety, user-data, retention, privacy]
-snapshot_id: play.account-deletion
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/13327111?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/13327111?hl=zh-CN"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/13327111?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/13327111?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # 应用账号与关联数据删除
 
-> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.account-deletion`，核对日 2026-10-24），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照重开了英文帮助页和简体中文 `hl=zh-Hans` 正文，并记录两者在适用范围、应用内与站外路径、关联数据删除、第三方处理者、处理时间和例外上一致。精确 `hl=zh-CN` 路由该轮无法读取；中文内容核对使用已打开的 `zh-Hans` 页面，两种 locale 结果分开保留。抓取失败不表示正文已经变更。本中文页是快照改写，不是 Google 已发布的中文页面文本。2023-12-07 与 2024-05-31 仍是已过期的迁移日期。账号删除要求的证据等级是 `normative`。文中的 Data safety 表单答案和 Play Console 字段是 operational，不替代 User Data 中的删除要求。本专题与用户数据、Data safety 页面保持分开。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](account-deletion.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/13327111?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/13327111?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 只要应用体验的任何部分允许用户创建应用账号（包括跳转到应用外完成注册），Google Play《User Data》政策要求提供账号删除请求路径。移动应用必须在应用内和应用外均能发起删除；Play Console 的 Data safety 表单还需准确回答删除实践并填写外部网页链接。注销、停用或冻结账号本身不等于删除。
 
@@ -117,3 +123,17 @@ Android Developers Blog 的五项建议与现行帮助页要求对照如下。�
 - 关联专题：[用户数据](../user-data/user-data.zh-CN.md)、[Data safety](../data-safety/data-safety.zh-CN.md)、[权限声明与审核](../permissions-declaration/permissions-declaration.zh-CN.md)、年龄限制与儿童安全（[年龄限制、匿名聊天与儿童安全](../age-restricted-child-safety/age-restricted-child-safety.zh-CN.md)）。
 
 本页是结构化改写摘要。真实删除请求还须满足适用隐私法、消费者保护/订阅规则和服务提供商合同；Console 当前表单及账号审核状态需在相应开发者账号中确认。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.account-deletion`，核对日 2026-10-24），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照重开了英文帮助页和简体中文 `hl=zh-Hans` 正文，并记录两者在适用范围、应用内与站外路径、关联数据删除、第三方处理者、处理时间和例外上一致。精确 `hl=zh-CN` 路由该轮无法读取；中文内容核对使用已打开的 `zh-Hans` 页面，两种 locale 结果分开保留。抓取失败不表示正文已经变更。本中文页是快照改写，不是 Google 已发布的中文页面文本。2023-12-07 与 2024-05-31 仍是已过期的迁移日期。账号删除要求的证据等级是 `normative`。文中的 Data safety 表单答案和 Play Console 字段是 operational，不替代 User Data 中的删除要求。本专题与用户数据、Data safety 页面保持分开。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.account-deletion
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

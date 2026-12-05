@@ -6,40 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: publisher policy; EAA product changes recorded from 2025-06-28; not an Android app-review policy; no 2027-01-27
 regions: [global]
 topics: [google-play-books, publisher-content, copyright, child-safety, appeals]
-snapshot_id: play.books-content-policies
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/books/partner/answer/1067634?hl=en"
-source_url_publisher_program: "https://support.google.com/books/partner/answer/166501?hl=en"
-source_url_settings: "https://support.google.com/books/partner/answer/3250426?hl=en"
-source_url_appeals: "https://support.google.com/books/partner/answer/13821225?hl=en"
-source_url_appeal_form: "https://support.google.com/books/partner/contact/reactivate_request"
-source_url_dmca: "https://support.google.com/legal/answer/1120734?hl=en"
-source_url_play_terms: "https://play.google.com/about/play-terms/index.html"
-source_url_audiobook_program: "https://support.google.com/books/partner/answer/7626222?hl=en"
-source_url_auto_narrated: "https://support.google.com/books/partner/answer/10013009?hl=en"
-source_url_auto_narrated_learning_center: "https://support.google.com/books/partner/answer/14160094?hl=en"
-source_url_audio_fetching: "https://support.google.com/books/partner/answer/7504302"
-source_url_eaa_publishers: "https://support.google.com/books/partner/answer/16349906?hl=en"
-source_url_sell_books_checklist: "https://support.google.com/books/partner/checklist/4489282?hl=en"
-source_url_service_providers: "https://support.google.com/books/partner/answer/3323299?hl=en"
-source_url_partner_center: "https://play.google.com/books/publish/"
-source_url_ebook_fetching: "https://support.google.com/books/partner/answer/2763162"
-source_url_onix_3: "https://support.google.com/books/partner/answer/6374180"
-source_url_onix_2_1: "https://support.google.com/books/partner/answer/3413452"
-source_url_file_protection: "https://support.google.com/books/partner/answer/170679?hl=en"
-source_url_add_single_book: "https://support.google.com/books/partner/answer/3289675"
-source_url_narrator_library: "https://support.google.com/books/partner/table/10957334"
-effective_date: "publisher policy; EAA product changes recorded from 2025-06-28; not an Android app-review policy; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/books/partner/answer/1067634?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Books Publisher Content Policies
 
-> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.books-content-policies`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-23. Both language files record English `hl=en` Books Partner Help URLs. The snapshot does not record a Chinese official Books content-policy URL, a checked Chinese official page, or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase of the English sources. The European Accessibility Act FAQ records product changes as global from 2025-06-28. That date has passed. It is product guidance and does not replace EU Member State law. No 2027-01-27 date is recorded. Auto-narrated audiobooks remain labeled Beta. This is a `normative` publisher-content policy for Google Play Books. It is not an Android app-review policy and does not replace the Developer Distribution Agreement or mobile-app policies. Appeal steps are operational. The EAA FAQ is regulatory context plus product guidance. The narrator-library count is a 2026-10-23 snapshot, not a frozen catalog. New Client Services Agreement applications were not being accepted at review. The consumer Play Terms page recorded in the snapshot was labeled 2026-07-29 and said an update was planned for 2026-11-17. This import did not re-open that page, so the planned date is not treated as a confirmed change and is not a Play Books policy effective date.**
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](google-play-books-content-policies.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `publisher policy; EAA product changes recorded from 2025-06-28; not an Android app-review policy; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/books/partner/answer/1067634?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-23.** This topic covers ebook and audiobook content and publisher accounts submitted through Google Play Books Partner Center. It is a distinct publisher-content policy system, not an Android app-review policy and not a replacement for the Developer Distribution Agreement or mobile-app policies. Publisher metadata, catalog, previews, pricing, and sales-report operations are also governed by Publisher Program Policies and applicable agreements.
 
@@ -183,3 +169,37 @@ The root Books content policy, appeals, publisher-program rules, key Partner Cen
 - [ ] Appeal with verifiable information through the notice and confirm whether the action is appealable and whether its one appeal has already been used.
 
 Related topics: [Intellectual Property](../intellectual-property/intellectual-property.en-US.md), [Content Ratings](../content-ratings/content-ratings.en-US.md), and [Enforcement and Appeals](../enforcement-and-appeals/enforcement-and-appeals.en-US.md). This is a bilingual paraphrase, not a full-text mirror; verify the current Partner Center source and account notice before publishing.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.books-content-policies`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-23. Both language files record English `hl=en` Books Partner Help URLs. The snapshot does not record a Chinese official Books content-policy URL, a checked Chinese official page, or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase of the English sources. The European Accessibility Act FAQ records product changes as global from 2025-06-28. That date has passed. It is product guidance and does not replace EU Member State law. No 2027-01-27 date is recorded. Auto-narrated audiobooks remain labeled Beta. This is a `normative` publisher-content policy for Google Play Books. It is not an Android app-review policy and does not replace the Developer Distribution Agreement or mobile-app policies. Appeal steps are operational. The EAA FAQ is regulatory context plus product guidance. The narrator-library count is a 2026-10-23 snapshot, not a frozen catalog. New Client Services Agreement applications were not being accepted at review. The consumer Play Terms page recorded in the snapshot was labeled 2026-07-29 and said an update was planned for 2026-11-17. This import did not re-open that page, so the planned date is not treated as a confirmed change and is not a Play Books policy effective date.**
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.books-content-policies
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_publisher_program`: [https://support.google.com/books/partner/answer/166501?hl=en](https://support.google.com/books/partner/answer/166501?hl=en)
+- `source_url_settings`: [https://support.google.com/books/partner/answer/3250426?hl=en](https://support.google.com/books/partner/answer/3250426?hl=en)
+- `source_url_appeals`: [https://support.google.com/books/partner/answer/13821225?hl=en](https://support.google.com/books/partner/answer/13821225?hl=en)
+- `source_url_appeal_form`: [https://support.google.com/books/partner/contact/reactivate_request](https://support.google.com/books/partner/contact/reactivate_request)
+- `source_url_dmca`: [https://support.google.com/legal/answer/1120734?hl=en](https://support.google.com/legal/answer/1120734?hl=en)
+- `source_url_play_terms`: [https://play.google.com/about/play-terms/index.html](https://play.google.com/about/play-terms/index.html)
+- `source_url_audiobook_program`: [https://support.google.com/books/partner/answer/7626222?hl=en](https://support.google.com/books/partner/answer/7626222?hl=en)
+- `source_url_auto_narrated`: [https://support.google.com/books/partner/answer/10013009?hl=en](https://support.google.com/books/partner/answer/10013009?hl=en)
+- `source_url_auto_narrated_learning_center`: [https://support.google.com/books/partner/answer/14160094?hl=en](https://support.google.com/books/partner/answer/14160094?hl=en)
+- `source_url_audio_fetching`: [https://support.google.com/books/partner/answer/7504302](https://support.google.com/books/partner/answer/7504302)
+- `source_url_eaa_publishers`: [https://support.google.com/books/partner/answer/16349906?hl=en](https://support.google.com/books/partner/answer/16349906?hl=en)
+- `source_url_sell_books_checklist`: [https://support.google.com/books/partner/checklist/4489282?hl=en](https://support.google.com/books/partner/checklist/4489282?hl=en)
+- `source_url_service_providers`: [https://support.google.com/books/partner/answer/3323299?hl=en](https://support.google.com/books/partner/answer/3323299?hl=en)
+- `source_url_partner_center`: [https://play.google.com/books/publish/](https://play.google.com/books/publish/)
+- `source_url_ebook_fetching`: [https://support.google.com/books/partner/answer/2763162](https://support.google.com/books/partner/answer/2763162)
+- `source_url_onix_3`: [https://support.google.com/books/partner/answer/6374180](https://support.google.com/books/partner/answer/6374180)
+- `source_url_onix_2_1`: [https://support.google.com/books/partner/answer/3413452](https://support.google.com/books/partner/answer/3413452)
+- `source_url_file_protection`: [https://support.google.com/books/partner/answer/170679?hl=en](https://support.google.com/books/partner/answer/170679?hl=en)
+- `source_url_add_single_book`: [https://support.google.com/books/partner/answer/3289675](https://support.google.com/books/partner/answer/3289675)
+- `source_url_narrator_library`: [https://support.google.com/books/partner/table/10957334](https://support.google.com/books/partner/table/10957334)
+
+</details>
+<!-- kb-audit-end -->

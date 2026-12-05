@@ -6,17 +6,25 @@ authority: community
 status: current
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [community, review, testing]
-editorial_note: "Community-evidence layer from the snapshot checked 2026-11-09 (package 2026-11-10). Not an Apple official rule. Quora was blocked by robots.txt in that pass and is excluded. This import did not re-check forums or live official pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08."
 source_url: https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/
-coverage_status: snapshot-summary
-owner: platform-apple
+coverage_status: detailed-summary
 risk: medium
+owner: platform-apple
 ---
 
 # Community Evidence and Failure Patterns
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](community-evidence.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!CAUTION]
+> **Authority:** `community` (Community record (non-official)) · **Status:** `current` · **Checked:** `2026-11-09` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/)
+> This page records **practitioner/community evidence** for test discovery only; it is not official Apple or Google policy.
+<!-- kb-alert-end -->
 
 ## Evidence level
 
@@ -86,3 +94,15 @@ Detailed Privacy Manifest and Required Reason API topics are not in this snapsho
 ## Quora
 
 In this pass, Quora pages were blocked by robots.txt and could not be read or checked reliably. Quora content is not in the knowledge base. A specific link supplied later is only an unverified clue until its text is read and mapped back to an official source.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: Community-evidence layer from the snapshot checked 2026-11-09 (package 2026-11-10). Not an Apple official rule. Quora was blocked by robots.txt in that pass and is excluded. This import did not re-check forums or live official pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08.
+
+</details>
+<!-- kb-audit-end -->

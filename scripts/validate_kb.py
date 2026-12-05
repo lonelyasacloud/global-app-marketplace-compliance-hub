@@ -1,75 +1,65 @@
 #!/usr/bin/env python3
-"""Validate bilingual topic pairs and basic KB metadata.
+"""Validate bilingual topic pairs, KB metadata contract, GitHub navigation bars, and orphans.
 
 This validator is intentionally conservative. It checks document hygiene,
-not legal correctness.
+traceability, and GitHub reading ergonomics — not legal correctness.
 """
+
+from __future__ import annotations
+
+import argparse
+from collections import defaultdict
 from pathlib import Path
-from datetime import date
 import re
 import sys
-from typing import Optional
+from typing import Any, Optional
+from urllib.parse import unquote
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import kb_core  # noqa: E402
+
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
-REQUIRED = ("id:", "platform:", "language:", "authority:", "status:")
-TRACKING = ("kb_checked_at:", "review_due:", "regions:", "topics:")
-KNOWN_AUTHORITIES = {"normative", "operational", "implementation", "editorial", "regulatory", "historical", "implementation-note", "community"}
-KNOWN_STATUSES = {"current", "future-dated", "historical", "partial", "superseded"}
-KNOWN_PLATFORMS = {"apple", "google-play", "shared", "regional", "operations"}
-LANGUAGE_SUFFIXES = {
-    ".zh-CN.md": "zh-CN",
-    ".en-US.md": "en-US",
-}
+REQUIRED = ("id", "platform", "language", "authority", "status")
+TRACKING = ("kb_checked_at", "review_due", "regions", "topics")
 
+KNOWN_AUTHORITIES = kb_core.KNOWN_AUTHORITIES
+KNOWN_STATUSES = kb_core.KNOWN_STATUSES
+KNOWN_PLATFORMS = kb_core.KNOWN_PLATFORMS
+KNOWN_RISKS = kb_core.KNOWN_RISKS
+KNOWN_COVERAGE_STATUSES = kb_core.KNOWN_COVERAGE_STATUSES
+KNOWN_OWNERS = kb_core.KNOWN_OWNERS
+LANGUAGE_SUFFIXES = kb_core.LANGUAGE_SUFFIXES
 
-def front_matter(text: str) -> str:
-    if not text.startswith("---\n"):
-        return ""
-    end = text.find("\n---", 4)
-    return text[4:end] if end != -1 else ""
-
-
-def scalar(fm: str, field: str) -> str:
-    for line in fm.splitlines():
-        if line.startswith(f"{field}:"):
-            value = line.split(":", 1)[1].strip()
-            return value.strip(chr(34) + chr(39))
-    return ""
+REPO_SELF_PREFIX = "https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub"
+MARKDOWN_LINK_RE = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
 
 
 def parse_front_matter(text: str) -> dict[str, str]:
-    """Return the scalar front-matter fields used by deterministic checks."""
-    fm = front_matter(text)
-    return {
-        field[:-1]: scalar(fm, field[:-1])
-        for field in REQUIRED + TRACKING + ("effective_date:", "source_url:", "source_ids:", "coverage_status:", "risk:", "owner:")
-        if field in fm
-    }
+    return kb_core.parse_front_matter_scalars(text)
 
 
-def _parse_date(value: str) -> Optional[date]:
-    if not value:
-        return None
-    try:
-        return date.fromisoformat(value)
-    except ValueError:
-        return None
-
-
-def validate_page(path: Path, language: str) -> tuple[list[str], dict[str, str]]:
-    errors = []
+def validate_page(
+    path: Path,
+    language: str,
+    *,
+    strict_vocab: bool = False,
+    check_navigation: bool = False,
+) -> tuple[list[str], dict[str, Any]]:
+    errors: list[str] = []
     text = path.read_text(encoding="utf-8")
-    fm = front_matter(text)
-    metadata = parse_front_matter(text)
-    missing = [field for field in REQUIRED if field not in fm]
-    if missing:
-        return [f"{path}: missing metadata {', '.join(missing)}"], metadata
+    structured = kb_core.parse_front_matter_structured(text)
+    metadata = kb_core.parse_front_matter_scalars(text)
 
-    declared_language = metadata.get("language", "")
-    authority = metadata.get("authority", "")
-    status = metadata.get("status", "")
-    platform = metadata.get("platform", "")
+    missing = [f"{field}:" for field in REQUIRED if field not in structured]
+    if missing:
+        return [f"{path}: missing metadata {', '.join(missing)}"], structured
+
+    declared_language = str(structured.get("language", ""))
+    authority = str(structured.get("authority", ""))
+    status = str(structured.get("status", ""))
+    platform = str(structured.get("platform", ""))
 
     if declared_language != language:
         errors.append(
@@ -88,17 +78,24 @@ def validate_page(path: Path, language: str) -> tuple[list[str], dict[str, str]]
             f"{path}: unknown platform {platform!r}; expected one of {sorted(KNOWN_PLATFORMS)}"
         )
 
-    missing_tracking = [field for field in TRACKING if field not in fm]
+    missing_tracking = [f"{field}:" for field in TRACKING if field not in structured]
     if missing_tracking:
         errors.append(f"{path}: missing tracking metadata {', '.join(missing_tracking)}")
 
-    if not metadata.get("source_url") and not re.search(r"\[[^\]]+\]\(https?://", text):
-        errors.append(f"{path}: no front-matter or Markdown source link found")
+    source_url = str(structured.get("source_url", ""))
+    has_external_body_link = bool(
+        re.search(r"\[[^\]]+\]\(https?://(?!github\.com/lonelyasacloud/global-app-marketplace-compliance-hub)", text)
+    )
+    if authority != "editorial":
+        if not source_url and not re.search(r"\[[^\]]+\]\(https?://", text):
+            errors.append(f"{path}: no front-matter or Markdown source link found")
+        elif strict_vocab and source_url.startswith(REPO_SELF_PREFIX) and not has_external_body_link:
+            errors.append(f"{path}: non-editorial page uses repository self-URL as its only source_url")
 
-    checked_at = metadata.get("kb_checked_at", "")
-    review_due = metadata.get("review_due", "")
-    checked_date = _parse_date(checked_at)
-    review_date = _parse_date(review_due)
+    checked_at = str(structured.get("kb_checked_at", ""))
+    review_due = str(structured.get("review_due", ""))
+    checked_date = kb_core.parse_iso_date(checked_at)
+    review_date = kb_core.parse_iso_date(review_due)
     if checked_at and checked_date is None:
         errors.append(f"{path}: kb_checked_at is not an ISO date: {checked_at!r}")
     if review_due and review_date is None:
@@ -106,36 +103,107 @@ def validate_page(path: Path, language: str) -> tuple[list[str], dict[str, str]]
     if checked_date and review_date and review_date < checked_date:
         errors.append(f"{path}: review_due {review_due} is earlier than kb_checked_at {checked_at}")
 
-    if status == "future-dated" and not metadata.get("effective_date"):
+    if status == "future-dated" and not structured.get("effective_date"):
         errors.append(
             f"{path}: future-dated status requires effective_date metadata or an explicit effective-date boundary"
         )
 
+    if strict_vocab:
+        risk = str(structured.get("risk", ""))
+        coverage_status = str(structured.get("coverage_status", ""))
+        owner = str(structured.get("owner", ""))
+        if not risk or risk not in KNOWN_RISKS:
+            errors.append(f"{path}: invalid or missing risk {risk!r}; expected one of {sorted(KNOWN_RISKS)}")
+        if not coverage_status or coverage_status not in KNOWN_COVERAGE_STATUSES:
+            errors.append(
+                f"{path}: invalid or missing coverage_status {coverage_status!r}; "
+                f"expected one of {sorted(KNOWN_COVERAGE_STATUSES)}"
+            )
+        if not owner or owner not in KNOWN_OWNERS:
+            errors.append(f"{path}: invalid or missing owner {owner!r}; expected one of {sorted(KNOWN_OWNERS)}")
+
+    if check_navigation:
+        counterpart_name = (
+            path.name[:-9] + ".en-US.md"
+            if language == "zh-CN"
+            else path.name[:-9] + ".zh-CN.md"
+        )
+        _, body = kb_core.split_front_matter(text)
+        clean_body = kb_core.strip_fenced_code(body)
+        local_targets = {
+            unquote(raw.strip().strip("<>").split("#", 1)[0])
+            for raw in MARKDOWN_LINK_RE.findall(clean_body)
+            if raw.strip() and not raw.strip().startswith(("http://", "https://", "mailto:", "//", "#"))
+        }
+        resolved_names = {(path.parent / target).name for target in local_targets}
+        if counterpart_name not in resolved_names:
+            errors.append(f"{path}: missing in-page language switch link to {counterpart_name}")
+
     return errors, {
-        "id": metadata.get("id", ""),
+        "id": str(structured.get("id", "")),
         "platform": platform,
         "authority": authority,
         "status": status,
         "language": declared_language,
+        "risk": str(structured.get("risk", "")),
+        "owner": str(structured.get("owner", "")),
+        "coverage_status": str(structured.get("coverage_status", "")),
+        "regions": structured.get("regions", []),
     }
 
 
-def validate_docs(root: Path) -> list[str]:
-    errors = []
-    zh = {}
-    en = {}
-    metadata = {}
+def _find_orphan_localized_pages(root: Path) -> list[str]:
+    """Ensure every localized page in docs/ is reachable from root entry indexes."""
+    all_localized = {
+        path.resolve()
+        for path in root.rglob("*.md")
+        if kb_core.page_language(path) is not None
+    }
+    seeds = {
+        (root / "README.zh-CN.md").resolve(),
+        (root / "README.en-US.md").resolve(),
+        (root / "README.md").resolve(),
+    }
+    referenced: set[Path] = {s for s in seeds if s in all_localized}
+    for md_file in root.rglob("*.md"):
+        _, body = kb_core.split_front_matter(md_file.read_text(encoding="utf-8"))
+        clean_body = kb_core.strip_fenced_code(body)
+        for raw_target in MARKDOWN_LINK_RE.findall(clean_body):
+            target = raw_target.strip().strip("<>").split("#", 1)[0]
+            if not target or target.startswith(("http://", "https://", "mailto:", "//")):
+                continue
+            resolved = (md_file.parent / unquote(target)).resolve()
+            if resolved in all_localized:
+                referenced.add(resolved)
+    orphans = sorted(all_localized - referenced)
+    return [f"{orphan}: orphan localized page (not linked from any index or document)" for orphan in orphans]
+
+
+def validate_docs(
+    root: Path,
+    *,
+    strict_vocab: bool = False,
+    check_navigation: bool = False,
+) -> list[str]:
+    errors: list[str] = []
+    zh: dict[str, Path] = {}
+    en: dict[str, Path] = {}
+    metadata: dict[str, dict[str, dict[str, Any]]] = {}
+    ids_to_stems: dict[str, list[str]] = defaultdict(list)
+
     for path in sorted(root.rglob("*.md")):
-        language = next(
-            (value for suffix, value in LANGUAGE_SUFFIXES.items() if path.name.endswith(suffix)),
-            None,
-        )
+        language = kb_core.page_language(path)
         if path.name.endswith(".zh-CN.md"):
             zh[path.relative_to(root).as_posix()[:-9]] = path
         if path.name.endswith(".en-US.md"):
             en[path.relative_to(root).as_posix()[:-9]] = path
         if language:
-            page_errors, page_metadata = validate_page(path, language)
+            page_errors, page_metadata = validate_page(
+                path,
+                language,
+                strict_vocab=strict_vocab,
+                check_navigation=check_navigation,
+            )
             errors.extend(page_errors)
             stem = path.relative_to(root).as_posix()[:-9]
             metadata.setdefault(stem, {})[language] = page_metadata
@@ -143,29 +211,58 @@ def validate_docs(root: Path) -> list[str]:
     for stem in sorted(set(zh) ^ set(en)):
         errors.append(f"bilingual pair missing: {stem}")
 
+    parity_fields = ("id", "platform", "authority", "status")
+    if strict_vocab:
+        parity_fields = parity_fields + ("risk", "owner", "coverage_status", "regions")
+
     for stem in sorted(set(zh) & set(en)):
         pair = metadata.get(stem, {})
         english = pair.get("en-US", {})
         chinese = pair.get("zh-CN", {})
-        for field in ("id", "platform", "authority", "status"):
+        topic_id = english.get("id") or chinese.get("id")
+        if topic_id:
+            ids_to_stems[str(topic_id)].append(stem)
+        for field in parity_fields:
             if english.get(field) != chinese.get(field):
                 errors.append(
                     f"{stem}: metadata mismatch for {field}: "
                     f"en-US={english.get(field)!r}, zh-CN={chinese.get(field)!r}"
                 )
 
+    for topic_id, stems in sorted(ids_to_stems.items()):
+        if len(stems) > 1:
+            errors.append(f"duplicate topic id {topic_id!r} shared by stems: {', '.join(stems)}")
+
+    if check_navigation:
+        errors.extend(_find_orphan_localized_pages(root))
+
     return errors
 
 
-def main() -> int:
-    errors = validate_docs(DOCS)
+def main(argv: Optional[list[str]] = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--docs", type=Path, default=None)
+    parser.add_argument("--no-strict-vocab", action="store_true")
+    parser.add_argument("--no-navigation-check", action="store_true")
+    args = parser.parse_args(argv)
+
+    target_docs = args.docs if args.docs is not None else DOCS
+    is_default_repo_docs = target_docs.resolve() == (ROOT / "docs").resolve()
+    strict_vocab = is_default_repo_docs and not args.no_strict_vocab
+    check_nav = is_default_repo_docs and not args.no_navigation_check
+
+    errors = validate_docs(
+        target_docs,
+        strict_vocab=strict_vocab,
+        check_navigation=check_nav,
+    )
 
     if errors:
         print("\n".join(errors))
         return 1
 
-    en = {path.relative_to(DOCS).as_posix()[:-9] for path in DOCS.rglob("*.en-US.md")}
-    zh = {path.relative_to(DOCS).as_posix()[:-9] for path in DOCS.rglob("*.zh-CN.md")}
+    en = {path.relative_to(target_docs).as_posix()[:-9] for path in target_docs.rglob("*.en-US.md")}
+    zh = {path.relative_to(target_docs).as_posix()[:-9] for path in target_docs.rglob("*.zh-CN.md")}
     print(
         f"KB validation passed: {len(en)} English pages, "
         f"{len(zh)} Chinese pages, {len(set(en) & set(zh))} pairs."

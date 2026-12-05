@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: consolidated-policy-2026-09-30-current; Help 2021/2022 timeline is historical
 regions: [global]
 topics: [advertising-id, aaid, app-set-id, identifiers, privacy, ads]
-snapshot_id: play.advertising-id
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/6048248?hl=en"
-effective_date: "consolidated-policy-2026-09-30-current; Help 2021/2022 timeline is historical"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/6048248?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Advertising ID (AAID) and device identifiers
 
-> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.advertising-id`). YAML `reviewed_on` is 2026-10-23; the opening line says reviewed 2026-10-22. Those snapshot dates are not a policy change. It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` uses the YAML review date; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The Chinese source file’s Advertising ID Help URL is `hl=zh-Hans`. The snapshot does not record a failed `hl=zh-CN` fetch of that primary Help article, and it does not record a checked difference between a Chinese official page and the English page. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. Current Play rules in the snapshot are the consolidated Developer Program Policy effective 2026-09-30. That date has passed and is the current text. The 2021/2022 rollout timeline on the Help page is historical, not an upcoming deadline. The Android unique-identifier guide lists a last update of 2026-10-16, the App Set ID guide lists 2026-10-21, and `AdvertisingIdClient.Info` lists an update on 2026-01-27. Those are Android or API-reference page dates, not future Play effective dates. No future Play AAID deadline is recorded. Play’s purpose, association, reset, opt-out, and disclosure rules for AAID are `normative`. AdvertisingIdClient, manifest merge, App Set ID, Firebase, and Play Integrity API material is an implementation note. It does not by itself establish Play eligibility or review approval.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](advertising-id.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `consolidated-policy-2026-09-30-current; Help 2021/2022 timeline is historical` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/6048248?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** This page separates Play's AAID rules from Android implementation guidance. The current rules are in the [consolidated Developer Program Policy effective September 30, 2026](https://support.google.com/googleplay/android-developer/answer/18258653?hl=en). The [Advertising ID Help page](https://support.google.com/googleplay/android-developer/answer/6048248?hl=en) still contains its 2021/2022 rollout timeline; those dates are historical, not upcoming deadlines.
 
@@ -138,3 +144,17 @@ Recursive boundary: This section now follows the relevant call path from Familie
 5. Retain SDK versions, permission results, consent states, test evidence, and Play Console notices for review or appeal.
 
 Related topics: [Ads and promotion](../ads-and-advertising/ads-and-advertising.en-US.md) · [User Data](../user-data/user-data.en-US.md) · Android privacy checklist ([Android Privacy Checklist, Permission Minimization, and Data Protection](../android-privacy-checklist/android-privacy-checklist.en-US.md)) · [Age restrictions and child safety](../age-restricted-child-safety/age-restricted-child-safety.en-US.md) · Third-party SDKs ([Google Play third-party SDK requirements and safe integration](../sdk-requirements/sdk-requirements.en-US.md))
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.advertising-id`). YAML `reviewed_on` is 2026-10-23; the opening line says reviewed 2026-10-22. Those snapshot dates are not a policy change. It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` uses the YAML review date; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The Chinese source file’s Advertising ID Help URL is `hl=zh-Hans`. The snapshot does not record a failed `hl=zh-CN` fetch of that primary Help article, and it does not record a checked difference between a Chinese official page and the English page. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. Current Play rules in the snapshot are the consolidated Developer Program Policy effective 2026-09-30. That date has passed and is the current text. The 2021/2022 rollout timeline on the Help page is historical, not an upcoming deadline. The Android unique-identifier guide lists a last update of 2026-10-16, the App Set ID guide lists 2026-10-21, and `AdvertisingIdClient.Info` lists an update on 2026-01-27. Those are Android or API-reference page dates, not future Play effective dates. No future Play AAID deadline is recorded. Play’s purpose, association, reset, opt-out, and disclosure rules for AAID are `normative`. AdvertisingIdClient, manifest merge, App Set ID, Firebase, and Play Integrity API material is an implementation note. It does not by itself establish Play eligibility or review approval.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.advertising-id
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

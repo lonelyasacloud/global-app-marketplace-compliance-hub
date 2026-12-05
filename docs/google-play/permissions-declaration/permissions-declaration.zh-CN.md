@@ -6,21 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current-as-reviewed
 regions: [global]
 topics: [play-console, permissions, declaration, review, release]
-snapshot_id: play.permissions-declaration
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9214102?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9214102?hl=zh-CN"
-effective_date: "current-as-reviewed"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9214102?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9214102?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Play Console 权限声明与审核
 
-> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.permissions-declaration`，核对日 2026-10-22），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照记录英文帮助页正文和简体中文页都已打开，主体链接一致；没有把这篇主帮助页记为抓取失败。所链的敏感权限页面预告位置与联系人变更于 2027-01-27 生效；这些是未来变更，不是当前申报表规则，日期必须分开。Play Academy 课程直链返回 Cache miss，快照不根据标题推断课程内容。本页描述 Play Console 的权限声明与审核步骤。证据等级：`operational`。它不替代相应的权限政策。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](permissions-declaration.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **生效日：** `current-as-reviewed` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9214102?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9214102?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** 高风险或敏感权限（例如 SMS、通话记录、后台位置等）的申请会在发布流程中审核。符合技术条件不等于获批；按 Console 当前表单和适用专项政策提交材料。
 
@@ -137,3 +143,17 @@ risk: medium
 本文按官方中英文帮助页正文整理触发表单的条件、全部七步、测试轨道影响、审核时间、紧急发布路径和 Publishing API 用户流程，并逐项记录了正文的 11 个外部目标、1 个页内锚点及 28 个侧栏同级目标。正文目标均已打开、重定向核实或明确标记为课程缓存不可读；侧栏中有四个本次点击遇到抓取错误的页面，均有独立完整正文审计。**后代链接并未无限递归闭合**：优先补充仍部分覆盖的后台位置表单/最佳实践、Android App Bundle 技术分支及游戏服务目录；账号登录页、课程和更深 API 示例须保留访问边界。
 
 此文为结构化双语改写，不逐字镜像官方原文；以官方来源和 Console 实际表单为准。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.permissions-declaration`，核对日 2026-10-22），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照记录英文帮助页正文和简体中文页都已打开，主体链接一致；没有把这篇主帮助页记为抓取失败。所链的敏感权限页面预告位置与联系人变更于 2027-01-27 生效；这些是未来变更，不是当前申报表规则，日期必须分开。Play Academy 课程直链返回 Cache miss，快照不根据标题推断课程内容。本页描述 Play Console 的权限声明与审核步骤。证据等级：`operational`。它不替代相应的权限政策。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.permissions-declaration
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

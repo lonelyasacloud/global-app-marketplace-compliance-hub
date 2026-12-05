@@ -26,7 +26,7 @@ class CheckLinksTests(unittest.TestCase):
         self.assertEqual(len(errors), 1)
         self.assertIn("missing.md", errors[0])
 
-    def test_ignores_same_page_anchors_and_code_blocks(self):
+    def test_ignores_same_page_anchors_and_code_blocks_by_default(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "index.md").write_text(
@@ -38,7 +38,36 @@ class CheckLinksTests(unittest.TestCase):
 
         self.assertEqual(errors, [])
 
+    def test_validates_heading_anchors_when_enabled(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "topic.md").write_text("# Core Rules / 核心规则\n", encoding="utf-8")
+            (root / "index.md").write_text(
+                "[ok](topic.md#core-rules--核心规则) [bad](topic.md#nonexistent)\n",
+                encoding="utf-8",
+            )
+
+            errors = check_links.check_tree(root, check_anchors=True)
+
+        self.assertEqual(len(errors), 1)
+        self.assertIn("#nonexistent", errors[0])
+
+    def test_flags_accidental_cross_locale_link_but_allows_pair_switch(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "a.zh-CN.md").write_text(
+                "[Switch](a.en-US.md) [Wrong](b.en-US.md)\n",
+                encoding="utf-8",
+            )
+            (root / "a.en-US.md").write_text("# A\n", encoding="utf-8")
+            (root / "b.en-US.md").write_text("# B\n", encoding="utf-8")
+            (root / "b.zh-CN.md").write_text("# B zh\n", encoding="utf-8")
+
+            errors = check_links.check_tree(root, check_locale_consistency=True)
+
+        self.assertEqual(len(errors), 1)
+        self.assertIn("cross-locale link", errors[0])
+
 
 if __name__ == "__main__":
     unittest.main()
-

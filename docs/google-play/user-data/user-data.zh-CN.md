@@ -6,21 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current-policy
 regions: [global]
 topics: [user-data, privacy, sdk, consent, data-safety, account-deletion]
-snapshot_id: play.user-data
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/10144311?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/10144311?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # 用户数据（User Data）
 
-> **导入说明（Google batch 1）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写摘要，不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向本批六个专题的相对链接已改到本仓库路径。 快照记录可读的简体中文官方入口为 `hl=zh-Hans`。本页中文是编辑改写，不是该官方中文页的逐字文本。2026-10-24 再次请求时，英文返回 HTTP 429、中文路由返回 HTTP 500；快照没有把这次失败推断为正文变更，因为同日更早一次完整读取已经完成。醒目披露最佳实践子页在快照中被标为建议，强制要求仍以 User Data 政策为准。证据等级：`normative`；该最佳实践子页为 operational 建议。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](user-data.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本页覆盖官方页面的主要政策章节，采用中文改写；不替代官方全文。页面中的技术实现链接和帮助页后代仍在递归清单中持续补录。
 
@@ -120,6 +126,9 @@ App Set ID 可用于分析或防欺诈等必要、非广告用途；不得用于
 
 ## 正文直链与后代核验
 
+<details>
+<summary>🔗 点击展开正文直链与后代核验明细（Direct Link & Descendant Audit）</summary>
+
 以下按当前 User Data 正文中的政策相关直链归类。重复锚点仍按来源边保留；通用 Help 侧栏和页脚控件不混入正文。访问状态、精确 URL 与受限原因以逐 URL 来源台账为准。
 
 | 正文直链 / 目标页 | 与 User Data 的关系及后代状态 |
@@ -145,13 +154,15 @@ User Data 帮助页还有 7 项政策导航。父级[Privacy, Deception and Devi
 | --- | --- | --- |
 | [User Data（当前页）](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en) | 本专题；父目录中的当前政策入口。 | 正文已完整核对并有双语摘要；正文链接另见上表。 |
 | [Permissions and APIs that Access Sensitive Information](https://support.google.com/googleplay/android-developer/answer/16558241?hl=en) | 规定受限权限如何访问用户数据；见[敏感权限专题](../sensitive-permissions/sensitive-permissions.zh-CN.md)。 | 英文正文已完整打开；联系人/位置预览及重点后代已互链，其他直接链接和 Android 技术后代仍部分覆盖。 |
-| [Device and Network Abuse](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en) | 补充设备、网络与数据滥用边界；见设备与网络滥用专题。 | 正文已完整核对，17 个直接政策/技术目标已登记；更深 Android 实现后代仍部分覆盖。 |
-| [Deceptive Behavior](https://support.google.com/googleplay/android-developer/answer/17006354?hl=en) | 覆盖误导性界面、功能和数据处理表述；见欺骗性行为专题。 | 正文已完整打开，11 次锚点/10 个不同目标已登记；目标页后代仍部分覆盖。 |
-| [Misrepresentation](https://support.google.com/googleplay/android-developer/answer/9888689?hl=en) | 涉及身份、功能、来源和关系的虚假陈述；见虚假陈述专题。 | 正文已完整打开；未发现独立政策正文外链，侧栏另行记录。 |
+| [Device and Network Abuse](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en) | 补充设备、网络与数据滥用边界；见[设备与网络滥用专题](../device-and-network-abuse/device-and-network-abuse.zh-CN.md)。 | 正文已完整核对，17 个直接政策/技术目标已登记；更深 Android 实现后代仍部分覆盖。 |
+| [Deceptive Behavior](https://support.google.com/googleplay/android-developer/answer/17006354?hl=en) | 覆盖误导性界面、功能和数据处理表述；见[欺骗性行为专题](../deceptive-behavior/deceptive-behavior.zh-CN.md)。 | 正文已完整打开，11 次锚点/10 个不同目标已登记；目标页后代仍部分覆盖。 |
+| [Misrepresentation](https://support.google.com/googleplay/android-developer/answer/9888689?hl=en) | 涉及身份、功能、来源和关系的虚假陈述；见[虚假陈述专题](../misrepresentation/misrepresentation.zh-CN.md)。 | 正文已完整打开；未发现独立政策正文外链，侧栏另行记录。 |
 | [Google Play's Target API Level Policy](https://support.google.com/googleplay/android-developer/answer/16561298?hl=en) | 版本门槛影响敏感权限政策/实现所依赖的平台 API；见[目标 API 专题](../target-api/target-api-level.zh-CN.md)。 | 英文正文及侧栏已核对；简体中文官方入口不可读，API/设备形态后代仍部分覆盖。 |
-| [Preview: Permissions and APIs that Access Sensitive Information](https://support.google.com/googleplay/android-developer/answer/16909972?hl=en) | 2026 年 4 月政策预览；将联系人和位置变化标为 2027-01-27 生效，不能与当前条文混为一谈；见联系人与位置专题。 | 预览正文已完整打开并摘要；联系人选择器、Location Button 和申报/审核关系已核对，Android API/样例后代仍部分覆盖。 |
+| [Preview: Permissions and APIs that Access Sensitive Information](https://support.google.com/googleplay/android-developer/answer/16909972?hl=en) | 2026 年 4 月政策预览；将联系人和位置变化标为 2027-01-27 生效，不能与当前条文混为一谈；见[联系人与位置专题](../contacts-location-permissions/contacts-location-permissions.zh-CN.md)。 | 预览正文已完整打开并摘要；联系人选择器、Location Button 和申报/审核关系已核对，Android API/样例后代仍部分覆盖。 |
 
 父级目录的其他直接链接也逐项核对：它的 [Google Play Policy 视频](https://www.youtube.com/watch?v=zMHv1yH7C4E)抓取失败，未取得可用字幕；[Help Community](https://support.google.com/googleplay/android-developer/community?hl=en)已打开为动态社区首页，帖子会变化且不是权威政策文本；[Contact us](https://support.google.com/googleplay/android-developer/gethelp)会跳转到 Play Console 账号内支持页，需登录，未提交请求。上述导航和支持入口与政策正文分开标注。直接目标页中的技术、课程、动态法律目录和账号专属 Console 后代仍按可访问范围递进核验，不声称无限递归闭合。
+
+</details>
 
 ## 与合并版开发者计划政策交叉核对
 
@@ -168,14 +179,28 @@ User Data 帮助页还有 7 项政策导航。父级[Privacy, Deception and Devi
 ## 关联页面
 
 - [Data safety 表单](../data-safety/data-safety.zh-CN.md)
-- 第三方 SDK 要求与安全集成
+- [第三方 SDK 要求与安全集成](../sdk-requirements/sdk-requirements.zh-CN.md)
 - [敏感权限与 API](../sensitive-permissions/sensitive-permissions.zh-CN.md)
-- 健康应用、健康数据与 Health Connect
+- [健康应用、健康数据与 Health Connect](../health-apps-and-health-connect/health-apps-and-health-connect.zh-CN.md)
 - [账号删除](../account-deletion/account-deletion.zh-CN.md) · [账号删除要求](https://support.google.com/googleplay/android-developer/answer/13327111?hl=zh-CN)
-- 用户数据政策的外部法律与参考资源：醒目披露最佳实践、CNIL 移动应用建议、DPF 和 Google Controller Terms 的关系与访问边界
+- [用户数据政策的外部法律与参考资源](../user-data-policy-references/user-data-policy-references.zh-CN.md)：醒目披露最佳实践、CNIL 移动应用建议、DPF 和 Google Controller Terms 的关系与访问边界
 - [开发者计划合并政策](../developer-program-policy/developer-program-policy.zh-CN.md)
 - 官方：[用户数据（简体中文）](https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans) · [User Data (English)](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en)
 
 ## 覆盖说明
 
 主要政策章节和高相关直接参考页已整理；参见用户数据外部参考专题。Android 通用 API、CNIL 98 页指南的全部非政策细节、DPF 动态页面及参与者核验、Controller Terms 历史 PDF 中的失败目标、法律后代和更深层站点链接仍部分未覆盖，按逐 URL 台账标注；不据未读页面标题推断内容。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 1）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写摘要，不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向本批六个专题的相对链接已改到本仓库路径。 快照记录可读的简体中文官方入口为 `hl=zh-Hans`。本页中文是编辑改写，不是该官方中文页的逐字文本。2026-10-24 再次请求时，英文返回 HTTP 429、中文路由返回 HTTP 500；快照没有把这次失败推断为正文变更，因为同日更早一次完整读取已经完成。醒目披露最佳实践子页在快照中被标为建议，强制要求仍以 User Data 政策为准。证据等级：`normative`；该最佳实践子页为 operational 建议。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.user-data
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: current-policy
 regions: [global]
 topics: [ads, app-promotion, ad-fraud, advertising-id, monetization, better-ads]
-snapshot_id: play.ads-and-advertising
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9857753?hl=en"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9857753?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Ads and Promotion
 
-> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.ads-and-advertising`, YAML `reviewed_on` 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The snapshot YAML records `hl=zh-CN` source URLs for Ads, App Promotion, and Ad Fraud, and `hl=zh-Hans` for the Advertising ID Help page and, in the Chinese file, the Better Ads Experiences explainer. The body review reopened the English Ads Help article. The snapshot does not record a failed `hl=zh-CN` fetch of the primary Ads article, and it does not record a line-by-line check of a Chinese official Ads page against English. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded for the Play Ads policy itself. The Coalition for Better Ads says adopters should not treat its 2026 web-standards update as live before 2026-05-15. That date is an external industry schedule, not a Google Play deadline or a Play policy change. CBA standards, research, the short-video “first six seconds / first 5 seconds” discrepancy, and the IAB guides are industry material. They do not replace Play Ads text, and web ad-density thresholds are not native-app Play limits. AdMob invalid-traffic and account actions are a separate monetization-account system, not Play app removal or suspension. The Play Ads obligations on this page are `normative`. Android and ad-SDK implementation, and the external standards, are implementation or industry notes.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](ads-and-advertising.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9857753?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Sources and scope
 
@@ -141,3 +147,17 @@ One historical inconsistency appears in CBA short-video materials: the 2020 pres
 - CBA's [contact](https://www.betterads.org/contact/), [about](https://www.betterads.org/about/), [privacy](https://www.betterads.org/privacy/), and [sitemap](https://www.betterads.org/sitemap/) pages were opened; they describe organizational/site governance. [Google Publisher Policies](https://support.google.com/publisherpolicies/answer/11127848?hl=en) are a separate product policy for publishers and Google-served ads; they must not be conflated with Play app review. Its glossary target was blocked by anti-bot protection.
 
 Per-URL access, partial-reading, cache/login/anti-bot states are in the source audit (snapshot: `../source-page-audit.csv`, not imported in this repository). Relationships and remaining open descendants are in recursive graph §4.77 (snapshot: `../google-play-policy-link-graph-en.md`, not imported in this repository). Other CBA blog posts, headers/footers, registrant data, search results, and every navigation link on third-party sites remain outside the claim of exhaustive closure.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.ads-and-advertising`, YAML `reviewed_on` 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The snapshot YAML records `hl=zh-CN` source URLs for Ads, App Promotion, and Ad Fraud, and `hl=zh-Hans` for the Advertising ID Help page and, in the Chinese file, the Better Ads Experiences explainer. The body review reopened the English Ads Help article. The snapshot does not record a failed `hl=zh-CN` fetch of the primary Ads article, and it does not record a line-by-line check of a Chinese official Ads page against English. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded for the Play Ads policy itself. The Coalition for Better Ads says adopters should not treat its 2026 web-standards update as live before 2026-05-15. That date is an external industry schedule, not a Google Play deadline or a Play policy change. CBA standards, research, the short-video “first six seconds / first 5 seconds” discrepancy, and the IAB guides are industry material. They do not replace Play Ads text, and web ad-density thresholds are not native-app Play limits. AdMob invalid-traffic and account actions are a separate monetization-account system, not Play app removal or suspension. The Play Ads obligations on this page are `normative`. Android and ad-SDK implementation, and the external standards, are implementation or industry notes.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.ads-and-advertising
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

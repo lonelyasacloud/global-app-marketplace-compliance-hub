@@ -1,49 +1,77 @@
 # Global App Marketplace Compliance Hub
 
-[简体中文](README.zh-CN.md) · [Bilingual root entry](README.md)
+🌐 **Language:** [简体中文](README.zh-CN.md) · [Bilingual Overview](README.md)
 
-A bilingual, source-backed knowledge base for global mobile app marketplace compliance across Apple App Store and Google Play.
+[![Validate knowledge base](https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/actions/workflows/validate-docs.yml/badge.svg)](https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/actions/workflows/validate-docs.yml)
+[![Policy radar & source health](https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/actions/workflows/source-health.yml/badge.svg)](https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/actions/workflows/source-health.yml)
+[![License: CC BY 4.0 & MIT](https://img.shields.io/badge/License-CC%20BY%204.0%20%26%20MIT-blue.svg)](LICENSE)
 
-## Start here
+A source-backed, bilingual compliance knowledge base for global mobile app releases across **Apple App Store** and **Google Play**—designed for native GitHub reading, fast navigation, deterministic validation, and continuous upstream policy monitoring.
 
-- [Knowledge-base map](docs/navigation/knowledge-base-map.en-US.md)
-- [Pre-submission quick check](docs/operations/pre-submission/quick-check.en-US.md)
-- [Apple App Store map](docs/apple-app-store/README.en-US.md)
-- [Google Play map](docs/google-play/README.en-US.md)
-- [Shared controls](docs/shared/README.en-US.md)
-- [Regional requirements](docs/regions/README.en-US.md)
-- [Rejection and appeals](docs/operations/rejection-and-appeals/README.en-US.md)
+> [!IMPORTANT]
+> **Scope & Disclaimer:** This repository provides original operational summaries, release checklists, and official source navigation. It does **not** replace live Apple, Google, regulatory, or legal texts, and it does **not** guarantee review approval. Always re-open the linked primary source before making a release decision.
 
-## What this repository contains
+---
 
-- Original operational summaries, not copied policy text.
-- Official-source navigation and dated evidence boundaries.
-- Release checklists, deadlines, source records, and bilingual topic pairs.
-- Automated validation, local-link checking, coverage reporting, and scheduled source-health review.
+## 🚀 Start Here by Scenario
 
-The current content set contains 128 localized topic pairs plus localized design and implementation records. The snapshots are evidence inventories, not live-policy guarantees; re-open the current official source before making a release decision.
+| Your current task | Recommended entry |
+| --- | --- |
+| Explore the hub for the first time | [Knowledge-Base Map](docs/navigation/knowledge-base-map.en-US.md) · [Docs Root](docs/README.en-US.md) |
+| Run a final check before app submission | [Pre-Submission Quick Check](docs/operations/pre-submission/quick-check.en-US.md) |
+| Compare iOS & Android obligations side by side | [Shared Controls & Cross-Platform Matrices](docs/shared/README.en-US.md) |
+| Look up Apple App Store review & privacy rules | [Apple App Store Categorized Map](docs/apple-app-store/README.en-US.md) |
+| Look up Google Play policies, permissions & Console rules | [Google Play 7-Domain Categorized Map](docs/google-play/README.en-US.md) |
+| Check regional rules (China mainland, EU, US, Brazil) | [Regional Compliance Maps](docs/regions/README.en-US.md) |
+| Respond to an app rejection, warning, or enforcement | [Rejection & Appeals Playbook](docs/operations/rejection-and-appeals/README.en-US.md) |
+| Track upcoming effective dates and migration windows | [Policy Deadlines & Previews](docs/operations/deadlines/README.en-US.md) |
 
-## Governance
+---
 
-- [Coverage and gap matrix](docs/governance/content-coverage-and-gap-matrix.en-US.md)
-- [Quality gates and automation](docs/governance/quality-gates-and-automation.en-US.md)
-- [Release readiness](docs/governance/release-readiness.en-US.md)
-- [Source and editorial policy](docs/governance/source-and-editorial-policy.en-US.md)
-- [Operations upgrade design](docs/superpowers/specs/2026-12-05-knowledge-base-operations-upgrade-design.en-US.md)
-- [Implementation plan](docs/superpowers/plans/2026-12-05-knowledge-base-operations-upgrade.en-US.md)
+## 🗂️ Repository Directory Guide
 
-## Quality gates
+- **[docs/apple-app-store/](docs/apple-app-store/README.en-US.md)** — App Review Guidelines summary, Privacy Manifest, Required Reason API, App Privacy Details, ATT, In-App Purchase, auto-renewable subscriptions, external purchase, account deletion, children/UGC, age ratings, regional terms, and submission workflows.
+- **[docs/google-play/](docs/google-play/README.en-US.md)** — Organized into 7 domains covering the Developer Distribution Agreement, Consolidated Policy, User Data, Data Safety, sensitive permissions, Play Billing & external links, child safety & Families, Play Console & publishing, appeals, and historical policy archives.
+- **[docs/shared/](docs/shared/README.en-US.md)** — Cross-platform privacy baseline plus side-by-side crosswalks for Privacy Details ↔ Data Safety, dual-store account deletion, and billing/external-purchase rules.
+- **[docs/regions/](docs/regions/README.en-US.md)** — Jurisdictional release maps for China mainland (keeping official ICP rules separate from community-recorded case paths), the European Union, the United States, and Brazil.
+- **[docs/operations/](docs/operations/)** — Pre-submission release gate, policy deadline governance, and rejection/appeal response workflows.
+- **[docs/governance/](docs/governance/)** — [Source & Editorial Policy](docs/governance/source-and-editorial-policy.en-US.md), [Coverage & Gap Matrix](docs/governance/content-coverage-and-gap-matrix.en-US.md), [Quality Gates & Automation](docs/governance/quality-gates-and-automation.en-US.md), and [Release Readiness](docs/governance/release-readiness.en-US.md).
+- **[data/](data/)** — Human-readable [Source Registry](data/sources/source-registry.md), upstream policy watch definitions (`data/watch/`), and baseline snapshot inventories.
+- **[scripts/](scripts/)** — Zero-dependency Python 3.12 tools for metadata validation, local link & anchor verification, GitHub UX normalization, index generation, coverage reporting, and upstream policy change detection.
+
+---
+
+## 🏷️ Authority & Evidence Model
+
+Every topic is maintained as a `.zh-CN.md` / `.en-US.md` pair with a stable `id`, check date (`kb_checked_at`), next review date (`review_due`), `risk`, and `authority`:
+
+- `normative`: Current binding official platform rule or developer agreement.
+- `operational`: Official Console help, declaration steps, or workflow guidance.
+- `regulatory`: Statute, regulation, or supervisory authority guidance.
+- `implementation-note`: Official Android/Apple engineering guidance (not policy eligibility).
+- `community`: Practitioner case evidence used for test discovery only.
+- `historical`: Archived change notices or retired programs.
+- `editorial`: Curated maps, comparison tables, and repository governance docs.
+
+---
+
+## 🛡️ Quality Gates & Upstream Policy Watch
+
+Run deterministic offline checks before opening a pull request:
 
 ```bash
-python3 scripts/validate_kb.py
-python3 scripts/check_links.py --root docs
 python3 -m unittest discover -s tests -v
-mkdocs build --strict
+python3 scripts/validate_kb.py
+python3 scripts/check_links.py --root .
+python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 ```
 
-Read [CONTRIBUTING.en-US.md](CONTRIBUTING.en-US.md) before adding or changing content. This project is operational guidance, not legal advice or an approval guarantee.
+Scheduled runs of `scripts/watch_upstream.py` (`.github/workflows/source-health.yml`) monitor Apple Developer News RSS, App Review Guidelines, Google Play policy announcements/deadlines, normalized upstream fingerprints, and local `review_due` queues—publishing Job Summaries and opening deduplicated review issues when upstream changes are detected.
 
-## Official starting points
+Read [CONTRIBUTING.en-US.md](CONTRIBUTING.en-US.md) and [SECURITY.md](SECURITY.md) before contributing.
 
-- [Apple App Review Guidelines](https://developer.apple.com/app-store/review/guidelines/)
-- [Google Play Developer Policy Center](https://play.google.com/about/developer-content-policy/)
+---
+
+## About LonelyCloud Labs
+
+Initiated and maintained by **LonelyCloud Labs**, an independent software and research lab focused on privacy compliance, regulatory research, and practical developer tools. Licensed under [CC BY 4.0 & MIT](LICENSE).

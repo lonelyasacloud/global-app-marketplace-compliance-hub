@@ -6,21 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current-as-reviewed on 2026-10-22; no 2027-01-27
 regions: [global]
 topics: [play-console, users, permissions, account-access, audit]
-snapshot_id: play.console-user-permissions
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9844686?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9844686?hl=zh-CN"
-effective_date: "current-as-reviewed on 2026-10-22; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9844686?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9844686?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Play Console Users, Permissions, and Access Auditing
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.console-user-permissions`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-22. The English Help article was opened. The `hl=zh-CN` URL could not be accessed, so the Chinese hub text is an editorial paraphrase and is not a line-by-line check of a Chinese official page. That access failure is not a policy change. The source records `effective_date: current-as-reviewed`. No 2027-01-27 date is recorded. An organization-verification PDF is offered in Simplified Chinese, English, Japanese, Korean, and Brazilian Portuguese. The snapshot opened the entry and did not reproduce the PDF’s internal steps. The developer-account settings directory page fetch failed. This page is operational Console access guidance. It is not a Developer Program Policy and it does not prove an account’s live grants. Play app permissions declarations remain a separate topic.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](play-console-user-permissions.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `current-as-reviewed on 2026-10-22; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9844686?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9844686?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: October 22, 2026.** The full English [Add developer account users and manage permissions](https://support.google.com/googleplay/android-developer/answer/9844686?hl=en) Help article was opened and summarized. The Simplified Chinese URL could not be accessed in this review, so the Chinese page is a bilingual paraphrase of the English source, not a claim of line-by-line translation parity. This is an operational Play Console access guide, not a standalone Developer Program Policy or proof of any account's live grants.
 
@@ -124,3 +130,17 @@ This is the [Set up your developer account directory](https://support.google.com
 ## Coverage limits
 
 The current English permissions article, its parseable body links, and the 15-item Help sidebar were checked. Console, Payments, and Developers Console workflows still require sign-in. Play Academy lessons, internal links in the PDF guide, and every descendant of the 14 sibling pages were not recursively exhausted here. Permission labels, account state, and Console UI can change; check the current official article and target account before acting.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.console-user-permissions`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-22. The English Help article was opened. The `hl=zh-CN` URL could not be accessed, so the Chinese hub text is an editorial paraphrase and is not a line-by-line check of a Chinese official page. That access failure is not a policy change. The source records `effective_date: current-as-reviewed`. No 2027-01-27 date is recorded. An organization-verification PDF is offered in Simplified Chinese, English, Japanese, Korean, and Brazilian Portuguese. The snapshot opened the entry and did not reproduce the PDF’s internal steps. The developer-account settings directory page fetch failed. This page is operational Console access guidance. It is not a Developer Program Policy and it does not prove an account’s live grants. Play app permissions declarations remain a separate topic.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.console-user-permissions
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

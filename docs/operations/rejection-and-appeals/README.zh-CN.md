@@ -9,12 +9,22 @@ review_due: 2027-01-05
 regions: [global]
 topics: [review, rejection, appeals, evidence]
 source_url: https://developer.apple.com/cn/app-store/review/
-coverage_status: operational-index
+coverage_status: editorial-index
 risk: high
 owner: release
 ---
 
 # 拒审与申诉
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](README.en-US.md) · 📍 **导航：** [文档目录](../../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-05` · **下次复核：** `2027-01-05` · **官方入口：** [主来源](https://developer.apple.com/cn/app-store/review/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 首次响应
 

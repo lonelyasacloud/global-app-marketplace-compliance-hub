@@ -6,59 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current listing guidance; metadata policy is normative; no 2027-01-27
 regions: [global]
 topics: [store-listing, metadata, screenshots, preview-video, best-practices]
-snapshot_id: play.store-listing-best-practices
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/13393723?hl=en"
-source_url_metadata: "https://support.google.com/googleplay/android-developer/answer/9898842?hl=en"
-source_url_preview_assets: "https://support.google.com/googleplay/android-developer/answer/9866151?hl=en"
-source_url_categories: "https://support.google.com/googleplay/android-developer/answer/9859673?hl=en"
-source_url_custom_listings: "https://support.google.com/googleplay/android-developer/answer/9867158?hl=en"
-source_url_custom_audiences: "https://support.google.com/googleplay/android-developer/answer/15854918?hl=en"
-source_url_grouping_api: "https://support.google.com/googleplay/android-developer/answer/14840298?hl=en"
-source_url_grouping_integration: "https://support.google.com/googleplay/android-developer/answer/15239759?hl=en"
-source_url_premium_growth_tools: "https://google.play/business/guides/premium-growth-tools/"
-source_url_promotional_content: "https://google.play/business/programs/promotionalcontent/"
-source_url_target_audience: "https://support.google.com/googleplay/android-developer/answer/9867159?hl=en"
-source_url_store_listing_policy_topic: "https://support.google.com/googleplay/android-developer/topic/9877064?hl=en"
-source_url_test_tracks: "https://support.google.com/googleplay/android-developer/answer/9845334?hl=en"
-source_url_icon_specifications: "https://developer.android.com/distribute/google-play/resources/icon-design-specifications?hl=en"
-source_url_adaptive_quality: "https://developer.android.com/docs/quality-guidelines/adaptive-app-quality?hl=en"
-source_url_automotive: "https://developer.android.com/training/cars?hl=en"
-source_url_automotive_emulator: "https://developer.android.com/training/cars/testing/emulator?hl=en"
-source_url_youtube_spatial_360: "https://support.google.com/youtube/answer/6178631?hl=en"
-source_url_youtube_3d: "https://support.google.com/youtube/answer/7278886?hl=en"
-source_url_unity_movie_recorder: "https://docs.unity3d.com/Packages/com.unity.recorder@2.4/manual/RecorderMovie.html"
-source_url_youtube_disable_ads: "https://support.google.com/youtube/answer/6332943?hl=en"
-source_url_youtube_privacy: "https://support.google.com/youtube/answer/157177?hl=en"
-source_url_youtube_embed: "https://support.google.com/youtube/answer/6301625?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/13393723?hl=zh-CN"
-source_url_metadata_zh: "https://support.google.com/googleplay/android-developer/answer/9898842?hl=zh-CN"
-source_url_preview_assets_zh: "https://support.google.com/googleplay/android-developer/answer/9866151?hl=zh-CN"
-source_url_categories_zh: "https://support.google.com/googleplay/android-developer/answer/9859673?hl=zh-CN"
-source_url_custom_listings_zh: "https://support.google.com/googleplay/android-developer/answer/9867158?hl=zh-CN"
-source_url_target_audience_zh: "https://support.google.com/googleplay/android-developer/answer/9867159?hl=zh-CN"
-source_url_store_listing_policy_topic_zh: "https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN"
-source_url_test_tracks_zh: "https://support.google.com/googleplay/android-developer/answer/9845334?hl=zh-CN"
-source_url_icon_specifications_zh: "https://developer.android.com/distribute/google-play/resources/icon-design-specifications?hl=zh-cn"
-source_url_adaptive_quality_zh: "https://developer.android.com/docs/quality-guidelines/adaptive-app-quality?hl=zh-cn"
-source_url_automotive_zh: "https://developer.android.com/training/cars?hl=zh-cn"
-source_url_automotive_emulator_zh: "https://developer.android.com/training/cars/testing/emulator?hl=zh-cn"
-source_url_youtube_spatial_360_zh: "https://support.google.com/youtube/answer/6178631?hl=zh-CN"
-source_url_youtube_3d_zh: "https://support.google.com/youtube/answer/7278886?hl=zh-CN"
-source_url_youtube_disable_ads_zh: "https://support.google.com/youtube/answer/6332943?hl=zh-CN"
-source_url_youtube_privacy_zh: "https://support.google.com/youtube/answer/157177?hl=zh-CN"
-source_url_youtube_embed_zh: "https://support.google.com/youtube/answer/6301625?hl=zh-CN"
-effective_date: "current listing guidance; metadata policy is normative; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/13393723?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/13393723?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Store Listing and Asset Best Practices
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.store-listing-best-practices`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-24. The English file uses `hl=en`. The Chinese source file records `hl=zh-CN` for the best-practices article, metadata, preview assets, categories, custom listings, target audience, the store-listing topic, test tracks, and several YouTube pages. The body records reopening the English preview-assets page. The snapshot does not record a line-by-line check of those `hl=zh-CN` routes or a failed fetch of the primary best-practices `hl=zh-CN` page. The Chinese hub text is an editorial paraphrase. Custom listings were reopened in English on 2026-10-23. A YouTube policy video on the intellectual-property directory failed to fetch. No 2027-01-27 date is recorded. The metadata policy is `normative`. Mandatory asset specifications are operational requirements; missing them can lead to removal or suspension. “Highly recommended” guidance and device-format instructions are implementation notes and do not by themselves remove a listing. Uploading assets grants the promotional license described in the Developer Distribution Agreement. This page is not an exhaustive policy list.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](store-listing-best-practices.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `current listing guidance; metadata policy is normative; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/13393723?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/13393723?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 For the end-to-end checklist across store listing, reviewer access, testing, and rejection remediation, see [App publishing readiness and best practices](../app-publishing-readiness/app-publishing-readiness.en-US.md). This topic expands on listing copy, image/video assets, and device-specific specifications.
 
@@ -130,3 +98,55 @@ The following sources are one layer below the “Add preview assets” page. The
 5. Preview each supported device form factor, including large screens, Wear OS, TV, cars, and XR; these display and specification rules can change.
 
 This is a bilingual paraphrase, not a verbatim full-text copy. Check current official pages and Play Console for audience, ratings, rights, and account-specific upload requirements.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.store-listing-best-practices`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-24. The English file uses `hl=en`. The Chinese source file records `hl=zh-CN` for the best-practices article, metadata, preview assets, categories, custom listings, target audience, the store-listing topic, test tracks, and several YouTube pages. The body records reopening the English preview-assets page. The snapshot does not record a line-by-line check of those `hl=zh-CN` routes or a failed fetch of the primary best-practices `hl=zh-CN` page. The Chinese hub text is an editorial paraphrase. Custom listings were reopened in English on 2026-10-23. A YouTube policy video on the intellectual-property directory failed to fetch. No 2027-01-27 date is recorded. The metadata policy is `normative`. Mandatory asset specifications are operational requirements; missing them can lead to removal or suspension. “Highly recommended” guidance and device-format instructions are implementation notes and do not by themselves remove a listing. Uploading assets grants the promotional license described in the Developer Distribution Agreement. This page is not an exhaustive policy list.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.store-listing-best-practices
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_metadata`: [https://support.google.com/googleplay/android-developer/answer/9898842?hl=en](https://support.google.com/googleplay/android-developer/answer/9898842?hl=en)
+- `source_url_preview_assets`: [https://support.google.com/googleplay/android-developer/answer/9866151?hl=en](https://support.google.com/googleplay/android-developer/answer/9866151?hl=en)
+- `source_url_categories`: [https://support.google.com/googleplay/android-developer/answer/9859673?hl=en](https://support.google.com/googleplay/android-developer/answer/9859673?hl=en)
+- `source_url_custom_listings`: [https://support.google.com/googleplay/android-developer/answer/9867158?hl=en](https://support.google.com/googleplay/android-developer/answer/9867158?hl=en)
+- `source_url_custom_audiences`: [https://support.google.com/googleplay/android-developer/answer/15854918?hl=en](https://support.google.com/googleplay/android-developer/answer/15854918?hl=en)
+- `source_url_grouping_api`: [https://support.google.com/googleplay/android-developer/answer/14840298?hl=en](https://support.google.com/googleplay/android-developer/answer/14840298?hl=en)
+- `source_url_grouping_integration`: [https://support.google.com/googleplay/android-developer/answer/15239759?hl=en](https://support.google.com/googleplay/android-developer/answer/15239759?hl=en)
+- `source_url_premium_growth_tools`: [https://google.play/business/guides/premium-growth-tools/](https://google.play/business/guides/premium-growth-tools/)
+- `source_url_promotional_content`: [https://google.play/business/programs/promotionalcontent/](https://google.play/business/programs/promotionalcontent/)
+- `source_url_target_audience`: [https://support.google.com/googleplay/android-developer/answer/9867159?hl=en](https://support.google.com/googleplay/android-developer/answer/9867159?hl=en)
+- `source_url_store_listing_policy_topic`: [https://support.google.com/googleplay/android-developer/topic/9877064?hl=en](https://support.google.com/googleplay/android-developer/topic/9877064?hl=en)
+- `source_url_test_tracks`: [https://support.google.com/googleplay/android-developer/answer/9845334?hl=en](https://support.google.com/googleplay/android-developer/answer/9845334?hl=en)
+- `source_url_icon_specifications`: [https://developer.android.com/distribute/google-play/resources/icon-design-specifications?hl=en](https://developer.android.com/distribute/google-play/resources/icon-design-specifications?hl=en)
+- `source_url_adaptive_quality`: [https://developer.android.com/docs/quality-guidelines/adaptive-app-quality?hl=en](https://developer.android.com/docs/quality-guidelines/adaptive-app-quality?hl=en)
+- `source_url_automotive`: [https://developer.android.com/training/cars?hl=en](https://developer.android.com/training/cars?hl=en)
+- `source_url_automotive_emulator`: [https://developer.android.com/training/cars/testing/emulator?hl=en](https://developer.android.com/training/cars/testing/emulator?hl=en)
+- `source_url_youtube_spatial_360`: [https://support.google.com/youtube/answer/6178631?hl=en](https://support.google.com/youtube/answer/6178631?hl=en)
+- `source_url_youtube_3d`: [https://support.google.com/youtube/answer/7278886?hl=en](https://support.google.com/youtube/answer/7278886?hl=en)
+- `source_url_unity_movie_recorder`: [https://docs.unity3d.com/Packages/com.unity.recorder@2.4/manual/RecorderMovie.html](https://docs.unity3d.com/Packages/com.unity.recorder@2.4/manual/RecorderMovie.html)
+- `source_url_youtube_disable_ads`: [https://support.google.com/youtube/answer/6332943?hl=en](https://support.google.com/youtube/answer/6332943?hl=en)
+- `source_url_youtube_privacy`: [https://support.google.com/youtube/answer/157177?hl=en](https://support.google.com/youtube/answer/157177?hl=en)
+- `source_url_youtube_embed`: [https://support.google.com/youtube/answer/6301625?hl=en](https://support.google.com/youtube/answer/6301625?hl=en)
+- `source_url_metadata_zh`: [https://support.google.com/googleplay/android-developer/answer/9898842?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/9898842?hl=zh-CN)
+- `source_url_preview_assets_zh`: [https://support.google.com/googleplay/android-developer/answer/9866151?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/9866151?hl=zh-CN)
+- `source_url_categories_zh`: [https://support.google.com/googleplay/android-developer/answer/9859673?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/9859673?hl=zh-CN)
+- `source_url_custom_listings_zh`: [https://support.google.com/googleplay/android-developer/answer/9867158?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/9867158?hl=zh-CN)
+- `source_url_target_audience_zh`: [https://support.google.com/googleplay/android-developer/answer/9867159?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/9867159?hl=zh-CN)
+- `source_url_store_listing_policy_topic_zh`: [https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN](https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN)
+- `source_url_test_tracks_zh`: [https://support.google.com/googleplay/android-developer/answer/9845334?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/9845334?hl=zh-CN)
+- `source_url_icon_specifications_zh`: [https://developer.android.com/distribute/google-play/resources/icon-design-specifications?hl=zh-cn](https://developer.android.com/distribute/google-play/resources/icon-design-specifications?hl=zh-cn)
+- `source_url_adaptive_quality_zh`: [https://developer.android.com/docs/quality-guidelines/adaptive-app-quality?hl=zh-cn](https://developer.android.com/docs/quality-guidelines/adaptive-app-quality?hl=zh-cn)
+- `source_url_automotive_zh`: [https://developer.android.com/training/cars?hl=zh-cn](https://developer.android.com/training/cars?hl=zh-cn)
+- `source_url_automotive_emulator_zh`: [https://developer.android.com/training/cars/testing/emulator?hl=zh-cn](https://developer.android.com/training/cars/testing/emulator?hl=zh-cn)
+- `source_url_youtube_spatial_360_zh`: [https://support.google.com/youtube/answer/6178631?hl=zh-CN](https://support.google.com/youtube/answer/6178631?hl=zh-CN)
+- `source_url_youtube_3d_zh`: [https://support.google.com/youtube/answer/7278886?hl=zh-CN](https://support.google.com/youtube/answer/7278886?hl=zh-CN)
+- `source_url_youtube_disable_ads_zh`: [https://support.google.com/youtube/answer/6332943?hl=zh-CN](https://support.google.com/youtube/answer/6332943?hl=zh-CN)
+- `source_url_youtube_privacy_zh`: [https://support.google.com/youtube/answer/157177?hl=zh-CN](https://support.google.com/youtube/answer/157177?hl=zh-CN)
+- `source_url_youtube_embed_zh`: [https://support.google.com/youtube/answer/6301625?hl=zh-CN](https://support.google.com/youtube/answer/6301625?hl=zh-CN)
+
+</details>
+<!-- kb-audit-end -->

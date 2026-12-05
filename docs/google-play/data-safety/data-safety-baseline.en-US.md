@@ -9,12 +9,22 @@ review_due: 2027-02-26
 regions: [global]
 topics: [data-safety, privacy, sdk, disclosure]
 source_url: https://support.google.com/googleplay/android-developer/answer/10144311
-coverage_status: snapshot-summary
-owner: platform-google
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Data Safety Baseline
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](data-safety-baseline.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-11-26` · **Review due:** `2027-02-26` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10144311)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Core principle
 

@@ -6,30 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27
 regions: [global]
 topics: [android-xr, app-quality, privacy, camera, microphone, wearable-devices]
-snapshot_id: play.android-xr-policy
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://developer.android.com/docs/quality-guidelines/android-xr"
-source_url_chinese: "https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn"
-source_url_immersive: "https://developer.android.com/docs/quality-guidelines/android-xr/immersive"
-source_url_immersive_chinese: "https://developer.android.com/docs/quality-guidelines/android-xr/immersive?hl=zh-cn"
-source_url_augmented: "https://developer.android.com/docs/quality-guidelines/android-xr/augmented"
-source_url_devices: "https://developer.android.com/develop/xr/devices"
-source_url_zh: "https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn"
-source_url_english_zh: "https://developer.android.com/docs/quality-guidelines/android-xr"
-source_url_immersive_zh_zh: "https://developer.android.com/docs/quality-guidelines/android-xr/immersive?hl=zh-cn"
-source_url_immersive_en_zh: "https://developer.android.com/docs/quality-guidelines/android-xr/immersive"
-source_url_augmented_en_zh: "https://developer.android.com/docs/quality-guidelines/android-xr/augmented"
-effective_date: "Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27"
-owner: platform-google
+source_url: https://developer.android.com/docs/quality-guidelines/android-xr
+source_url_zh: https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Android XR app quality and policy requirements
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-xr-policy`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. YAML `reviewed_on` is 2026-10-22. The opening line says 2026-10-24. Those snapshot dates are not a policy change. The English Developer Policy Center lists Android XR. The Simplified Chinese policy-center directory in this snapshot has no corresponding entry. English and Simplified Chinese immersive guides were opened. The Chinese augmented-guide target returned a cache miss, so that Chinese summary follows the English official page. That cache miss is not a policy change. The pages show a last-updated date of 2026-10-20 UTC and do not state a separate effective deadline. No 2027-01-27 date is recorded. Android XR App Policies apply alongside general Play policies. Quality checklists are operational guidance and implementation notes, not a new article inside the consolidated Developer Program Policy. Evidence level: Normative for the XR app policies; Operational and Implementation note for quality and emulator guidance.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](android-xr-app-quality-and-policies.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/docs/quality-guidelines/android-xr) · [Simplified Chinese](https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed 2026-10-24.** The English [Google Play Developer Policy Center](https://play.google/developer-content-policy/) lists Android XR under “Other Programs” and links to Android Developers quality guidance. The current Simplified Chinese directory has no corresponding entry. The XR guidance combines form-factor quality checklists with explicit “Android XR App Policies.” It is a platform-specific requirement set linked by the Play policy directory, not a new standalone article in the consolidated Developer Program Policy.
 
@@ -111,3 +108,26 @@ Reopened [Request hardware permissions](https://developer.android.com/develop/xr
 ## Coverage boundary
 
 This topic summarizes the Android XR policy core and important direct descendants in both languages, linking high-impact policy targets to existing topics. It does not expand every Android Developers test case, footnote, navigation link, or SDK/API descendant. The Chinese-localized augmented page failed to fetch. The pages show a last-updated date of October 20, 2026 UTC and do not state a separate effective deadline. Before release, recheck the current sources, target device types, Play Console device filtering, and account-specific policy status.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-xr-policy`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. YAML `reviewed_on` is 2026-10-22. The opening line says 2026-10-24. Those snapshot dates are not a policy change. The English Developer Policy Center lists Android XR. The Simplified Chinese policy-center directory in this snapshot has no corresponding entry. English and Simplified Chinese immersive guides were opened. The Chinese augmented-guide target returned a cache miss, so that Chinese summary follows the English official page. That cache miss is not a policy change. The pages show a last-updated date of 2026-10-20 UTC and do not state a separate effective deadline. No 2027-01-27 date is recorded. Android XR App Policies apply alongside general Play policies. Quality checklists are operational guidance and implementation notes, not a new article inside the consolidated Developer Program Policy. Evidence level: Normative for the XR app policies; Operational and Implementation note for quality and emulator guidance.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.android-xr-policy
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_chinese`: [https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn](https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn)
+- `source_url_immersive`: [https://developer.android.com/docs/quality-guidelines/android-xr/immersive](https://developer.android.com/docs/quality-guidelines/android-xr/immersive)
+- `source_url_immersive_chinese`: [https://developer.android.com/docs/quality-guidelines/android-xr/immersive?hl=zh-cn](https://developer.android.com/docs/quality-guidelines/android-xr/immersive?hl=zh-cn)
+- `source_url_augmented`: [https://developer.android.com/docs/quality-guidelines/android-xr/augmented](https://developer.android.com/docs/quality-guidelines/android-xr/augmented)
+- `source_url_devices`: [https://developer.android.com/develop/xr/devices](https://developer.android.com/develop/xr/devices)
+- `source_url_english_zh`: [https://developer.android.com/docs/quality-guidelines/android-xr](https://developer.android.com/docs/quality-guidelines/android-xr)
+- `source_url_immersive_zh_zh`: [https://developer.android.com/docs/quality-guidelines/android-xr/immersive?hl=zh-cn](https://developer.android.com/docs/quality-guidelines/android-xr/immersive?hl=zh-cn)
+- `source_url_immersive_en_zh`: [https://developer.android.com/docs/quality-guidelines/android-xr/immersive](https://developer.android.com/docs/quality-guidelines/android-xr/immersive)
+- `source_url_augmented_en_zh`: [https://developer.android.com/docs/quality-guidelines/android-xr/augmented](https://developer.android.com/docs/quality-guidelines/android-xr/augmented)
+
+</details>
+<!-- kb-audit-end -->

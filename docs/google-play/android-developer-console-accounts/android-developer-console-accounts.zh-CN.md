@@ -6,40 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: ADC ToS effective 2025-11-11, last updated 2026-03-27 UTC; 20-device and 50-device texts kept separate; no 2027-01-27
 regions: [global]
 topics: [android-developer-console, developer-identity, package-registration, duns, terms-of-service]
-snapshot_id: android.developer-console-accounts
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/android-developer-console/answer/16641416"
-source_url_account_type: "https://support.google.com/android-developer-console/answer/16641046"
-source_url_required_information: "https://support.google.com/android-developer-console/answer/16640818"
-source_url_required_documents: "https://support.google.com/android-developer-console/answer/16501669"
-source_url_distribution: "https://support.google.com/android-developer-console/answer/16640817"
-source_url_limited_distribution: "https://support.google.com/android-developer-console/answer/17131204"
-source_url_package_registration: "https://support.google.com/android-developer-console/answer/16640821"
-source_url_identity_updates: "https://support.google.com/android-developer-console/answer/16641334"
-source_url_add_users: "https://support.google.com/android-developer-console/answer/16642750"
-source_url_verification_overview: "https://support.google.com/android-developer-console/answer/16561738"
-source_url_get_started: "https://support.google.com/android-developer-console/answer/16604405"
-source_url_contact_form: "https://support.google.com/android-developer-console/contact/developer_verification_issue"
-source_url_console_terms: "https://developer.android.com/developer-verification/console/terms"
-source_url_search_console_associations: "https://support.google.com/webmasters/answer/9419894"
-source_url_search_console_add_property: "https://support.google.com/webmasters/answer/34592"
-source_url_payments_settings: "https://payments.google.com/gp/w/home/settings"
-source_url_adc_entry: "https://get.google.com/adc-early-access"
-source_url_phone_format: "https://en.wikipedia.org/wiki/E.164"
-source_url_google_terms: "https://policies.google.com/terms"
-source_url_dnb_lookup: "https://my.dnb.com/lookup"
-source_url_dnb_expedited: "https://www.dnb.com/en-us/marketing/dunsfile.html"
-effective_date: "ADC ToS effective 2025-11-11, last updated 2026-03-27 UTC; 20-device and 50-device texts kept separate; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/android-developer-console/answer/16641416
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Android Developer Console 账号、身份核验与服务条款
 
-> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`android.developer-console-accounts`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-24。两种语言文件引用的 Android Developer Console 帮助 URL 都不带语言参数。快照没有记录已核对的中文官方 ADC 帮助页，也没有记录这些帮助文章的 `hl=zh-CN` 抓取失败。本仓库中文正文是编辑改写。中文本地化的有限分发指南（`hl=zh-cn`，2026-09-30 更新）、指南总览和验证 FAQ 仍写 20 台设备。2026-10-23 更新的英文专用有限分发指南写 50 台。快照中的公开来源没有解释这一冲突。两个数字保持分开，也不能确认某个账号的实际上限。ADC 服务条款自 2025-11-11 起生效，最后更新于 2026-03-27 UTC。两个日期都已过去。本页没有记录 2027-01-27。早期访问入口当时无法公开读取。ADC 帮助是 operational。ADC 条款是使用 ADC 的合同。ADC 用于 Google Play 以外的分发。它不替代 Play Console 要求、Play 开发者分发协议、Play Console 条款或开发者计划政策。Android 开发者验证仍是快照中的独立专题，未导入本仓库。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](android-developer-console-accounts.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `ADC ToS effective 2025-11-11, last updated 2026-03-27 UTC; 20-device and 50-device texts kept separate; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/android-developer-console/answer/16641416)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本专题整理 Android Developer Console（ADC）的建号、身份验证、包名登记和账号条款。它是 Android 开发者验证体系的一部分，和 Google Play 开发者账号及 Play 政策相关，但不是同一套制度。
 
@@ -169,3 +155,37 @@ Search Console 技术方法、帮助侧栏、Google 登录/Console 账号内页�
 - [开始使用 ADC](https://support.google.com/android-developer-console/answer/16604405) · [更新身份资料](https://support.google.com/android-developer-console/answer/16641334) · [添加用户](https://support.google.com/android-developer-console/answer/16642750)
 - [Android developer verification FAQ](https://support.google.com/android-developer-console/answer/16561738) · [地区文件页](https://support.google.com/android-developer-console/answer/16501669)
 - [ADC Terms of Service](https://developer.android.com/developer-verification/console/terms)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`android.developer-console-accounts`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-24。两种语言文件引用的 Android Developer Console 帮助 URL 都不带语言参数。快照没有记录已核对的中文官方 ADC 帮助页，也没有记录这些帮助文章的 `hl=zh-CN` 抓取失败。本仓库中文正文是编辑改写。中文本地化的有限分发指南（`hl=zh-cn`，2026-09-30 更新）、指南总览和验证 FAQ 仍写 20 台设备。2026-10-23 更新的英文专用有限分发指南写 50 台。快照中的公开来源没有解释这一冲突。两个数字保持分开，也不能确认某个账号的实际上限。ADC 服务条款自 2025-11-11 起生效，最后更新于 2026-03-27 UTC。两个日期都已过去。本页没有记录 2027-01-27。早期访问入口当时无法公开读取。ADC 帮助是 operational。ADC 条款是使用 ADC 的合同。ADC 用于 Google Play 以外的分发。它不替代 Play Console 要求、Play 开发者分发协议、Play Console 条款或开发者计划政策。Android 开发者验证仍是快照中的独立专题，未导入本仓库。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: android.developer-console-accounts
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_account_type`: [https://support.google.com/android-developer-console/answer/16641046](https://support.google.com/android-developer-console/answer/16641046)
+- `source_url_required_information`: [https://support.google.com/android-developer-console/answer/16640818](https://support.google.com/android-developer-console/answer/16640818)
+- `source_url_required_documents`: [https://support.google.com/android-developer-console/answer/16501669](https://support.google.com/android-developer-console/answer/16501669)
+- `source_url_distribution`: [https://support.google.com/android-developer-console/answer/16640817](https://support.google.com/android-developer-console/answer/16640817)
+- `source_url_limited_distribution`: [https://support.google.com/android-developer-console/answer/17131204](https://support.google.com/android-developer-console/answer/17131204)
+- `source_url_package_registration`: [https://support.google.com/android-developer-console/answer/16640821](https://support.google.com/android-developer-console/answer/16640821)
+- `source_url_identity_updates`: [https://support.google.com/android-developer-console/answer/16641334](https://support.google.com/android-developer-console/answer/16641334)
+- `source_url_add_users`: [https://support.google.com/android-developer-console/answer/16642750](https://support.google.com/android-developer-console/answer/16642750)
+- `source_url_verification_overview`: [https://support.google.com/android-developer-console/answer/16561738](https://support.google.com/android-developer-console/answer/16561738)
+- `source_url_get_started`: [https://support.google.com/android-developer-console/answer/16604405](https://support.google.com/android-developer-console/answer/16604405)
+- `source_url_contact_form`: [https://support.google.com/android-developer-console/contact/developer_verification_issue](https://support.google.com/android-developer-console/contact/developer_verification_issue)
+- `source_url_console_terms`: [https://developer.android.com/developer-verification/console/terms](https://developer.android.com/developer-verification/console/terms)
+- `source_url_search_console_associations`: [https://support.google.com/webmasters/answer/9419894](https://support.google.com/webmasters/answer/9419894)
+- `source_url_search_console_add_property`: [https://support.google.com/webmasters/answer/34592](https://support.google.com/webmasters/answer/34592)
+- `source_url_payments_settings`: [https://payments.google.com/gp/w/home/settings](https://payments.google.com/gp/w/home/settings)
+- `source_url_adc_entry`: [https://get.google.com/adc-early-access](https://get.google.com/adc-early-access)
+- `source_url_phone_format`: [https://en.wikipedia.org/wiki/E.164](https://en.wikipedia.org/wiki/E.164)
+- `source_url_google_terms`: [https://policies.google.com/terms](https://policies.google.com/terms)
+- `source_url_dnb_lookup`: [https://my.dnb.com/lookup](https://my.dnb.com/lookup)
+- `source_url_dnb_expedited`: [https://www.dnb.com/en-us/marketing/dunsfile.html](https://www.dnb.com/en-us/marketing/dunsfile.html)
+
+</details>
+<!-- kb-audit-end -->

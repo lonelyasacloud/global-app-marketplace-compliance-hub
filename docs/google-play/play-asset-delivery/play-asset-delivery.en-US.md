@@ -6,23 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: implementation guidance; the narrow dataSync foreground-service exception stays on the device-abuse and foreground-service topics; no 2027-01-27
 regions: [global]
 topics: [Play Asset Delivery, PAD, asset packs, dataSync, games, Play Core]
-snapshot_id: play.asset-delivery-implementation
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://developer.android.com/guide/playcore/asset-delivery"
-source_url_java: "https://developer.android.com/guide/playcore/asset-delivery/integrate-java"
-source_url_native: "https://developer.android.com/guide/playcore/asset-delivery/integrate-native"
-source_url_unity: "https://developer.android.com/guide/playcore/asset-delivery/integrate-unity"
-effective_date: "implementation guidance; the narrow dataSync foreground-service exception stays on the device-abuse and foreground-service topics; no 2027-01-27"
-owner: platform-google
+source_url: https://developer.android.com/guide/playcore/asset-delivery
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Play Asset Delivery: policy boundary, delivery modes, and implementation checks
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.asset-delivery-implementation`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-24. The Chinese file cites the Device and Network Abuse parent as `hl=zh-CN`. The Android PAD guides use unlocalized `developer.android.com` URLs. The snapshot does not record a checked Chinese official PAD guide or a failed `hl=zh-CN` fetch of those Android pages. The Chinese hub text is an editorial paraphrase. The Google Play Instant overview returned cache miss or Internal Error, and no Instant content was inferred. A video target exposed no URL. Those access limits are not policy changes. No 2027-01-27 date is recorded. PAD is an implementation note. It does not grant a Play policy exemption. The `dataSync` foreground-service exception applies only to Play Asset Delivery use and stays on the device-and-network-abuse and foreground-service topics. Evidence level: Implementation note.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](play-asset-delivery.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `implementation guidance; the narrow dataSync foreground-service exception stays on the device-abuse and foreground-service topics; no 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/guide/playcore/asset-delivery)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 24, 2026.** This topic starts with the `dataSync` foreground-service (FGS) exception in Play's [Device and Network Abuse policy](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en), then follows Android's official [Play Asset Delivery (PAD) guide](https://developer.android.com/guide/playcore/asset-delivery) and its Java/Kotlin, native C/C++, and Unity integration pages. PAD is an Android implementation technology; it does not independently grant a Play-policy exemption, permission approval, or Console approval.
 
@@ -96,3 +99,20 @@ These tables cover external links in page bodies; headers, footers, sidebars, an
 ## Coverage and open items
 
 The PAD overview and Java, native, and Unity integration pages were opened; every overview body link was attempted, and key integration/API destinations were recorded. “Available in full” means this local knowledge base has a bilingual structured summary and traceable official URLs, not a verbatim copy or exhaustive closure of every API member, sample-repository file, tool-navigation link, or infinitely deep descendant. Native SDK download and video destinations remain unresolved; the Instant fetch failed; `/guide/playcore/license` did not reach a separate terms body. Android engineering guidance does not replace Play policy analysis.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.asset-delivery-implementation`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-24. The Chinese file cites the Device and Network Abuse parent as `hl=zh-CN`. The Android PAD guides use unlocalized `developer.android.com` URLs. The snapshot does not record a checked Chinese official PAD guide or a failed `hl=zh-CN` fetch of those Android pages. The Chinese hub text is an editorial paraphrase. The Google Play Instant overview returned cache miss or Internal Error, and no Instant content was inferred. A video target exposed no URL. Those access limits are not policy changes. No 2027-01-27 date is recorded. PAD is an implementation note. It does not grant a Play policy exemption. The `dataSync` foreground-service exception applies only to Play Asset Delivery use and stays on the device-and-network-abuse and foreground-service topics. Evidence level: Implementation note.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.asset-delivery-implementation
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_java`: [https://developer.android.com/guide/playcore/asset-delivery/integrate-java](https://developer.android.com/guide/playcore/asset-delivery/integrate-java)
+- `source_url_native`: [https://developer.android.com/guide/playcore/asset-delivery/integrate-native](https://developer.android.com/guide/playcore/asset-delivery/integrate-native)
+- `source_url_unity`: [https://developer.android.com/guide/playcore/asset-delivery/integrate-unity](https://developer.android.com/guide/playcore/asset-delivery/integrate-unity)
+
+</details>
+<!-- kb-audit-end -->

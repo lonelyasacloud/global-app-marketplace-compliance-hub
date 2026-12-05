@@ -11,15 +11,24 @@ regions: [BR]
 topics: [regional, children, privacy, age-assurance, storefront]
 source_url: https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-monitoramento-lojas-de-aplicativos-sistemas-operacionais
 source_url_en: https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-monitoramento-lojas-de-aplicativos-sistemas-operacionais
-source_url_apple: https://developer.apple.com/cn/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions
 source_url_google: https://support.google.com/googleplay/android-developer/answer/9893335?hl=en
 source_ids: [regional.brazil.eca-digital, regional.brazil.apple, regional.brazil.google-play]
-coverage_status: regulatory-and-platform-entry-map
+coverage_status: entry-map
 risk: high
 owner: regional
 ---
 
 # 巴西应用商店发布地图
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](app-marketplace-release.en-US.md) · 📍 **导航：** [地区合规地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `regulatory`（法规与监管来源） · **状态：** `partial` · **核查日：** `2026-12-05` · **下次复核：** `2027-01-05` · **生效日：** `2026-03-17` · **官方入口：** [主来源](https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-monitoramento-lojas-de-aplicativos-sistemas-operacionais)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 范围与边界
 
@@ -53,3 +62,14 @@ owner: regional
 - [Google Play Families 政策](https://support.google.com/googleplay/android-developer/answer/9893335?hl=en)
 
 `partial` 是有意保留的状态：适用性取决于产品、受众、数据流、平台计划和最新巴西指南。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `source_url_apple`: [https://developer.apple.com/cn/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions](https://developer.apple.com/cn/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions)
+
+</details>
+<!-- kb-audit-end -->

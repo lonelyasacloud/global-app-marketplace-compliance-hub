@@ -6,21 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: 2026-08-26
 regions: [global]
 topics: [age-restriction, minors, child-safety, anonymous-chat, random-chat, families, ugc]
-snapshot_id: play.age-restricted-child-safety
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/16302250?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/16302250?hl=zh-Hans"
-effective_date: "2026-08-26"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/16302250?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/16302250?hl=zh-Hans
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Age restrictions, anonymous chat, and child safety
 
-> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.age-restricted-child-safety`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. The snapshot’s `effective_date` is 2026-08-26. The source says that date has passed and is the current policy-update date; it does not show that a particular app has passed review. On 2026-10-22 the English age-restriction policy and the Simplified Chinese `hl=zh-Hans` page were both reopened. Google warns that the Chinese page may use AI translation and may be inaccurate, so the English wording controls. The Families data-practices page was opened in English and `zh-Hans` on 2026-10-24 and carries the same AI-translation warning. A `zh-Hans` Data safety directory request returned Cache miss; that access limit is not a policy change. COPPA’s general compliance date of 2026-04-22 and the 16 CFR Part 312 effective date of 2025-06-23 are recorded as passed. Texas SB 2420’s 2026-01-01 effective date and the litigation status summarized in the source are regulatory notes, not Play policy. The Age Signals “future effective date” is a Console field for a significant-change notice, not a Play policy preview. The linked foreground-service preview is a separate snapshot topic that is not imported here and is not a child-safety effective date. Play age-restriction, Child Safety Standards, and Families rules on this page are `normative`. COPPA, GDPR, DSA, and state-law passages are regulatory and do not replace those Play rules. Age Signals API and AdMob configuration steps are implementation notes.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](age-restricted-child-safety.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `2026-08-26` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16302250?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16302250?hl=zh-Hans)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: October 24, 2026.** Since **August 26, 2026**, Google Play's Age-Restricted Content, Child Safety Standards, and Families rules include anonymous/random-chat apps. That date has passed. Apply Google's scope tests separately: Anonymous/Random Chat is assessed by core functionality, while Social/Dating scope follows the category declared in Play Console. Store classification must still match the app experience; an age gate or an adults-only claim by itself does not exempt an app from Child Safety Standards.
 
@@ -555,3 +561,17 @@ The Commission published DSA Article 28 guidelines on minors in 2025 and continu
 - Related KB pages: [User Data](../user-data/user-data.en-US.md), [Data safety](../data-safety/data-safety.en-US.md), and the policy announcement digest ([policy announcement digest](../google-play-policy-announcements/google-play-policy-announcements.en-US.md)).
 
 This is a structured paraphrase. It does not replace current Console features, review notices, or legal obligations in each target market. August 26, 2026 is the policy-update effective date; it does not show that a particular app has passed age/child-safety review.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.age-restricted-child-safety`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. The snapshot’s `effective_date` is 2026-08-26. The source says that date has passed and is the current policy-update date; it does not show that a particular app has passed review. On 2026-10-22 the English age-restriction policy and the Simplified Chinese `hl=zh-Hans` page were both reopened. Google warns that the Chinese page may use AI translation and may be inaccurate, so the English wording controls. The Families data-practices page was opened in English and `zh-Hans` on 2026-10-24 and carries the same AI-translation warning. A `zh-Hans` Data safety directory request returned Cache miss; that access limit is not a policy change. COPPA’s general compliance date of 2026-04-22 and the 16 CFR Part 312 effective date of 2025-06-23 are recorded as passed. Texas SB 2420’s 2026-01-01 effective date and the litigation status summarized in the source are regulatory notes, not Play policy. The Age Signals “future effective date” is a Console field for a significant-change notice, not a Play policy preview. The linked foreground-service preview is a separate snapshot topic that is not imported here and is not a child-safety effective date. Play age-restriction, Child Safety Standards, and Families rules on this page are `normative`. COPPA, GDPR, DSA, and state-law passages are regulatory and do not replace those Play rules. Age Signals API and AdMob configuration steps are implementation notes.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.age-restricted-child-safety
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

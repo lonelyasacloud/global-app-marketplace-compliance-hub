@@ -6,20 +6,26 @@ authority: historical
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: historical notices 2016-03 through 2026-07-15; four deadline rows effective 2027-01-27 are upcoming
 regions: [global]
 topics: [announcements, policy-history, deadlines]
-snapshot_id: play.policy-announcements
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "announcement-digest"
-source_url: "https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en"
-effective_date: "historical notices 2016-03 through 2026-07-15; four deadline rows effective 2027-01-27 are upcoming"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en
+coverage_status: historical-record
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 政策公告汇编
 
-> **导入说明（Google batch 9）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.policy-announcements`，目录于 2026-10-24 复核）的改写公告汇编，不是官方公告的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–8 或本批八个专题的相对链接改为本仓库文件。Help 公告目录在 `hl=en` 复核，列出 1–58 项。公告 52 的英文路由仍返回 HTTP 429，其官方 `zh-Hans` 正文可读。快照没有记录公告 52 的完整 `hl=zh-CN` 正文，也没有记录每条公告中文路由的逐行对照。中文汇编是编辑改写。这些公告是历史材料。期限快照里于 2027-01-27 生效的四行是尚未生效的预告，不是现行规则。证据等级：公告为 Historical。期限行是指向现行期限页的 Operational 指针，不是第二份政策。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](google-play-policy-announcements.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `historical`（历史归档记录） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `historical notices 2016-03 through 2026-07-15; four deadline rows effective 2027-01-27 are upcoming` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **公告目录复核日期：2026-10-24**  
 **覆盖范围：** Google Play Developer Help「Announcements」当前目录正文编号为 1–58，本地索引收录 58/58 条；逐 URL 台账还记录 58/58 个对应公告页面正文已在至少一个官方语言路由完整打开并有人工摘要。公告 52 的英文路由仍返回 HTTP 429，但其官方 `zh-Hans` 正文可读。此项正文统计不表示所有正文子链接目标及其后代均已完整覆盖；本地保存改写摘要和来源链接，不是官方全文副本，也不涵盖 Play 可能存在的其他公告渠道。关联政策、帮助中心文章、课程和资源的子链状态见[公告子链接清单](../google-play-announcement-resources/google-play-announcement-resources.zh-CN.md)及递归链接图（快照：`google-play-policy-link-graph.md`，未导入本仓库）。最新一条公告为 2026-07-15，最早一条为 2016 年 3 月。
@@ -133,3 +139,17 @@ risk: medium
 - 为避免历史信息被误作当前规则，固定日期、区域计划和试点仅按公告原意记录；每次实际发布前应重新打开对应政策、帮助文章和 Play Console 表单确认。
 - 后续维护时重新计数目录条目，补齐新增公告，并同步更新英文版 [google-play-policy-announcements-en.md](../google-play-policy-announcements/google-play-policy-announcements.zh-CN.md)。
 - 本项目的相关条目：[Google Play 开发者政策中心](../google-play-developer-policy-center/google-play-developer-policy-center.zh-CN.md)、[Play Console 要求](../play-console-requirements/play-console-requirements.zh-CN.md) 和 [Android 开发者验证](../android-developer-verification/android-developer-verification.zh-CN.md)。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 9）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.policy-announcements`，目录于 2026-10-24 复核）的改写公告汇编，不是官方公告的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–8 或本批八个专题的相对链接改为本仓库文件。Help 公告目录在 `hl=en` 复核，列出 1–58 项。公告 52 的英文路由仍返回 HTTP 429，其官方 `zh-Hans` 正文可读。快照没有记录公告 52 的完整 `hl=zh-CN` 正文，也没有记录每条公告中文路由的逐行对照。中文汇编是编辑改写。这些公告是历史材料。期限快照里于 2027-01-27 生效的四行是尚未生效的预告，不是现行规则。证据等级：公告为 Historical。期限行是指向现行期限页的 Operational 指针，不是第二份政策。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.policy-announcements
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

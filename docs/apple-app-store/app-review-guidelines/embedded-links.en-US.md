@@ -6,17 +6,25 @@ authority: operational
 status: partial
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, sources, guidelines]
-editorial_note: "Operational link catalog, not a policy rule. The catalog crawl inside the snapshot is dated 2026-10-21. kb_checked_at is the package check 2026-11-09. This import did not re-crawl the links. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08. Some form URLs did not resolve, and some design links returned a crawler 404. The supplied /cn/ license URL rendered English on 2026-11-09; that later fact is noted below and does not rewrite the 2026-10-21 catalog row."
 source_url: https://developer.apple.com/app-store/review/guidelines/
 coverage_status: partial-summary
-owner: platform-apple
 risk: medium
+owner: platform-apple
 ---
 
 # Embedded Links Index
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](embedded-links.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-11-09` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## What this page is
 
@@ -156,3 +164,15 @@ The hub procedure for appeals is [rejection and appeals](../../operations/reject
 - A separate set of announcement-body links is in the [news target-page analysis](../news/news-link-targets.en-US.md). Do not merge the two catalogs.
 
 The snapshot package did not contain full standalone pages for these payment, privacy, and regional topics. The current repository summaries are [IAP](../payments/in-app-purchase.en-US.md), [subscriptions](../payments/subscriptions.en-US.md), [external purchase](../payments/external-purchase.en-US.md), and [regional terms](../regional/terms-and-storefronts.en-US.md).
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: Operational link catalog, not a policy rule. The catalog crawl inside the snapshot is dated 2026-10-21. kb_checked_at is the package check 2026-11-09. This import did not re-crawl the links. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08. Some form URLs did not resolve, and some design links returned a crawler 404. The supplied /cn/ license URL rendered English on 2026-11-09; that later fact is noted below and does not rewrite the 2026-10-21 catalog row.
+
+</details>
+<!-- kb-audit-end -->

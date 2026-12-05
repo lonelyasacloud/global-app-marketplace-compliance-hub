@@ -6,17 +6,25 @@ authority: operational
 status: current
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, safety, privacy, payments, metadata, ugc, kids]
-editorial_note: "English App Review Guidelines page updated 2026-10-16; Simplified Chinese official page in the snapshot shows 2026-06-08. Chinese wording for newer English rules is an editorial translation, not Apple's published Chinese text. Snapshot checked 2026-11-09; package dated 2026-11-10. Guideline-page comparison inside the snapshot is dated 2026-10-21. This import did not re-check live pages."
 source_url: https://developer.apple.com/app-store/review/guidelines/
-coverage_status: snapshot-summary
-owner: platform-apple
+coverage_status: detailed-summary
 risk: medium
+owner: platform-apple
 ---
 
 # App 审核指南摘要 / App Review Guidelines Summary
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](guidelines-summary.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-11-09` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/app-store/review/guidelines/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 来源与证据等级
 
@@ -156,3 +164,15 @@ risk: medium
 - 跨平台短清单：[提交前快速检查](../../operations/pre-submission/quick-check.zh-CN.md)
 
 本页不替代 [当前英文指南](https://developer.apple.com/app-store/review/guidelines/) 或 App Store Connect 中的实际配置。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: English App Review Guidelines page updated 2026-10-16; Simplified Chinese official page in the snapshot shows 2026-06-08. Chinese wording for newer English rules is an editorial translation, not Apple's published Chinese text. Snapshot checked 2026-11-09; package dated 2026-11-10. Guideline-page comparison inside the snapshot is dated 2026-10-21. This import did not re-check live pages.
+
+</details>
+<!-- kb-audit-end -->

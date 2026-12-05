@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current-policy
 regions: [global]
 topics: [ai, generative-ai, content-safety, restricted-content, moderation]
-snapshot_id: play.ai-generated-content
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/13985936?hl=en"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/13985936?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play AI-Generated Content Policy and Safety Practices
 
-> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.ai-generated-content`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The policy, scope explainer, best-practices article, and August 25, 2026 safety post recorded in the snapshot are English official URLs. The snapshot does not record a checked Chinese official AI-generated-content page. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded for this policy. The blog restates current prohibitions and adds no compliance date or fixed review SLA. The October 20, 2026 date on OWASP GenAI Red Teaming Manual v1.0 is a source date, not a Play deadline. The blog’s older policy route `answer/13823020` returned 404. The snapshot uses the accessible current page `answer/13985936` and does not treat matching subject matter as proof the routes are equivalent. That failed fetch is not a policy change. In-app reporting, restricted-output prevention, and compliance with other Play policies are `normative`. SAIF, OWASP, model-provider documentation, and the Android prompt-injection guide are implementation or industry references, not Play obligations or certifications. The OWASP manual section keeps the snapshot’s CC BY-SA 4.0 paraphrase notice. That license note covers only the snapshot’s paraphrase of that manual.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](ai-generated-content.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/13985936?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-24.** This topic summarizes Google Play's AI-generated content policy, its scope explainer, and safety best practices. It separates Play obligations from implementation references. This is a bilingual paraphrase, not a full-text mirror.
 
@@ -158,3 +164,17 @@ The best-practices article's Related Content also links AI-Generated Content, Re
 - [AI-Generated Content policy](https://support.google.com/googleplay/android-developer/answer/13985936?hl=en) · [Scope explainer](https://support.google.com/googleplay/android-developer/answer/14094294?hl=en) · [Safety best practices](https://support.google.com/googleplay/android-developer/answer/16353813?hl=en)
 - [Policy Coverage](https://support.google.com/googleplay/android-developer/answer/10146128?hl=en) · [Restricted Content](https://support.google.com/googleplay/android-developer/topic/9877467?hl=en) · [Developer Policy Center](https://play.google.com/about/developer-content-policy/)
 - [UGC and Moderation](../user-generated-content/user-generated-content.en-US.md) · [Inappropriate Content](../inappropriate-content/inappropriate-content.en-US.md) · [Deceptive Behavior](../deceptive-behavior/deceptive-behavior.en-US.md) · [Age restrictions and child safety](../age-restricted-child-safety/age-restricted-child-safety.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.ai-generated-content`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The policy, scope explainer, best-practices article, and August 25, 2026 safety post recorded in the snapshot are English official URLs. The snapshot does not record a checked Chinese official AI-generated-content page. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded for this policy. The blog restates current prohibitions and adds no compliance date or fixed review SLA. The October 20, 2026 date on OWASP GenAI Red Teaming Manual v1.0 is a source date, not a Play deadline. The blog’s older policy route `answer/13823020` returned 404. The snapshot uses the accessible current page `answer/13985936` and does not treat matching subject matter as proof the routes are equivalent. That failed fetch is not a policy change. In-app reporting, restricted-output prevention, and compliance with other Play policies are `normative`. SAIF, OWASP, model-provider documentation, and the Android prompt-injection guide are implementation or industry references, not Play obligations or certifications. The OWASP manual section keeps the snapshot’s CC BY-SA 4.0 paraphrase notice. That license note covers only the snapshot’s paraphrase of that manual.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.ai-generated-content
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

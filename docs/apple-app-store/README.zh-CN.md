@@ -8,43 +8,70 @@ kb_checked_at: 2026-12-05
 review_due: 2027-03-05
 regions: [global]
 topics: [apple, app-review, privacy, payments, regional]
-source_url: https://developer.apple.com/cn/app-store/review/guidelines/
-coverage_status: editorial-platform-map
+coverage_status: entry-map
 risk: high
 owner: platform-apple
 ---
 
-# Apple App Store 地图
+# Apple App Store 专题地图
 
-本目录收录 App Review、App Store Connect、隐私、付款、安全和店面差异的双语来源摘要。发布决策以 Apple 实时页面和当前协议为准。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](README.en-US.md) · 📍 **导航：** [文档目录](../README.zh-CN.md) · [知识库总导航](../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../README.zh-CN.md)
+<!-- kb-nav-end -->
 
-## 推荐入口
+本目录按 **5 大合规领域** 收录 Apple App Review、App Store Connect、隐私清单、内购订阅、儿童/UGC 及地区店面条款的全部 **21 对双语专题**。
 
-1. [App Review Guidelines 摘要](app-review-guidelines/guidelines-summary.zh-CN.md)
-2. [审核准备](app-review-guidelines/review-readiness.zh-CN.md)
-3. [上架前检查清单](pre-submission/submission-checklist.zh-CN.md)
-4. [审核流程](review-workflow/review-workflow.zh-CN.md)
+> [!IMPORTANT]
+> 英文官方页面与当前《Apple Developer Program 许可协议》是效力基准；中国大陆上架的 ICP 备案要求与社区个案记录另见 [Apple 中国大陆上架专题](../regions/china/apple-app-store-release.zh-CN.md)。
 
-## 高风险专题
+## 1. 审核指南总纲与规则模型
 
-- [Privacy Manifest](privacy/privacy-manifest.zh-CN.md)
-- [Required Reason API](privacy/required-reason-api.zh-CN.md)
-- [App Privacy Details](privacy/app-privacy-details.zh-CN.md)
-- [App Tracking Transparency](privacy/app-tracking-transparency.zh-CN.md)
-- [账户删除](privacy/account-deletion.zh-CN.md)
-- [App 内购买项目](payments/in-app-purchase.zh-CN.md)
-- [自动续期订阅](payments/subscriptions.zh-CN.md)
-- [外部购买](payments/external-purchase.zh-CN.md)
-- [儿童与 UGC](safety/children-and-ugc.zh-CN.md)
-- [地区条款与店面](regional/terms-and-storefronts.zh-CN.md)
+| 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
+| --- | --- | --- | --- | --- | --- |
+| [指南正文嵌入链接目录](app-review-guidelines/embedded-links.zh-CN.md) | `operational` | `partial` | `medium` | `2026-11-09` | [English](app-review-guidelines/embedded-links.en-US.md) |
+| [App 审核指南摘要](app-review-guidelines/guidelines-summary.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-09` | [English](app-review-guidelines/guidelines-summary.en-US.md) |
+| [Apple 审核准备](app-review-guidelines/review-readiness.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-26` | [English](app-review-guidelines/review-readiness.en-US.md) |
+| [审核规则拆解模型](app-review-guidelines/rule-decomposition.zh-CN.md) | `implementation-note` | `current` | `medium` | `2026-11-09` | [English](app-review-guidelines/rule-decomposition.en-US.md) |
 
-## 其他专题组
+## 2. 隐私披露、权限与账户生命周期
 
-- [年龄分级](age-ratings/age-ratings.zh-CN.md)
-- [Developer Program 许可协议摘要](developer-program/license-agreement.zh-CN.md)
-- [新闻索引](news/news-rss-index.zh-CN.md)
-- [社区经验](community-evidence/community-evidence.zh-CN.md)
+| 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
+| --- | --- | --- | --- | --- | --- |
+| [账户删除](privacy/account-deletion.zh-CN.md) | `normative` | `current` | `high` | `2026-12-05` | [English](privacy/account-deletion.en-US.md) |
+| [App Privacy Details（App 隐私详情）](privacy/app-privacy-details.zh-CN.md) | `normative` | `current` | `high` | `2026-12-05` | [English](privacy/app-privacy-details.en-US.md) |
+| [App Tracking Transparency（ATT）](privacy/app-tracking-transparency.zh-CN.md) | `normative` | `current` | `high` | `2026-12-05` | [English](privacy/app-tracking-transparency.en-US.md) |
+| [Privacy Manifest（隐私清单）](privacy/privacy-manifest.zh-CN.md) | `normative` | `current` | `high` | `2026-12-05` | [English](privacy/privacy-manifest.en-US.md) |
+| [Required Reason API（必需理由 API）](privacy/required-reason-api.zh-CN.md) | `normative` | `current` | `high` | `2026-12-05` | [English](privacy/required-reason-api.en-US.md) |
 
-## 证据边界
+## 3. 内购（IAP）、订阅与外部购买路径
 
-既有页面大多来自 2026-11-09 核对、2026-11-10 打包的 Apple 快照。新增高风险页面于 2026-12-05 对照实时页面核查。每个专题的 front matter 和正文会分别说明日期及覆盖状态。官方中文页落后时，编辑译文会明确标注。
+| 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
+| --- | --- | --- | --- | --- | --- |
+| [外部购买与替代支付路径](payments/external-purchase.zh-CN.md) | `normative` | `partial` | `high` | `2026-12-05` | [English](payments/external-purchase.en-US.md) |
+| [In-App Purchase（App 内购买项目）](payments/in-app-purchase.zh-CN.md) | `normative` | `current` | `high` | `2026-12-05` | [English](payments/in-app-purchase.en-US.md) |
+| [自动续期订阅](payments/subscriptions.zh-CN.md) | `normative` | `current` | `high` | `2026-12-05` | [English](payments/subscriptions.en-US.md) |
+
+## 4. 内容安全、年龄分级与地区店面条款
+
+| 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
+| --- | --- | --- | --- | --- | --- |
+| [年龄分级值与内容定义](age-ratings/age-ratings.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-09` | [English](age-ratings/age-ratings.en-US.md) |
+| [地区条款与店面差异](regional/terms-and-storefronts.zh-CN.md) | `normative` | `partial` | `high` | `2026-12-05` | [English](regional/terms-and-storefronts.en-US.md) |
+| [儿童、Kids Category 与用户生成内容](safety/children-and-ugc.zh-CN.md) | `normative` | `current` | `high` | `2026-12-05` | [English](safety/children-and-ugc.en-US.md) |
+
+## 5. 提审准备、审核流程、协议与动态证据
+
+| 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
+| --- | --- | --- | --- | --- | --- |
+| [社区经验与故障模式](community-evidence/community-evidence.zh-CN.md) | `community` | `current` | `medium` | `2026-11-09` | [English](community-evidence/community-evidence.en-US.md) |
+| [Developer Program 许可协议摘要](developer-program/license-agreement.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-09` | [English](developer-program/license-agreement.en-US.md) |
+| [新闻公告直链与目标页分析](news/news-link-targets.zh-CN.md) | `operational` | `partial` | `medium` | `2026-11-09` | [English](news/news-link-targets.en-US.md) |
+| [Apple Developer News 索引](news/news-rss-index.zh-CN.md) | `operational` | `partial` | `medium` | `2026-11-09` | [English](news/news-rss-index.en-US.md) |
+| [上架前检查清单](pre-submission/submission-checklist.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-09` | [English](pre-submission/submission-checklist.en-US.md) |
+| [审核材料、提交对象与时间](review-workflow/review-workflow.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-09` | [English](review-workflow/review-workflow.en-US.md) |
+
+## 官方直达入口
+
+- [Apple App Review Guidelines (English)](https://developer.apple.com/app-store/review/guidelines/) · [App 审核指南（简体中文）](https://developer.apple.com/cn/app-store/review/guidelines/)
+- [App Store Connect Help](https://developer.apple.com/help/app-store-connect/)
+- [Apple Developer News](https://developer.apple.com/news/)

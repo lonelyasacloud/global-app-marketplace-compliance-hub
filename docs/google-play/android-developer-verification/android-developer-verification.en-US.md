@@ -6,43 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: device enforcement began 2026-09-30 in Brazil, Indonesia, Singapore, and Thailand; global expansion is 2027 and beyond, not 2027-01-27
 regions: [global]
 topics: [android-developer-verification, package-registration, app-signing, developer-identity, sideloading]
-snapshot_id: android.developer-verification
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://developer.android.com/developer-verification?hl=en"
-source_url_android_console: "https://developer.android.com/developer-verification/guides/android-developer-console?hl=en"
-source_url_full_distribution: "https://developer.android.com/developer-verification/guides/full-distribution?hl=en"
-source_url_limited_distribution: "https://developer.android.com/developer-verification/guides/limited-distribution?hl=en"
-source_url_play_console: "https://developer.android.com/developer-verification/guides/google-play-console?hl=en"
-source_url_faq: "https://developer.android.com/developer-verification/guides/faq?hl=en"
-source_url_android_studio_panda_4: "https://developer.android.com/studio/releases/past-releases/as-panda-4-release-notes"
-source_url_security_announcement: "https://android-developers.googleblog.com/2025/08/elevating-android-security.html"
-source_url_play_identity_announcement: "https://android-developers.googleblog.com/2023/07/boosting-trust-and-transparency-in-google-play.html"
-source_url_open_source_registration: "https://developer.android.com/developer-verification/guides/open-source-app-registration"
-source_url_developer_console_api: "https://developer.android.com/developer-verification/guides/developer-console-api"
-source_url_june_2026_update: "https://android-developers.googleblog.com/2026/06/android-developer-verification.html"
-source_url_march_2026_rollout: "https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html"
-source_url_private_apps_verification: "https://support.google.com/work/android/answer/17266330?hl=en"
-source_url_enterprise_terminology: "https://developers.google.com/android/work/terminology"
-source_url_certified_devices: "https://www.android.com/certified/"
-source_url_enterprise_management: "https://www.android.com/enterprise/management/"
-source_url_zh: "https://developer.android.com/developer-verification?hl=zh-cn"
-source_url_android_console_zh: "https://developer.android.com/developer-verification/guides/android-developer-console?hl=zh-cn"
-source_url_full_distribution_zh: "https://developer.android.com/developer-verification/guides/full-distribution?hl=zh-cn"
-source_url_limited_distribution_zh: "https://developer.android.com/developer-verification/guides/limited-distribution?hl=zh-cn"
-source_url_limited_distribution_en_zh: "https://developer.android.com/developer-verification/guides/limited-distribution?hl=en"
-source_url_play_console_zh: "https://developer.android.com/developer-verification/guides/google-play-console?hl=zh-cn"
-source_url_faq_zh: "https://developer.android.com/developer-verification/guides/faq?hl=zh-cn"
-effective_date: "device enforcement began 2026-09-30 in Brazil, Indonesia, Singapore, and Thailand; global expansion is 2027 and beyond, not 2027-01-27"
-owner: platform-google
+source_url: https://developer.android.com/developer-verification?hl=en
+source_url_zh: https://developer.android.com/developer-verification?hl=zh-cn
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Android developer verification and package registration
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`android.developer-verification`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-24. Device-side enforcement began 2026-09-30 for certified Android 7+ devices in Brazil, Indonesia, Singapore, and Thailand. Further global expansion is described as 2027 and beyond. That phrase is not the 2027-01-27 contacts, location, or geofencing preview. On the reopen recorded in this snapshot, the English limited-distribution guide (marked updated 2026-10-23) and the Simplified Chinese page (marked updated 2026-09-30) both say up to 20 end-user-authorized devices. An earlier observation of 50 on the English page could not be reproduced and is marked stale in this topic. The separate Android Developer Console accounts topic still records 20 on the Chinese-localized limited-distribution guide, the guides hub, and the FAQ, and 50 on the English dedicated guide updated 2026-10-23. Those two snapshot records stay separate and are not merged. The Simplified Chinese China document view warns that the translation may be produced by AI and that English controls. Organization-verification PDFs failed to fetch. Play Console and overview YouTube targets returned cache misses. A legacy Android Developer Console preview URL returns 404. Those access limits are not registration-rule changes. A numeric Play Console developer id present in the snapshot URL is omitted from this public page. This is operational registration guidance for certified Android devices. It does not replace the Developer Distribution Agreement or Developer Program Policies. Sanctions notes and ITU-T E.164 are regulatory or standards context, not Play clauses. Evidence level: Operational.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](android-developer-verification.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `device enforcement began 2026-09-30 in Brazil, Indonesia, Singapore, and Thailand; global expansion is 2027 and beyond, not 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/developer-verification?hl=en) · [Simplified Chinese](https://developer.android.com/developer-verification?hl=zh-cn)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-24.** Android developer verification associates a real-world developer identity with app package names and signing keys. It relates to Play developer-account verification and Play policy review, but is a separate check: verify Play Console account state, package registration, and installation enforcement on certified devices independently.
 
@@ -416,3 +400,39 @@ All six article-body link targets were checked; the 15-entry Play Console setup 
 7. Track the 2027 global expansion and recheck regional enforcement, participating stores, and Console fields against the live source.
 
 This is a bilingual paraphrase, not a full official-page mirror or proof of account compliance. Related policy: [Play Console Requirements](../play-console-requirements/play-console-requirements.en-US.md), [Verify developer identity information](https://support.google.com/googleplay/android-developer/answer/10841920?hl=en), and the [Developer Distribution Agreement](../developer-distribution-agreement/developer-distribution-agreement.en-US.md). The English body for answer 10841920 was opened and summarized; verification fields and deadlines can depend on country, account type, and account state, so use the current Play Console tasks.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`android.developer-verification`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-24. Device-side enforcement began 2026-09-30 for certified Android 7+ devices in Brazil, Indonesia, Singapore, and Thailand. Further global expansion is described as 2027 and beyond. That phrase is not the 2027-01-27 contacts, location, or geofencing preview. On the reopen recorded in this snapshot, the English limited-distribution guide (marked updated 2026-10-23) and the Simplified Chinese page (marked updated 2026-09-30) both say up to 20 end-user-authorized devices. An earlier observation of 50 on the English page could not be reproduced and is marked stale in this topic. The separate Android Developer Console accounts topic still records 20 on the Chinese-localized limited-distribution guide, the guides hub, and the FAQ, and 50 on the English dedicated guide updated 2026-10-23. Those two snapshot records stay separate and are not merged. The Simplified Chinese China document view warns that the translation may be produced by AI and that English controls. Organization-verification PDFs failed to fetch. Play Console and overview YouTube targets returned cache misses. A legacy Android Developer Console preview URL returns 404. Those access limits are not registration-rule changes. A numeric Play Console developer id present in the snapshot URL is omitted from this public page. This is operational registration guidance for certified Android devices. It does not replace the Developer Distribution Agreement or Developer Program Policies. Sanctions notes and ITU-T E.164 are regulatory or standards context, not Play clauses. Evidence level: Operational.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: android.developer-verification
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_android_console`: [https://developer.android.com/developer-verification/guides/android-developer-console?hl=en](https://developer.android.com/developer-verification/guides/android-developer-console?hl=en)
+- `source_url_full_distribution`: [https://developer.android.com/developer-verification/guides/full-distribution?hl=en](https://developer.android.com/developer-verification/guides/full-distribution?hl=en)
+- `source_url_limited_distribution`: [https://developer.android.com/developer-verification/guides/limited-distribution?hl=en](https://developer.android.com/developer-verification/guides/limited-distribution?hl=en)
+- `source_url_play_console`: [https://developer.android.com/developer-verification/guides/google-play-console?hl=en](https://developer.android.com/developer-verification/guides/google-play-console?hl=en)
+- `source_url_faq`: [https://developer.android.com/developer-verification/guides/faq?hl=en](https://developer.android.com/developer-verification/guides/faq?hl=en)
+- `source_url_android_studio_panda_4`: [https://developer.android.com/studio/releases/past-releases/as-panda-4-release-notes](https://developer.android.com/studio/releases/past-releases/as-panda-4-release-notes)
+- `source_url_security_announcement`: [https://android-developers.googleblog.com/2025/08/elevating-android-security.html](https://android-developers.googleblog.com/2025/08/elevating-android-security.html)
+- `source_url_play_identity_announcement`: [https://android-developers.googleblog.com/2023/07/boosting-trust-and-transparency-in-google-play.html](https://android-developers.googleblog.com/2023/07/boosting-trust-and-transparency-in-google-play.html)
+- `source_url_open_source_registration`: [https://developer.android.com/developer-verification/guides/open-source-app-registration](https://developer.android.com/developer-verification/guides/open-source-app-registration)
+- `source_url_developer_console_api`: [https://developer.android.com/developer-verification/guides/developer-console-api](https://developer.android.com/developer-verification/guides/developer-console-api)
+- `source_url_june_2026_update`: [https://android-developers.googleblog.com/2026/06/android-developer-verification.html](https://android-developers.googleblog.com/2026/06/android-developer-verification.html)
+- `source_url_march_2026_rollout`: [https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html](https://android-developers.googleblog.com/2026/03/android-developer-verification-rolling-out-to-all-developers.html)
+- `source_url_private_apps_verification`: [https://support.google.com/work/android/answer/17266330?hl=en](https://support.google.com/work/android/answer/17266330?hl=en)
+- `source_url_enterprise_terminology`: [https://developers.google.com/android/work/terminology](https://developers.google.com/android/work/terminology)
+- `source_url_certified_devices`: [https://www.android.com/certified/](https://www.android.com/certified/)
+- `source_url_enterprise_management`: [https://www.android.com/enterprise/management/](https://www.android.com/enterprise/management/)
+- `source_url_android_console_zh`: [https://developer.android.com/developer-verification/guides/android-developer-console?hl=zh-cn](https://developer.android.com/developer-verification/guides/android-developer-console?hl=zh-cn)
+- `source_url_full_distribution_zh`: [https://developer.android.com/developer-verification/guides/full-distribution?hl=zh-cn](https://developer.android.com/developer-verification/guides/full-distribution?hl=zh-cn)
+- `source_url_limited_distribution_zh`: [https://developer.android.com/developer-verification/guides/limited-distribution?hl=zh-cn](https://developer.android.com/developer-verification/guides/limited-distribution?hl=zh-cn)
+- `source_url_limited_distribution_en_zh`: [https://developer.android.com/developer-verification/guides/limited-distribution?hl=en](https://developer.android.com/developer-verification/guides/limited-distribution?hl=en)
+- `source_url_play_console_zh`: [https://developer.android.com/developer-verification/guides/google-play-console?hl=zh-cn](https://developer.android.com/developer-verification/guides/google-play-console?hl=zh-cn)
+- `source_url_faq_zh`: [https://developer.android.com/developer-verification/guides/faq?hl=zh-cn](https://developer.android.com/developer-verification/guides/faq?hl=zh-cn)
+
+</details>
+<!-- kb-audit-end -->

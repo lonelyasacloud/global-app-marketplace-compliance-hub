@@ -9,12 +9,22 @@ review_due: 2027-02-26
 regions: [global]
 topics: [privacy, sdk, consent, deletion]
 source_url: https://developer.apple.com/app-store/app-privacy-details/
-coverage_status: snapshot-summary
-owner: privacy
+coverage_status: detailed-summary
 risk: medium
+owner: privacy
 ---
 
 # 隐私与数据保护基线 / Privacy and Data Protection Baseline
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](privacy-baseline.en-US.md) · 📍 **导航：** [共性合规控制](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-11-26` · **下次复核：** `2027-02-26` · **官方入口：** [主来源](https://developer.apple.com/app-store/app-privacy-details/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 适用范围
 

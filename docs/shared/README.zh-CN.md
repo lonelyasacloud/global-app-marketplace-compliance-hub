@@ -8,26 +8,34 @@ kb_checked_at: 2026-12-05
 review_due: 2027-03-05
 regions: [global]
 topics: [shared, privacy, account, ugc, sdk, payments]
-source_url: https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub
-coverage_status: editorial-platform-map
+coverage_status: entry-map
 risk: high
 owner: privacy
 ---
 
-# 共性控制
+# 跨平台共性控制与双端横向对照
 
-共享页面描述跨平台控制目标，不替代 Apple 或 Google 的平台条件、Console 申报或当地法律。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](README.en-US.md) · 📍 **导航：** [文档目录](../README.zh-CN.md) · [知识库总导航](../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../README.zh-CN.md)
+<!-- kb-nav-end -->
 
-## 核心控制
+对于同时上架 iOS 与 Android 的团队，本目录提供统一的合规控制基线以及 **Apple App Store ↔ Google Play 横向映射对照矩阵**。
 
-- [隐私与数据保护基线](privacy-data-protection/privacy-baseline.zh-CN.md)
-- [Apple Privacy Manifest](../apple-app-store/privacy/privacy-manifest.zh-CN.md)、[App Privacy Details](../apple-app-store/privacy/app-privacy-details.zh-CN.md)和 [ATT](../apple-app-store/privacy/app-tracking-transparency.zh-CN.md)
-- [Google Play 用户数据](../google-play/user-data/user-data.zh-CN.md)与 [Data Safety](../google-play/data-safety/data-safety-baseline.zh-CN.md)
-- [账户生命周期](../google-play/account-deletion/account-deletion.zh-CN.md)与 [Apple 账户删除](../apple-app-store/privacy/account-deletion.zh-CN.md)
-- [UGC 与审核](../google-play/user-generated-content/user-generated-content.zh-CN.md)与 [Apple 儿童/UGC](../apple-app-store/safety/children-and-ugc.zh-CN.md)
-- [付款与订阅](../google-play/payments/payments-and-subscriptions.zh-CN.md)与 [Apple IAP](../apple-app-store/payments/in-app-purchase.zh-CN.md)
-- [第三方 SDK 与供应链](../google-play/sdk-requirements/sdk-requirements.zh-CN.md)
+> [!NOTE]
+> 一个平台审核通过并不代表自动满足另一平台的要求；横向矩阵用于统一研发与隐私盘点口径，提交前仍须逐平台核对对应专题。
 
-## 控制到证据
+## 跨平台基线与对照矩阵（4 对）
 
-先从真实数据流、产品行为、SDK 清单、发布产物和用户旅程出发，再分别映射到每个平台的表单和政策。一个平台通过，不会自动满足另一个平台。
+| 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
+| --- | --- | --- | --- | --- | --- |
+| [双端账号与关联数据删除对照矩阵（Apple 5.1.1(v) ↔ Google Play）](account-lifecycle/account-deletion-matrix.zh-CN.md) | `operational` | `current` | `high` | `2026-12-05` | [English](account-lifecycle/account-deletion-matrix.en-US.md) |
+| [双端内购、订阅与外部支付链接对照矩阵（Apple IAP ↔ Google Play Billing）](payments-and-links/billing-and-external-links-matrix.zh-CN.md) | `operational` | `current` | `high` | `2026-12-05` | [English](payments-and-links/billing-and-external-links-matrix.en-US.md) |
+| [隐私与数据保护基线](privacy-data-protection/privacy-baseline.zh-CN.md) | `normative` | `current` | `medium` | `2026-11-26` | [English](privacy-data-protection/privacy-baseline.en-US.md) |
+| [Apple App 隐私详情 ↔ Google Play Data Safety 横向对照矩阵](privacy-data-protection/privacy-labels-vs-data-safety.zh-CN.md) | `operational` | `current` | `high` | `2026-12-05` | [English](privacy-data-protection/privacy-labels-vs-data-safety.en-US.md) |
+
+## 双端对应单平台深度专题速查
+
+- **隐私申报与清单：** [Apple App Privacy Details](../apple-app-store/privacy/app-privacy-details.zh-CN.md) · [Apple Privacy Manifest](../apple-app-store/privacy/privacy-manifest.zh-CN.md) ↔ [Google Play User Data](../google-play/user-data/user-data.zh-CN.md) · [Google Play Data Safety](../google-play/data-safety/data-safety.zh-CN.md)
+- **账号与数据删除：** [Apple 账户删除](../apple-app-store/privacy/account-deletion.zh-CN.md) ↔ [Google Play 账号删除](../google-play/account-deletion/account-deletion.zh-CN.md)
+- **内购、订阅与外链：** [Apple IAP](../apple-app-store/payments/in-app-purchase.zh-CN.md) · [订阅](../apple-app-store/payments/subscriptions.zh-CN.md) · [外部购买](../apple-app-store/payments/external-purchase.zh-CN.md) ↔ [Google Play 付款与订阅](../google-play/payments/payments-and-subscriptions.zh-CN.md) · [EEA 条件](../google-play/eea-general-conditions/eea-general-conditions.zh-CN.md) · [美国 ECL](../google-play/us-external-content-links/us-external-content-links.zh-CN.md)
+- **儿童与 UGC 治理：** [Apple 儿童与 UGC](../apple-app-store/safety/children-and-ugc.zh-CN.md) ↔ [Google Play UGC](../google-play/user-generated-content/user-generated-content.zh-CN.md) · [儿童安全](../google-play/age-restricted-child-safety/age-restricted-child-safety.zh-CN.md)

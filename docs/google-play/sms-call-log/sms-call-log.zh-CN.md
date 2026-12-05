@@ -6,21 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: mixed-current-and-2027-01-27
 regions: [global]
 topics: [sms, call-log, permissions, verification, privacy, policy-declaration]
-snapshot_id: play.sms-call-log
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/10208820?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10208820?hl=zh-CN"
-effective_date: "mixed-current-and-2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/10208820?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/10208820?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # SMS 与通话记录权限
 
-> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.sms-call-log`，核对日 2026-10-24），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照写明简体中文同页该次无法稳定抓取，因此本中文页是基于官方英文正文的整理翻译，不是对已发布中文页的逐段校验。另外，`hl=zh-Hans` 页面仍显示旧例外表，且没有呈现英文页顶部的更新提示，也没有数字凭证和 Incoming Call Retriever 的较新替代说明。不能据此认为已宣布的日期被取消。现行政策仍列出通用的电话来电账号验证。预览将该 `READ_CALL_LOG` 例外的删除日定为 2027-01-27。2026-07-15 通告里“至少 30 天”的总体适配期不替代这一条目日期。银行和证券经纪应用的电话认证在来源中仍是单独用途。中文页抓取失败或不完整不表示政策已经变更。本页 Play 权限规则的证据等级是 `normative`。Android 与 Google Play 服务替代方案是 implementation note，不构成受限权限例外。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](sms-call-log.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `mixed-current-and-2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/10208820?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/10208820?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本文按官方政策各章节整理现行要求、例外、替代方案和申报步骤。政策页面同时展示 2027-01-27 生效的变更，文中按生效时间区分。
 
@@ -371,3 +377,17 @@ Google 的 API 参考明确要求先填写[Incoming Call Retriever 接入申请�
 - 主要政策目标页已在上方逐项概述；所有已发现的正文锚点、帮助主题及重复链接仍以递归链接图为链接清单。Incoming Call Retriever API 的实质性直接子链接已按其接入表单、替代方案、调用/同意流程、结果类型和接收器参考分组；大型 Android/Google Play services API 目录成员、通用导航和第三方供应商的全部后代仍未穷尽。
 - Android API 实现文档仍会变化。涉及 SDK 版本、服务可用性和具体实现时，以官方开发者文档和审核时 Play Console 要求为准。
 - 本文是结构化改写，不是逐字镜像；官方来源链接保留，便于离线知识库核对原文与更新。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.sms-call-log`，核对日 2026-10-24），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照写明简体中文同页该次无法稳定抓取，因此本中文页是基于官方英文正文的整理翻译，不是对已发布中文页的逐段校验。另外，`hl=zh-Hans` 页面仍显示旧例外表，且没有呈现英文页顶部的更新提示，也没有数字凭证和 Incoming Call Retriever 的较新替代说明。不能据此认为已宣布的日期被取消。现行政策仍列出通用的电话来电账号验证。预览将该 `READ_CALL_LOG` 例外的删除日定为 2027-01-27。2026-07-15 通告里“至少 30 天”的总体适配期不替代这一条目日期。银行和证券经纪应用的电话认证在来源中仍是单独用途。中文页抓取失败或不完整不表示政策已经变更。本页 Play 权限规则的证据等级是 `normative`。Android 与 Google Play 服务替代方案是 implementation note，不构成受限权限例外。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.sms-call-log
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

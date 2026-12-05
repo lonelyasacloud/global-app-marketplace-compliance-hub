@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current-policy
 regions: [global]
 topics: [intellectual-property, copyright, trademark, counterfeit, advance-notice]
-snapshot_id: play.intellectual-property
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9888072?hl=en"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9888072?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 知识产权政策
 
-> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.intellectual-property`，核对日 2026-10-22）。它不是官方页面的逐字文本，也不构成法律意见。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照写明英文知识产权政策正文已打开，简体中文政策 URL 本轮不可读取。政府信息应用文章的英文正文已打开，简体中文 URL 本轮不可读取。健康应用声明指南和类别页的英文与中文正文已打开。这些抓取失败不表示政策已经变更。本中文页是快照的编辑改写，不是 Google 已发布中文政策页的逐字文本。本政策没有记录未来生效日。政府应用声明要求自 2023-01-31 起适用，该日期已经过去。合理使用页面被反爬拦截，不能据此假定其他司法辖区适用美国合理使用。知识产权政策是 `normative`。Advance Notice 只覆盖列出的提交场景，不是一般预审。Play Academy 课程不替代政策正文。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](intellectual-property.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9888072?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** 本页依据 Google Play 知识产权政策及其直接帮助资源整理，是中文改写与操作导航，不是官方全文复制，也不构成法律意见。简体中文政策 URL 本轮未能由浏览工具读取；英文正文已打开。
 
@@ -101,3 +107,16 @@ Google Play 的[政府信息应用帮助页](https://support.google.com/googlepl
 - [虚假陈述政策](../misrepresentation/misrepresentation.zh-CN.md)：处理协同误导、来源国家及公共关注事项中的身份披露。
 - 商店详情与素材最佳实践[商店详情与素材最佳实践](../store-listing-best-practices/store-listing-best-practices.zh-CN.md)：将商店素材、产品能力和授权证据保持一致。
 
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.intellectual-property`，核对日 2026-10-22）。它不是官方页面的逐字文本，也不构成法律意见。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照写明英文知识产权政策正文已打开，简体中文政策 URL 本轮不可读取。政府信息应用文章的英文正文已打开，简体中文 URL 本轮不可读取。健康应用声明指南和类别页的英文与中文正文已打开。这些抓取失败不表示政策已经变更。本中文页是快照的编辑改写，不是 Google 已发布中文政策页的逐字文本。本政策没有记录未来生效日。政府应用声明要求自 2023-01-31 起适用，该日期已经过去。合理使用页面被反爬拦截，不能据此假定其他司法辖区适用美国合理使用。知识产权政策是 `normative`。Advance Notice 只覆盖列出的提交场景，不是一般预审。Play Academy 课程不替代政策正文。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.intellectual-property
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

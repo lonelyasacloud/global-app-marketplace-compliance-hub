@@ -6,27 +6,26 @@ authority: historical
 status: historical
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27
 regions: [global]
 topics: [instant-apps, retired-program, deep-links, credential-manager, historical-policy]
-snapshot_id: play.android-instant-apps
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url_policy: "https://support.google.com/googleplay/android-developer/answer/9900182?hl=en"
-source_url_technical_requirements: "https://developer.android.com/topic/google-play-instant/tech-requirements"
-source_url_ux_best_practices: "https://developer.android.com/topic/google-play-instant/best-practices/apps"
-source_url_smart_lock: "https://developers.google.com/identity/smartlock-passwords/android/overview"
-source_url_credential_manager: "https://developer.android.com/training/sign-in/passkeys/"
-source_url_deep_links_console: "https://support.google.com/googleplay/android-developer/answer/12463044"
-source_url_android_app_links: "https://developer.android.com/training/app-links"
-effective_date: "retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27"
 source_url: https://support.google.com/googleplay/android-developer/answer/9904549
-owner: platform-google
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Android Instant Apps (retired): policy and historical implementation guide
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-instant-apps`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-22. Both language files cite the English `hl=en` Instant Apps Help article. The snapshot does not record a checked Chinese official policy page or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. The program ended in December 2025. Instant Apps can no longer be published through Google Play, Instant APIs no longer work, and Play no longer serves Instant Apps. Technical and UX pages updated 2026-06-24 still carry the retirement notice. Those update dates do not revive the program. No 2027-01-27 date is recorded. Historical Instant clauses are not current publishing requirements. Current Developer Program Policy, user-data, and permission rules still apply to installed apps. Evidence level: Historical.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](android-instant-apps.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!WARNING]
+> **Authority:** `historical` (Historical archive) · **Status:** `historical` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9904549)
+> This page is a **historical archive / retired program record** retained for audit history, not a current store requirement.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-22.** The Google Play Android Instant Apps policy Help page remains accessible, but the program it describes has been discontinued. The current Android Developers technical checklist states that **starting in December 2025, Instant Apps can no longer be published through Google Play; Google Play services Instant APIs no longer work; and Play no longer serves Instant Apps by any mechanism.** This topic preserves `answer/9900182` as a historical policy and legacy-implementation reference; its Instant-specific rules are not current publishing requirements for new apps.
 
@@ -52,6 +51,9 @@ The Help page lists the following Instant Apps-specific rules. Since the program
 
 ## Direct body links and descendants
 
+<details>
+<summary>🔗 Click to expand direct body links & descendant audit table</summary>
+
 `answer/9900182` also links to Developer Program Policies, Smart Lock, WebView, the Instant technical checklist, the Material “get app” icon, and UX best practices. The table separates body links, technical resources, and access boundaries:
 
 | Destination | Content, relationship to parent, and access status |
@@ -69,6 +71,8 @@ The Help page lists the following Instant Apps-specific rules. Since the program
 
 The Help page also has an Other Programs sidebar and Help Community/Contact us footer links; they are separate from the Instant Apps policy body. Account-only Console content, all sidebar descendants, the entire WebView API member tree, and all UX-guide outbound links were not exhaustively followed; per-URL status is in the source ledger.
 
+</details>
+
 ## Migration checks for legacy projects
 
 These are engineering migration suggestions, not new Google Play policy clauses:
@@ -79,3 +83,24 @@ These are engineering migration suggestions, not new Google Play policy clauses:
 4. Recheck the current Developer Program Policy, data/permission requirements, and the app's actual features; do not use the historical Instant Apps checklist as a substitute for a current policy review.
 
 This topic is a bilingual historical summary of the retired policy page, official technical checklist, and UX guide. It is not a full-text mirror and does not imply that legacy Instant Apps can still be published or run.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-instant-apps`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-22. Both language files cite the English `hl=en` Instant Apps Help article. The snapshot does not record a checked Chinese official policy page or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. The program ended in December 2025. Instant Apps can no longer be published through Google Play, Instant APIs no longer work, and Play no longer serves Instant Apps. Technical and UX pages updated 2026-06-24 still carry the retirement notice. Those update dates do not revive the program. No 2027-01-27 date is recorded. Historical Instant clauses are not current publishing requirements. Current Developer Program Policy, user-data, and permission rules still apply to installed apps. Evidence level: Historical.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.android-instant-apps
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_policy`: [https://support.google.com/googleplay/android-developer/answer/9900182?hl=en](https://support.google.com/googleplay/android-developer/answer/9900182?hl=en)
+- `source_url_technical_requirements`: [https://developer.android.com/topic/google-play-instant/tech-requirements](https://developer.android.com/topic/google-play-instant/tech-requirements)
+- `source_url_ux_best_practices`: [https://developer.android.com/topic/google-play-instant/best-practices/apps](https://developer.android.com/topic/google-play-instant/best-practices/apps)
+- `source_url_smart_lock`: [https://developers.google.com/identity/smartlock-passwords/android/overview](https://developers.google.com/identity/smartlock-passwords/android/overview)
+- `source_url_credential_manager`: [https://developer.android.com/training/sign-in/passkeys/](https://developer.android.com/training/sign-in/passkeys/)
+- `source_url_deep_links_console`: [https://support.google.com/googleplay/android-developer/answer/12463044](https://support.google.com/googleplay/android-developer/answer/12463044)
+- `source_url_android_app_links`: [https://developer.android.com/training/app-links](https://developer.android.com/training/app-links)
+
+</details>
+<!-- kb-audit-end -->

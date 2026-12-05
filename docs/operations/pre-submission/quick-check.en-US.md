@@ -9,12 +9,22 @@ review_due: 2027-02-26
 regions: [global]
 topics: [pre-submission, quick-check]
 source_url: https://developer.apple.com/app-store/review/guidelines/
-coverage_status: snapshot-summary
-owner: privacy
-risk: medium
+coverage_status: detailed-summary
+risk: high
+owner: release
 ---
 
 # Pre-submission Quick Check
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](quick-check.zh-CN.md) · 📍 **Navigate:** [Docs Index](../../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-11-26` · **Review due:** `2027-02-26` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 This is a release gate, not an approval guarantee. Record a reason for every not-applicable item.
 

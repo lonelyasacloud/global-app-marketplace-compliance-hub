@@ -4,24 +4,44 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   validate:
+    name: Validate bilingual KB, links & coverage
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run validator unit tests
+
+      - name: Run unit tests
         run: python -m unittest discover -s tests -v
-      - name: Validate bilingual documents and metadata
+
+      - name: Validate bilingual documents, metadata & navigation
         run: python scripts/validate_kb.py
-      - name: Check local Markdown links
-        run: python scripts/check_links.py --root docs
-      - name: Build coverage report
+
+      - name: Check local Markdown links & anchors
+        run: python scripts/check_links.py --root .
+
+      - name: Build coverage & review-queue report
         run: python scripts/build_coverage_report.py --docs docs --output-dir build/coverage
-      - name: Upload coverage report
+
+      - name: Publish coverage summary to GitHub Actions UI
+        if: always()
+        run: |
+          if [ -f build/coverage/coverage-report.md ]; then
+            cat build/coverage/coverage-report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload coverage artifact
         uses: actions/upload-artifact@v4
         with:
           name: knowledge-base-coverage

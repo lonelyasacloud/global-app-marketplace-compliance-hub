@@ -1,0 +1,69 @@
+import importlib.util
+from pathlib import Path
+import tempfile
+import unittest
+
+
+SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "sync_indexes.py"
+SPEC = importlib.util.spec_from_file_location("sync_indexes", SCRIPT)
+sync_indexes = importlib.util.module_from_spec(SPEC)
+assert SPEC.loader is not None
+SPEC.loader.exec_module(sync_indexes)
+
+
+def _stub_pair(folder: Path, name: str, topic_id: str, platform: str) -> None:
+    folder.mkdir(parents=True, exist_ok=True)
+    for lang, title in [("zh-CN", "中文标题"), ("en-US", "English Title")]:
+        (folder / f"{name}.{lang}.md").write_text(
+            f"""---
+id: {topic_id}
+platform: {platform}
+language: {lang}
+authority: normative
+status: current
+kb_checked_at: 2026-12-05
+review_due: 2027-03-05
+regions: [global]
+topics: [test]
+source_url: https://example.com/{name}
+coverage_status: detailed-summary
+risk: high
+owner: privacy
+---
+
+# {title}
+
+[Source](https://example.com/{name})
+""",
+            encoding="utf-8",
+        )
+
+
+class SyncIndexesTests(unittest.TestCase):
+    def test_sync_all_creates_categorized_maps_and_subdir_readmes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            docs = repo / "docs"
+            (repo / "README.zh-CN.md").write_text("# Home ZH\n", encoding="utf-8")
+            (repo / "README.en-US.md").write_text("# Home EN\n", encoding="utf-8")
+            (repo / "README.md").write_text("# Home\n", encoding="utf-8")
+            _stub_pair(docs / "apple-app-store" / "privacy", "privacy-manifest", "apple.pm", "apple")
+            _stub_pair(docs / "google-play" / "user-data", "user-data", "gp.ud", "google-play")
+            _stub_pair(docs / "regions" / "eu", "eu-release", "reg.eu", "regional")
+            _stub_pair(docs / "shared" / "privacy-data-protection", "baseline", "sh.base", "shared")
+            _stub_pair(docs / "operations" / "pre-submission", "quick-check", "op.qc", "operations")
+            (docs / "operations" / "deadlines").mkdir(parents=True, exist_ok=True)
+            (docs / "operations" / "rejection-and-appeals").mkdir(parents=True, exist_ok=True)
+            (docs / "governance").mkdir(parents=True, exist_ok=True)
+            (docs / "navigation").mkdir(parents=True, exist_ok=True)
+
+            stats = sync_indexes.sync_all(docs, repo)
+
+            self.assertEqual(stats["apple_pairs"], 1)
+            self.assertEqual(stats["google_pairs"], 1)
+            self.assertTrue((docs / "google-play" / "user-data" / "README.md").exists())
+            self.assertTrue((docs / "apple-app-store" / "privacy" / "README.md").exists())
+
+
+if __name__ == "__main__":
+    unittest.main()

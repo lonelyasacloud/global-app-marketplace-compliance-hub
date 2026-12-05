@@ -6,20 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: historical notice catalog; 2027-01-27 preview stays on the SMS topic
 regions: [global]
 topics: [announcements, child-links, policybytes]
-snapshot_id: play.announcement-resources
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "operational-catalog"
-source_url: "https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en"
-effective_date: "historical notice catalog; 2027-01-27 preview stays on the SMS topic"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en
+coverage_status: editorial-index
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Policy Announcement Child-Link Inventory and Analysis
 
-> **Import note (Google batch 9).** The body is a structured catalog condensed from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.announcement-resources`, checked 2026-10-24). It keeps the direct-link inventory, the deduplicated resource list, the two official posts outside the 58 Help announcements, the PolicyBytes access table, and the maintenance note. It does not reproduce the snapshot’s per-target child-page tables. It is not a verbatim copy of official announcement text. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. Announcement 52’s English route still returns HTTP 429; the official `zh-Hans` body was readable. The snapshot does not record a full `hl=zh-CN` body for that notice. Cache misses, sign-in walls, and videos without captions are access limits, not policy changes. The opened SMS/Call Log child of the 2026-07-15 notice says phone-account verification through `READ_CALL_LOG` ends on 2027-01-27. That date stays a future preview on the SMS and Call Log topic. It is not a current rule of this catalog. Play Policy Insights is an official Android developer tool, not Play policy text. Evidence level: Operational catalog of historical notices.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](google-play-announcement-resources.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `historical notice catalog; 2027-01-27 preview stays on the SMS topic` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Checked: 2026-10-24**  
 **Scope:** Direct links in the bodies of the 58 announcements shown in the directory on the review date: policy pages, Help Center articles, Android developer documentation, blogs, courses, videos, program/declaration pages, and community pages. Each announcement date links to its source page; the child-link titles and their purpose/compliance significance are listed below. Open the source announcement to follow its original links. Generic header/footer navigation such as Sign in, Help, and Contact is excluded; the Developer Help Community is included when the announcement body explicitly recommends it. Repeated policy links remain mapped to each announcement and are analyzed once in the resource section.
@@ -226,3 +232,17 @@ The snapshot also contains a target-by-target child-page analysis for announceme
 The opened SMS and Call Log child of the 2026-07-15 notice says phone-account verification through `READ_CALL_LOG` ends on 2027-01-27. That preview stays on the [SMS and Call Log](../sms-call-log/sms-call-log.en-US.md) topic. It is not a current rule, and it is not merged with the other future dates in the [operations register](../google-play-policy-operations/google-play-policy-operations.en-US.md).
 
 Play Policy Insights, named in the 2026-07-15 and 2025-10-30 notices, is an [official Android developer tool](../play-policy-insights-skill/play-policy-insights-skill.en-US.md), not Play policy text.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 9).** The body is a structured catalog condensed from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.announcement-resources`, checked 2026-10-24). It keeps the direct-link inventory, the deduplicated resource list, the two official posts outside the 58 Help announcements, the PolicyBytes access table, and the maintenance note. It does not reproduce the snapshot’s per-target child-page tables. It is not a verbatim copy of official announcement text. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. Announcement 52’s English route still returns HTTP 429; the official `zh-Hans` body was readable. The snapshot does not record a full `hl=zh-CN` body for that notice. Cache misses, sign-in walls, and videos without captions are access limits, not policy changes. The opened SMS/Call Log child of the 2026-07-15 notice says phone-account verification through `READ_CALL_LOG` ends on 2027-01-27. That date stays a future preview on the SMS and Call Log topic. It is not a current rule of this catalog. Play Policy Insights is an official Android developer tool, not Play policy text. Evidence level: Operational catalog of historical notices.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.announcement-resources
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

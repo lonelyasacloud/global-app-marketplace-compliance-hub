@@ -6,7 +6,6 @@ authority: normative
 status: current
 kb_checked_at: 2026-12-05
 review_due: 2027-03-05
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [payments, subscriptions, storekit, renewal]
 source_url: https://developer.apple.com/app-store/subscriptions/
@@ -18,6 +17,16 @@ owner: payments
 ---
 
 # Auto-Renewable Subscriptions
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](subscriptions.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-05` · **Review due:** `2027-03-05` · **Official source:** [Primary Source](https://developer.apple.com/app-store/subscriptions/) · [Simplified Chinese](https://developer.apple.com/cn/app-store/subscriptions/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Core model
 
@@ -43,3 +52,14 @@ Keep product configuration, paywall copy, screenshots, offer eligibility rules, 
 - [App Store Connect: subscription information](https://developer.apple.com/help/app-store-connect/reference/in-app-purchases-and-subscriptions/auto-renewable-subscription-information)
 - [Handling subscription billing](https://developer.apple.com/documentation/storekit/handling-subscriptions-billing)
 - [In-App Purchase](in-app-purchase.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

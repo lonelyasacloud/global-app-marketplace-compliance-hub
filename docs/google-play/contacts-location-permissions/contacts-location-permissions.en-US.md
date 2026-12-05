@@ -6,22 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS date is 2027 with no exact day
 regions: [global]
 topics: [contacts, foreground-location, contact-picker, location-button, read-contacts, manage-contacts]
-snapshot_id: play.contacts-location-minimum-scope
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/16909972?hl=en"
-source_url_minimum_scope: "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"
-source_url_location: "https://support.google.com/googleplay/android-developer/answer/17033915?hl=en"
-effective_date: "preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS date is 2027 with no exact day"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/16909972?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Contacts and foreground location: minimum scope and alternatives
 
-> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.contacts-location-minimum-scope`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. The Chinese source file says the Simplified Chinese text is a structured translation and paraphrase of the English official policy and Android developer documentation. Both language files record English `hl=en` Play Help URLs as the policy sources. The snapshot does not record a fully checked Chinese official contacts or foreground-location policy page. The Chinese hub text is that snapshot paraphrase, not Google’s published Chinese page text. If a Chinese preview page uses different wording, the snapshot says the formal policy and Console requirements in effect at the effective date control. These contacts and foreground-location minimum-scope rules are a scheduled policy preview, not rules already in force on the snapshot review date. The formal policy preview and the Policy Deadlines table both list 2027-01-27. The April, June, and July 2026 Play Developers Newsletters also say 2026-10-28, and the snapshot says Google has not explained the relationship. The Play Console declaration for precise location is recorded as expected to open in November 2026. The minimum-scope Help FAQ separately anticipates enforcement in late January 2027 and says the timeline may be finalized from developer feedback; that forecast stays separate from the exact 2027-01-27 date. Contact writes and `MANAGE_CONTACTS` are a separate branch: the blog dates Play declaration and policy compliance to “2027, not earlier than the upcoming Android release,” with no exact calendar day, and plans the special-access permission for Android 17 QPR2 (Q4 2026). Do not fold any of those dates into current `READ_CONTACTS` or location rules, and do not treat a failed or incomplete fetch as a policy change. Play policy text is `normative`. Contact Picker, Location Button, and People Directory material is an Android implementation note. A manifest declaration or a system picker does not establish Play approval.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](contacts-location-permissions.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS date is 2027 with no exact day` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16909972?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: October 24, 2026.** This page summarizes the 2026 policy updates for contacts and foreground location, their official alternatives, and implementation dates. The formal policy preview and Policy Deadlines table both list **January 27, 2027**, but the April, June, and July 2026 Play Developers Newsletters also say **October 28, 2026**; Google has not explained the relationship between these dates. The Play Console declaration for precise location is expected to open in November 2026. The minimum-scope Help FAQ separately anticipates enforcement in late January 2027 and says the timeline may be finalized based on developer feedback; treat that as a forecast, separate from the exact **January 27, 2027** date in the deadline table. See the timeline below for this discrepancy, and check account-specific Console notices.
 
@@ -341,3 +345,19 @@ The guide's body links and the release-notes descendants, including image-fetch 
 The SMS/Call Log policy preview at [answer/17225965](https://support.google.com/googleplay/android-developer/answer/17225965) has its direct targets, alternative APIs, and access status in the [SMS/Call Log topic](../sms-call-log/sms-call-log.en-US.md) and section 4.1 of the recursive link graph (snapshot: `../google-play-policy-link-graph-en.md`, not imported in this repository). The preview, current policy, and January 27, 2027 effective-date difference are recorded separately. The Help article also has 12 related-topic sidebar recommendations, recorded separately from inline body links.
 
 This page is a structured paraphrase, not a verbatim copy. Because these are Android 17/API 37 changes, recheck the official pages near the effective date, especially the Console declaration opening date, the 30-day extension eligibility, and the stability of the Location Button Jetpack library.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.contacts-location-minimum-scope`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. The Chinese source file says the Simplified Chinese text is a structured translation and paraphrase of the English official policy and Android developer documentation. Both language files record English `hl=en` Play Help URLs as the policy sources. The snapshot does not record a fully checked Chinese official contacts or foreground-location policy page. The Chinese hub text is that snapshot paraphrase, not Google’s published Chinese page text. If a Chinese preview page uses different wording, the snapshot says the formal policy and Console requirements in effect at the effective date control. These contacts and foreground-location minimum-scope rules are a scheduled policy preview, not rules already in force on the snapshot review date. The formal policy preview and the Policy Deadlines table both list 2027-01-27. The April, June, and July 2026 Play Developers Newsletters also say 2026-10-28, and the snapshot says Google has not explained the relationship. The Play Console declaration for precise location is recorded as expected to open in November 2026. The minimum-scope Help FAQ separately anticipates enforcement in late January 2027 and says the timeline may be finalized from developer feedback; that forecast stays separate from the exact 2027-01-27 date. Contact writes and `MANAGE_CONTACTS` are a separate branch: the blog dates Play declaration and policy compliance to “2027, not earlier than the upcoming Android release,” with no exact calendar day, and plans the special-access permission for Android 17 QPR2 (Q4 2026). Do not fold any of those dates into current `READ_CONTACTS` or location rules, and do not treat a failed or incomplete fetch as a policy change. Play policy text is `normative`. Contact Picker, Location Button, and People Directory material is an Android implementation note. A manifest declaration or a system picker does not establish Play approval.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.contacts-location-minimum-scope
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_minimum_scope`: [https://support.google.com/googleplay/android-developer/answer/16935362?hl=en](https://support.google.com/googleplay/android-developer/answer/16935362?hl=en)
+- `source_url_location`: [https://support.google.com/googleplay/android-developer/answer/17033915?hl=en](https://support.google.com/googleplay/android-developer/answer/17033915?hl=en)
+
+</details>
+<!-- kb-audit-end -->

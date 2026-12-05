@@ -6,21 +6,27 @@ authority: operational
 status: partial
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current-form
 regions: [global]
 topics: [data-safety, privacy, disclosure, sdk, play-console]
-snapshot_id: play.data-safety
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary-faq-and-direct-links-reviewed-partial-descendants"
-source_url: "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10787469?hl=zh-CN"
-effective_date: "current-form"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/10787469?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/10787469?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Data safety form
 
-> **Import note (Google batch 1).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot. It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the six topics in this batch now point at the hub files. This is an operational summary of the Play Console form Help article. It does not replace the User Data policy, the Developer Distribution Agreement, or the Developer Program Policy. The snapshot records that `hl=zh-CN` redirects to `hl=zh-Hans`, and that the Chinese Help page warns content may be AI-translated. Use the English article and the current Console form where field labels are ambiguous. Both locales still leave an unexplained form-field boundary between the general ephemeral-processing rule and a narrower FAQ. Technical, course, media, and signed-in Console descendants remain partial, so `status` is `partial`. The Phase 1 baseline in this directory uses a different check date (2026-11-26): [Data Safety baseline](data-safety-baseline.en-US.md). Evidence level: `operational`.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](data-safety.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `current-form` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10787469?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/10787469?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-24.** The full official English Help article was reviewed, including applicability, data definitions, disclosure categories, form workflow, FAQs, and change log; its direct body links were also checked. The Simplified Chinese endpoint's final `zh-Hans` page was also opened in full. On October 24, both locales were rechecked specifically for the general ephemeral-processing rule and the narrower FAQ; their form wording still leaves a field-level boundary unexplained. This is a bilingual structured paraphrase, not a verbatim copy. Technical/API descendants, signed-in Console pages, media, and Academy course content still have access limits.
 
@@ -280,3 +286,17 @@ The log describes Help-article revisions and the 2022 launch. The article later 
 ## Coverage status
 
 The official English body, FAQs, and change log were reviewed on October 22, 2026. The Simplified Chinese `zh-Hans` body was reviewed on October 23, 2026, including key definitions and form fields. Both locales preserve the ephemeral-processing wording divergence; the CSV example's conditional field was checked but does not establish that the conflict is resolved. Policy- and implementation-relevant direct links were opened or have their access limits recorded and are connected to local topics. Remaining work is deeper technical/API, legal, sidebar, course, and account-only descendants. Infinite recursion is not claimed as complete. On refresh, prioritize newly added FAQs, change-log entries, and current Console-form guidance.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 1).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot. It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the six topics in this batch now point at the hub files. This is an operational summary of the Play Console form Help article. It does not replace the User Data policy, the Developer Distribution Agreement, or the Developer Program Policy. The snapshot records that `hl=zh-CN` redirects to `hl=zh-Hans`, and that the Chinese Help page warns content may be AI-translated. Use the English article and the current Console form where field labels are ambiguous. Both locales still leave an unexplained form-field boundary between the general ephemeral-processing rule and a narrower FAQ. Technical, course, media, and signed-in Console descendants remain partial, so `status` is `partial`. The Phase 1 baseline in this directory uses a different check date (2026-11-26): [Data Safety baseline](data-safety-baseline.en-US.md). Evidence level: `operational`.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.data-safety
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

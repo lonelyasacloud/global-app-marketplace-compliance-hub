@@ -8,17 +8,23 @@ kb_checked_at: 2026-10-23
 review_due: 2027-01-23
 regions: [global]
 topics: [restricted-content, sexual-content, hate-speech, violence, extremism, sensitive-events, harassment, dangerous-products]
-snapshot_id: play.inappropriate-content
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9878810?hl=en"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9878810?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 不当内容政策
 
-> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.inappropriate-content`，核对日 2026-10-23），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。核对日 2026-10-23。快照复核了英文政策正文和简体中文正文。中文 URL 被重定向到 `hl=zh-Hans`，页面提示翻译可能由 AI 生成。本中文页是快照改写，不是对已完整核对的 `zh-CN` 页面的逐行复核。英文受限内容目录返回 HTTP 429；简体中文路由打开的是导航，不是十篇政策正文。该检索限制不表示政策已经变更。本政策没有记录未来生效日。九类内容规则是 `normative`。EDSA、地区可用性和产品特例都是有条件的。当地合法本身不是 Play 批准。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](inappropriate-content.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9878810?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** Google Play 的“不当内容”政策涵盖九类内容风险。本页按帮助文章的政策章节改写要点，帮助识别上架审核风险；政策摘要不是逐字全文，具体判定应回到[官方中文政策正文](https://support.google.com/googleplay/android-developer/answer/9878810?hl=zh-CN)及目标地区法律。
 
@@ -63,3 +69,17 @@ risk: medium
 - 非法活动（[Google Play 非法活动政策](../illegal-activities/illegal-activities.zh-CN.md)） · [国家/地区分发](../country-specific-distribution/country-specific-distribution.zh-CN.md) · [金融服务与贷款](../financial-services-and-loans/financial-services-and-loans.zh-CN.md)
 
 **覆盖边界：** 英文政策正文和简体中文正文于 2026-10-23 复核；中文 URL 被 Google 重定向到 `hl=zh-Hans`，页面提示其可能由 AI 翻译。复核补入正文的地域限定可用性句：适用内容可能仅在被认为适当的地区开放。九个类别已逐项概括。英文受限内容目录返回 429；从简体中文正文打开的目录可读，含简介和十个政策导航条目（本页加九个同级主题），不是十篇政策正文。目录未显示更新时间，检索结果标注四个月前抓取，需后续复核是否变化。各同级专题后代仍未全部递归；帮助中心推荐/侧栏不是每个类别的正文子链接。此页只记录 Google Play 政策摘要，不提供当地法律意见。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.inappropriate-content`，核对日 2026-10-23），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。核对日 2026-10-23。快照复核了英文政策正文和简体中文正文。中文 URL 被重定向到 `hl=zh-Hans`，页面提示翻译可能由 AI 生成。本中文页是快照改写，不是对已完整核对的 `zh-CN` 页面的逐行复核。英文受限内容目录返回 HTTP 429；简体中文路由打开的是导航，不是十篇政策正文。该检索限制不表示政策已经变更。本政策没有记录未来生效日。九类内容规则是 `normative`。EDSA、地区可用性和产品特例都是有条件的。当地合法本身不是 Play 批准。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.inappropriate-content
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

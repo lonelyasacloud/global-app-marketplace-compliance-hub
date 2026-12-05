@@ -6,40 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: ADC ToS effective 2025-11-11, last updated 2026-03-27 UTC; 20-device and 50-device texts kept separate; no 2027-01-27
 regions: [global]
 topics: [android-developer-console, developer-identity, package-registration, duns, terms-of-service]
-snapshot_id: android.developer-console-accounts
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/android-developer-console/answer/16641416"
-source_url_account_type: "https://support.google.com/android-developer-console/answer/16641046"
-source_url_required_information: "https://support.google.com/android-developer-console/answer/16640818"
-source_url_required_documents: "https://support.google.com/android-developer-console/answer/16501669"
-source_url_distribution: "https://support.google.com/android-developer-console/answer/16640817"
-source_url_limited_distribution: "https://support.google.com/android-developer-console/answer/17131204"
-source_url_package_registration: "https://support.google.com/android-developer-console/answer/16640821"
-source_url_identity_updates: "https://support.google.com/android-developer-console/answer/16641334"
-source_url_add_users: "https://support.google.com/android-developer-console/answer/16642750"
-source_url_verification_overview: "https://support.google.com/android-developer-console/answer/16561738"
-source_url_get_started: "https://support.google.com/android-developer-console/answer/16604405"
-source_url_contact_form: "https://support.google.com/android-developer-console/contact/developer_verification_issue"
-source_url_console_terms: "https://developer.android.com/developer-verification/console/terms"
-source_url_search_console_associations: "https://support.google.com/webmasters/answer/9419894"
-source_url_search_console_add_property: "https://support.google.com/webmasters/answer/34592"
-source_url_payments_settings: "https://payments.google.com/gp/w/home/settings"
-source_url_adc_entry: "https://get.google.com/adc-early-access"
-source_url_phone_format: "https://en.wikipedia.org/wiki/E.164"
-source_url_google_terms: "https://policies.google.com/terms"
-source_url_dnb_lookup: "https://my.dnb.com/lookup"
-source_url_dnb_expedited: "https://www.dnb.com/en-us/marketing/dunsfile.html"
-effective_date: "ADC ToS effective 2025-11-11, last updated 2026-03-27 UTC; 20-device and 50-device texts kept separate; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/android-developer-console/answer/16641416
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Android Developer Console Accounts, Identity Verification, and Terms
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`android.developer-console-accounts`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-24. Both files cite Android Developer Console Help URLs without a language parameter. The snapshot does not record a checked Chinese official ADC Help page or a failed `hl=zh-CN` fetch of those Help articles. The Chinese hub text is an editorial paraphrase. The Chinese-localized limited-distribution guide (`hl=zh-cn`, updated 2026-09-30), the guides hub, and the verification FAQ still say 20 devices. The English dedicated limited-distribution guide, updated 2026-10-23, says 50. Public sources in the snapshot do not explain the conflict. Those figures stay separate and do not confirm an account’s live cap. The ADC Terms of Service are effective 2025-11-11 and were last updated 2026-03-27 UTC. Both dates have passed. No 2027-01-27 date is recorded. The early-access entry was not publicly readable. ADC Help is operational. The ADC Terms are a contract for ADC use. ADC is for distribution outside Google Play. It does not replace Play Console requirements, the Play Developer Distribution Agreement, Play Console Terms, or Developer Program Policies. Android developer verification remains a separate snapshot topic and is not imported here.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](android-developer-console-accounts.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `ADC ToS effective 2025-11-11, last updated 2026-03-27 UTC; 20-device and 50-device texts kept separate; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/android-developer-console/answer/16641416)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-24.** This topic summarizes Android Developer Console (ADC) onboarding, identity verification, package registration, and account terms. ADC is part of Android developer verification and relates to Google Play developer accounts, but it is a separate system.
 
@@ -169,3 +155,37 @@ Search Console technical methods, Help sidebars, sign-in/Console-only pages, int
 - [Get started with ADC](https://support.google.com/android-developer-console/answer/16604405) · [Update identity details](https://support.google.com/android-developer-console/answer/16641334) · [Add users](https://support.google.com/android-developer-console/answer/16642750)
 - [Android developer verification FAQ](https://support.google.com/android-developer-console/answer/16561738) · [Regional documents](https://support.google.com/android-developer-console/answer/16501669)
 - [ADC Terms of Service](https://developer.android.com/developer-verification/console/terms)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`android.developer-console-accounts`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-24. Both files cite Android Developer Console Help URLs without a language parameter. The snapshot does not record a checked Chinese official ADC Help page or a failed `hl=zh-CN` fetch of those Help articles. The Chinese hub text is an editorial paraphrase. The Chinese-localized limited-distribution guide (`hl=zh-cn`, updated 2026-09-30), the guides hub, and the verification FAQ still say 20 devices. The English dedicated limited-distribution guide, updated 2026-10-23, says 50. Public sources in the snapshot do not explain the conflict. Those figures stay separate and do not confirm an account’s live cap. The ADC Terms of Service are effective 2025-11-11 and were last updated 2026-03-27 UTC. Both dates have passed. No 2027-01-27 date is recorded. The early-access entry was not publicly readable. ADC Help is operational. The ADC Terms are a contract for ADC use. ADC is for distribution outside Google Play. It does not replace Play Console requirements, the Play Developer Distribution Agreement, Play Console Terms, or Developer Program Policies. Android developer verification remains a separate snapshot topic and is not imported here.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: android.developer-console-accounts
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_account_type`: [https://support.google.com/android-developer-console/answer/16641046](https://support.google.com/android-developer-console/answer/16641046)
+- `source_url_required_information`: [https://support.google.com/android-developer-console/answer/16640818](https://support.google.com/android-developer-console/answer/16640818)
+- `source_url_required_documents`: [https://support.google.com/android-developer-console/answer/16501669](https://support.google.com/android-developer-console/answer/16501669)
+- `source_url_distribution`: [https://support.google.com/android-developer-console/answer/16640817](https://support.google.com/android-developer-console/answer/16640817)
+- `source_url_limited_distribution`: [https://support.google.com/android-developer-console/answer/17131204](https://support.google.com/android-developer-console/answer/17131204)
+- `source_url_package_registration`: [https://support.google.com/android-developer-console/answer/16640821](https://support.google.com/android-developer-console/answer/16640821)
+- `source_url_identity_updates`: [https://support.google.com/android-developer-console/answer/16641334](https://support.google.com/android-developer-console/answer/16641334)
+- `source_url_add_users`: [https://support.google.com/android-developer-console/answer/16642750](https://support.google.com/android-developer-console/answer/16642750)
+- `source_url_verification_overview`: [https://support.google.com/android-developer-console/answer/16561738](https://support.google.com/android-developer-console/answer/16561738)
+- `source_url_get_started`: [https://support.google.com/android-developer-console/answer/16604405](https://support.google.com/android-developer-console/answer/16604405)
+- `source_url_contact_form`: [https://support.google.com/android-developer-console/contact/developer_verification_issue](https://support.google.com/android-developer-console/contact/developer_verification_issue)
+- `source_url_console_terms`: [https://developer.android.com/developer-verification/console/terms](https://developer.android.com/developer-verification/console/terms)
+- `source_url_search_console_associations`: [https://support.google.com/webmasters/answer/9419894](https://support.google.com/webmasters/answer/9419894)
+- `source_url_search_console_add_property`: [https://support.google.com/webmasters/answer/34592](https://support.google.com/webmasters/answer/34592)
+- `source_url_payments_settings`: [https://payments.google.com/gp/w/home/settings](https://payments.google.com/gp/w/home/settings)
+- `source_url_adc_entry`: [https://get.google.com/adc-early-access](https://get.google.com/adc-early-access)
+- `source_url_phone_format`: [https://en.wikipedia.org/wiki/E.164](https://en.wikipedia.org/wiki/E.164)
+- `source_url_google_terms`: [https://policies.google.com/terms](https://policies.google.com/terms)
+- `source_url_dnb_lookup`: [https://my.dnb.com/lookup](https://my.dnb.com/lookup)
+- `source_url_dnb_expedited`: [https://www.dnb.com/en-us/marketing/dunsfile.html](https://www.dnb.com/en-us/marketing/dunsfile.html)
+
+</details>
+<!-- kb-audit-end -->

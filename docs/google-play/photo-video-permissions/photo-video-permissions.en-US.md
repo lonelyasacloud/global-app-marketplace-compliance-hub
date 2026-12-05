@@ -8,18 +8,24 @@ kb_checked_at: 2026-10-23
 review_due: 2027-01-23
 regions: [global]
 topics: [photo-picker, media-permissions, minimum-scope, privacy]
-snapshot_id: play.photo-video-permissions
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/16935362?hl=zh-CN"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/16935362?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/16935362?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Photo and video permissions, Photo Picker, and minimum-scope access
 
-> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.photo-video-permissions`, reviewed 2026-10-23). It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the snapshot YAML `reviewed_on` of 2026-10-23; this import did not re-open the live official pages. The body keeps the source’s October 22, 2026 note for when the shared parent Help page was opened in full, and the closing line dates the paraphrase to pages available on October 23, 2026. Those two snapshot dates are not treated as a policy change. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot calls this a bilingual paraphrase of official pages available on that date. It does not record a failed `hl=zh-CN` fetch for this primary article. The shared parent page also states Contacts rules effective 2027-01-27; the photo and video full-compliance date in the same source is May 28, 2025, which the snapshot says has passed. Those dates stay separate. Play photo and video permission rules are `normative`. Photo Picker and other Android storage guidance is an implementation note and does not by itself establish Play eligibility.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](photo-video-permissions.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16935362?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16935362?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** Google Play treats user photos as personal and sensitive data. Apps targeting Android 13 (API 33) or later may request `READ_MEDIA_IMAGES` or `READ_MEDIA_VIDEO` only when system pickers such as Android Photo Picker are insufficient for core functionality. Apps that keep these permissions must submit a Play Console declaration explaining their photo/video access needs and why Photo Picker or other alternatives are insufficient; Google Play reviews the use case. The full-compliance deadline of May 28, 2025 has passed.
 
@@ -109,3 +115,17 @@ These links cover policy descendants and the most relevant Android implementatio
 - [Google Play User Data](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en)
 
 This is a bilingual paraphrase based on official pages available on October 23, 2026, not a full policy copy. Confirm the actual Console declaration and review status in the developer account for each app.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.photo-video-permissions`, reviewed 2026-10-23). It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the snapshot YAML `reviewed_on` of 2026-10-23; this import did not re-open the live official pages. The body keeps the source’s October 22, 2026 note for when the shared parent Help page was opened in full, and the closing line dates the paraphrase to pages available on October 23, 2026. Those two snapshot dates are not treated as a policy change. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot calls this a bilingual paraphrase of official pages available on that date. It does not record a failed `hl=zh-CN` fetch for this primary article. The shared parent page also states Contacts rules effective 2027-01-27; the photo and video full-compliance date in the same source is May 28, 2025, which the snapshot says has passed. Those dates stay separate. Play photo and video permission rules are `normative`. Photo Picker and other Android storage guidance is an implementation note and does not by itself establish Play eligibility.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.photo-video-permissions
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

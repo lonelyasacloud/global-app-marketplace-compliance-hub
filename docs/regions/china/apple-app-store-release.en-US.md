@@ -9,13 +9,22 @@ review_due: 2027-02-27
 regions: [CN]
 topics: [china-mainland, icp-filing, distribution, app-store-connect]
 source_url: https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/
-snapshot_id: apple.china-mainland.icp-community-record.2026-11-27
-coverage_status: official requirement plus community-recorded exception workflow
-owner: platform-apple
+coverage_status: partial-summary
 risk: medium
+owner: platform-apple
 ---
 
 # Apple China Mainland Distribution: ICP Filing and a No-Filing Support Request
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](apple-app-store-release.zh-CN.md) · 📍 **Navigate:** [Regional Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-11-27` · **Review due:** `2027-02-27` · **Official source:** [Primary Source](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 > Scope: the China mainland storefront on the Apple App Store. This page separates Apple’s published requirements from a community-recorded experience. The community path is not an Apple-published exemption policy and is not a release guarantee.
 
@@ -84,3 +93,14 @@ For the China mainland storefront, record at least:
 ## Coverage boundary
 
 This page is not legal advice, a filing service, or an Apple approval promise. Formal filing, permits, and security assessments should be confirmed by the project’s legal, privacy, or compliance owner against the app’s actual functionality and China mainland requirements.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: apple.china-mainland.icp-community-record.2026-11-27
+
+</details>
+<!-- kb-audit-end -->

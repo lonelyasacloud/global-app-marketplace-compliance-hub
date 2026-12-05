@@ -6,25 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: current consumer posting policy; no 2027-01-27
 regions: [global]
 topics: [consumer-reviews, ratings, user-content, copyright]
-snapshot_id: play.consumer-review-posting-policy
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://play.google.com/comment-posting-policy/"
-source_url_copyright_reporting: "https://support.google.com/legal/troubleshooter/1114905"
-source_url_copyright_basics: "https://support.google.com/legal/answer/3463239?hl=en"
-source_url_fair_use: "https://support.google.com/legal/answer/4558992?hl=en"
-source_url_copyright_faq: "https://support.google.com/legal/answer/4558836?hl=en"
-source_url_repeat_infringement: "https://support.google.com/legal/answer/11625144?hl=en"
-effective_date: "current consumer posting policy; no 2027-01-27"
-owner: platform-google
+source_url: https://play.google.com/comment-posting-policy/
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Ratings and Review Posting Policy for Google Play Store Users
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.consumer-review-posting-policy`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-23. The English comment-posting policy body was readable in full. The snapshot found no independently verified Simplified Chinese body. The Chinese hub text is an editorial paraphrase. Both files cite the same policy URL without a language parameter. Copyright help links in the source use `hl=en`. No 2027-01-27 date is recorded. This page is a `normative` policy for people who post ratings and reviews. It is not the developer-facing ratings, reviews, and installs policy. Copyright reporting pages are operational legal help and are not a new Play developer rule. Footer links to Google’s general privacy policy and terms are site navigation, not additional review-posting rules.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](play-store-review-posting.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `current consumer posting policy; no 2027-01-27` · **Official source:** [Primary Source](https://play.google.com/comment-posting-policy/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-23.** This topic summarizes the rules for people who post ratings and reviews on Google Play. The English body was readable in full. This Chinese/English pair is based on that English body; no independently verified Simplified Chinese body was found. It is distinct from the developer-facing [Ratings, Reviews, and Installs Policy](../user-ratings-reviews-installs/user-ratings-reviews-installs.en-US.md): this page governs user posts, while the developer policy governs how developers acquire, respond to, and promote reviews.
 
@@ -91,3 +92,22 @@ See the [developer Ratings, Reviews, and Installs Policy](../user-ratings-review
 ## Coverage boundary
 
 This is a bilingual policy summary, not a verbatim mirror. The copyright reporting branch has been followed through copyright basics, fair use, FAQs, and repeat-infringement guidance. The dynamic reporting form branches by product, region, and user selection, so the KB does not claim to cover every form path, external legal source, or Google-wide link. Per-URL access and child-link status are in the source audit register (snapshot: `source-page-audit.csv`, not imported in this repository) and recursive link graph (snapshot: `google-play-policy-link-graph-en.md`, not imported in this repository).
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.consumer-review-posting-policy`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-23. The English comment-posting policy body was readable in full. The snapshot found no independently verified Simplified Chinese body. The Chinese hub text is an editorial paraphrase. Both files cite the same policy URL without a language parameter. Copyright help links in the source use `hl=en`. No 2027-01-27 date is recorded. This page is a `normative` policy for people who post ratings and reviews. It is not the developer-facing ratings, reviews, and installs policy. Copyright reporting pages are operational legal help and are not a new Play developer rule. Footer links to Google’s general privacy policy and terms are site navigation, not additional review-posting rules.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.consumer-review-posting-policy
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_copyright_reporting`: [https://support.google.com/legal/troubleshooter/1114905](https://support.google.com/legal/troubleshooter/1114905)
+- `source_url_copyright_basics`: [https://support.google.com/legal/answer/3463239?hl=en](https://support.google.com/legal/answer/3463239?hl=en)
+- `source_url_fair_use`: [https://support.google.com/legal/answer/4558992?hl=en](https://support.google.com/legal/answer/4558992?hl=en)
+- `source_url_copyright_faq`: [https://support.google.com/legal/answer/4558836?hl=en](https://support.google.com/legal/answer/4558836?hl=en)
+- `source_url_repeat_infringement`: [https://support.google.com/legal/answer/11625144?hl=en](https://support.google.com/legal/answer/11625144?hl=en)
+
+</details>
+<!-- kb-audit-end -->

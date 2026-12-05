@@ -6,22 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: operational-help; no future Play policy date
 regions: [global]
 topics: [custom-audiences, grouping-api, store-listing, promotional-content, privacy]
-snapshot_id: play.custom-audiences-and-grouping-api
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/15854918?hl=en"
-source_url_custom_listings: "https://support.google.com/googleplay/android-developer/answer/9867158?hl=en"
-source_url_grouping_api: "https://support.google.com/googleplay/android-developer/answer/14840298?hl=en"
-effective_date: "operational-help; no future Play policy date"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/15854918?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 自定义受众与 Grouping API
 
-> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.custom-audiences-and-grouping-api`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 快照采用可读的英文帮助正文。相应的 `?hl=zh-CN` 页面在该次抓取中不可访问。本仓库中文正文是英文来源的改写，不是已经核验的 Google 中文译文，也不是已核对的中文官方页面。该访问失败不是政策变更。快照没有记录未来生效的 Play 政策日期。5,000 个地址门槛、约 24 小时匹配、受众 90 天过期、令牌 30 天 TTL 和标签 90 天 TTL 是帮助文章记录的产品参数；集成指南称这些数值可能变化。它们不是 Play 政策生效日，CSV 门槛也不是收集或上传电子邮箱的法律依据。这些页面描述的是符合资格的开发者可用的增长工具，属于操作层面的 Console 说明，不是开发者计划政策的豁免，也不保证每个账号都能使用该功能。User Data 和 Data safety 义务留在各自页面，在那些页面仍是 `normative`。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](custom-audiences-and-grouping-api.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `operational-help; no future Play policy date` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/15854918?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** 本页汇总自定义商店详情页和 Play Console 自定义受众帮助文档。它们介绍的是有资格的开发者可使用的增长工具和配置流程，不是对所有应用普遍适用的独立政策豁免或保证。
 
@@ -88,3 +92,19 @@ Promotional Content 可在商店详情页及其他 Play 界面展示优惠、限
 | Play Console 配置、报表、帮助社区和联系支持 | 配置项目关联/权限、查看报告或请求帮助。 | Console 路由要求登录；部分动态报表链接未返回可读取正文；社区/支持目标抓取失败。 |
 
 **范围边界：**本专题覆盖被审阅来源页的政策相关正文链接，以及 Grouping API 的隐私/安全关键后代；不递归收录共享页脚、站点导航、全部 Google Cloud/Play Games API 参考和账户内页面。现有或受限目标的逐 URL 状态见来源页审计表（快照：`../source-page-audit.csv`，未导入本仓库）和递归链接图（快照：`../google-play-policy-link-graph.md`，未导入本仓库）。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.custom-audiences-and-grouping-api`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 快照采用可读的英文帮助正文。相应的 `?hl=zh-CN` 页面在该次抓取中不可访问。本仓库中文正文是英文来源的改写，不是已经核验的 Google 中文译文，也不是已核对的中文官方页面。该访问失败不是政策变更。快照没有记录未来生效的 Play 政策日期。5,000 个地址门槛、约 24 小时匹配、受众 90 天过期、令牌 30 天 TTL 和标签 90 天 TTL 是帮助文章记录的产品参数；集成指南称这些数值可能变化。它们不是 Play 政策生效日，CSV 门槛也不是收集或上传电子邮箱的法律依据。这些页面描述的是符合资格的开发者可用的增长工具，属于操作层面的 Console 说明，不是开发者计划政策的豁免，也不保证每个账号都能使用该功能。User Data 和 Data safety 义务留在各自页面，在那些页面仍是 `normative`。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.custom-audiences-and-grouping-api
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_custom_listings`: [https://support.google.com/googleplay/android-developer/answer/9867158?hl=en](https://support.google.com/googleplay/android-developer/answer/9867158?hl=en)
+- `source_url_grouping_api`: [https://support.google.com/googleplay/android-developer/answer/14840298?hl=en](https://support.google.com/googleplay/android-developer/answer/14840298?hl=en)
+
+</details>
+<!-- kb-audit-end -->

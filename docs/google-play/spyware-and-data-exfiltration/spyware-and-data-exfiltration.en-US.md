@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current-policy
 regions: [global]
 topics: [spyware, data-exfiltration, sdk, monitoring, privacy]
-snapshot_id: play.spyware-and-data-exfiltration
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/14745000?hl=en"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/14745000?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Spyware, Data Exfiltration, and Monitoring Apps
 
-> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.spyware-and-data-exfiltration`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The Chinese source file’s Spyware explainer URL is `hl=zh-CN`. The link-audit table records the English explainer as opened in full. The snapshot does not record a failed `hl=zh-CN` fetch of that primary article, and it does not record a line-by-line check of a Chinese official page against English. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded. The Play Academy MUwS course page is dated 2020-07-08, and its video has no readable transcript. Training material does not replace current policy. The data limits on the Spyware explainer are `normative`, and this page is not the full Malware taxonomy. The prominent-disclosure article is operational guidance; a privacy policy alone does not replace an in-app disclosure. The narrow monitoring-app exception is not permission to track a spouse or another adult.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](spyware-and-data-exfiltration.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/14745000?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** Google Play's Spyware explainer defines the central risk as apps, code, or behavior collecting, stealing, exfiltrating, or sharing user/device data unrelated to policy-compliant functionality, or spying without adequate user notice and consent. User consent does not automatically legitimize harmful or unrelated data processing. This topic covers the Spyware branch, not the complete Malware taxonomy.
 
@@ -69,3 +75,17 @@ Play's Malware/Stalkerware rules permit only apps designed and marketed exclusiv
 - [SMS and Call Log](../sms-call-log/sms-call-log.en-US.md) · Third-party SDK requirements ([Google Play third-party SDK requirements and safe integration](../sdk-requirements/sdk-requirements.en-US.md)) · [Ads and promotion](../ads-and-advertising/ads-and-advertising.en-US.md)
 
 The selected Spyware explainer's body and direct policy/training destinations are covered. Help-sidebar recommendations, all SDK technical descendants, jurisdiction-specific monitoring laws, video transcripts, and private Play Console declarations remain incomplete. A link appearing in the inventory does not mean all of its descendants have been audited.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.spyware-and-data-exfiltration`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The Chinese source file’s Spyware explainer URL is `hl=zh-CN`. The link-audit table records the English explainer as opened in full. The snapshot does not record a failed `hl=zh-CN` fetch of that primary article, and it does not record a line-by-line check of a Chinese official page against English. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded. The Play Academy MUwS course page is dated 2020-07-08, and its video has no readable transcript. Training material does not replace current policy. The data limits on the Spyware explainer are `normative`, and this page is not the full Malware taxonomy. The prominent-disclosure article is operational guidance; a privacy policy alone does not replace an in-app disclosure. The narrow monitoring-app exception is not permission to track a spouse or another adult.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.spyware-and-data-exfiltration
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

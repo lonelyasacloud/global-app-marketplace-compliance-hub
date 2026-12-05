@@ -10,14 +10,23 @@ effective_date: 2026-10-01
 regions: [US]
 topics: [regional, payment, external-content, distribution, compliance]
 source_url: https://support.google.com/googleplay/android-developer/answer/15582165?hl=en
-source_url_apple: https://developer.apple.com/app-store/review/guidelines/
 source_ids: [regional.us.google-play, regional.us.apple]
-coverage_status: platform-program-entry-map
+coverage_status: entry-map
 risk: high
 owner: regional
 ---
 
 # United States App Marketplace Release Map
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](app-marketplace-release.zh-CN.md) · 📍 **Navigate:** [Regional Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `regulatory` (Regulatory / legal source) · **Status:** `partial` · **Checked:** `2026-12-05` · **Review due:** `2027-01-05` · **Effective:** `2026-10-01` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/15582165?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope and boundary
 
@@ -47,3 +56,14 @@ Record whether the app serves US users, which storefront and platform are involv
 - [Google Play US topic](../../google-play/us-external-content-links/us-external-content-links.en-US.md)
 
 The `partial` status is intentional: US federal/state law, program eligibility, and app-specific facts are outside this index.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `source_url_apple`: [https://developer.apple.com/app-store/review/guidelines/](https://developer.apple.com/app-store/review/guidelines/)
+
+</details>
+<!-- kb-audit-end -->

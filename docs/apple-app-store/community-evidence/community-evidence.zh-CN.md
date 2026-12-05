@@ -6,17 +6,25 @@ authority: community
 status: current
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [community, review, testing]
-editorial_note: "Community-evidence layer from the snapshot checked 2026-11-09 (package 2026-11-10). Not an Apple official rule. Quora was blocked by robots.txt in that pass and is excluded. This import did not re-check forums or live official pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08."
 source_url: https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/
-coverage_status: snapshot-summary
-owner: platform-apple
+coverage_status: detailed-summary
 risk: medium
+owner: platform-apple
 ---
 
 # 社区经验与故障模式 / Community Evidence and Failure Patterns
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](community-evidence.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!CAUTION]
+> **证据等级：** `community`（社区个案记录（非官方政策）） · **状态：** `current` · **核查日：** `2026-11-09` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/)
+> 本页包含**从业者/社区个案经验**，仅用于排查参考，不代表 Apple 或 Google 官方政策或豁免承诺。
+<!-- kb-alert-end -->
 
 ## 证据等级
 
@@ -86,3 +94,15 @@ risk: medium
 ## Quora
 
 本轮 Quora 页面受 robots.txt 限制，无法可靠读取和核验。当前不把 Quora 内容纳入知识库。如果以后提供具体链接，只作为待验证线索，在读到正文并回指官方来源之前不能使用。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: Community-evidence layer from the snapshot checked 2026-11-09 (package 2026-11-10). Not an Apple official rule. Quora was blocked by robots.txt in that pass and is excluded. This import did not re-check forums or live official pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08.
+
+</details>
+<!-- kb-audit-end -->

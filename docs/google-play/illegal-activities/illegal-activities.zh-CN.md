@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current-policy
 regions: [global]
 topics: [restricted-content, illegal-activity, drugs, alcohol, tobacco, local-law]
-snapshot_id: play.illegal-activities
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9878877?hl=en"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9878877?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 非法活动政策
 
-> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.illegal-activities`，核对日 2026-10-22）。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照写明英文正文已完整打开，中文 URL 缓存未命中，因此中文摘要根据英文官方正文改写，并保留中文来源地址供后续复核。该抓取失败不表示政策已经变更。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。本政策没有记录未来生效日。受限内容目录在该次复核返回 HTTP 429；该检索限制不表示政策已经变更。三个常见例子不是穷尽清单。当地合法本身不是全球 Play 许可。本页规则是 `normative`，不替代不当内容、赌博、金融、健康或加密资产的专项规则，也不提供法律意见。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](illegal-activities.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9878877?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** 官方规则简短而宽泛：Google Play 不允许助长或宣传非法活动的应用。页面给出三个常见违规例子：
 
@@ -56,3 +62,17 @@ risk: medium
 - [国家/地区分发](../country-specific-distribution/country-specific-distribution.zh-CN.md) · [UGC 审核](../user-generated-content/user-generated-content.zh-CN.md)
 
 **覆盖边界：** 英文正文已完整打开；中文 URL 本轮缓存未命中，故中文摘要根据英文官方正文改写，并保留中文来源链接以便后续复核。当前政策页没有正文子链接；已记录页面底部受限内容侧栏。侧栏目标页本身及其后代并未因此视为完整递归。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.illegal-activities`，核对日 2026-10-22）。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照写明英文正文已完整打开，中文 URL 缓存未命中，因此中文摘要根据英文官方正文改写，并保留中文来源地址供后续复核。该抓取失败不表示政策已经变更。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。本政策没有记录未来生效日。受限内容目录在该次复核返回 HTTP 429；该检索限制不表示政策已经变更。三个常见例子不是穷尽清单。当地合法本身不是全球 Play 许可。本页规则是 `normative`，不替代不当内容、赌博、金融、健康或加密资产的专项规则，也不提供法律意见。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.illegal-activities
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

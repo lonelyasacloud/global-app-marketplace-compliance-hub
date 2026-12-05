@@ -6,21 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: router only; 2027-01-27 kept separate from other deadlines
 regions: [global]
 topics: [scope-intake, release-checklist, navigation]
-snapshot_id: play.app-policy-scope-intake
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "operational-router"
-source_url: "https://play.google.com/about/developer-content-policy/"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-CN"
-effective_date: "router only; 2027-01-27 kept separate from other deadlines"
-owner: platform-google
+source_url: https://play.google.com/about/developer-content-policy/
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-CN
+coverage_status: editorial-index
 risk: medium
+owner: platform-google
 ---
 
 # Find Google Play Policies by App Feature
 
-> **Import note (Google batch 9).** The body is the paraphrased release router from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.app-policy-scope-intake`, reviewed 2026-10-23). It is not a verbatim copy of an official page and it is not a compliance finding for any app. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. The Chinese source records the app-review article as `hl=zh-CN` and the deadlines table as `hl=en`. The English source uses `hl=en` for the app-review article. The snapshot does not record a line-by-line comparison of that `hl=zh-CN` review article or a failed fetch. The Chinese hub text is an editorial router. January 27, 2027 is an upcoming Contacts, location, SMS/Call Log, and geofencing-foreground-service preview. It stays separate from the November 1, 2026 extensions, the December 1, 2026 US External Content Links report, February 1, 2027 16 KB compatibility, March 15, 2027 India merchant KYC, and March 31, 2027 Japan external payments. The offline wiki named in the snapshot is not imported. Evidence level: Operational.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](app-policy-scope-intake.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `router only; 2027-01-27 kept separate from other deadlines` · **Official source:** [Primary Source](https://play.google.com/about/developer-content-policy/) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 23, 2026.** This is a policy-navigation and release-preparation worksheet, not a compliance finding for a particular app. Answer from actual features, audience, data flows, distribution markets, and SDKs. For “Yes” or “Not sure,” open the linked topic and current official source. Support a “No” answer with product, code, and SDK evidence. Missing a trigger here does not exempt an app from the Developer Program Policy, Developer Distribution Agreement, local law, or Play Console requirements.
 
@@ -111,3 +117,17 @@ This router locates selected topics already in the library. Policy Center and Co
 - [Policy Center catalog](../google-play-developer-policy-center/google-play-developer-policy-center.en-US.md) · Recursive link graph (snapshot: `google-play-policy-link-graph-en.md`, not imported in this repository) · Per-URL source ledger (snapshot: `SOURCE_LEDGER-en.md`, not imported in this repository)
 - [Policy announcement timeline](../google-play-policy-announcements/google-play-policy-announcements.en-US.md) · [Announcement child-link analysis](../google-play-announcement-resources/google-play-announcement-resources.en-US.md)
 - [中文版本 / Chinese version](../app-policy-scope-intake/app-policy-scope-intake.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 9).** The body is the paraphrased release router from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.app-policy-scope-intake`, reviewed 2026-10-23). It is not a verbatim copy of an official page and it is not a compliance finding for any app. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. The Chinese source records the app-review article as `hl=zh-CN` and the deadlines table as `hl=en`. The English source uses `hl=en` for the app-review article. The snapshot does not record a line-by-line comparison of that `hl=zh-CN` review article or a failed fetch. The Chinese hub text is an editorial router. January 27, 2027 is an upcoming Contacts, location, SMS/Call Log, and geofencing-foreground-service preview. It stays separate from the November 1, 2026 extensions, the December 1, 2026 US External Content Links report, February 1, 2027 16 KB compatibility, March 15, 2027 India merchant KYC, and March 31, 2027 Japan external payments. The offline wiki named in the snapshot is not imported. Evidence level: Operational.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.app-policy-scope-intake
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

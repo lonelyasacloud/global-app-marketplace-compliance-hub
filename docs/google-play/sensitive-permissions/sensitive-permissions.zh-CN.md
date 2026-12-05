@@ -6,21 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: mixed-current-and-2027-01-27
 regions: [global]
 topics: [permissions, sensitive-data, privacy, declaration, android-api]
-snapshot_id: play.sensitive-permissions
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/16558241?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/16558241?hl=zh-CN"
-effective_date: "mixed-current-and-2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/16558241?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/16558241?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # 敏感信息权限与 API
 
-> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.sensitive-permissions`，核对日 2026-10-24），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照记录本轮已重新打开英文现行综合页面及其政策预览。现行 `hl=zh-CN` 页面无法通过抓取器读取，因此本中文页是按英文官方正文和已读预览作的结构化翻译，不是对中文官方网页的独立逐段校验。抓取失败不表示政策已经变更。官方页面同时展示已生效规则和 2027-01-27 生效的变更预告，两类日期必须分开。本页 Play 政策条款的证据等级是 `normative`。Android API、闹钟、VPN 与无障碍实现说明是 implementation note，不能单独证明 Play 分发资格。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](sensitive-permissions.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `mixed-current-and-2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16558241?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/16558241?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本页按当前综合权限政策的章节整理。官方页面同时展示已生效规则和 2027-01-27 生效的变更预告，需按日期区分。
 
@@ -442,3 +448,17 @@ Android [`VpnService` API](https://developer.android.com/reference/android/net/V
 ## 覆盖状态
 
 已整理综合帮助页的主要专项章节，并深入跟进 `QUERY_ALL_PACKAGES` 的 Play 资格、个人贷款禁用规则、Android 11+ 默认过滤、`<queries>` 最小声明和测试流程。包可见性主指南及五个核心后代已打开；大型 PackageManager API 的相关方法已选读，AAR/Provider/Intent/Service 的技术后代仍部分未展开。联系人规则的生效预告及详细预览已复核，核心资格、Contact Picker 替代方案、声明要求和数据披露边界见联系人和前台位置专题（[联系人与前台位置权限：最小范围和替代方案](../contacts-location-permissions/contacts-location-permissions.zh-CN.md)）；现行综合页面的中文版本未能独立读取，其他政策/技术后代也仍有未闭合分支。逐 URL 状态以台账为准。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.sensitive-permissions`，核对日 2026-10-24），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照记录本轮已重新打开英文现行综合页面及其政策预览。现行 `hl=zh-CN` 页面无法通过抓取器读取，因此本中文页是按英文官方正文和已读预览作的结构化翻译，不是对中文官方网页的独立逐段校验。抓取失败不表示政策已经变更。官方页面同时展示已生效规则和 2027-01-27 生效的变更预告，两类日期必须分开。本页 Play 政策条款的证据等级是 `normative`。Android API、闹钟、VPN 与无障碍实现说明是 implementation note，不能单独证明 Play 分发资格。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.sensitive-permissions
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

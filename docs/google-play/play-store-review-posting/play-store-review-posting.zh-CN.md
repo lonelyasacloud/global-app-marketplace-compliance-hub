@@ -6,25 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: current consumer posting policy; no 2027-01-27
 regions: [global]
 topics: [consumer-reviews, ratings, user-content, copyright]
-snapshot_id: play.consumer-review-posting-policy
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://play.google.com/comment-posting-policy/"
-source_url_copyright_reporting: "https://support.google.com/legal/troubleshooter/1114905"
-source_url_copyright_basics: "https://support.google.com/legal/answer/3463239?hl=en"
-source_url_fair_use: "https://support.google.com/legal/answer/4558992?hl=en"
-source_url_copyright_faq: "https://support.google.com/legal/answer/4558836?hl=en"
-source_url_repeat_infringement: "https://support.google.com/legal/answer/11625144?hl=en"
-effective_date: "current consumer posting policy; no 2027-01-27"
-owner: platform-google
+source_url: https://play.google.com/comment-posting-policy/
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 商店用户评分与评价发布政策
 
-> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.consumer-review-posting-policy`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-23。英文评价发布政策正文可以完整读取。快照没有找到可独立核验的简体中文正文。本仓库中文正文是编辑改写。两种语言文件引用的是同一个不带语言参数的政策 URL。源文件中的版权帮助链接使用 `hl=en`。本页没有记录 2027-01-27。本页是面向发布评分和评价的人的 `normative` 政策。它不是面向开发者的评分、评价与安装量政策。版权举报页面是 operational 的法律帮助，不是新的 Play 开发者规则。页脚指向 Google 通用隐私权政策和服务条款的链接是站点导航，不是额外的评价发布规则。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](play-store-review-posting.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `current consumer posting policy; no 2027-01-27` · **官方入口：** [主来源](https://play.google.com/comment-posting-policy/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** 本专题整理 Google Play 面向评论者的评分和评价规则。原文为英文，正文可完整读取；简体中文版本是基于英文原文的双语摘要，未找到可独立核对的中文正文。它与开发者侧的[评分、评价与安装量政策](../user-ratings-reviews-installs/user-ratings-reviews-installs.zh-CN.md)是两个不同对象：本页约束用户发布评价，开发者政策约束应用开发者获取、回复和推广评价的行为。
 
@@ -91,3 +92,22 @@ risk: medium
 ## 覆盖边界
 
 这是一份按政策主题整理的双语摘要，不是原文逐字镜像。评论页的版权举报子链已追到版权基础、fair use、常见问答和重复侵权说明；动态表单会按产品、国家/地区和选择项继续分支，因此知识库不声称穷尽其全部表单路径、外部法律资料或 Google 全站链接。目标 URL 的访问与子链接状态见 逐 URL 审计台账（快照：`source-page-audit.csv`，未导入本仓库） 和递归链接图（快照：`google-play-policy-link-graph.md`，未导入本仓库）。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.consumer-review-posting-policy`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-23。英文评价发布政策正文可以完整读取。快照没有找到可独立核验的简体中文正文。本仓库中文正文是编辑改写。两种语言文件引用的是同一个不带语言参数的政策 URL。源文件中的版权帮助链接使用 `hl=en`。本页没有记录 2027-01-27。本页是面向发布评分和评价的人的 `normative` 政策。它不是面向开发者的评分、评价与安装量政策。版权举报页面是 operational 的法律帮助，不是新的 Play 开发者规则。页脚指向 Google 通用隐私权政策和服务条款的链接是站点导航，不是额外的评价发布规则。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.consumer-review-posting-policy
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_copyright_reporting`: [https://support.google.com/legal/troubleshooter/1114905](https://support.google.com/legal/troubleshooter/1114905)
+- `source_url_copyright_basics`: [https://support.google.com/legal/answer/3463239?hl=en](https://support.google.com/legal/answer/3463239?hl=en)
+- `source_url_fair_use`: [https://support.google.com/legal/answer/4558992?hl=en](https://support.google.com/legal/answer/4558992?hl=en)
+- `source_url_copyright_faq`: [https://support.google.com/legal/answer/4558836?hl=en](https://support.google.com/legal/answer/4558836?hl=en)
+- `source_url_repeat_infringement`: [https://support.google.com/legal/answer/11625144?hl=en](https://support.google.com/legal/answer/11625144?hl=en)
+
+</details>
+<!-- kb-audit-end -->

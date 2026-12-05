@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current-policy
 regions: [global]
 topics: [impersonation, identity, trademark, brand-guidelines, store-listing]
-snapshot_id: play.impersonation
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9888374?hl=en"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9888374?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 冒充身份政策
 
-> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.impersonation`，核对日 2026-10-22）。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。中文源文件把冒充政策和 FAQ 的地址记为 `hl=zh-CN`。覆盖边界记录已打开英文冒充政策正文、英文 FAQ 和 Android Brand Guidelines。快照没有记录这些主文的中文抓取失败，也没有记录已核对的中文官方冒充页面。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。本政策没有记录未来生效日。Brand Guidelines 标注最后更新 2026-08-07，这是来源页面日期。品牌审核“通常至少一周”是指南中的办理时间，不是 Play 政策生效日。冒充政策是 `normative`。Android 品牌指南是品牌使用说明，不替代 Play 冒充政策。版权和商标投诉走法律流程，不替代 Play 政策举报，也不判定权利归属。消费者举报表是操作材料，不是新的开发者政策条款。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](impersonation.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9888374?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** Google Play 禁止应用或开发者账号冒充他人，或歪曲身份、所有权、主要用途；也禁止与他人串通误导用户。应用名称、图标、开发者名称、描述、界面和商店素材应准确说明产品是谁发布、与其他品牌/机构/应用是否存在关系，以及产品实际用途。
 
@@ -76,3 +82,17 @@ Brand Guidelines 的通用页脚、社交账号、帮助社区、调查问卷和
 - [国家/地区分发](../country-specific-distribution/country-specific-distribution.zh-CN.md)：地区化商店内容与市场规则。
 
 **覆盖边界：** 冒充政策英文正文、FAQ 正文、Android Brand Guidelines 主体及上表中可读的品牌/举报目标已打开或注明访问限制。法律表单、Partner Marketing Hub 账号资产、动态图表/设备清单、图片文件及页面全部技术导航后代仍未闭合。Play 用户举报说明页是面向消费者的操作材料，不是开发者的新政策条款。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.impersonation`，核对日 2026-10-22）。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。中文源文件把冒充政策和 FAQ 的地址记为 `hl=zh-CN`。覆盖边界记录已打开英文冒充政策正文、英文 FAQ 和 Android Brand Guidelines。快照没有记录这些主文的中文抓取失败，也没有记录已核对的中文官方冒充页面。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。本政策没有记录未来生效日。Brand Guidelines 标注最后更新 2026-08-07，这是来源页面日期。品牌审核“通常至少一周”是指南中的办理时间，不是 Play 政策生效日。冒充政策是 `normative`。Android 品牌指南是品牌使用说明，不替代 Play 冒充政策。版权和商标投诉走法律流程，不替代 Play 政策举报，也不判定权利归属。消费者举报表是操作材料，不是新的开发者政策条款。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.impersonation
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

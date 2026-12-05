@@ -8,43 +8,27 @@ kb_checked_at: 2026-12-05
 review_due: 2027-03-05
 regions: [global]
 topics: [navigation, bilingual, coverage, operations]
-source_url: https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub
 coverage_status: editorial-index
 risk: medium
 owner: docs-ops
 ---
 
-# Knowledge Base Map
+# Documentation Directory Index
 
-This is the English entry. Use the [Simplified Chinese entry](README.zh-CN.md) for the Chinese version.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](README.zh-CN.md) · 📍 **Navigate:** [Knowledge-Base Map](navigation/knowledge-base-map.en-US.md) · [Repo Home](../README.en-US.md)
+<!-- kb-nav-end -->
 
-The English official platform pages remain authoritative. Chinese pages are for convenient reading; when an official Chinese page lags behind English, the topic records the difference. Summaries and editorial translations do not replace the current source.
+Welcome to the compliance knowledge-base documentation root. Every topic is maintained as a paired `.zh-CN.md` / `.en-US.md` set for native GitHub reading.
 
-## Fast paths
+## Directory Modules
 
-- [Pre-submission quick check](operations/pre-submission/quick-check.en-US.md)
-- [Privacy baseline](shared/privacy-data-protection/privacy-baseline.en-US.md)
-- [Google Play Data Safety baseline](google-play/data-safety/data-safety-baseline.en-US.md)
-- [Apple review readiness](apple-app-store/app-review-guidelines/review-readiness.en-US.md)
-- [Bilingual knowledge-base map](navigation/knowledge-base-map.en-US.md)
-
-## Platform maps
-
-- [Apple App Store map](apple-app-store/README.en-US.md)
-- [Google Play map](google-play/README.en-US.md)
-- [Shared controls](shared/README.en-US.md)
-- [Regional requirements](regions/README.en-US.md)
-- [Operations and deadlines](operations/deadlines/README.en-US.md)
-
-## Maintenance
-
-- [Coverage and gap matrix](governance/content-coverage-and-gap-matrix.en-US.md)
-- [Quality gates and automation](governance/quality-gates-and-automation.en-US.md)
-- [Release-readiness checklist](governance/release-readiness.en-US.md)
-- [Source and editorial policy](governance/source-and-editorial-policy.en-US.md)
-- [Operations upgrade design](superpowers/specs/2026-12-05-knowledge-base-operations-upgrade-design.en-US.md)
-- [Implementation plan](superpowers/plans/2026-12-05-knowledge-base-operations-upgrade.en-US.md)
-
-## Evidence rule
-
-Read a topic’s scope, status, check date, source links, and coverage boundary before using it in a release decision. The repository is an operational knowledge base, not an approval guarantee or legal opinion.
+| Module | Scope | Size |
+| --- | --- | ---: |
+| [navigation/](navigation/knowledge-base-map.en-US.md) | Curated panorama map across all domains | Panorama |
+| [apple-app-store/](apple-app-store/README.en-US.md) | Apple App Store 5-domain topic inventory | 21 pairs |
+| [google-play/](google-play/README.en-US.md) | Google Play 7-domain topic inventory | 87 pairs |
+| [shared/](shared/README.en-US.md) | Cross-platform baselines & side-by-side matrices | 4 pairs |
+| [regions/](regions/README.en-US.md) | China mainland, EU, US, and Brazil release maps | 4 pairs |
+| [operations/](operations/README.md) | [Quick Check](operations/pre-submission/quick-check.en-US.md) · [Deadlines](operations/deadlines/README.en-US.md) · [Rejection & Appeals](operations/rejection-and-appeals/README.en-US.md) | 3 sets |
+| [governance/](governance/README.md) | [Editorial Policy](governance/source-and-editorial-policy.en-US.md) · [Coverage Matrix](governance/content-coverage-and-gap-matrix.en-US.md) · [Quality Gates](governance/quality-gates-and-automation.en-US.md) · [Release Readiness](governance/release-readiness.en-US.md) | 4 sets |

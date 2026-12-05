@@ -8,17 +8,23 @@ kb_checked_at: 2026-10-22
 review_due: 2027-01-22
 regions: [EU, EEA, UK]
 topics: [child-safety, dsa, transparency-reporting, age-appropriate-design, external-guidance]
-snapshot_id: external.child-safety-dsa-transparency
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "source-backed-summary"
-source_url: "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors"
-owner: platform-google
+source_url: https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Child Safety: DSA Guidance and Transparency Practices
 
-> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`external.child-safety-dsa-transparency`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. This page records EU and industry child-safety transparency material. It does not create Google Play policy requirements. The Commission published the Article 28 guidelines on 2025-07-14; the Official Journal text is C/2025/5519 dated 2025-10-10; the Commission explainer cited in the snapshot was updated 2026-04-22. Those are source dates, not future Play effective dates. The snapshot does not record a checked Chinese official page for these external sources. The Chinese hub text is the snapshot’s editorial paraphrase. EUR-Lex automated-fetch limits recorded in the source are access limits, not changes to the law. Evidence level: `regulatory` for the DSA text and Commission guidelines; the Tech Coalition materials are industry guidance and are not Play rules, EU law, or Commission guidance.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](child-safety-dsa-transparency.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `regulatory` (Regulatory / legal source) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Official source:** [Primary Source](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** This page separates the EU legal and industry resources adjacent to Google Play's child-safety rules. They can inform cross-border product risk reviews, but **they do not automatically create new Google Play policy requirements**. Use current Google Play rules for Play submissions and assess the EU Digital Services Act (DSA), the UK Children's Code, and other local requirements according to the service's role, location, and scope.
 
@@ -26,7 +32,7 @@ risk: medium
 
 | Source | Nature | Relationship to Play child safety |
 | --- | --- | --- |
-| [Google Play Child Safety Standards explainer](https://support.google.com/googleplay/android-developer/answer/14747720?hl=en) | Play policy explanation and Play Console self-certification requirements for in-scope developers. | Direct basis for Play review; see the [bilingual age-restriction and child-safety topic](../age-restricted-child-safety/age-restricted-child-safety.zh-CN.md). |
+| [Google Play Child Safety Standards explainer](https://support.google.com/googleplay/android-developer/answer/14747720?hl=en) | Play policy explanation and Play Console self-certification requirements for in-scope developers. | Direct basis for Play review; see the [bilingual age-restriction and child-safety topic](../age-restricted-child-safety/age-restricted-child-safety.en-US.md). |
 | [DSA Regulation (EU) 2022/2065](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng) and Article 28 minor-protection guidelines | EU law and Commission guidance/recommendations. The Commission published the guidelines on July 14, 2025; the Official Journal text is C/2025/5519 (October 10, 2025). The Commission says following the guidelines is voluntary, but it will use them as a reference when assessing Article 28(1); following them does not by itself guarantee compliance. | Applicability depends on DSA service category, territory, and exceptions. It is not interchangeable with Play policy. The Commission page describes the guidelines as applying to online platforms accessible to minors, with an exception for micro and small enterprises. |
 | [Tech Coalition Trust framework](https://technologycoalition.org/resources/trust-voluntary-framework-for-industry-transparency/) | A voluntary industry transparency framework. Its overview describes a 2024 update; the currently downloadable full framework PDF is the 2025 version. | Useful for organizing governance, processes, and outcome data; it does not replace law, Play self-certification, or service-specific risk review. |
 | [Tech Coalition × Tremau DSA transparency guide](https://technologycoalition.org/resources/dsa-transparency-compliance-guide/) | Industry interpretation published in 2024; the PDF was revised in December 2024. It is not EU law or official Commission guidance. | Useful for understanding how Trust overlaps with DSA transparency, but its reporting-template and minors-guidance sections need to be checked against later official sources. |
@@ -116,3 +122,17 @@ This pass covers the child-safety/transparency links in the DSA guide, the Trust
 - AI-generated content policy and safety practices ([Google Play AI-Generated Content Policy and Safety Practices](../ai-generated-content/ai-generated-content.en-US.md))
 - [User-generated content and moderation](../user-generated-content/user-generated-content.en-US.md)
 - [User data and privacy](../user-data/user-data.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`external.child-safety-dsa-transparency`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. This page records EU and industry child-safety transparency material. It does not create Google Play policy requirements. The Commission published the Article 28 guidelines on 2025-07-14; the Official Journal text is C/2025/5519 dated 2025-10-10; the Commission explainer cited in the snapshot was updated 2026-04-22. Those are source dates, not future Play effective dates. The snapshot does not record a checked Chinese official page for these external sources. The Chinese hub text is the snapshot’s editorial paraphrase. EUR-Lex automated-fetch limits recorded in the source are access limits, not changes to the law. Evidence level: `regulatory` for the DSA text and Commission guidelines; the Tech Coalition materials are industry guidance and are not Play rules, EU law, or Commission guidance.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: external.child-safety-dsa-transparency
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

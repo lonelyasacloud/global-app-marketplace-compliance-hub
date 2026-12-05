@@ -6,7 +6,6 @@ authority: normative
 status: current
 kb_checked_at: 2026-12-05
 review_due: 2027-03-05
-snapshot_package: 2026-11-10
 regions: [global, EU]
 topics: [privacy, att, tracking, advertising]
 source_url: https://developer.apple.com/app-store/user-privacy-and-data-use/
@@ -18,6 +17,16 @@ owner: privacy
 ---
 
 # App Tracking Transparency
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](app-tracking-transparency.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-05` · **Review due:** `2027-03-05` · **Official source:** [Primary Source](https://developer.apple.com/app-store/user-privacy-and-data-use/) · [Simplified Chinese](https://developer.apple.com/cn/app-store/user-privacy-and-data-use/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope and evidence
 
@@ -53,3 +62,14 @@ Apple’s current page describes an alternative ATT prompt option beginning with
 - [App Tracking Transparency framework](https://developer.apple.com/documentation/apptrackingtransparency)
 - [App Privacy Details](app-privacy-details.en-US.md)
 - [Apple App Review Guidelines, 5.1.2](https://developer.apple.com/app-store/review/guidelines/)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

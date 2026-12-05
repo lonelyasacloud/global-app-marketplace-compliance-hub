@@ -6,29 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: declaration required since 2025-08-27; that start date has passed; no future effective date
 regions: [global]
 topics: [news, magazines, declaration, content-freshness, publishing]
-snapshot_id: play.news-and-magazines
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9935326?hl=en"
-source_url_requirements: "https://support.google.com/googleplay/android-developer/answer/10523915?hl=en"
-source_url_declaration: "https://support.google.com/googleplay/android-developer/answer/16189314?hl=en"
-source_url_jti: "https://journalismtrustinitiative.org/"
-source_url_jti_standard: "https://journalismtrustinitiative.org/jti-the-standard/"
-source_url_jti_cwa: "https://www.cencenelec.eu/media/CEN-CENELEC/CWAs/ICT/cwa17493.pdf"
-source_url_india_mib: "https://mib.gov.in/"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9935326?hl=zh-CN"
-source_url_requirements_zh: "https://support.google.com/googleplay/android-developer/answer/10523915?hl=zh-CN"
-source_url_declaration_zh: "https://support.google.com/googleplay/android-developer/answer/16189314?hl=zh-CN"
-effective_date: "declaration required since 2025-08-27; that start date has passed; no future effective date"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9935326?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9935326?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 新闻与杂志应用
 
-> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.news-and-magazines`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-22。中文源文件把政策、要求指南和申报文章记为 `hl=zh-CN`，中文正文引用这些路由。英文文件使用 `hl=en`。快照没有记录 `hl=zh-CN` 抓取失败，也没有记录中英文逐行对照。本仓库中文正文是快照的编辑改写。申报自 2025-08-27 起要求提交。该起始日已经过去，属于现行要求。没有记录未来生效日，也没有 2027-01-27。印度 MIB 门户超时。Rule 18 的背景仍归属于 Play 指南，不是法律意见。Console 申报入口和 UNESCO 分类链接没有解析出可公开复核的目标。新闻政策是 `normative`。申报步骤是 operational。JTI 与 CWA 17493 是行业背景，不是 Play 认证要求。CWA PDF 写明它不是 CEN 及其成员制定的正式标准。**
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](news-and-magazines.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **生效日：** `declaration required since 2025-08-27; that start date has passed; no future effective date` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9935326?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9935326?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 适用范围与申报
 
@@ -86,3 +84,25 @@ risk: medium
 - 商店详情与素材最佳实践[商店详情与素材最佳实践](../store-listing-best-practices/store-listing-best-practices.zh-CN.md)
 - [广告与推广](../ads-and-advertising/ads-and-advertising.zh-CN.md)
 - Play Console 要求[Play Console 要求](../play-console-requirements/play-console-requirements.zh-CN.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.news-and-magazines`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-22。中文源文件把政策、要求指南和申报文章记为 `hl=zh-CN`，中文正文引用这些路由。英文文件使用 `hl=en`。快照没有记录 `hl=zh-CN` 抓取失败，也没有记录中英文逐行对照。本仓库中文正文是快照的编辑改写。申报自 2025-08-27 起要求提交。该起始日已经过去，属于现行要求。没有记录未来生效日，也没有 2027-01-27。印度 MIB 门户超时。Rule 18 的背景仍归属于 Play 指南，不是法律意见。Console 申报入口和 UNESCO 分类链接没有解析出可公开复核的目标。新闻政策是 `normative`。申报步骤是 operational。JTI 与 CWA 17493 是行业背景，不是 Play 认证要求。CWA PDF 写明它不是 CEN 及其成员制定的正式标准。**
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.news-and-magazines
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_requirements`: [https://support.google.com/googleplay/android-developer/answer/10523915?hl=en](https://support.google.com/googleplay/android-developer/answer/10523915?hl=en)
+- `source_url_declaration`: [https://support.google.com/googleplay/android-developer/answer/16189314?hl=en](https://support.google.com/googleplay/android-developer/answer/16189314?hl=en)
+- `source_url_jti`: [https://journalismtrustinitiative.org/](https://journalismtrustinitiative.org/)
+- `source_url_jti_standard`: [https://journalismtrustinitiative.org/jti-the-standard/](https://journalismtrustinitiative.org/jti-the-standard/)
+- `source_url_jti_cwa`: [https://www.cencenelec.eu/media/CEN-CENELEC/CWAs/ICT/cwa17493.pdf](https://www.cencenelec.eu/media/CEN-CENELEC/CWAs/ICT/cwa17493.pdf)
+- `source_url_india_mib`: [https://mib.gov.in/](https://mib.gov.in/)
+- `source_url_requirements_zh`: [https://support.google.com/googleplay/android-developer/answer/10523915?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/10523915?hl=zh-CN)
+- `source_url_declaration_zh`: [https://support.google.com/googleplay/android-developer/answer/16189314?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/16189314?hl=zh-CN)
+
+</details>
+<!-- kb-audit-end -->

@@ -6,27 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current developer policy; Chinese Help cache miss; no 2027-01-27
 regions: [global]
 topics: [store-listing, ratings, reviews, installs, ranking, in-app-review]
-snapshot_id: play.user-ratings-reviews-installs
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9898684?hl=en"
-source_url_zh_attempt: "https://support.google.com/googleplay/android-developer/answer/9898684?hl=zh-CN"
-source_url_store_listing_topic: "https://support.google.com/googleplay/android-developer/topic/9877064?hl=en"
-source_url_in_app_review_api: "https://developer.android.com/guide/playcore/in-app-review?hl=en"
-source_url_in_app_review_kotlin_java: "https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=en"
-source_url_store_listing_topic_zh: "https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN"
-source_url_in_app_review_api_zh: "https://developer.android.com/guide/playcore/in-app-review?hl=zh-cn"
-source_url_in_app_review_kotlin_java_zh: "https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=zh-cn"
-effective_date: "current developer policy; Chinese Help cache miss; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9898684?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 评分、评价与安装量政策
 
-> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.user-ratings-reviews-installs`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-22。英文政策正文和 Key Considerations 已打开。简体中文帮助 URL 返回缓存未命中。本仓库中文正文是编辑改写，没有对照中文官方正文核对。该缓存未命中不是政策变更。本源文件还记录相邻的内容分级中文 URL 缓存未命中；内容分级专题自己记录了语言差异。本页没有记录 2027-01-27。本页是面向开发者的 `normative` 政策。概述与完整政策冲突时，以完整政策为准。应用内评价 API 是 implementation note，不能授权本政策禁止的评分提示。消费者评价发布政策是独立专题。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](user-ratings-reviews-installs.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **生效日：** `current developer policy; Chinese Help cache miss; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9898684?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** 本页逐段整理了 Play Console Help 的英文政策正文和 Key Considerations。简体中文帮助页 URL 在本次抓取中返回缓存未命中，因此中文内容是对已打开英文页面的双语改写，不代表中文页面也已逐字核验。政策摘要页面声明：发生冲突时以完整政策为准。
 
@@ -89,3 +88,24 @@ Help Center 页面里没有从评分政策正文指向 In-App Reviews API 的链
 6. 使用 In-App Review API 时遵守原样展示、适时触发、配额会变化和继续正常流程等实现约束。
 
 本专题是英文官方页面的双语摘要和链接分析，不是政策原文镜像。排名和评价规则、API 行为及 Play Console 处置可能更新；提交前请复查官方当前页面。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.user-ratings-reviews-installs`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-22。英文政策正文和 Key Considerations 已打开。简体中文帮助 URL 返回缓存未命中。本仓库中文正文是编辑改写，没有对照中文官方正文核对。该缓存未命中不是政策变更。本源文件还记录相邻的内容分级中文 URL 缓存未命中；内容分级专题自己记录了语言差异。本页没有记录 2027-01-27。本页是面向开发者的 `normative` 政策。概述与完整政策冲突时，以完整政策为准。应用内评价 API 是 implementation note，不能授权本政策禁止的评分提示。消费者评价发布政策是独立专题。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.user-ratings-reviews-installs
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_zh_attempt`: [https://support.google.com/googleplay/android-developer/answer/9898684?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/9898684?hl=zh-CN)
+- `source_url_store_listing_topic`: [https://support.google.com/googleplay/android-developer/topic/9877064?hl=en](https://support.google.com/googleplay/android-developer/topic/9877064?hl=en)
+- `source_url_in_app_review_api`: [https://developer.android.com/guide/playcore/in-app-review?hl=en](https://developer.android.com/guide/playcore/in-app-review?hl=en)
+- `source_url_in_app_review_kotlin_java`: [https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=en](https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=en)
+- `source_url_store_listing_topic_zh`: [https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN](https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN)
+- `source_url_in_app_review_api_zh`: [https://developer.android.com/guide/playcore/in-app-review?hl=zh-cn](https://developer.android.com/guide/playcore/in-app-review?hl=zh-cn)
+- `source_url_in_app_review_kotlin_java_zh`: [https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=zh-cn](https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=zh-cn)
+
+</details>
+<!-- kb-audit-end -->

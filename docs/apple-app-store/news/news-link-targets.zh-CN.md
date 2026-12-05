@@ -6,17 +6,25 @@ authority: operational
 status: partial
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [news, sources, change-history]
-editorial_note: "Operational and historical source-to-target index, not an Apple policy rule. Checked 2026-11-09 (package 2026-11-10). RSS XML was not parsed. Many targets were only partially read or not read. This import did not re-open the live pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08. The supplied /cn/ license URL rendered English on 2026-11-09."
 source_url: https://developer.apple.com/news/
 coverage_status: partial-summary
-owner: platform-apple
 risk: medium
+owner: platform-apple
 ---
 
 # 新闻公告直链与目标页分析 / News Body Links and Target-Page Analysis
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](news-link-targets.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `partial` · **核查日：** `2026-11-09` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/news/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 范围与判读方法
 
@@ -545,3 +553,15 @@ risk: medium
 7. 标为未读或部分的目标仍然未经完整核实。恢复可读后再补录正文，不要仅凭链接标题把它视为已核实政策。
 
 本目录仍只是公告目标映射，不能替代独立的 [Privacy Manifest](../privacy/privacy-manifest.zh-CN.md)、[Required Reason API](../privacy/required-reason-api.zh-CN.md)、[IAP](../payments/in-app-purchase.zh-CN.md)、[外部购买](../payments/external-purchase.zh-CN.md)或[地区条款](../regional/terms-and-storefronts.zh-CN.md)摘要。这些全文不在本次快照包中。提到付款或隐私的行，只定位该公告自己的链接。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: Operational and historical source-to-target index, not an Apple policy rule. Checked 2026-11-09 (package 2026-11-10). RSS XML was not parsed. Many targets were only partially read or not read. This import did not re-open the live pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08. The supplied /cn/ license URL rendered English on 2026-11-09.
+
+</details>
+<!-- kb-audit-end -->

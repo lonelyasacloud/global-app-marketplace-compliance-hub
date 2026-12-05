@@ -6,17 +6,25 @@ authority: operational
 status: partial
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [news, sources, change-history]
-editorial_note: "Operational and historical source-to-target index, not an Apple policy rule. Checked 2026-11-09 (package 2026-11-10). RSS XML was not parsed. Many targets were only partially read or not read. This import did not re-open the live pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08. The supplied /cn/ license URL rendered English on 2026-11-09. Where the snapshot wrote a relation only in Chinese, this page uses the English wording of that note."
 source_url: https://developer.apple.com/news/
 coverage_status: partial-summary
-owner: platform-apple
 risk: medium
+owner: platform-apple
 ---
 
 # News Body Links and Target-Page Analysis
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](news-link-targets.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-11-09` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/news/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope and method
 
@@ -543,3 +551,15 @@ The knowledge-base check date is 2026-11-09 (package dated 2026-11-10). This imp
 7. Targets marked unread or partial stay unverified. When they can be read, record the actual content. Do not treat the link label as confirmed policy.
 
 This catalog is still only an announcement-target map; it does not replace the separate [Privacy Manifest](../privacy/privacy-manifest.en-US.md), [Required Reason API](../privacy/required-reason-api.en-US.md), [IAP](../payments/in-app-purchase.en-US.md), [external-purchase](../payments/external-purchase.en-US.md), or [regional-terms](../regional/terms-and-storefronts.en-US.md) summaries. Those full sources were not in the snapshot package. Rows that mention payments or privacy only locate the announcement’s own links.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: Operational and historical source-to-target index, not an Apple policy rule. Checked 2026-11-09 (package 2026-11-10). RSS XML was not parsed. Many targets were only partially read or not read. This import did not re-open the live pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08. The supplied /cn/ license URL rendered English on 2026-11-09. Where the snapshot wrote a relation only in Chinese, this page uses the English wording of that note.
+
+</details>
+<!-- kb-audit-end -->

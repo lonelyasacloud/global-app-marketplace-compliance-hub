@@ -9,13 +9,22 @@ review_due: 2027-02-27
 regions: [CN]
 topics: [china-mainland, icp-filing, distribution, app-store-connect]
 source_url: https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/
-snapshot_id: apple.china-mainland.icp-community-record.2026-11-27
-coverage_status: official requirement plus community-recorded exception workflow
-owner: platform-apple
+coverage_status: partial-summary
 risk: medium
+owner: platform-apple
 ---
 
 # Apple 中国大陆上架：ICP 备案与无备案例外申请
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](apple-app-store-release.en-US.md) · 📍 **导航：** [地区合规地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `partial` · **核查日：** `2026-11-27` · **下次复核：** `2027-02-27` · **官方入口：** [主来源](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 > 本页只覆盖 Apple App Store 中国大陆店面。它把 Apple 官方要求和一篇社区经验记录分开维护；社区经验不是 Apple 官方豁免政策，也不是上架保证。
 
@@ -84,3 +93,14 @@ Apple 的 2026-11-16 App Store Connect 更新说明称，ICP、游戏许可和�
 ## 覆盖边界
 
 本页不是法律意见、备案代理或 Apple 审核承诺。正式备案、许可和安全评估应由项目的法务、隐私或合规负责人结合 App 的真实功能和中国大陆监管要求确认。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: apple.china-mainland.icp-community-record.2026-11-27
+
+</details>
+<!-- kb-audit-end -->

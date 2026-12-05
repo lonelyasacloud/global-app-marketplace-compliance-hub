@@ -6,17 +6,25 @@ authority: implementation-note
 status: current
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, evidence, safety, performance, business, design, legal]
-editorial_note: "Editorial and analytical model from the snapshot checked 2026-11-09 (package 2026-11-10). It is not Apple source text and does not add Apple policy. This import did not re-check live pages. English App Review Guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08."
 source_url: https://developer.apple.com/app-store/review/guidelines/
-coverage_status: snapshot-summary
-owner: platform-apple
+coverage_status: detailed-summary
 risk: medium
+owner: platform-apple
 ---
 
 # App Review Rule Decomposition Model
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](rule-decomposition.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `implementation-note` (Technical implementation note) · **Status:** `current` · **Checked:** `2026-11-09` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## What this page is
 
@@ -137,3 +145,15 @@ When filling a rule unit, take evidence in this order. A lower layer does not ov
 3. **Change.** Apple Developer News, RSS, announcement body links, and target pages. See the [news index](../news/news-rss-index.en-US.md). News is not policy text.
 4. **Experience.** Apple Developer Forums, Reddit, CSDN, and similar community material are used only to discover test scenarios. They do not change rule priority. See [community evidence](../community-evidence/community-evidence.en-US.md).
 5. **Historical.** Older Chinese guidelines, older agreement notices, older news, and expired requirements. Change history only. Do not use them as current terms.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: Editorial and analytical model from the snapshot checked 2026-11-09 (package 2026-11-10). It is not Apple source text and does not add Apple policy. This import did not re-check live pages. English App Review Guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08.
+
+</details>
+<!-- kb-audit-end -->

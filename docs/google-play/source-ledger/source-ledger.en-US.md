@@ -10,12 +10,22 @@ regions: [global]
 topics: [sources, ledger, snapshot, coverage, language]
 source_url: https://play.google.com/about/developer-content-policy/
 source_ids: [google-play.policy-center, google-play.snapshot.2026-10-24]
-coverage_status: comparison-summary
+coverage_status: comparison-matrix
 risk: high
 owner: platform-google
 ---
 
 # Google Play Source Ledger
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](source-ledger.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-12-05` · **Review due:** `2027-01-05` · **Official source:** [Primary Source](https://play.google.com/about/developer-content-policy/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## What this page records
 

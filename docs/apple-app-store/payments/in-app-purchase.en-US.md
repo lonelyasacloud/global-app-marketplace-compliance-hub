@@ -6,7 +6,6 @@ authority: normative
 status: current
 kb_checked_at: 2026-12-05
 review_due: 2027-03-05
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [payments, iap, storekit, review]
 source_url: https://developer.apple.com/help/app-review/before-submitting-for-review/configure-in-app-purchases
@@ -18,6 +17,16 @@ owner: payments
 ---
 
 # In-App Purchase
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](in-app-purchase.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-05` · **Review due:** `2027-03-05` · **Official source:** [Primary Source](https://developer.apple.com/help/app-review/before-submitting-for-review/configure-in-app-purchases) · [Simplified Chinese](https://developer.apple.com/cn/help/app-review/before-submitting-for-review/configure-in-app-purchases)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope
 
@@ -51,3 +60,14 @@ The relevant Apple purchase and review pages were checked on 2026-12-05. Do not 
 - [Overview for configuring In-App Purchases](https://developer.apple.com/help/app-store-connect/configure-in-app-purchase-settings/overview-for-configuring-in-app-purchases)
 - [App Review Guidelines, 3.1](https://developer.apple.com/app-store/review/guidelines/)
 - [Subscriptions](subscriptions.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

@@ -6,25 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27
 regions: [global]
 topics: [emoji, unicode, android, accessibility, compatibility]
-snapshot_id: play.android-emoji
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-CN"
-source_url_unicode_index: "https://www.unicode.org/emoji/techindex.html"
-source_url_unicode_charts: "https://www.unicode.org/emoji/charts/"
-source_url_unicode_standard: "https://www.unicode.org/reports/tr51/"
-source_url_android_guide: "https://developer.android.com/develop/ui/views/text-and-emoji/emoji2"
-source_url_en: "https://support.google.com/googleplay/android-developer/answer/11190644?hl=en"
-effective_date: "current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-CN
+source_url_en: https://support.google.com/googleplay/android-developer/answer/11190644?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Android Emoji 支持政策
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-emoji`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-22。中文文件把政策 URL 记为 `hl=zh-CN`。快照没有记录对该中文官方页的逐行核对，也没有记录该路由抓取失败。中文是编辑改写。Unicode 图表和 UTS #51 以英文打开。Play 规则要求 Android 12+ 支持最新 Unicode Emoji；自定义实现须在新版本发布后四个月内完成。UTS #51 把 Unicode Emoji 18.0 标为 2026-08-28。由此推算的四个月窗口大约落在 2026-12-28。这是推导出的提醒，不是账号专属 Play 截止日，也不是 2027-01-27。Emoji2 指南标注 2026-10-16 更新，是实现说明。它的示例停在 Unicode 16.0，并不降低 Play 要求。证据等级：Play Emoji 政策为 Normative；Android Emoji2 为实现说明；Unicode 是“最新 Unicode Emoji”的标准来源。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](android-emoji-support.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **生效日：** `current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-CN) · [英文原文](https://support.google.com/googleplay/android-developer/answer/11190644?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** Google Play 的 Android Emoji 政策要求所有运行 Android 12 或更高版本的应用支持最新 Unicode Emoji。采用 Android 默认 Emoji、没有自定义实现的应用，在 Android 12+ 上自动获得最新版本支持；使用自定义 Emoji 实现（包括第三方库）的应用，须在 Unicode 发布新 Emoji 后四个月内完整支持该版本。
 
@@ -66,3 +68,21 @@ Google 的 [Android Emoji2 指南](https://developer.android.com/develop/ui/view
 - [UTS #51：Unicode Emoji](https://www.unicode.org/reports/tr51/)
 - [Android：Support modern emoji](https://developer.android.com/develop/ui/views/text-and-emoji/emoji2)
 - [Google Play 目标 API 与 Android 迁移](../target-api/target-api-level.zh-CN.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-emoji`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-22。中文文件把政策 URL 记为 `hl=zh-CN`。快照没有记录对该中文官方页的逐行核对，也没有记录该路由抓取失败。中文是编辑改写。Unicode 图表和 UTS #51 以英文打开。Play 规则要求 Android 12+ 支持最新 Unicode Emoji；自定义实现须在新版本发布后四个月内完成。UTS #51 把 Unicode Emoji 18.0 标为 2026-08-28。由此推算的四个月窗口大约落在 2026-12-28。这是推导出的提醒，不是账号专属 Play 截止日，也不是 2027-01-27。Emoji2 指南标注 2026-10-16 更新，是实现说明。它的示例停在 Unicode 16.0，并不降低 Play 要求。证据等级：Play Emoji 政策为 Normative；Android Emoji2 为实现说明；Unicode 是“最新 Unicode Emoji”的标准来源。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.android-emoji
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_unicode_index`: [https://www.unicode.org/emoji/techindex.html](https://www.unicode.org/emoji/techindex.html)
+- `source_url_unicode_charts`: [https://www.unicode.org/emoji/charts/](https://www.unicode.org/emoji/charts/)
+- `source_url_unicode_standard`: [https://www.unicode.org/reports/tr51/](https://www.unicode.org/reports/tr51/)
+- `source_url_android_guide`: [https://developer.android.com/develop/ui/views/text-and-emoji/emoji2](https://developer.android.com/develop/ui/views/text-and-emoji/emoji2)
+
+</details>
+<!-- kb-audit-end -->

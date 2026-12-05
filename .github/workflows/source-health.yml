@@ -1,16 +1,23 @@
-name: Check public source health
+name: Policy radar & source health
 
 on:
   schedule:
-    - cron: "17 2 * * 1"
+    - cron: "17 2 * * 1,4"
   workflow_dispatch:
+    inputs:
+      full_url_audit:
+        description: "Also run full Markdown URL reachability audit (scripts/check_source_health.py)"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
+  issues: write
 
 jobs:
-  source-health:
-    name: Build source health report
+  policy-watch:
+    name: Monitor upstream policies & review queue
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -21,12 +28,38 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run source health check
-        run: python scripts/check_source_health.py --docs docs --registry data/sources/source-registry.md --output-dir build/source-health --workers 8
+      - name: Run upstream policy radar
+        run: python scripts/watch_upstream.py --output-dir build/policy-watch --workers 6
 
-      - name: Upload source health report
+      - name: Run optional full external URL reachability audit
+        if: ${{ inputs.full_url_audit == true }}
+        run: python scripts/check_source_health.py --docs docs --registry data/sources/source-registry.md --output-dir build/policy-watch/url-audit --workers 8
+
+      - name: Publish radar summary to GitHub Actions UI
+        if: always()
+        run: |
+          if [ -f build/policy-watch/watch-report.md ]; then
+            cat build/policy-watch/watch-report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Upload policy watch artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: source-health-report
-          path: build/source-health
+          name: policy-watch-report
+          path: build/policy-watch
+
+      - name: Open or update deduplicated GitHub Issue on actionable policy alerts
+        if: always() && hashFiles('build/policy-watch/issue-body.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ISSUE_TITLE="[Policy Radar] Upstream Policy Changes & Review Queue"
+          LABEL_NAME="compliance-watch"
+          gh label create "$LABEL_NAME" --color "D93F0B" --description "Automated upstream policy change or review-due alert" --force || true
+          EXISTING_NUM=$(gh issue list --state open --label "$LABEL_NAME" --search "\"$ISSUE_TITLE\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING_NUM" ]; then
+            gh issue edit "$EXISTING_NUM" --body-file build/policy-watch/issue-body.md
+          else
+            gh issue create --title "$ISSUE_TITLE" --label "$LABEL_NAME" --body-file build/policy-watch/issue-body.md
+          fi

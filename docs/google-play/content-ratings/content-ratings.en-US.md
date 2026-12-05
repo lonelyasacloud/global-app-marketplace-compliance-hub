@@ -8,18 +8,24 @@ kb_checked_at: 2026-10-23
 review_due: 2027-01-23
 regions: [global]
 topics: [content-ratings, target-audience, ads, iarc, families, store-listing]
-snapshot_id: play.content-ratings
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9859655?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-CN"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9859655?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Content Ratings, Target Audience, and Ad Suitability
 
-> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.content-ratings`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. The snapshot YAML `reviewed_on` is 2026-10-23. The English opening line says reviewed 2026-10-22, and the Chinese opening line says 2026-10-23. Those two snapshot dates are not treated as a policy change. The Simplified Chinese page was inaccessible in that review; the Chinese hub text is a paraphrase of the English source, not a checked Chinese official page. That access failure is not a policy change. No future-effective Play date is recorded for the rating rules. The IARC requirement on the policy-summary page is `normative`. The questionnaire, target-audience, and Console steps are operational and do not replace Families rules, age restriction, or ad suitability.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](content-ratings.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9859655?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-22.** This topic summarizes the English Play Console Help requirements for content ratings and their main policy/operational links. The Simplified Chinese page was inaccessible in this review; the Chinese topic is a paraphrase of the English source. Regional rating authorities independently assign ratings from the developer's questionnaire. One market's label cannot stand in for every territory, and a content rating does not replace a target-audience declaration or age restriction.
 
@@ -182,3 +188,17 @@ The AdMob maximum-rating article also links from its body to [Comply with Famili
 Related local topics: [Store Listing and Asset Best Practices](../store-listing-best-practices/store-listing-best-practices.en-US.md) · [Ratings, Reviews, and Installs](../user-ratings-reviews-installs/user-ratings-reviews-installs.en-US.md) · Ads and Promotion ([Google Play Ads and Promotion](../ads-and-advertising/ads-and-advertising.en-US.md)) · [Age Restrictions and Child Safety](../age-restricted-child-safety/age-restricted-child-safety.en-US.md).
 
 This is a bilingual paraphrase of the official pages, not a verbatim copy of every regional rating description. Before release, confirm the current territory mapping, rating-icon rules, target-audience answers, and ad compliance in the official pages and Play Console.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.content-ratings`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. The snapshot YAML `reviewed_on` is 2026-10-23. The English opening line says reviewed 2026-10-22, and the Chinese opening line says 2026-10-23. Those two snapshot dates are not treated as a policy change. The Simplified Chinese page was inaccessible in that review; the Chinese hub text is a paraphrase of the English source, not a checked Chinese official page. That access failure is not a policy change. No future-effective Play date is recorded for the rating rules. The IARC requirement on the policy-summary page is `normative`. The questionnaire, target-audience, and Console steps are operational and do not replace Families rules, age restriction, or ad suitability.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.content-ratings
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

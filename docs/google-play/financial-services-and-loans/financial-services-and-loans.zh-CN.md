@@ -6,27 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: current policy; Thailand existing-app date 2026-03-04 has passed; no 2027-01-27 on this page
 regions: [global]
 topics: [financial-services, personal-loans, earned-wage-access, financial-features-declaration, sensitive-permissions]
-snapshot_id: play.financial-services
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9876821?hl=en"
-source_url_declaration: "https://support.google.com/googleplay/android-developer/answer/13849271?hl=en"
-source_url_india: "https://support.google.com/googleplay/android-developer/answer/16604194?hl=en"
-source_url_update_line_of_credit: "https://support.google.com/googleplay/android-developer/answer/15899442?hl=en"
-source_url_update_short_term_loans: "https://support.google.com/googleplay/android-developer/answer/16296680?hl=en"
-source_url_update_thailand: "https://support.google.com/googleplay/android-developer/answer/16797260?hl=en"
-source_url_update_ewa: "https://support.google.com/googleplay/android-developer/answer/17134731?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9876821?hl=zh-CN"
-effective_date: "current policy; Thailand existing-app date 2026-03-04 has passed; no 2027-01-27 on this page"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9876821?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9876821?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # 金融服务声明、个人贷款与工资预支
 
-> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.financial-services`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。快照 YAML 的 `reviewed_on` 是 2026-10-23。开篇写核对日为 2026-10-22。这些快照日期不是政策变更。中文源文件记录的是 `hl=zh-CN` 帮助地址。英文源文件和链接表使用 `hl=en`。快照没有记录 `hl=zh-CN` 抓取失败，也没有记录已逐行核对的中文官方金融服务页面。本仓库中文正文是快照的编辑改写。泰国既有应用的合规日 2026-03-04 已经过去。RBI 名录日期是监管背景，不是 Play 生效日。预测市场 2026-06-01 的期限已经过去，留在该专题。本页没有记录 2027-01-27。金融服务政策是 `normative`。声明帮助文章和 Console 步骤是 operational。Play 申报不是当地金融牌照。个人贷款的权限限制与敏感权限页上的一般金融安全例外分开。**
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](financial-services-and-loans.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `current policy; Thailand existing-app date 2026-03-04 has passed; no 2027-01-27 on this page` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9876821?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9876821?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** Google Play 的金融服务政策覆盖资金/加密资产管理与投资、个性化金融建议和贷款服务。所有含金融功能的应用都须在 Play Console 提交 Financial features declaration；个人贷款、贷款导流和工资预支（EWA）另受商店资料、许可文件、敏感权限和目标市场当地规则约束。金融申报并不等于当地金融牌照，也不代表 Google 已批准每个市场的经营资格。
 
@@ -166,3 +166,23 @@ RBI 监管文件和本地法律属于外部国家法规范围，需另按市场�
 6. 登录 Console 确认当前声明、审核意见和政策状态；公开 Help 页面不能证明具体应用获批或满足本地法律。
 
 本页为 2026-10-23 官方政策摘要快照。国家表格、监管规定和 Play Console 表单会变更；分发前应逐市场复核官方现行页面并取得适当法律/合规意见。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.financial-services`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。快照 YAML 的 `reviewed_on` 是 2026-10-23。开篇写核对日为 2026-10-22。这些快照日期不是政策变更。中文源文件记录的是 `hl=zh-CN` 帮助地址。英文源文件和链接表使用 `hl=en`。快照没有记录 `hl=zh-CN` 抓取失败，也没有记录已逐行核对的中文官方金融服务页面。本仓库中文正文是快照的编辑改写。泰国既有应用的合规日 2026-03-04 已经过去。RBI 名录日期是监管背景，不是 Play 生效日。预测市场 2026-06-01 的期限已经过去，留在该专题。本页没有记录 2027-01-27。金融服务政策是 `normative`。声明帮助文章和 Console 步骤是 operational。Play 申报不是当地金融牌照。个人贷款的权限限制与敏感权限页上的一般金融安全例外分开。**
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.financial-services
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_declaration`: [https://support.google.com/googleplay/android-developer/answer/13849271?hl=en](https://support.google.com/googleplay/android-developer/answer/13849271?hl=en)
+- `source_url_india`: [https://support.google.com/googleplay/android-developer/answer/16604194?hl=en](https://support.google.com/googleplay/android-developer/answer/16604194?hl=en)
+- `source_url_update_line_of_credit`: [https://support.google.com/googleplay/android-developer/answer/15899442?hl=en](https://support.google.com/googleplay/android-developer/answer/15899442?hl=en)
+- `source_url_update_short_term_loans`: [https://support.google.com/googleplay/android-developer/answer/16296680?hl=en](https://support.google.com/googleplay/android-developer/answer/16296680?hl=en)
+- `source_url_update_thailand`: [https://support.google.com/googleplay/android-developer/answer/16797260?hl=en](https://support.google.com/googleplay/android-developer/answer/16797260?hl=en)
+- `source_url_update_ewa`: [https://support.google.com/googleplay/android-developer/answer/17134731?hl=en](https://support.google.com/googleplay/android-developer/answer/17134731?hl=en)
+
+</details>
+<!-- kb-audit-end -->

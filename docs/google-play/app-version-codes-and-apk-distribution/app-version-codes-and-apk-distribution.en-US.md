@@ -6,20 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current Play versionCode ceiling 2100000000; AAB dates August 2021 and June 2023 are historical format requirements; no 2027-01-27
 regions: [global]
 topics: [version-code, app-bundle, apk, device-compatibility, publishing]
-snapshot_id: play.version-codes-and-apk-distribution
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/17367361?hl=en"
-effective_date: "current Play versionCode ceiling 2100000000; AAB dates August 2021 and June 2023 are historical format requirements; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/17367361?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Version Codes, App Bundles, and Device Filtering
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.version-codes-and-apk-distribution`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-24. Both language files cite the English `hl=en` version-codes article. The snapshot does not record a checked Chinese official page for that article or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. The exact Android NDK tool page and the version-code illustration returned cache misses. Android compatibility returned Internal Error. Those failures are not policy changes. The Play ceiling of 2,100,000,000 is a current upload limit. August 2021 and June 2023 are historical App Bundle format dates. No 2027-01-27 date is recorded. Play Help supplies the version-code ceiling. Multiple-APK, manifest, filter, and App Bundle material is an implementation note and does not prove review approval. Evidence level: Operational for Play Help; Implementation note for Android publishing mechanics.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](app-version-codes-and-apk-distribution.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `current Play versionCode ceiling 2100000000; AAB dates August 2021 and June 2023 are historical format requirements; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/17367361?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope and evidence
 
@@ -132,3 +138,17 @@ The Filters page has 24 visible link references. Repeated anchors to `<uses-sdk>
 ## Remaining scope
 
 This pass attempted all 27 body-link references on Multiple APK support (20 distinct targets, including two same-page anchors) and all 24 visible links on Filters (17 distinct external targets). The version-code, App Bundle, Filters, manifest overview, Licensing, Licensing Overview, and Content License bodies were reviewed. The exact Android NDK tool page and version-code image returned Cache miss; Android compatibility returned Internal Error; legacy redirects and several manifest/build references were sampled only in relevant sections. General API, Gradle, NDK samples/libraries, and Android-version descendants remain partly unaudited. This topic does not claim infinite recursive closure.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.version-codes-and-apk-distribution`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-24. Both language files cite the English `hl=en` version-codes article. The snapshot does not record a checked Chinese official page for that article or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. The exact Android NDK tool page and the version-code illustration returned cache misses. Android compatibility returned Internal Error. Those failures are not policy changes. The Play ceiling of 2,100,000,000 is a current upload limit. August 2021 and June 2023 are historical App Bundle format dates. No 2027-01-27 date is recorded. Play Help supplies the version-code ceiling. Multiple-APK, manifest, filter, and App Bundle material is an implementation note and does not prove review approval. Evidence level: Operational for Play Help; Implementation note for Android publishing mechanics.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.version-codes-and-apk-distribution
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

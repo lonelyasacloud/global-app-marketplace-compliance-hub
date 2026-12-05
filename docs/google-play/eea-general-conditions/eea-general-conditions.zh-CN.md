@@ -6,24 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: access conditions; 2026-06-30 fee cutover recorded; parent and child fee text stay separate; no 2027-01-27
 regions: [EEA]
 topics: [eea, dma, alternative-billing, external-offers, mediation, service-fees]
-snapshot_id: play.eea-general-conditions
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/14659200?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/14659200?hl=zh-CN"
-source_url_external_offers: "https://support.google.com/googleplay/android-developer/answer/14372887?hl=en"
-source_url_eea_alternative_billing: "https://support.google.com/googleplay/android-developer/answer/12348241?hl=en"
-source_url_cedr: "https://www.cedr.com/mediation-services/schemes/platform-to-business-services/google-play-mediation-scheme"
-effective_date: "access conditions; 2026-06-30 fee cutover recorded; parent and child fee text stay separate; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/14659200?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/14659200?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 欧洲经济区（EEA）通用访问条件
 
-> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.eea-general-conditions`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-23。英文正文已完整打开。所链接的 `hl=zh-CN` 页面无法读取。本仓库中文正文是快照中的结构化翻译，不是对 Google 中文页面的独立核验。该访问失败不是政策变更。本页记录的费用分界是 2026-06-30。通用条件页 E 部分仍写旧的“标准服务费减 3 个百分点”。所链接的现行 EEA 替代计费帮助页使用 2026-06-30 的新安装/现有安装费率。两类表述保持分开。本页没有记录 2027-01-27。本页是 operational 的访问条件与计划说明。它不替代开发者分发协议；协议仍是 `normative`。EEA External Offers、替代计费和 2024 年的 MFN 合同调整是不同机制。本页的服务费数字不能代替付款专题和 Console 账单。**
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](eea-general-conditions.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `access conditions; 2026-06-30 fee cutover recorded; parent and child fee text stay separate; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/14659200?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/14659200?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** Google 将此页定位为面向通过 Play 向 EEA 用户提供应用的开发者的通用访问条件说明，并称 EEA 以外的条件可能不同。英文正文已完整打开；`zh-CN` 链接本次无法读取，以下中文为英文正文的结构化改写，不代表官方中文页面已独立核验。
 
@@ -94,3 +97,20 @@ External Offers 允许已加入项目的开发者在 Play 应用内向 EEA 用�
 3. 发现本通用条件页与现行项目 Help 的费率/日期表述不一致时，按对应项目的最新条款、Console 账单和通知复核，保留本知识库记录的冲突与核验日。
 
 本页为英文官方页面的双语改写摘要，不是完整合同或法律意见。Google 称调解结果本身不具约束力；CEDR 说明调解员不作裁决、双方同意的和解将写入并签署最终协议。本库保留这一表述差异，不据“调解结果”标签推断某份已签和解协议的个案效力；应核对签署文本及适用法律。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.eea-general-conditions`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-23。英文正文已完整打开。所链接的 `hl=zh-CN` 页面无法读取。本仓库中文正文是快照中的结构化翻译，不是对 Google 中文页面的独立核验。该访问失败不是政策变更。本页记录的费用分界是 2026-06-30。通用条件页 E 部分仍写旧的“标准服务费减 3 个百分点”。所链接的现行 EEA 替代计费帮助页使用 2026-06-30 的新安装/现有安装费率。两类表述保持分开。本页没有记录 2027-01-27。本页是 operational 的访问条件与计划说明。它不替代开发者分发协议；协议仍是 `normative`。EEA External Offers、替代计费和 2024 年的 MFN 合同调整是不同机制。本页的服务费数字不能代替付款专题和 Console 账单。**
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.eea-general-conditions
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_external_offers`: [https://support.google.com/googleplay/android-developer/answer/14372887?hl=en](https://support.google.com/googleplay/android-developer/answer/14372887?hl=en)
+- `source_url_eea_alternative_billing`: [https://support.google.com/googleplay/android-developer/answer/12348241?hl=en](https://support.google.com/googleplay/android-developer/answer/12348241?hl=en)
+- `source_url_cedr`: [https://www.cedr.com/mediation-services/schemes/platform-to-business-services/google-play-mediation-scheme](https://www.cedr.com/mediation-services/schemes/platform-to-business-services/google-play-mediation-scheme)
+
+</details>
+<!-- kb-audit-end -->

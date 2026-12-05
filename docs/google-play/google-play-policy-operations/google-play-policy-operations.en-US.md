@@ -6,20 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: 2027-01-27 previews kept separate from other future program dates
 regions: [global]
 topics: [deadlines, release-controls, policy-operations]
-snapshot_id: play.policy-operations
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "operational-register"
-source_url: "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"
-effective_date: "2027-01-27 previews kept separate from other future program dates"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/table/12921780?hl=en
+coverage_status: editorial-index
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Policy Operations Control Register
 
-> **Import note (Google batch 9).** The body is the paraphrased control register from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.policy-operations`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. Reviewed 2026-10-24. Both language files of the snapshot cite English `hl=en` for the consolidated policy and the Policy Deadlines table. The snapshot does not record a checked Chinese official Policy Deadlines page or a failed `hl=zh-CN` fetch of that table. The Chinese hub text is an editorial paraphrase. Current rules stay separate from future dates. The four Policy Deadlines rows effective 2027-01-27 (Contacts, precise location, SMS/Call Log phone verification, and geofencing as a foreground-service use case) are upcoming previews, not rules already in force on the review date. 2026-10-27 is a scheduled tool rollout. 2026-10-28 is an unresolved newsletter milestone, not a confirmed mandatory deadline. The 2026-11-01 extensions, the 2026-12-01 US External Content Links download report, 2027-02-01 16 KB page size, 2027-03-01 program dates, 2027-03-15 India merchant KYC, 2027-03-31 Japan external payments, 2027-09-30 Level Up, and the 2027/2028 Billing Library dates are not that 2027-01-27 preview. `MANAGE_CONTACTS` has no calendar date and is not rewritten as 2027-01-27. Evidence level: Operational. The Developer Program Policy and the distribution agreement remain normative.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](google-play-policy-operations.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `2027-01-27 previews kept separate from other future program dates` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/table/12921780?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-24**
 **Current baseline:** [Consolidated Developer Program Policy](https://support.google.com/googleplay/android-developer/answer/18258653?hl=en), marked effective September 30, 2026; the [Policy Deadlines](https://support.google.com/googleplay/android-developer/table/12921780?hl=en) page changes over time.  
@@ -136,3 +142,17 @@ The API, terms, and local-law descendants of these pages are expanded as relevan
 - [Developer Policy Center: 51 topics](../google-play-developer-policy-center/google-play-developer-policy-center.en-US.md)
 - Recursive policy link graph (snapshot: `google-play-policy-link-graph-en.md`, not imported in this repository)
 - [Policy announcements](../google-play-policy-announcements/google-play-policy-announcements.en-US.md) and [announcement child links](../google-play-announcement-resources/google-play-announcement-resources.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 9).** The body is the paraphrased control register from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.policy-operations`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. Reviewed 2026-10-24. Both language files of the snapshot cite English `hl=en` for the consolidated policy and the Policy Deadlines table. The snapshot does not record a checked Chinese official Policy Deadlines page or a failed `hl=zh-CN` fetch of that table. The Chinese hub text is an editorial paraphrase. Current rules stay separate from future dates. The four Policy Deadlines rows effective 2027-01-27 (Contacts, precise location, SMS/Call Log phone verification, and geofencing as a foreground-service use case) are upcoming previews, not rules already in force on the review date. 2026-10-27 is a scheduled tool rollout. 2026-10-28 is an unresolved newsletter milestone, not a confirmed mandatory deadline. The 2026-11-01 extensions, the 2026-12-01 US External Content Links download report, 2027-02-01 16 KB page size, 2027-03-01 program dates, 2027-03-15 India merchant KYC, 2027-03-31 Japan external payments, 2027-09-30 Level Up, and the 2027/2028 Billing Library dates are not that 2027-01-27 preview. `MANAGE_CONTACTS` has no calendar date and is not rewritten as 2027-01-27. Evidence level: Operational. The Developer Program Policy and the distribution agreement remain normative.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.policy-operations
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

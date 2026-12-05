@@ -1,0 +1,12 @@
+# Internal Engineering & Architecture Notes / 内部设计与演进归档
+
+本目录存放仓库早期架构设计（Specs）与分阶段实施计划（Plans），仅作为研发历史记录保留，不属于面向读者的合规政策内容。
+
+This directory archives historical architecture designs and implementation plans. These files are internal engineering records and are intentionally excluded from reader-facing compliance navigation.
+
+## Archived Records / 归档记录
+
+- [2026-11-27 Bilingual Compliance Knowledge Base Design](specs/2026-11-27-bilingual-compliance-knowledge-base-design.md)
+- [2026-11-27 Implementation Plan](plans/2026-11-27-bilingual-compliance-knowledge-base.md)
+- [2026-12-05 Knowledge Base Operations Upgrade Design](specs/2026-12-05-knowledge-base-operations-upgrade-design.md)
+- [2026-12-05 Implementation Plan](plans/2026-12-05-knowledge-base-operations-upgrade.md)

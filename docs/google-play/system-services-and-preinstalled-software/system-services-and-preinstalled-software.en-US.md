@@ -6,22 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27
 regions: [global]
 topics: [system-services, preinstalled, OEM, carrier, SoC, exemption]
-snapshot_id: play.system-services
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/12085265?hl=en"
-source_url_partner_center: "https://docs.partner.android.com/partners/guides/system-services"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-CN"
-effective_date: "public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/12085265?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play System Services and Pre-installed Software Exemption
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.system-services`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-22. The Chinese file records the Help URL as `hl=zh-CN`. The snapshot does not record a failed fetch of that route or a line-by-line comparison with English. The Chinese hub text is an editorial paraphrase of the short public page. The Partner Center guide returned a cache miss and requires partner access. No internal eligibility criteria are recorded. Help Community returned a cache miss. Contact support hit an anti-automation page. Those access limits are not an exemption. No 2027-01-27 date is recorded. The public page names carriers, SoC vendors, and OEMs with pre-installed or bundled software. It is not a general exemption for third-party apps, and it does not replace Managed Google Play private-app rules, Android developer verification, or target API requirements. Evidence level: Operational.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](system-services-and-preinstalled-software.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/12085265?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** The public Help article is short. This topic covers its entire public policy statement and records the linked Partner Center destination and its access limit; it does not reconstruct partner-only rules.
 
@@ -67,3 +72,18 @@ Google describes System services as **pre-installed software that supports core 
 - [Google Play System services Help](https://support.google.com/googleplay/android-developer/answer/12085265?hl=en)
 - [Partner Center System services guide](https://docs.partner.android.com/partners/guides/system-services) (partner access)
 - [Play Console Requirements](../play-console-requirements/play-console-requirements.en-US.md) · [Android developer verification](../android-developer-verification/android-developer-verification.en-US.md) · [Target API requirements](../target-api/target-api-level.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.system-services`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-22. The Chinese file records the Help URL as `hl=zh-CN`. The snapshot does not record a failed fetch of that route or a line-by-line comparison with English. The Chinese hub text is an editorial paraphrase of the short public page. The Partner Center guide returned a cache miss and requires partner access. No internal eligibility criteria are recorded. Help Community returned a cache miss. Contact support hit an anti-automation page. Those access limits are not an exemption. No 2027-01-27 date is recorded. The public page names carriers, SoC vendors, and OEMs with pre-installed or bundled software. It is not a general exemption for third-party apps, and it does not replace Managed Google Play private-app rules, Android developer verification, or target API requirements. Evidence level: Operational.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.system-services
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_partner_center`: [https://docs.partner.android.com/partners/guides/system-services](https://docs.partner.android.com/partners/guides/system-services)
+
+</details>
+<!-- kb-audit-end -->

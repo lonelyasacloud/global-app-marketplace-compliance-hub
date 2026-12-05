@@ -6,22 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: android-checklist; referenced 2027-01-27 Play dates stay on their own topics
 regions: [global]
 topics: [android-privacy, permission-minimization, prominent-disclosure, identifiers, security]
-snapshot_id: play.android-privacy-checklist
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://developer.android.com/privacy-and-security/about"
-source_url_permissions: "https://developer.android.com/privacy-and-security/minimize-permission-requests"
-source_url_play_disclosure: "https://support.google.com/googleplay/android-developer/answer/11150561"
-effective_date: "android-checklist; referenced 2027-01-27 Play dates stay on their own topics"
-owner: platform-google
+source_url: https://developer.android.com/privacy-and-security/about
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Android Privacy Checklist, Permission Minimization, and Data Protection
 
-> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-privacy-checklist`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. This page is an Android implementation checklist, not a Google Play policy. The root checklist was last updated 2026-09-21; the permissions overview and the permissions best-practices page were last updated 2026-10-16. Those are Android page dates, not future Play effective dates. Both language files use unlocalized `developer.android.com` URLs. The snapshot calls the text a bilingual paraphrase and does not record a checked Chinese official privacy-checklist page or a failed `hl=zh-CN` fetch of this primary checklist. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. The checklist points at separate Play dates that stay on their own topics: the API 37 contacts changes, the geofencing foreground-service change, and the `READ_CALL_LOG` preview, each recorded as 2027-01-27. Those dates are not current checklist rules and are not a new privacy-checklist effective date. A platform API recommendation does not mean Play has approved the use. Evidence level: implementation note. Play User Data, Data safety, and permission policies remain `normative` on their own pages.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](android-privacy-checklist.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `android-checklist; referenced 2027-01-27 Play dates stay on their own topics` · **Official source:** [Primary Source](https://developer.android.com/privacy-and-security/about)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-24.** This bilingual paraphrase of Android's technical best practices also serves as an implementation guide for Google Play User Data, permissions, Data safety, and background-location policies. The root checklist was last updated September 21, 2026; the Android permissions overview was last updated October 16, 2026; the Android permissions best-practices page was last updated October 16, 2026. **A platform API recommendation does not mean Play has approved its use**; developers must separately meet Play policy and current Play Console requirements.
 
@@ -169,3 +173,19 @@ The Android Privacy Checklist also links to privacy-cheat-sheet PDFs, Android ve
 - [User Data](../user-data/user-data.en-US.md) · [Data safety](../data-safety/data-safety.en-US.md) · [Sensitive permissions and APIs](../sensitive-permissions/sensitive-permissions.en-US.md)
 - [Contacts and foreground location](../contacts-location-permissions/contacts-location-permissions.en-US.md) · [Background location](../background-location/background-location.en-US.md) · [Foreground services and geofencing](../foreground-services-and-geofencing/foreground-services-and-geofencing.en-US.md)
 - [Health apps and Health Connect](../health-apps-and-health-connect/health-apps-and-health-connect.en-US.md) · [SMS and Call Log permissions](../sms-call-log/sms-call-log.en-US.md) · [Third-party SDK requirements](../sdk-requirements/sdk-requirements.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-privacy-checklist`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. This page is an Android implementation checklist, not a Google Play policy. The root checklist was last updated 2026-09-21; the permissions overview and the permissions best-practices page were last updated 2026-10-16. Those are Android page dates, not future Play effective dates. Both language files use unlocalized `developer.android.com` URLs. The snapshot calls the text a bilingual paraphrase and does not record a checked Chinese official privacy-checklist page or a failed `hl=zh-CN` fetch of this primary checklist. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. The checklist points at separate Play dates that stay on their own topics: the API 37 contacts changes, the geofencing foreground-service change, and the `READ_CALL_LOG` preview, each recorded as 2027-01-27. Those dates are not current checklist rules and are not a new privacy-checklist effective date. A platform API recommendation does not mean Play has approved the use. Evidence level: implementation note. Play User Data, Data safety, and permission policies remain `normative` on their own pages.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.android-privacy-checklist
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_permissions`: [https://developer.android.com/privacy-and-security/minimize-permission-requests](https://developer.android.com/privacy-and-security/minimize-permission-requests)
+- `source_url_play_disclosure`: [https://support.google.com/googleplay/android-developer/answer/11150561](https://support.google.com/googleplay/android-developer/answer/11150561)
+
+</details>
+<!-- kb-audit-end -->

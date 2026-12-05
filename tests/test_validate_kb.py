@@ -13,7 +13,17 @@ assert SPEC.loader is not None
 SPEC.loader.exec_module(validate_kb)
 
 
-def page(language: str, *, page_id: str = "test.topic", review_due: str = "2027-01-01", platform: str = "shared") -> str:
+def page(
+    language: str,
+    *,
+    page_id: str = "test.topic",
+    review_due: str = "2027-01-01",
+    platform: str = "shared",
+    coverage_status: str = "detailed-summary",
+    risk: str = "medium",
+    owner: str = "privacy",
+    extra_body: str = "",
+) -> str:
     suffix = "English" if language == "en-US" else "中文"
     return f"""---
 id: {page_id}
@@ -25,10 +35,14 @@ kb_checked_at: 2026-12-01
 review_due: {review_due}
 regions: [global]
 topics: [test]
+coverage_status: {coverage_status}
+risk: {risk}
+owner: {owner}
 ---
 
 # {suffix}
 
+{extra_body}
 [Official source](https://example.com/test)
 """
 
@@ -75,7 +89,7 @@ class ValidateKnowledgeBaseTests(unittest.TestCase):
             try:
                 validate_kb.DOCS = root
                 with redirect_stdout(output):
-                    result = validate_kb.main()
+                    result = validate_kb.main([])
             finally:
                 validate_kb.DOCS = original_docs
 
@@ -96,7 +110,36 @@ class ValidateKnowledgeBaseTests(unittest.TestCase):
 
         self.assertFalse(any("source link" in error for error in errors))
 
+    def test_duplicate_topic_id_across_stems_is_reported(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "a.en-US.md").write_text(page("en-US", page_id="dup.id"), encoding="utf-8")
+            (root / "a.zh-CN.md").write_text(page("zh-CN", page_id="dup.id"), encoding="utf-8")
+            (root / "b.en-US.md").write_text(page("en-US", page_id="dup.id"), encoding="utf-8")
+            (root / "b.zh-CN.md").write_text(page("zh-CN", page_id="dup.id"), encoding="utf-8")
+
+            errors = validate_kb.validate_docs(root)
+
+        self.assertTrue(any("duplicate topic id" in error for error in errors))
+
+    def test_strict_vocab_and_navigation_checks_catch_free_text_and_orphans(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "orphan.en-US.md").write_text(
+                page("en-US", coverage_status="custom-free-text"),
+                encoding="utf-8",
+            )
+            (root / "orphan.zh-CN.md").write_text(
+                page("zh-CN", coverage_status="custom-free-text"),
+                encoding="utf-8",
+            )
+
+            errors = validate_kb.validate_docs(root, strict_vocab=True, check_navigation=True)
+
+        self.assertTrue(any("invalid or missing coverage_status" in err for err in errors))
+        self.assertTrue(any("missing in-page language switch link" in err for err in errors))
+        self.assertTrue(any("orphan localized page" in err for err in errors))
+
 
 if __name__ == "__main__":
     unittest.main()
-

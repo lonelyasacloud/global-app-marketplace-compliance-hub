@@ -6,29 +6,27 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: declaration required since 2025-08-27; that start date has passed; no future effective date
 regions: [global]
 topics: [news, magazines, declaration, content-freshness, publishing]
-snapshot_id: play.news-and-magazines
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9935326?hl=en"
-source_url_requirements: "https://support.google.com/googleplay/android-developer/answer/10523915?hl=en"
-source_url_declaration: "https://support.google.com/googleplay/android-developer/answer/16189314?hl=en"
-source_url_jti: "https://journalismtrustinitiative.org/"
-source_url_jti_standard: "https://journalismtrustinitiative.org/jti-the-standard/"
-source_url_jti_cwa: "https://www.cencenelec.eu/media/CEN-CENELEC/CWAs/ICT/cwa17493.pdf"
-source_url_india_mib: "https://mib.gov.in/"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9935326?hl=zh-CN"
-source_url_requirements_zh: "https://support.google.com/googleplay/android-developer/answer/10523915?hl=zh-CN"
-source_url_declaration_zh: "https://support.google.com/googleplay/android-developer/answer/16189314?hl=zh-CN"
-effective_date: "declaration required since 2025-08-27; that start date has passed; no future effective date"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9935326?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9935326?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play News and Magazine Apps
 
-> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.news-and-magazines`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-22. The Chinese source file records `hl=zh-CN` URLs for the policy, the requirements guide, and the declaration article, and the Chinese body cites those routes. The English file uses `hl=en`. The snapshot does not record a failed `hl=zh-CN` fetch and does not record a line-by-line Chinese-versus-English check. The Chinese hub text is the snapshot’s editorial paraphrase. The declaration has been required since 2025-08-27. That start date has passed and is current. No future effective date and no 2027-01-27 date are recorded. The India MIB portal timed out. Rule 18 context stays attributed to the Play guide and is not legal advice. The Console declaration route and the UNESCO classification link did not resolve to a publicly checkable destination. The News policy is `normative`. Declaration steps are operational. JTI and CWA 17493 are industry context, not a Play certification requirement. The CWA PDF says it is not an official CEN standard.**
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](news-and-magazines.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `declaration required since 2025-08-27; that start date has passed; no future effective date` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9935326?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9935326?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Scope and declaration
 
@@ -86,3 +84,25 @@ The news policy branch links to the JTI home page, whose standards page links on
 - [Store listing and asset best practices](../store-listing-best-practices/store-listing-best-practices.en-US.md)
 - [Ads and promotion](../ads-and-advertising/ads-and-advertising.en-US.md)
 - [Play Console Requirements](../play-console-requirements/play-console-requirements.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.news-and-magazines`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-22. The Chinese source file records `hl=zh-CN` URLs for the policy, the requirements guide, and the declaration article, and the Chinese body cites those routes. The English file uses `hl=en`. The snapshot does not record a failed `hl=zh-CN` fetch and does not record a line-by-line Chinese-versus-English check. The Chinese hub text is the snapshot’s editorial paraphrase. The declaration has been required since 2025-08-27. That start date has passed and is current. No future effective date and no 2027-01-27 date are recorded. The India MIB portal timed out. Rule 18 context stays attributed to the Play guide and is not legal advice. The Console declaration route and the UNESCO classification link did not resolve to a publicly checkable destination. The News policy is `normative`. Declaration steps are operational. JTI and CWA 17493 are industry context, not a Play certification requirement. The CWA PDF says it is not an official CEN standard.**
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.news-and-magazines
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_requirements`: [https://support.google.com/googleplay/android-developer/answer/10523915?hl=en](https://support.google.com/googleplay/android-developer/answer/10523915?hl=en)
+- `source_url_declaration`: [https://support.google.com/googleplay/android-developer/answer/16189314?hl=en](https://support.google.com/googleplay/android-developer/answer/16189314?hl=en)
+- `source_url_jti`: [https://journalismtrustinitiative.org/](https://journalismtrustinitiative.org/)
+- `source_url_jti_standard`: [https://journalismtrustinitiative.org/jti-the-standard/](https://journalismtrustinitiative.org/jti-the-standard/)
+- `source_url_jti_cwa`: [https://www.cencenelec.eu/media/CEN-CENELEC/CWAs/ICT/cwa17493.pdf](https://www.cencenelec.eu/media/CEN-CENELEC/CWAs/ICT/cwa17493.pdf)
+- `source_url_india_mib`: [https://mib.gov.in/](https://mib.gov.in/)
+- `source_url_requirements_zh`: [https://support.google.com/googleplay/android-developer/answer/10523915?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/10523915?hl=zh-CN)
+- `source_url_declaration_zh`: [https://support.google.com/googleplay/android-developer/answer/16189314?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/16189314?hl=zh-CN)
+
+</details>
+<!-- kb-audit-end -->

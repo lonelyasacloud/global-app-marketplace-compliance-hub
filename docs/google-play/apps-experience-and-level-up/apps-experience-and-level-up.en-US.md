@@ -6,38 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview
 regions: [global]
 topics: [apps-experience, level-up, voluntary-program, rate-card, app-quality, form-factors]
-snapshot_id: play.apps-experience-level-up
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url_enrollment: "https://support.google.com/googleplay/android-developer/answer/18018581?hl=en"
-source_url_aep_overview: "https://developer.android.com/distribute/aep/aep-guidelines-overview"
-source_url_aep_planner: "https://developer.android.com/distribute/aep/aep-integration-planner"
-source_url_aep_program: "https://google.play/business/programs/appsexperience/"
-source_url_level_up_program: "https://google.play/business/levelup/"
-source_url_level_up_guidelines: "https://developer.android.com/games/guidelines"
-source_url_aep_form_factor: "https://developer.android.com/distribute/aep/aep-req-form-factor-support"
-source_url_aep_stability: "https://developer.android.com/distribute/aep/aep-req-stability"
-source_url_aep_android_mcp: "https://developer.android.com/distribute/aep/aep-req-android-mcp"
-source_url_credential_manager: "https://developer.android.com/identity/credential-manager"
-source_url_sign_in_google: "https://developer.android.com/identity/sign-in/credential-manager-siwg"
-source_url_legacy_sign_in_migration: "https://developer.android.com/identity/sign-in/legacy-gsi-migration"
-source_url_restore_credentials: "https://developer.android.com/identity/sign-in/restore-credentials"
-source_url_block_store: "https://developer.android.com/identity/block-store"
-source_url_engage_sdk_guide: "https://developer.android.com/guide/playcore/engage"
-source_url_premium_growth_tools: "https://google.play/business/guides/premium-growth-tools/"
-source_url_youtube_play_videos: "https://support.google.com/googleplay/android-developer/answer/15501235"
-source_url_promotional_content: "https://support.google.com/googleplay/android-developer/topic/12932623"
-effective_date: "voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview"
 source_url: https://developer.android.com/distribute/aep/aep-req-phishing-resistant-auth
-owner: platform-google
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Apps Experience and revamped Level Up voluntary programs
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.apps-experience-level-up`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Both language files cite the English `hl=en` enrollment article. The snapshot does not record a checked Chinese official enrollment page or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. Three help, community, or support targets returned internal errors in the enrollment-article pass. Their signed-in contents were not inferred. Program dates kept separate from the 2027-01-27 permissions preview include 2026-09-30, Googlebook by 2027-03-01 for Apps Experience form-factor support, dynamic-memory enforcement expected from February 2027, Android MCP enforcement deferred until 2027-03-01 or three months after self-service registration, Level Up rewards from 2027-03-01, and Level Up XR, TV, Googlebook, and Auto distribution from 2027-09-30. The older March 1, 2027 Googlebook date is not carried forward onto the current Level Up device-distribution row. These are voluntary programs. They do not replace the Developer Program Policy or the Payments policy, and a program rate card is not baseline Play policy. Evidence level: Operational.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](apps-experience-and-level-up.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview` · **Official source:** [Primary Source](https://developer.android.com/distribute/aep/aep-req-phishing-resistant-auth)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 23, 2026.** This topic summarizes Google's Apps Experience Program (AEP) and revamped Google Play Games Level Up. Both are voluntary programs. Eligible apps or games can receive a program rate card after Google review; the programs are not baseline requirements for every Google Play developer and do not replace the Developer Program Policy, Payments policy, local law, or Play Console review.
 
@@ -217,3 +205,35 @@ The seven destinations above were opened and their relationship summarized. Thei
 | [October 13, 2026 Android Developers product update](https://android-developers.googleblog.com/2026/10/new-tools-for-discovery-and-engagement.html) | Entry point for Ask Play, Game Finder, Engage, Sprints, Game Stats/Rewards, and Console visual changes | Every external page linked in the article body was opened by target. Game Stats, Rewards, and Engage are summarized here and in graph §4.98. Deeper product links in the I/O and Google blogs, all nine Engage vertical guides, every Game Stats SDK/API member, and all Reward descendants remain open. |
 
 This is a bilingual paraphrase, not a full-text mirror. Revisit official sources and Play Console whenever a guideline, exception, date, or account-specific approval changes. Continue through [Payments and subscriptions](../payments/payments-and-subscriptions.en-US.md), [app quality and form-factor guidelines](../app-quality-and-form-factor-guidelines/app-quality-and-form-factor-guidelines.en-US.md), and the deadline register ([policy operations register](../google-play-policy-operations/google-play-policy-operations.en-US.md)).
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.apps-experience-level-up`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Both language files cite the English `hl=en` enrollment article. The snapshot does not record a checked Chinese official enrollment page or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. Three help, community, or support targets returned internal errors in the enrollment-article pass. Their signed-in contents were not inferred. Program dates kept separate from the 2027-01-27 permissions preview include 2026-09-30, Googlebook by 2027-03-01 for Apps Experience form-factor support, dynamic-memory enforcement expected from February 2027, Android MCP enforcement deferred until 2027-03-01 or three months after self-service registration, Level Up rewards from 2027-03-01, and Level Up XR, TV, Googlebook, and Auto distribution from 2027-09-30. The older March 1, 2027 Googlebook date is not carried forward onto the current Level Up device-distribution row. These are voluntary programs. They do not replace the Developer Program Policy or the Payments policy, and a program rate card is not baseline Play policy. Evidence level: Operational.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.apps-experience-level-up
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_enrollment`: [https://support.google.com/googleplay/android-developer/answer/18018581?hl=en](https://support.google.com/googleplay/android-developer/answer/18018581?hl=en)
+- `source_url_aep_overview`: [https://developer.android.com/distribute/aep/aep-guidelines-overview](https://developer.android.com/distribute/aep/aep-guidelines-overview)
+- `source_url_aep_planner`: [https://developer.android.com/distribute/aep/aep-integration-planner](https://developer.android.com/distribute/aep/aep-integration-planner)
+- `source_url_aep_program`: [https://google.play/business/programs/appsexperience/](https://google.play/business/programs/appsexperience/)
+- `source_url_level_up_program`: [https://google.play/business/levelup/](https://google.play/business/levelup/)
+- `source_url_level_up_guidelines`: [https://developer.android.com/games/guidelines](https://developer.android.com/games/guidelines)
+- `source_url_aep_form_factor`: [https://developer.android.com/distribute/aep/aep-req-form-factor-support](https://developer.android.com/distribute/aep/aep-req-form-factor-support)
+- `source_url_aep_stability`: [https://developer.android.com/distribute/aep/aep-req-stability](https://developer.android.com/distribute/aep/aep-req-stability)
+- `source_url_aep_android_mcp`: [https://developer.android.com/distribute/aep/aep-req-android-mcp](https://developer.android.com/distribute/aep/aep-req-android-mcp)
+- `source_url_credential_manager`: [https://developer.android.com/identity/credential-manager](https://developer.android.com/identity/credential-manager)
+- `source_url_sign_in_google`: [https://developer.android.com/identity/sign-in/credential-manager-siwg](https://developer.android.com/identity/sign-in/credential-manager-siwg)
+- `source_url_legacy_sign_in_migration`: [https://developer.android.com/identity/sign-in/legacy-gsi-migration](https://developer.android.com/identity/sign-in/legacy-gsi-migration)
+- `source_url_restore_credentials`: [https://developer.android.com/identity/sign-in/restore-credentials](https://developer.android.com/identity/sign-in/restore-credentials)
+- `source_url_block_store`: [https://developer.android.com/identity/block-store](https://developer.android.com/identity/block-store)
+- `source_url_engage_sdk_guide`: [https://developer.android.com/guide/playcore/engage](https://developer.android.com/guide/playcore/engage)
+- `source_url_premium_growth_tools`: [https://google.play/business/guides/premium-growth-tools/](https://google.play/business/guides/premium-growth-tools/)
+- `source_url_youtube_play_videos`: [https://support.google.com/googleplay/android-developer/answer/15501235](https://support.google.com/googleplay/android-developer/answer/15501235)
+- `source_url_promotional_content`: [https://support.google.com/googleplay/android-developer/topic/12932623](https://support.google.com/googleplay/android-developer/topic/12932623)
+
+</details>
+<!-- kb-audit-end -->

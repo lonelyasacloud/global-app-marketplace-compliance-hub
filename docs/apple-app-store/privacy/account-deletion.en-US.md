@@ -6,7 +6,6 @@ authority: normative
 status: current
 kb_checked_at: 2026-12-05
 review_due: 2027-03-05
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [privacy, account, deletion, subscriptions]
 source_url: https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/
@@ -18,6 +17,16 @@ owner: privacy
 ---
 
 # Account Deletion
+
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](account-deletion.zh-CN.md) · 📍 **Navigate:** [Apple App Store Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-05` · **Review due:** `2027-03-05` · **Official source:** [Primary Source](https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/) · [Simplified Chinese](https://developer.apple.com/cn/help/app-review/guideline-reference/5-1-1-account-deletion/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Core rule
 
@@ -47,3 +56,14 @@ Retain the UI path, API request/response, deletion job status, data inventory, r
 - [Offering account deletion in your app](https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/)
 - [Human Interface Guidelines: Managing accounts](https://developer.apple.com/design/human-interface-guidelines/managing-accounts)
 - [Shared privacy baseline](../../shared/privacy-data-protection/privacy-baseline.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

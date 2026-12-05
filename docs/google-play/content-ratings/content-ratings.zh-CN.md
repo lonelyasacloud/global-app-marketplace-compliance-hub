@@ -8,18 +8,24 @@ kb_checked_at: 2026-10-23
 review_due: 2027-01-23
 regions: [global]
 topics: [content-ratings, target-audience, ads, iarc, families, store-listing]
-snapshot_id: play.content-ratings
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9859655?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-CN"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9859655?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 内容分级、目标受众与广告适配
 
-> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.content-ratings`，核对日 2026-10-23），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照 YAML 的 `reviewed_on` 是 2026-10-23。英文开篇写核对日 2026-10-22，中文开篇写 2026-10-23。这两个快照日期不视为政策变更。该次复核中简体中文页面不可读取；本中文页是对英文来源的改写，不是已核对的中文官方页面。该访问失败不表示政策已经变更。分级规则没有记录未来生效的 Play 日期。政策摘要页上的 IARC 要求是 `normative`。问卷、目标受众和 Console 步骤是 operational，不替代 Families 规则、年龄限制或广告适配。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](content-ratings.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9859655?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** 本专题整理了 Play Console Help 的英文内容分级要求正文及其主要政策/执行链接。简体中文页面在本次访问中不可读取；中文内容为对英文来源的改写摘要。分级结果由各地区评级机构依据开发者问卷独立生成，不能用一个市场的标签代替所有市场，也不能把内容分级当作目标受众声明或年龄限制的替代品。
 
@@ -182,3 +188,17 @@ AdMob 最大分级文章正文还链接至[通过 AdMob 遵守 Families](https:/
 本地关联条目：商店详情与素材最佳实践[商店详情与素材最佳实践](../store-listing-best-practices/store-listing-best-practices.zh-CN.md) · 用户评分/评价/安装量政策[评分、评价与安装量](../user-ratings-reviews-installs/user-ratings-reviews-installs.zh-CN.md) · 广告与推广（[Google Play 广告与推广](../ads-and-advertising/ads-and-advertising.zh-CN.md)） · [年龄限制与儿童安全](../age-restricted-child-safety/age-restricted-child-safety.zh-CN.md)。
 
 本专题是基于官方页面的双语改写，不逐字复制全部地区评级描述。地区分级映射、图标商标、目标受众和广告合规均需在目标市场发布前对照官方现行页面及 Play Console 核实。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.content-ratings`，核对日 2026-10-23），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照 YAML 的 `reviewed_on` 是 2026-10-23。英文开篇写核对日 2026-10-22，中文开篇写 2026-10-23。这两个快照日期不视为政策变更。该次复核中简体中文页面不可读取；本中文页是对英文来源的改写，不是已核对的中文官方页面。该访问失败不表示政策已经变更。分级规则没有记录未来生效的 Play 日期。政策摘要页上的 IARC 要求是 `normative`。问卷、目标受众和 Console 步骤是 operational，不替代 Families 规则、年龄限制或广告适配。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.content-ratings
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

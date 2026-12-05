@@ -6,17 +6,25 @@ authority: operational
 status: partial
 kb_checked_at: 2026-11-09
 review_due: 2027-02-09
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, sources, guidelines]
-editorial_note: "Operational link catalog, not a policy rule. The catalog crawl inside the snapshot is dated 2026-10-21. kb_checked_at is the package check 2026-11-09. This import did not re-crawl the links. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08. Some form URLs did not resolve, and some design links returned a crawler 404. The supplied /cn/ license URL rendered English on 2026-11-09; that later fact is noted below and does not rewrite the 2026-10-21 catalog row."
 source_url: https://developer.apple.com/app-store/review/guidelines/
 coverage_status: partial-summary
-owner: platform-apple
 risk: medium
+owner: platform-apple
 ---
 
 # 指南正文嵌入链接目录 / Embedded Links Index
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](embedded-links.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `partial` · **核查日：** `2026-11-09` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/app-store/review/guidelines/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 这页是什么
 
@@ -156,3 +164,15 @@ risk: medium
 - 公告正文里的另一套链接在[新闻目标页分析](../news/news-link-targets.zh-CN.md)，不要和本目录混成同一份清单。
 
 本次快照包没有这些付款、隐私和地区主题的完整独立页面。当前仓库摘要见 [IAP](../payments/in-app-purchase.zh-CN.md)、[订阅](../payments/subscriptions.zh-CN.md)、[外部购买](../payments/external-purchase.zh-CN.md)和[地区条款](../regional/terms-and-storefronts.zh-CN.md)。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+- `editorial_note`: Operational link catalog, not a policy rule. The catalog crawl inside the snapshot is dated 2026-10-21. kb_checked_at is the package check 2026-11-09. This import did not re-crawl the links. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08. Some form URLs did not resolve, and some design links returned a crawler 404. The supplied /cn/ license URL rendered English on 2026-11-09; that later fact is noted below and does not rewrite the 2026-10-21 catalog row.
+
+</details>
+<!-- kb-audit-end -->

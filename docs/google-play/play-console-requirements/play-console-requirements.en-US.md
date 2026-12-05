@@ -6,46 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: requirements article effective 2026-09-30; target-API extension 2026-11-01 was still ahead of the 2026-10-24 review and is not 2027-01-27; fee rollout includes 2027-09-30 for other regions
 regions: [global]
 topics: [play-console, developer-account, package-registration, app-content, account-transfer]
-snapshot_id: play.console-requirements
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/10788890?hl=en"
-source_url_identity_verification: "https://support.google.com/googleplay/android-developer/answer/10841920?hl=en"
-source_url_account_transfer: "https://support.google.com/googleplay/android-developer/answer/16909862?hl=en"
-source_url_app_transfer: "https://support.google.com/googleplay/android-developer/answer/6230247?hl=en"
-source_url_transfer_orders_api: "https://developers.google.com/android-publisher/api-ref/rest/v3/orders?hl=en"
-source_url_transfer_order_refund: "https://developers.google.com/android-publisher/api-ref/rest/v3/orders/refund?hl=en"
-source_url_voided_purchases: "https://developers.google.com/android-publisher/voided-purchases?hl=en"
-source_url_voided_purchases_list: "https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=en"
-source_url_release_workflow: "https://support.google.com/googleplay/android-developer/answer/9859348?hl=en"
-source_url_account_group: "https://support.google.com/googleplay/android-developer/answer/10627869"
-source_url_service_fees: "https://support.google.com/googleplay/android-developer/answer/112622?hl=en"
-source_url_lower_service_fees: "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"
-source_url_payments_profile: "https://support.google.com/googleplay/android-developer/answer/3092739"
-source_url_create_payments_profile: "https://support.google.com/googleplay/android-developer/answer/7161426"
-source_url_supported_locations: "https://support.google.com/googleplay/android-developer/answer/9306917"
-source_url_linked_services: "https://support.google.com/googleplay/android-developer/answer/6110967"
-source_url_private_apps: "https://support.google.com/googleplay/android-developer/answer/9874937"
-source_url_private_apps_verification: "https://support.google.com/work/android/answer/17266330?hl=en"
-source_url_account_type: "https://support.google.com/googleplay/android-developer/answer/13634885"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10788890?hl=zh-CN"
-source_url_identity_verification_zh: "https://support.google.com/googleplay/android-developer/answer/10841920?hl=zh-CN"
-source_url_account_transfer_zh: "https://support.google.com/googleplay/android-developer/answer/16909862?hl=zh-CN"
-source_url_app_transfer_zh: "https://support.google.com/googleplay/android-developer/answer/6230247?hl=zh-CN"
-source_url_transfer_orders_api_zh: "https://developers.google.com/android-publisher/api-ref/rest/v3/orders?hl=zh-CN"
-source_url_transfer_order_refund_zh: "https://developers.google.com/android-publisher/api-ref/rest/v3/orders/refund?hl=zh-CN"
-source_url_voided_purchases_zh: "https://developers.google.com/android-publisher/voided-purchases?hl=zh-CN"
-source_url_voided_purchases_list_zh: "https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=zh-CN"
-effective_date: "requirements article effective 2026-09-30; target-API extension 2026-11-01 was still ahead of the 2026-10-24 review and is not 2027-01-27; fee rollout includes 2027-09-30 for other regions"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/10788890?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/10788890?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Play Console Requirements
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.console-requirements`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. The English requirements article was reopened on 2026-10-24. The Chinese source file records `hl=zh-CN` URLs for the requirements article, identity verification, account transfer, app transfer, and several Developer API routes. The identity-verification section says the English Help page was readable and the Chinese URL was not reliably accessible. The Chinese hub text is an editorial paraphrase. The Chinese opening line says reviewed 2026-10-23, while YAML `reviewed_on` is 2026-10-24. Those snapshot dates are not a policy change. The requirements article is effective 2026-09-30, the same date recorded for the consolidated Developer Program Policy. As of the 2026-10-24 review, the annual target API deadline of 2026-08-31 had passed. Impacted apps could request an extension to 2026-11-01 from a Console warning. That extension was still ahead of the review date. It is a target-API date, not a 2027-01-27 preview. Fee rollout dates recorded on this page are 2026-06-30 for the EEA, UK, and US; 2026-09-30 for Australia and Japan; 2026-12-31 for Korea; and 2027-09-30 for other regions. The 2021 15% tier page is historical. The 2026-12-31 and 2027-09-30 fee dates are not the 2027-01-27 permissions preview. The official account-ownership feature start of 2026-05-27 had passed as of the review. The announcement’s “at least 30 days” wording stays separate from that date. `answer/17125096`, labeled Preview: Play Console Requirements, redirects to this article and is not a separate future policy. This page is operational Console guidance. It does not replace the Developer Distribution Agreement or Developer Program Policies. Android and Play Developer API material is an implementation note. A D-U-N-S lookup is not a Play policy page.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](play-console-requirements.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `requirements article effective 2026-09-30; target-API extension 2026-11-01 was still ahead of the 2026-10-24 review and is not 2027-01-27; fee rollout includes 2027-09-30 for other regions` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10788890?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/10788890?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Source
 
@@ -283,3 +264,42 @@ For the operational sequence across test tracks, permission declarations, review
 - [Verify developer identity information](https://support.google.com/googleplay/android-developer/answer/10841920)
 - [Store listing and asset best practices](../store-listing-best-practices/store-listing-best-practices.en-US.md)
 - [Testing, review, and release workflow](../publishing/play-release-workflow.en-US.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.console-requirements`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. The English requirements article was reopened on 2026-10-24. The Chinese source file records `hl=zh-CN` URLs for the requirements article, identity verification, account transfer, app transfer, and several Developer API routes. The identity-verification section says the English Help page was readable and the Chinese URL was not reliably accessible. The Chinese hub text is an editorial paraphrase. The Chinese opening line says reviewed 2026-10-23, while YAML `reviewed_on` is 2026-10-24. Those snapshot dates are not a policy change. The requirements article is effective 2026-09-30, the same date recorded for the consolidated Developer Program Policy. As of the 2026-10-24 review, the annual target API deadline of 2026-08-31 had passed. Impacted apps could request an extension to 2026-11-01 from a Console warning. That extension was still ahead of the review date. It is a target-API date, not a 2027-01-27 preview. Fee rollout dates recorded on this page are 2026-06-30 for the EEA, UK, and US; 2026-09-30 for Australia and Japan; 2026-12-31 for Korea; and 2027-09-30 for other regions. The 2021 15% tier page is historical. The 2026-12-31 and 2027-09-30 fee dates are not the 2027-01-27 permissions preview. The official account-ownership feature start of 2026-05-27 had passed as of the review. The announcement’s “at least 30 days” wording stays separate from that date. `answer/17125096`, labeled Preview: Play Console Requirements, redirects to this article and is not a separate future policy. This page is operational Console guidance. It does not replace the Developer Distribution Agreement or Developer Program Policies. Android and Play Developer API material is an implementation note. A D-U-N-S lookup is not a Play policy page.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.console-requirements
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_identity_verification`: [https://support.google.com/googleplay/android-developer/answer/10841920?hl=en](https://support.google.com/googleplay/android-developer/answer/10841920?hl=en)
+- `source_url_account_transfer`: [https://support.google.com/googleplay/android-developer/answer/16909862?hl=en](https://support.google.com/googleplay/android-developer/answer/16909862?hl=en)
+- `source_url_app_transfer`: [https://support.google.com/googleplay/android-developer/answer/6230247?hl=en](https://support.google.com/googleplay/android-developer/answer/6230247?hl=en)
+- `source_url_transfer_orders_api`: [https://developers.google.com/android-publisher/api-ref/rest/v3/orders?hl=en](https://developers.google.com/android-publisher/api-ref/rest/v3/orders?hl=en)
+- `source_url_transfer_order_refund`: [https://developers.google.com/android-publisher/api-ref/rest/v3/orders/refund?hl=en](https://developers.google.com/android-publisher/api-ref/rest/v3/orders/refund?hl=en)
+- `source_url_voided_purchases`: [https://developers.google.com/android-publisher/voided-purchases?hl=en](https://developers.google.com/android-publisher/voided-purchases?hl=en)
+- `source_url_voided_purchases_list`: [https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=en](https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=en)
+- `source_url_release_workflow`: [https://support.google.com/googleplay/android-developer/answer/9859348?hl=en](https://support.google.com/googleplay/android-developer/answer/9859348?hl=en)
+- `source_url_account_group`: [https://support.google.com/googleplay/android-developer/answer/10627869](https://support.google.com/googleplay/android-developer/answer/10627869)
+- `source_url_service_fees`: [https://support.google.com/googleplay/android-developer/answer/112622?hl=en](https://support.google.com/googleplay/android-developer/answer/112622?hl=en)
+- `source_url_lower_service_fees`: [https://support.google.com/googleplay/android-developer/answer/16954621?hl=en](https://support.google.com/googleplay/android-developer/answer/16954621?hl=en)
+- `source_url_payments_profile`: [https://support.google.com/googleplay/android-developer/answer/3092739](https://support.google.com/googleplay/android-developer/answer/3092739)
+- `source_url_create_payments_profile`: [https://support.google.com/googleplay/android-developer/answer/7161426](https://support.google.com/googleplay/android-developer/answer/7161426)
+- `source_url_supported_locations`: [https://support.google.com/googleplay/android-developer/answer/9306917](https://support.google.com/googleplay/android-developer/answer/9306917)
+- `source_url_linked_services`: [https://support.google.com/googleplay/android-developer/answer/6110967](https://support.google.com/googleplay/android-developer/answer/6110967)
+- `source_url_private_apps`: [https://support.google.com/googleplay/android-developer/answer/9874937](https://support.google.com/googleplay/android-developer/answer/9874937)
+- `source_url_private_apps_verification`: [https://support.google.com/work/android/answer/17266330?hl=en](https://support.google.com/work/android/answer/17266330?hl=en)
+- `source_url_account_type`: [https://support.google.com/googleplay/android-developer/answer/13634885](https://support.google.com/googleplay/android-developer/answer/13634885)
+- `source_url_identity_verification_zh`: [https://support.google.com/googleplay/android-developer/answer/10841920?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/10841920?hl=zh-CN)
+- `source_url_account_transfer_zh`: [https://support.google.com/googleplay/android-developer/answer/16909862?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/16909862?hl=zh-CN)
+- `source_url_app_transfer_zh`: [https://support.google.com/googleplay/android-developer/answer/6230247?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/6230247?hl=zh-CN)
+- `source_url_transfer_orders_api_zh`: [https://developers.google.com/android-publisher/api-ref/rest/v3/orders?hl=zh-CN](https://developers.google.com/android-publisher/api-ref/rest/v3/orders?hl=zh-CN)
+- `source_url_transfer_order_refund_zh`: [https://developers.google.com/android-publisher/api-ref/rest/v3/orders/refund?hl=zh-CN](https://developers.google.com/android-publisher/api-ref/rest/v3/orders/refund?hl=zh-CN)
+- `source_url_voided_purchases_zh`: [https://developers.google.com/android-publisher/voided-purchases?hl=zh-CN](https://developers.google.com/android-publisher/voided-purchases?hl=zh-CN)
+- `source_url_voided_purchases_list_zh`: [https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=zh-CN](https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=zh-CN)
+
+</details>
+<!-- kb-audit-end -->

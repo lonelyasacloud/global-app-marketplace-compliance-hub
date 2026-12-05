@@ -8,17 +8,23 @@ kb_checked_at: 2026-10-23
 review_due: 2027-01-23
 regions: [global]
 topics: [enforcement, appeals, account-termination, dormant-account, eea, mediation, policy-status]
-snapshot_id: play.enforcement-and-appeals
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9899234?hl=en"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9899234?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play enforcement, appeals, and EEA mediation
 
-> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.enforcement-and-appeals`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. The snapshot YAML `reviewed_on` is 2026-10-23. Both language opening lines say reviewed 2026-10-22, and some linked English Help bodies were reopened on 2026-10-23. Those snapshot dates are not a policy change. The snapshot records English Help bodies as opened. It does not record a checked Chinese official page for the enforcement articles. The Chinese hub text is the snapshot’s editorial paraphrase. CEDR materials are normally in English. No future-effective Play policy date is recorded on this page. Appeal steps, Policy status, and the EEA mediation scheme are `operational`. They do not replace the Developer Distribution Agreement or the Developer Program Policy, which remain the normative sources for enforcement powers and stay on those pages.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](enforcement-and-appeals.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9899234?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** This topic explains the main app/account enforcement actions, appeals, and adjacent routes. The developer's case notice, current Play Console status, and applicable contract/policy control an individual case.
 
@@ -123,3 +129,17 @@ The directory footer's Help Community and Contact Us routes are community/accoun
 | [My app has been removed from Google Play](https://support.google.com/googleplay/android-developer/answer/2477981?hl=en), [Prepare your app for review](https://support.google.com/googleplay/android-developer/answer/9859455?hl=en) | Both bodies opened. The first details user, rating, subscription, and resubmission effects of rejection/removal/suspension/warnings; the second covers review preparation. Resubmission requires deactivating violating app bundles across tracks. The training video fetch failed; account-specific contact and Console state require sign-in. |
 
 **Coverage boundary:** Enforcement, appeals, termination deadlines, inactive-account closure, Play Protect classification appeals, EEA GPMS links, and all 11 Manage policy violations directory targets have been checked and summarized. The four current Enforcement peers of Play Console Requirements are listed in that topic; the 32-item Policy education navigation belongs to Payments Help and is covered in the payments topic. Generic Help menus, dynamic account-specific form fields, actual case notices/evidence, and the full DDA are not duplicated here. The YouTube video fetch failed, and EUR-Lex PDF text extraction was incomplete. This page distinguishes policy appeals, user reporting, identity verification, and Play Protect false-positive appeals.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.enforcement-and-appeals`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. The snapshot YAML `reviewed_on` is 2026-10-23. Both language opening lines say reviewed 2026-10-22, and some linked English Help bodies were reopened on 2026-10-23. Those snapshot dates are not a policy change. The snapshot records English Help bodies as opened. It does not record a checked Chinese official page for the enforcement articles. The Chinese hub text is the snapshot’s editorial paraphrase. CEDR materials are normally in English. No future-effective Play policy date is recorded on this page. Appeal steps, Policy status, and the EEA mediation scheme are `operational`. They do not replace the Developer Distribution Agreement or the Developer Program Policy, which remain the normative sources for enforcement powers and stay on those pages.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.enforcement-and-appeals
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

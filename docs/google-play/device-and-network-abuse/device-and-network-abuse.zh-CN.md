@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current-policy; geofencing FGS preview 2027-01-27 kept separate
 regions: [global]
 topics: [device-network-abuse, executable-code, foreground-service, uidt, flag-secure, require-secure-env]
-snapshot_id: play.device-network-abuse
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/16559646?hl=en"
-effective_date: "current-policy; geofencing FGS preview 2027-01-27 kept separate"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/16559646?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # 设备与网络滥用、前台服务与安全环境
 
-> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.device-network-abuse`，核对日 2026-10-24）。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照记录的 Device and Network Abuse 主文是英文帮助页。它没有记录已核对的中文官方 Device and Network Abuse 帮助页。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。例外是 Android Application Sandbox：快照于 2026-10-24 重开了英文和简体中文 AOSP 正文，页面标注 2026-09-30 更新。该 AOSP 页是实现背景，不自行产生 Play 资格。现行设备与网络滥用规则与未来日期分开。地理围栏前台服务用例另有 2027-01-27 的未来变更，属于快照中的前台服务专题，不是本政策的现行文本；该前台服务专题未导入本仓库。页面底部的权限政策预览是未来联系人/位置要求，日期应与当前合并政策区分；本页没有重述该预览的生效日。已导入的敏感权限与欺骗性行为专题把该预览记为 2027-01-27。FCM `AndroidConfigV2` 迁移指南标注 Preview/Pre-GA。其中 20 秒通知回调和后台 25% 抑制阈值可能在 GA 前变化，不是稳定的 Play 要求。旧 payload 链接返回 404，快照没有把它记为已验证的重定向。这些访问限制不表示 Play 政策已经变更。`REQUIRE_SECURE_ENV` 用例指南（标注 2026-03-05）写明任意 Android 版本都可使用该标志。通用 Manifest `<property>` 参考的 API 31 标注不是 Play 对此标志新增的最低版本。该标志没有技术强制拦截。设备与网络滥用、前台服务用途和不得绕过沙盒的要求是 `normative`。Doze、UIDT、FGS 类型、JobScheduler 和容器加载指南是 Android 实现说明。Manifest 声明或技术条件不等于 Play 批准。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](device-and-network-abuse.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `current-policy; geofencing FGS preview 2027-01-27 kept separate` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** Google Play 当前的 [Device and Network Abuse](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en) 页面把多个主题放在同一条目中：设备/网络/API 滥用、前台服务权限、用户发起的数据传输、`FLAG_SECURE` 和设备端 Android 容器。旧入口 [answer/9888379](https://support.google.com/googleplay/android-developer/answer/9888379?hl=en) 已确认重定向到现行页。正文提示其摘要和 Key Considerations 只是概览，冲突时以完整政策正文为准。
 
@@ -138,3 +144,17 @@ Play 禁止不符合 allowlisting 资格的应用绕过系统电源管理；Andr
 | 屏幕捕获、录屏、容器/多开 | `FLAG_SECURE` 与 `REQUIRE_SECURE_ENV` 的不同保护对象；一个保护敏感界面，一个声明不应在安全功能不完整的容器环境运行。 |
 
 本专题是双语改写与目标页关系索引，不是原文逐字副本。通用 Android 文档和代码样例持续变化；涉及审核时应查看当日 Play Console 表单及官方现行政策全文。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.device-network-abuse`，核对日 2026-10-24）。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照记录的 Device and Network Abuse 主文是英文帮助页。它没有记录已核对的中文官方 Device and Network Abuse 帮助页。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。例外是 Android Application Sandbox：快照于 2026-10-24 重开了英文和简体中文 AOSP 正文，页面标注 2026-09-30 更新。该 AOSP 页是实现背景，不自行产生 Play 资格。现行设备与网络滥用规则与未来日期分开。地理围栏前台服务用例另有 2027-01-27 的未来变更，属于快照中的前台服务专题，不是本政策的现行文本；该前台服务专题未导入本仓库。页面底部的权限政策预览是未来联系人/位置要求，日期应与当前合并政策区分；本页没有重述该预览的生效日。已导入的敏感权限与欺骗性行为专题把该预览记为 2027-01-27。FCM `AndroidConfigV2` 迁移指南标注 Preview/Pre-GA。其中 20 秒通知回调和后台 25% 抑制阈值可能在 GA 前变化，不是稳定的 Play 要求。旧 payload 链接返回 404，快照没有把它记为已验证的重定向。这些访问限制不表示 Play 政策已经变更。`REQUIRE_SECURE_ENV` 用例指南（标注 2026-03-05）写明任意 Android 版本都可使用该标志。通用 Manifest `<property>` 参考的 API 31 标注不是 Play 对此标志新增的最低版本。该标志没有技术强制拦截。设备与网络滥用、前台服务用途和不得绕过沙盒的要求是 `normative`。Doze、UIDT、FGS 类型、JobScheduler 和容器加载指南是 Android 实现说明。Manifest 声明或技术条件不等于 Play 批准。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.device-network-abuse
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

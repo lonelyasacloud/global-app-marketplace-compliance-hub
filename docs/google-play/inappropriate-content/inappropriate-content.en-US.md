@@ -8,17 +8,23 @@ kb_checked_at: 2026-10-23
 review_due: 2027-01-23
 regions: [global]
 topics: [restricted-content, sexual-content, hate-speech, violence, extremism, sensitive-events, harassment, dangerous-products]
-snapshot_id: play.inappropriate-content
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9878810?hl=en"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9878810?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Inappropriate Content policy
 
-> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.inappropriate-content`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. Reviewed 2026-10-23. The snapshot rechecked the English policy body and the Simplified Chinese body. The Chinese URL redirected to `hl=zh-Hans`, and the page warns that its translation may be AI-generated. The Chinese hub text is the snapshot paraphrase, not an independent line-by-line review of a fully checked `zh-CN` page. The English Restricted Content index returned HTTP 429; the Simplified Chinese route opened as navigation, not as ten policy bodies. That retrieval limit is not a policy change. No future-effective date is recorded for this policy. The nine content areas are `normative`. EDSA, regional availability, and product-specific allowances are conditional. Local legality is not Play approval.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](inappropriate-content.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9878810?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 23, 2026.** The Inappropriate Content policy covers nine content-risk areas. This page paraphrases the sections of the Help article for review planning. It is not a verbatim copy; consult the [official English policy](https://support.google.com/googleplay/android-developer/answer/9878810?hl=en) and the law in each target market for a final decision.
 
@@ -63,3 +69,17 @@ The policy sections do not embed URLs to other policy resources. The Help articl
 - Illegal Activities ([Google Play Illegal Activities policy](../illegal-activities/illegal-activities.en-US.md)) · [Country and region distribution](../country-specific-distribution/country-specific-distribution.en-US.md) · [Financial services and loans](../financial-services-and-loans/financial-services-and-loans.en-US.md)
 
 **Coverage boundary:** The English policy body and Simplified Chinese body were rechecked on October 23, 2026. The Chinese URL redirected to `hl=zh-Hans` and the page warns its translation may be AI-generated. The review added the policy's region-limited availability wording; all nine sections are summarized. The English Restricted Content index returned 429, but its Simplified Chinese route opened with an introduction and ten policy-navigation entries (this page plus nine sibling topics), not ten policy bodies. The directory shows no update date, and the retrieval metadata says it was crawled four months ago; recheck for changes. Descendants of those sibling topics are not fully traversed. Help Center recommendations/navigation are not article-body child links. This page summarizes Play policy and is not legal advice for local markets.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.inappropriate-content`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. Reviewed 2026-10-23. The snapshot rechecked the English policy body and the Simplified Chinese body. The Chinese URL redirected to `hl=zh-Hans`, and the page warns that its translation may be AI-generated. The Chinese hub text is the snapshot paraphrase, not an independent line-by-line review of a fully checked `zh-CN` page. The English Restricted Content index returned HTTP 429; the Simplified Chinese route opened as navigation, not as ten policy bodies. That retrieval limit is not a policy change. No future-effective date is recorded for this policy. The nine content areas are `normative`. EDSA, regional availability, and product-specific allowances are conditional. Local legality is not Play approval.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.inappropriate-content
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

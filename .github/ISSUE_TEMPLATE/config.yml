@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Apple App Review Official Portal / Apple 官方审核与申诉入口
+    url: https://developer.apple.com/contact/app-store/
+    about: 本仓库不处理具体 App 的官方申诉；如需联系 Apple App Review 团队，请前往官方入口。
+  - name: Google Play Policy & Appeals Help / Google Play 官方政策与申诉帮助
+    url: https://support.google.com/googleplay/android-developer/answer/9842736
+    about: 如需针对 Google Play 具体应用封禁或拒审发起申诉，请通过 Play Console 官方渠道提交。

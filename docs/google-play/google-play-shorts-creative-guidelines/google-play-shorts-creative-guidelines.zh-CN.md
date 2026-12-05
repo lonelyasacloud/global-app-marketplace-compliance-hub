@@ -6,21 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: creative and review guidance; built-in captions planned for the end of 2026; manage-guide display was US-only on the review date; no 2027-01-27
 regions: [global]
 topics: [play-shorts, promotional-content, creative-assets, app-discovery]
-snapshot_id: play.google-play-shorts
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/18611720?hl=en"
-source_url_2: "https://support.google.com/googleplay/android-developer/answer/17165227?hl=en"
-effective_date: "creative and review guidance; built-in captions planned for the end of 2026; manage-guide display was US-only on the review date; no 2027-01-27"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/18611720?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Shorts 创意素材、内容审核与技术指南
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.google-play-shorts`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-24。英文正文从 Target API 帮助页的未编号链接重新打开。`?hl=zh-CN` 无法访问，因此中文是英文正文的编辑改写。该访问失败不是政策变更。安全区域文档和第三方演示文稿在 2026-10-23 返回缓存未命中，内容未知。内置字幕被描述为计划在 2026 年年底提供。该计划不是 2027-01-27。另行打开的管理指南在 2026-10-23 写明访问限于选定合作伙伴，展示当时仅限美国。30–90 秒的叙事说法不覆盖 60 秒上传上限。这是操作层面的创意和审核指导，不替代开发者计划政策、商店详情规则或内容分级，也不是目标 API 要求。证据等级：Operational。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](google-play-shorts-creative-guidelines.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `creative and review guidance; built-in captions planned for the end of 2026; manage-guide display was US-only on the review date; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/18611720?hl=en)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 范围与适用性
 
@@ -86,3 +91,18 @@ risk: medium
 ## 覆盖限制
 
 本专题摘要覆盖了英文 Help 正文、可见技术表、最佳实践和内容审核章节；未读取的安全区域文档、演示文稿和内部图片均保留为未解决项。Play Shorts 的资格、国家范围、语言和 Console 流程会变化；本指南不是通用商店上架要求，也不证明某素材或应用已获批准。所有外部侧栏页面和素材链接的更深后代没有全部递归闭合。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.google-play-shorts`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-24。英文正文从 Target API 帮助页的未编号链接重新打开。`?hl=zh-CN` 无法访问，因此中文是英文正文的编辑改写。该访问失败不是政策变更。安全区域文档和第三方演示文稿在 2026-10-23 返回缓存未命中，内容未知。内置字幕被描述为计划在 2026 年年底提供。该计划不是 2027-01-27。另行打开的管理指南在 2026-10-23 写明访问限于选定合作伙伴，展示当时仅限美国。30–90 秒的叙事说法不覆盖 60 秒上传上限。这是操作层面的创意和审核指导，不替代开发者计划政策、商店详情规则或内容分级，也不是目标 API 要求。证据等级：Operational。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.google-play-shorts
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_2`: [https://support.google.com/googleplay/android-developer/answer/17165227?hl=en](https://support.google.com/googleplay/android-developer/answer/17165227?hl=en)
+
+</details>
+<!-- kb-audit-end -->

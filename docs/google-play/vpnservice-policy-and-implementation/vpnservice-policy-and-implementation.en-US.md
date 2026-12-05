@@ -6,21 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: current-policy; 2023-08-31 declaration date is historical
 regions: [global]
 topics: [vpnservice, vpn, permissions, user-data, networking]
-snapshot_id: play.vpnservice-policy
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/12564964?hl=en"
-source_url_android_guide: "https://developer.android.com/develop/connectivity/vpn"
-effective_date: "current-policy; 2023-08-31 declaration date is historical"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/12564964?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play VpnService Policy and Android VPN Implementation
 
-> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.vpnservice-policy`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. Both language files record the English Play explainer `hl=en` and the Android VPN guide. The snapshot calls the page a bilingual paraphrase and does not record a checked Chinese official VpnService Help page or a failed `hl=zh-CN` fetch of that primary article. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. The explainer’s August 31, 2023 declaration date is historical and has passed; it does not waive the current declaration. No future-effective Play date is recorded. The body link labeled Permissions returned Internal Error without exposing a destination; the imported sensitive-permissions topic is related context, not a confirmed redirect. That access limit is not a policy change. Play eligibility, listing, encryption, disclosure, consent, and the Console declaration are `normative`. `VpnService`, always-on VPN, per-app routing, and ToyVpn are Android implementation notes. A technically correct tunnel is not Play approval.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](vpnservice-policy-and-implementation.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `current-policy; 2023-08-31 declaration date is historical` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/12564964?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 > **Keep the two rule sets separate:** Google Play determines eligibility, declarations, and disclosures. Android Developers documents system APIs, routing, and service lifecycle. A technically correct Android implementation does not establish Play-policy approval.
 
@@ -157,3 +162,18 @@ We also checked the current [Android foreground-service types guide](https://dev
 The Play explainer's body links are inventoried; five accessible targets were opened or cross-checked against existing bilingual topics. The exact URL for its `Permissions` link could not be extracted because the click returned Internal Error. The Android guide's 38 body-link occurrences are classified, with five in-page anchors separated from 33 external occurrences; 17 external URL targets were opened or attempted, and the diagram URL was not exposed. General descendants of Android API classes, the ToyVpn source directory, enterprise configurations, and service/network APIs were sampled only where relevant and are not recursively closed. See the per-URL source audit (snapshot: `../source-page-audit.csv`, not imported in this repository) and recursive link graph (snapshot: `../google-play-policy-link-graph-en.md`, not imported in this repository).
 
 **Sources:** [Google Play VpnService policy](https://support.google.com/googleplay/android-developer/answer/12564964?hl=en) and the [Android VPN developer guide](https://developer.android.com/develop/connectivity/vpn). This page is a bilingual paraphrase and relationship analysis, not official full text or a review guarantee; check current official pages and Play Console before release.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.vpnservice-policy`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. Both language files record the English Play explainer `hl=en` and the Android VPN guide. The snapshot calls the page a bilingual paraphrase and does not record a checked Chinese official VpnService Help page or a failed `hl=zh-CN` fetch of that primary article. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. The explainer’s August 31, 2023 declaration date is historical and has passed; it does not waive the current declaration. No future-effective Play date is recorded. The body link labeled Permissions returned Internal Error without exposing a destination; the imported sensitive-permissions topic is related context, not a confirmed redirect. That access limit is not a policy change. Play eligibility, listing, encryption, disclosure, consent, and the Console declaration are `normative`. `VpnService`, always-on VPN, per-app routing, and ToyVpn are Android implementation notes. A technically correct tunnel is not Play approval.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.vpnservice-policy
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_android_guide`: [https://developer.android.com/develop/connectivity/vpn](https://developer.android.com/develop/connectivity/vpn)
+
+</details>
+<!-- kb-audit-end -->

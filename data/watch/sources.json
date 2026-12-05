@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "description": "Authoritative upstream policy feeds and normative pages monitored by scripts/watch_upstream.py.",
+  "rss_keywords": [
+    "app review",
+    "guideline",
+    "app store",
+    "privacy",
+    "storekit",
+    "in-app purchase",
+    "subscription",
+    "external purchase",
+    "age rating",
+    "account",
+    "sdk",
+    "european union",
+    "dma",
+    "china",
+    "brazil",
+    "compliance",
+    "entitlement",
+    "notarization"
+  ],
+  "sources": [
+    {
+      "id": "apple.developer-news-rss",
+      "platform": "apple",
+      "kind": "rss",
+      "title": "Apple Developer News & Updates RSS",
+      "url": "https://developer.apple.com/news/rss/news.rss",
+      "impacted_topic_ids": [
+        "apple.news.rss-index",
+        "apple.app-review.guidelines-summary"
+      ]
+    },
+    {
+      "id": "apple.app-review-guidelines",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple App Review Guidelines (English)",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "impacted_topic_ids": [
+        "apple.app-review.guidelines-summary",
+        "apple.app-review.review-readiness",
+        "apple.pre-submission.checklist"
+      ]
+    },
+    {
+      "id": "apple.privacy-manifest",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple Privacy Manifest Documentation",
+      "url": "https://developer.apple.com/documentation/bundleresources/adding-a-privacy-manifest-to-your-app-or-third-party-sdk",
+      "impacted_topic_ids": [
+        "apple.privacy.privacy-manifest",
+        "apple.privacy.required-reason-api"
+      ]
+    },
+    {
+      "id": "apple.third-party-sdk-requirements",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple Third-Party SDK Requirements",
+      "url": "https://developer.apple.com/support/third-party-SDK-requirements/",
+      "impacted_topic_ids": [
+        "apple.privacy.privacy-manifest"
+      ]
+    },
+    {
+      "id": "apple.app-privacy-details",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple App Privacy Details",
+      "url": "https://developer.apple.com/app-store/app-privacy-details/",
+      "impacted_topic_ids": [
+        "apple.privacy.app-privacy-details",
+        "shared.privacy-data-protection.baseline",
+        "shared.privacy.labels-vs-data-safety"
+      ]
+    },
+    {
+      "id": "apple.user-privacy-att",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple User Privacy and Data Use / ATT",
+      "url": "https://developer.apple.com/app-store/user-privacy-and-data-use/",
+      "impacted_topic_ids": [
+        "apple.privacy.app-tracking-transparency"
+      ]
+    },
+    {
+      "id": "apple.account-deletion",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple Account Deletion Guideline Reference",
+      "url": "https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/",
+      "impacted_topic_ids": [
+        "apple.privacy.account-deletion",
+        "shared.account.deletion-matrix"
+      ]
+    },
+    {
+      "id": "apple.apps-in-the-eu",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple Support: Apps in the European Union",
+      "url": "https://developer.apple.com/support/apps-in-the-eu",
+      "impacted_topic_ids": [
+        "apple.regional.terms-and-storefronts",
+        "apple.payments.external-purchase",
+        "regions.eu.app-marketplace-release"
+      ]
+    },
+    {
+      "id": "apple.asc-compliance-info",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "App Store Connect: App and Compliance Information (ICP & Licenses)",
+      "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/",
+      "impacted_topic_ids": [
+        "regions.cn.apple-app-store-release"
+      ]
+    },
+    {
+      "id": "apple.asc-release-notes",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "App Store Connect Release Notes",
+      "url": "https://developer.apple.com/help/app-store-connect/release-notes/",
+      "impacted_topic_ids": [
+        "apple.review.workflow",
+        "regions.cn.apple-app-store-release"
+      ]
+    },
+    {
+      "id": "google-play.policy-announcements",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Policy Announcements",
+      "url": "https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en",
+      "impacted_topic_ids": [
+        "google-play.policy-announcements",
+        "google-play.policy-operations",
+        "navigation.operations-deadlines"
+      ]
+    },
+    {
+      "id": "google-play.policy-deadlines",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Policy Deadlines Table",
+      "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en",
+      "impacted_topic_ids": [
+        "google-play.policy-operations",
+        "navigation.operations-deadlines"
+      ]
+    },
+    {
+      "id": "google-play.consolidated-policy",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Consolidated Developer Program Policy",
+      "url": "https://play.google.com/about/developer-content-policy/",
+      "impacted_topic_ids": [
+        "google-play.developer-program-policy",
+        "google-play.developer-policy-center"
+      ]
+    },
+    {
+      "id": "google-play.user-data",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play User Data Policy",
+      "url": "https://support.google.com/googleplay/android-developer/answer/10144311?hl=en",
+      "impacted_topic_ids": [
+        "google-play.user-data",
+        "google-play.data-safety.baseline"
+      ]
+    },
+    {
+      "id": "google-play.data-safety",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Data Safety Form Help",
+      "url": "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en",
+      "impacted_topic_ids": [
+        "google-play.data-safety.form",
+        "google-play.data-safety.baseline",
+        "shared.privacy.labels-vs-data-safety"
+      ]
+    },
+    {
+      "id": "google-play.payments",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Payments Policy",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9858738?hl=en",
+      "impacted_topic_ids": [
+        "google-play.payments-and-subscriptions",
+        "shared.payments.billing-matrix"
+      ]
+    },
+    {
+      "id": "google-play.sensitive-permissions",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Permissions and APIs that Access Sensitive Information",
+      "url": "https://support.google.com/googleplay/android-developer/answer/16558241?hl=en",
+      "impacted_topic_ids": [
+        "google-play.sensitive-permissions",
+        "google-play.contacts-location-permissions"
+      ]
+    },
+    {
+      "id": "google-play.target-api",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Target API Level Policy",
+      "url": "https://support.google.com/googleplay/android-developer/answer/16561298?hl=en",
+      "impacted_topic_ids": [
+        "google-play.target-api-level"
+      ]
+    },
+    {
+      "id": "google-play.account-deletion",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play App Account Deletion Requirements",
+      "url": "https://support.google.com/googleplay/android-developer/answer/13327111?hl=en",
+      "impacted_topic_ids": [
+        "google-play.account-deletion",
+        "shared.account.deletion-matrix"
+      ]
+    },
+    {
+      "id": "google-play.eea-conditions",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play EEA General Conditions of Access",
+      "url": "https://support.google.com/googleplay/android-developer/answer/14659200?hl=en",
+      "impacted_topic_ids": [
+        "google-play.eea-general-conditions",
+        "regions.eu.app-marketplace-release"
+      ]
+    },
+    {
+      "id": "google-play.us-external-links",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play US External Content Links Program",
+      "url": "https://support.google.com/googleplay/android-developer/answer/15582165?hl=en",
+      "impacted_topic_ids": [
+        "google-play.us-external-content-links",
+        "regions.us.app-marketplace-release"
+      ]
+    }
+  ]
+}

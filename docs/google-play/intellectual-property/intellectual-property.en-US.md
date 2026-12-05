@@ -6,20 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current-policy
 regions: [global]
 topics: [intellectual-property, copyright, trademark, counterfeit, advance-notice]
-snapshot_id: play.intellectual-property
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9888072?hl=en"
-effective_date: "current-policy"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9888072?hl=en
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Intellectual Property Policy
 
-> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.intellectual-property`, reviewed 2026-10-22). It is not a verbatim copy of an official page, and it is not legal advice. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The snapshot says the English intellectual-property policy body was opened and the Simplified Chinese policy URL was not readable. The English government-information article was opened, and its Simplified Chinese URL was unavailable. The English and Chinese health-app declaration guide and categories bodies were opened. Those failed fetches are not a policy change. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese policy-page text. No future-effective date is recorded. The government-apps declaration requirement has applied since 2023-01-31, which has passed. The fair-use page was blocked by anti-bot controls, so it cannot be used to assume that U.S. fair use applies in other jurisdictions. The intellectual-property policy is `normative`. Advance Notice covers only the listed submission scenarios and is not general pre-review. Play Academy courses do not replace the policy text.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](intellectual-property.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9888072?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-22.** This topic summarizes the Google Play Intellectual Property policy and its direct help resources. It is a structured paraphrase and navigation aid, not a verbatim copy or legal advice. The English policy body was opened; the Simplified Chinese URL was not readable in this browser pass.
 
@@ -101,3 +107,16 @@ The copyright explainer links to Google's general report/removal workflow, the U
 - [Misrepresentation](../misrepresentation/misrepresentation.en-US.md): coordinated deception, country of origin, and identity disclosure around public-interest topics.
 - [Store listing and asset best practices](../store-listing-best-practices/store-listing-best-practices.en-US.md): keep listing materials, product capabilities, and authorization evidence aligned.
 
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.intellectual-property`, reviewed 2026-10-22). It is not a verbatim copy of an official page, and it is not legal advice. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The snapshot says the English intellectual-property policy body was opened and the Simplified Chinese policy URL was not readable. The English government-information article was opened, and its Simplified Chinese URL was unavailable. The English and Chinese health-app declaration guide and categories bodies were opened. Those failed fetches are not a policy change. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese policy-page text. No future-effective date is recorded. The government-apps declaration requirement has applied since 2023-01-31, which has passed. The fair-use page was blocked by anti-bot controls, so it cannot be used to assume that U.S. fair use applies in other jurisdictions. The intellectual-property policy is `normative`. Advance Notice covers only the listed submission scenarios and is not general pre-review. Play Academy courses do not replace the policy text.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.intellectual-property
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

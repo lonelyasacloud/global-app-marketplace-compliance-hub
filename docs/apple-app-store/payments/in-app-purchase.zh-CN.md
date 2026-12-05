@@ -6,7 +6,6 @@ authority: normative
 status: current
 kb_checked_at: 2026-12-05
 review_due: 2027-03-05
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [payments, iap, storekit, review]
 source_url: https://developer.apple.com/cn/help/app-review/before-submitting-for-review/configure-in-app-purchases
@@ -18,6 +17,16 @@ owner: payments
 ---
 
 # In-App Purchase（App 内购买项目）
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](in-app-purchase.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-05` · **下次复核：** `2027-03-05` · **官方入口：** [主来源](https://developer.apple.com/cn/help/app-review/before-submitting-for-review/configure-in-app-purchases) · [英文原文](https://developer.apple.com/help/app-review/before-submitting-for-review/configure-in-app-purchases)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 范围
 
@@ -51,3 +60,14 @@ owner: payments
 - [配置 App 内购买项目概览](https://developer.apple.com/cn/help/app-store-connect/configure-in-app-purchase-settings/overview-for-configuring-in-app-purchases)
 - [App Review Guidelines 3.1](https://developer.apple.com/cn/app-store/review/guidelines/)
 - [订阅](subscriptions.zh-CN.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

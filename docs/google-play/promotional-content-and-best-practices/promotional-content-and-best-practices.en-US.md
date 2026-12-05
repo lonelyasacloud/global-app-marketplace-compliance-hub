@@ -6,32 +6,26 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: operational promotional-content guidance; no 2027-01-27
 regions: [global]
 topics: [promotional-content, events, featuring, localization, deep-links, content-quality]
-snapshot_id: play.promotional-content-and-best-practices
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url_directory: "https://support.google.com/googleplay/android-developer/topic/12932623"
-source_url_understand: "https://support.google.com/googleplay/android-developer/answer/12929029"
-source_url_create: "https://support.google.com/googleplay/android-developer/answer/12932541"
-source_url_quality: "https://support.google.com/googleplay/android-developer/answer/12929944"
-source_url_review: "https://support.google.com/googleplay/android-developer/answer/12932123"
-source_url_dates: "https://support.google.com/googleplay/android-developer/answer/12932229"
-source_url_performance: "https://support.google.com/googleplay/android-developer/answer/12932124"
-source_url_deep_links: "https://support.google.com/googleplay/android-developer/answer/15322603"
-source_url_youtube: "https://support.google.com/googleplay/android-developer/answer/15501235"
-source_url_animation: "https://support.google.com/googleplay/android-developer/answer/16009268"
-source_url_dating: "https://support.google.com/googleplay/android-developer/answer/15678263"
-source_url_pdf: "https://services.google.com/fh/files/helpcenter/google_play_promotional_content_guidelines.pdf"
-effective_date: "operational promotional-content guidance; no 2027-01-27"
 source_url: https://support.google.com/googleplay/android-developer/answer/15322603
-owner: platform-google
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Promotional Content and Event Asset Best Practices
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.promotional-content-and-best-practices`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-23. The English Help bodies were readable, and all ten directory articles were opened. The corresponding `zh-CN` Help pages were not reliably retrievable. The Chinese hub text is an editorial paraphrase, not a verified Google Chinese translation. That retrieval limit is not a policy change. No 2027-01-27 date is recorded. Preview windows, character limits, and reporting ranges are product parameters, not policy effective dates. This page is operational promotional-content guidance. Passing a quality review does not guarantee homepage or search placement. Dating-title quality guidance is a content-quality article, not the real-money gambling policy. Custom audiences remain a separate Console tool and are not a policy exemption. Account-specific Console pages and some API descendants stay partial.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](promotional-content-and-best-practices.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `operational promotional-content guidance; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/15322603)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed: 2026-10-23.** This topic brings together the ten guides in the Google Play Console Help “Promotional content” directory, the creation workflow, quality review, deep links, animation, YouTube, and performance reporting. These materials primarily describe product eligibility, submission workflows, and content quality. Feature availability depends on app/game type, Premium growth tools eligibility, and account permissions. Passing a quality review does not guarantee placement on the Play homepage or in search.
 
@@ -115,3 +109,29 @@ Reporting distinguishes unique users from impressions: unique viewers and conver
 The Help directory is open and all 10/10 child article bodies have been opened. The creation page's Premium growth tools, custom-audience, deep-link, store-listing, content-quality/asset, and Console links are cross-referenced to this KB. Repeated Help sidebars on the review, performance, YouTube, and animation pages are directory navigation and are not counted as new unique targets on each occurrence. High-value grandchildren (the PDF, dating-specific guidance, performance measurement, and YouTube showcase) are summarized. Play Console, support, Cloud Storage, and account settings require sign-in; external API, YouTube/cloud-export technical trees, generic navigation outside the Help sidebar, all image attachments, and their descendants were not fully traversed. Extracted visible body URLs and image/script resources are not the same audit scope.
 
 Feature access, featuring, country/language visibility, and account permissions must be checked in the developer's own Console. This topic is not a compliance verdict or a guarantee of featuring.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.promotional-content-and-best-practices`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-23. The English Help bodies were readable, and all ten directory articles were opened. The corresponding `zh-CN` Help pages were not reliably retrievable. The Chinese hub text is an editorial paraphrase, not a verified Google Chinese translation. That retrieval limit is not a policy change. No 2027-01-27 date is recorded. Preview windows, character limits, and reporting ranges are product parameters, not policy effective dates. This page is operational promotional-content guidance. Passing a quality review does not guarantee homepage or search placement. Dating-title quality guidance is a content-quality article, not the real-money gambling policy. Custom audiences remain a separate Console tool and are not a policy exemption. Account-specific Console pages and some API descendants stay partial.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.promotional-content-and-best-practices
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_directory`: [https://support.google.com/googleplay/android-developer/topic/12932623](https://support.google.com/googleplay/android-developer/topic/12932623)
+- `source_url_understand`: [https://support.google.com/googleplay/android-developer/answer/12929029](https://support.google.com/googleplay/android-developer/answer/12929029)
+- `source_url_create`: [https://support.google.com/googleplay/android-developer/answer/12932541](https://support.google.com/googleplay/android-developer/answer/12932541)
+- `source_url_quality`: [https://support.google.com/googleplay/android-developer/answer/12929944](https://support.google.com/googleplay/android-developer/answer/12929944)
+- `source_url_review`: [https://support.google.com/googleplay/android-developer/answer/12932123](https://support.google.com/googleplay/android-developer/answer/12932123)
+- `source_url_dates`: [https://support.google.com/googleplay/android-developer/answer/12932229](https://support.google.com/googleplay/android-developer/answer/12932229)
+- `source_url_performance`: [https://support.google.com/googleplay/android-developer/answer/12932124](https://support.google.com/googleplay/android-developer/answer/12932124)
+- `source_url_deep_links`: [https://support.google.com/googleplay/android-developer/answer/15322603](https://support.google.com/googleplay/android-developer/answer/15322603)
+- `source_url_youtube`: [https://support.google.com/googleplay/android-developer/answer/15501235](https://support.google.com/googleplay/android-developer/answer/15501235)
+- `source_url_animation`: [https://support.google.com/googleplay/android-developer/answer/16009268](https://support.google.com/googleplay/android-developer/answer/16009268)
+- `source_url_dating`: [https://support.google.com/googleplay/android-developer/answer/15678263](https://support.google.com/googleplay/android-developer/answer/15678263)
+- `source_url_pdf`: [https://services.google.com/fh/files/helpcenter/google_play_promotional_content_guidelines.pdf](https://services.google.com/fh/files/helpcenter/google_play_promotional_content_guidelines.pdf)
+
+</details>
+<!-- kb-audit-end -->

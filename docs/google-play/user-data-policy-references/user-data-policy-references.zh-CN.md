@@ -6,23 +6,27 @@ authority: regulatory
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: reference-compilation; not a Play policy; Privacy Shield is historical
 regions: [global]
 topics: [user-data, prominent-disclosure, cnil, gdpr, dpf, reference]
-snapshot_id: play.user-data-references
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-reference-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/10144311?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans"
-source_url_disclosure: "https://support.google.com/googleplay/android-developer/answer/11150561?hl=en"
-source_url_cnil_pdf: "https://www.cnil.fr/sites/cnil/files/2025-04/recommandation-applications-mobiles-modifiee.pdf"
-effective_date: "reference-compilation; not a Play policy; Privacy Shield is historical"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/10144311?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # 用户数据政策的外部法律与参考资源
 
-> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.user-data-references`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 本页是参考汇编。它本身不是 Google Play 规则，不是法律意见，也不是官方全文。英文 User Data 政策是 Play 的效力来源。快照把可读的简体中文 User Data 路由记为 `hl=zh-Hans`。2017 年 6 月公告的英文路由仍返回 HTTP 429；2026-10-24 打开的简体中文 `zh-Hans` 短正文是历史性的 Privacy Shield 文本。CNIL 的英文 PDF 是礼貌译本，只有法文文本具有法律效力。快照没有记录 CNIL、GDPR、EDPB 或 Data Privacy Framework 材料的已核对中文官方页面。这些外部来源的中文枢纽正文是快照的编辑改写。Légifrance 返回 HTTP 403，部分 CNIL 标签页返回 HTTP 503。EUR-Lex 的机器人校验和其他抓取失败是访问限制，不是法律或 Play 政策的变更。Privacy Shield 已于 2020-07-16 被认定无效，属于历史材料。2023-07-10 的 EU–U.S. Data Privacy Framework 充分性决定是快照记录的传输机制，不是未来的 Play 生效日。源文件中的会话回放咨询截止日期 2026-04-22 已经过去，且不是 Play 日期。本页没有记录 2027-01-27。Play 的显著披露最佳实践是操作指导；有约束力的 Play 义务留在 User Data 政策（该页为 `normative`）。CNIL、GDPR、EDPB 和 DPF 材料是监管要求或传输机制，不会因为被链接就并入 Play 政策。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](user-data-policy-references.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `regulatory`（法规与监管来源） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `reference-compilation; not a Play policy; Privacy Shield is historical` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本页承接[用户数据政策](../user-data/user-data.zh-CN.md)中的直接链接，解释每份材料的适用对象、政策关系和访问边界。这里是双语改写与索引，不是官方全文，也不是法律意见。
 
@@ -348,3 +352,19 @@ EDPB《[同意指引全文（PDF）](https://www.edpb.europa.eu/system/files/doc
 4. 遇到由 Google 提供的 EEA/英国/瑞士来源个人信息或跨境传输时，再检查 User Data 条款、具体合同、Google 服务适用的传输机制和开发者自身义务；分别确认 DPF 组织/数据范围和 Controller Terms 的服务纳入/接受状态。
 
 本页与[Android 隐私清单](../android-privacy-checklist/android-privacy-checklist.zh-CN.md)、[第三方 SDK 要求](../sdk-requirements/sdk-requirements.zh-CN.md)、[Data safety 表单](../data-safety/data-safety.zh-CN.md)和[账号删除](../account-deletion/account-deletion.zh-CN.md)互链。目标页和后代访问状态见逐 URL 来源台账（快照：`../SOURCE_LEDGER.md`，未导入本仓库）及双语递归链接图（快照：`../google-play-policy-link-graph.md`，未导入本仓库）。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.user-data-references`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 本页是参考汇编。它本身不是 Google Play 规则，不是法律意见，也不是官方全文。英文 User Data 政策是 Play 的效力来源。快照把可读的简体中文 User Data 路由记为 `hl=zh-Hans`。2017 年 6 月公告的英文路由仍返回 HTTP 429；2026-10-24 打开的简体中文 `zh-Hans` 短正文是历史性的 Privacy Shield 文本。CNIL 的英文 PDF 是礼貌译本，只有法文文本具有法律效力。快照没有记录 CNIL、GDPR、EDPB 或 Data Privacy Framework 材料的已核对中文官方页面。这些外部来源的中文枢纽正文是快照的编辑改写。Légifrance 返回 HTTP 403，部分 CNIL 标签页返回 HTTP 503。EUR-Lex 的机器人校验和其他抓取失败是访问限制，不是法律或 Play 政策的变更。Privacy Shield 已于 2020-07-16 被认定无效，属于历史材料。2023-07-10 的 EU–U.S. Data Privacy Framework 充分性决定是快照记录的传输机制，不是未来的 Play 生效日。源文件中的会话回放咨询截止日期 2026-04-22 已经过去，且不是 Play 日期。本页没有记录 2027-01-27。Play 的显著披露最佳实践是操作指导；有约束力的 Play 义务留在 User Data 政策（该页为 `normative`）。CNIL、GDPR、EDPB 和 DPF 材料是监管要求或传输机制，不会因为被链接就并入 Play 政策。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.user-data-references
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_disclosure`: [https://support.google.com/googleplay/android-developer/answer/11150561?hl=en](https://support.google.com/googleplay/android-developer/answer/11150561?hl=en)
+- `source_url_cnil_pdf`: [https://www.cnil.fr/sites/cnil/files/2025-04/recommandation-applications-mobiles-modifiee.pdf](https://www.cnil.fr/sites/cnil/files/2025-04/recommandation-applications-mobiles-modifiee.pdf)
+
+</details>
+<!-- kb-audit-end -->

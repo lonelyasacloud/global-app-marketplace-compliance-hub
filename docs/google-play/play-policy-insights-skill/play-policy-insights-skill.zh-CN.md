@@ -6,20 +6,26 @@ authority: implementation-note
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: official developer tool updated 2026-07-13; not Play policy text
 regions: [global]
 topics: [play-policy-insights, developer-tool, static-analysis]
-snapshot_id: android.play-policy-insights-skill
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-reference-summary"
-source_url: "https://github.com/android/skills/tree/main/play/play-policy-insights"
-effective_date: "official developer tool updated 2026-07-13; not Play policy text"
-owner: platform-google
+source_url: https://github.com/android/skills/tree/main/play/play-policy-insights
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Android Play Policy Insights 技能：代码审查辅助、资源清单与范围边界
 
-> **导入说明（Google batch 9）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`android.play-policy-insights-skill`，核对日 2026-10-23）的改写工具摘要，不是仓库文件的逐字副本，也不是 Play 政策正文。核对日 Google android/skills 仓库中的英文文件是该工具内容的效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上仓库。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–8 或本批八个专题的相对链接改为本仓库文件。**本页描述的是官方 Android/Play 开发者工具。技能元数据把作者标为 Google LLC，更新日期为 2026-07-13。GitHub 的 `main` 分支会变化。该工具不是 Google Play 政策正文，不是 Play 审核结果，也不是合规认证。** 所核对的仓库内容是英文。快照没有记录中文官方技能页。中文正文是编辑改写。配置链接到联系人政策预览。该预览的 2027-01-27 日期留在联系人专题，不是本工具陈述的规则。证据等级：Implementation note。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](play-policy-insights-skill.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `implementation-note`（工程实现参考） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `official developer tool updated 2026-07-13; not Play policy text` · **官方入口：** [主来源](https://github.com/android/skills/tree/main/play/play-policy-insights)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **官方 Android/Play 开发者工具。** 本页描述 Google [android/skills](https://github.com/android/skills/tree/main/play/play-policy-insights) 仓库中的 Play Policy Insights 技能。它不是 Play 政策正文。
 
@@ -93,3 +99,17 @@ policies.json 是有限提示集合：上面 16 个模块及其 URL 不覆盖全
 技能元数据写明许可文件名 LICENSE.txt；[技能目录内的相对 LICENSE.txt 路径](https://github.com/android/skills/blob/main/play/play-policy-insights/LICENSE.txt) 返回 404；仓库根目录的 [LICENSE.txt](https://github.com/android/skills/blob/main/LICENSE.txt) 则是 Apache License 2.0 全文。根许可证包含复制许可、保留声明、标记修改和免责声明等条件，但本次记录的是该仓库提供的许可文本；如需复制/再分发某个具体脚本或资源，应核对该文件适用范围、NOTICE 及文件头声明。
 
 GitHub main 是可变分支；此页核验到的目录清单和正文是 2026-10-23 快照。代码脚本仅作模块级梳理，未进行逐行安全审计，也未穷举 GitHub 页面通用导航或整仓库其他 Skills。此技能属于工程辅助资料，不列入政策全文目录。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 9）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`android.play-policy-insights-skill`，核对日 2026-10-23）的改写工具摘要，不是仓库文件的逐字副本，也不是 Play 政策正文。核对日 Google android/skills 仓库中的英文文件是该工具内容的效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上仓库。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–8 或本批八个专题的相对链接改为本仓库文件。**本页描述的是官方 Android/Play 开发者工具。技能元数据把作者标为 Google LLC，更新日期为 2026-07-13。GitHub 的 `main` 分支会变化。该工具不是 Google Play 政策正文，不是 Play 审核结果，也不是合规认证。** 所核对的仓库内容是英文。快照没有记录中文官方技能页。中文正文是编辑改写。配置链接到联系人政策预览。该预览的 2027-01-27 日期留在联系人专题，不是本工具陈述的规则。证据等级：Implementation note。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: android.play-policy-insights-skill
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

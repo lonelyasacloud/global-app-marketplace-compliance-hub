@@ -4,59 +4,54 @@ platform: shared
 language: zh-CN
 authority: editorial
 status: current
-kb_checked_at: 2026-11-27
-review_due: 2027-02-27
+kb_checked_at: 2026-12-05
+review_due: 2027-03-05
 regions: [global]
 topics: [navigation, apple, google-play, operations, regions]
-source_url: https://developer.apple.com/app-store/review/guidelines/
-coverage_status: snapshot-summary
-owner: privacy
+coverage_status: editorial-index
 risk: medium
+owner: docs-ops
 ---
 
-# 知识库导航
+# 双语知识库全景导航
 
-> 本页是编辑性导航，不是平台政策正文；效力仍以官方平台页面为准。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](knowledge-base-map.en-US.md) · 📍 **导航：** [文档目录](../README.zh-CN.md) · [仓库首页](../../README.zh-CN.md)
+<!-- kb-nav-end -->
 
-## 按任务开始
+本页提供全站各业务域的精选直达路径；查看单平台完整清单请进入对应分组地图。
 
-- [准备提交 App](../operations/pre-submission/quick-check.zh-CN.md)
-- [Apple 审核准备](../apple-app-store/app-review-guidelines/review-readiness.zh-CN.md)
-- [Google Play Data Safety 基线](../google-play/data-safety/data-safety-baseline.zh-CN.md)
-- [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
-- [拒审与申诉](../operations/rejection-and-appeals/README.zh-CN.md)
-- [政策截止日期与未来变更](../operations/deadlines/README.zh-CN.md)
+## 1. 提审实操与跨平台横向对照
 
-## 按平台浏览
+- **发版前必查：** [提交前快速检查门禁](../operations/pre-submission/quick-check.zh-CN.md) · [Apple 上架前检查清单](../apple-app-store/pre-submission/submission-checklist.zh-CN.md) · [Google Play 上架准备](../google-play/app-publishing-readiness/app-publishing-readiness.zh-CN.md)
+- **双端横向对照（4 对）：** [跨平台共性控制总入口](../shared/README.zh-CN.md) · [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
+- **异常处理与时间线：** [拒审响应与申诉手册](../operations/rejection-and-appeals/README.zh-CN.md) · [政策截止日期与预告管理](../operations/deadlines/README.zh-CN.md)
 
-### Apple App Store
+## 2. Apple App Store 核心导航（共 21 对专题）
 
-- [Apple 平台地图](../apple-app-store/README.zh-CN.md)
-- [App Review Guidelines 摘要](../apple-app-store/app-review-guidelines/guidelines-summary.zh-CN.md)
-- [上架前检查清单](../apple-app-store/pre-submission/submission-checklist.zh-CN.md)
-- [审核流程](../apple-app-store/review-workflow/review-workflow.zh-CN.md)
-- [年龄分级](../apple-app-store/age-ratings/age-ratings.zh-CN.md)
+👉 **[进入 Apple App Store 5 大领域完整地图](../apple-app-store/README.zh-CN.md)**
 
-### Google Play
+- **指南与流程：** [App 审核指南摘要](../apple-app-store/app-review-guidelines/guidelines-summary.zh-CN.md) · [审核准备](../apple-app-store/app-review-guidelines/review-readiness.zh-CN.md) · [审核流程与时间](../apple-app-store/review-workflow/review-workflow.zh-CN.md)
+- **隐私与权限：** [Privacy Manifest](../apple-app-store/privacy/privacy-manifest.zh-CN.md) · [Required Reason API](../apple-app-store/privacy/required-reason-api.zh-CN.md) · [App Privacy Details](../apple-app-store/privacy/app-privacy-details.zh-CN.md) · [ATT 跟踪授权](../apple-app-store/privacy/app-tracking-transparency.zh-CN.md) · [账户删除](../apple-app-store/privacy/account-deletion.zh-CN.md)
+- **商业化与安全：** [App 内购买（IAP）](../apple-app-store/payments/in-app-purchase.zh-CN.md) · [自动续期订阅](../apple-app-store/payments/subscriptions.zh-CN.md) · [外部购买路径](../apple-app-store/payments/external-purchase.zh-CN.md) · [儿童与 UGC](../apple-app-store/safety/children-and-ugc.zh-CN.md) · [年龄分级](../apple-app-store/age-ratings/age-ratings.zh-CN.md) · [地区店面条款](../apple-app-store/regional/terms-and-storefronts.zh-CN.md)
 
-- [Google Play 平台地图](../google-play/README.zh-CN.md)
-- [开发者计划政策](../google-play/developer-program-policy/developer-program-policy.zh-CN.md)
-- [用户数据](../google-play/user-data/user-data.zh-CN.md)
-- [Data Safety](../google-play/data-safety/data-safety.zh-CN.md)
-- [付款与订阅](../google-play/payments/payments-and-subscriptions.zh-CN.md)
-- [发布流程](../google-play/publishing/play-release-workflow.zh-CN.md)
+## 3. Google Play 核心导航（共 87 对专题）
 
-## 按共性问题浏览
+👉 **[进入 Google Play 7 大业务域完整地图](../google-play/README.zh-CN.md)**
 
-- [共性控制](../shared/README.zh-CN.md)
-- [隐私与数据保护](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
-- [地区要求](../regions/README.zh-CN.md)
-- [运营与发布流程](../operations/deadlines/README.zh-CN.md)
+- **协议与总纲：** [开发者分发协议（DDA）](../google-play/developer-distribution-agreement/developer-distribution-agreement.zh-CN.md) · [合并版开发者计划政策](../google-play/developer-program-policy/developer-program-policy.zh-CN.md) · [政策执行控制总表](../google-play/google-play-policy-operations/google-play-policy-operations.zh-CN.md)
+- **数据与权限：** [用户数据（User Data）](../google-play/user-data/user-data.zh-CN.md) · [Data Safety 基线](../google-play/data-safety/data-safety-baseline.zh-CN.md) · [数据安全表单详解](../google-play/data-safety/data-safety.zh-CN.md) · [敏感权限与 API](../google-play/sensitive-permissions/sensitive-permissions.zh-CN.md) · [账号删除](../google-play/account-deletion/account-deletion.zh-CN.md) · [第三方 SDK 要求](../google-play/sdk-requirements/sdk-requirements.zh-CN.md)
+- **商业化、发布与申诉：** [付款、计费与订阅](../google-play/payments/payments-and-subscriptions.zh-CN.md) · [目标 API 级别](../google-play/target-api/target-api-level.zh-CN.md) · [测试、审核与发布流程](../google-play/publishing/play-release-workflow.zh-CN.md) · [执行处置与申诉](../google-play/enforcement-and-appeals/enforcement-and-appeals.zh-CN.md)
 
-## 语言与证据规则
+## 4. 重点国家与地区合规（共 4 对专题）
 
-每个双语专题应使用稳定 ID，并保留对应的 `.en-US.md` 页面。官方来源为英文时，英文页面是源语言参考。规范性摘要必须链接官方来源；运营和编辑页面必须说明范围与限制。
+👉 **[进入地区合规总地图](../regions/README.zh-CN.md)**
 
-- [English navigation / 英文导航](knowledge-base-map.en-US.md)
-- [Apple App Store 官方审核指南](https://developer.apple.com/app-store/review/guidelines/)
-- [Google Play 官方政策](https://play.google.com/about/developer-content-policy/)
+- [中国大陆 Apple 上架：ICP 备案与社区个案边界](../regions/china/apple-app-store-release.zh-CN.md)
+- [欧盟（EU / EEA）应用商店发布地图](../regions/eu/app-marketplace-release.zh-CN.md)
+- [美国应用商店发布地图](../regions/us/app-marketplace-release.zh-CN.md)
+- [巴西应用商店发布地图](../regions/brazil/app-marketplace-release.zh-CN.md)
+
+## 5. 知识库治理与质量规范
+
+- [来源与编辑政策](../governance/source-and-editorial-policy.zh-CN.md) · [内容覆盖与缺口矩阵](../governance/content-coverage-and-gap-matrix.zh-CN.md) · [质量门禁与自动化](../governance/quality-gates-and-automation.zh-CN.md) · [发布就绪检查清单](../governance/release-readiness.zh-CN.md)

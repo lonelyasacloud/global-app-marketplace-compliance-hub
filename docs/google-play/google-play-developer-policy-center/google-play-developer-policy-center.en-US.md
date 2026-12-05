@@ -6,21 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-23
 review_due: 2027-01-23
+effective_date: directory only; zh-CN latest card April 2026 and English July 2026 kept separate; no 2027-01-27 on this page
 regions: [global]
 topics: [policy-center, policy-index, navigation]
-snapshot_id: play.policy-center
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://play.google/developer-content-policy/"
-source_url_zh: "https://play.google/intl/zh-CN/developer-content-policy/"
-effective_date: "directory only; zh-CN latest card April 2026 and English July 2026 kept separate; no 2027-01-27 on this page"
-owner: platform-google
+source_url: https://play.google/developer-content-policy/
+source_url_zh: https://play.google/intl/zh-CN/developer-content-policy/
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Developer Policy Center
 
-> **Import note (Google batch 9).** The body is the paraphrased directory from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.policy-center`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. Reviewed 2026-10-23. The snapshot reopened both the English directory and the Simplified Chinese `intl/zh-CN` directory. The Chinese directory has 51 body entries and the English directory has 52. Android XR appears only in the English directory. The “Latest Information” cards differ: Simplified Chinese shows April 2026 PolicyBytes, and English shows July 2026. That locale lag is preserved and is not a policy change. The Chinese hub text is an editorial paraphrase. This directory is operational navigation. Linked policy text stays normative on each topic page. No 2027-01-27 date is recorded on this directory. Evidence level: Operational.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](google-play-developer-policy-center.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `directory only; zh-CN latest card April 2026 and English July 2026 kept separate; no 2027-01-27 on this page` · **Official source:** [Primary Source](https://play.google/developer-content-policy/) · [Simplified Chinese](https://play.google/intl/zh-CN/developer-content-policy/)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Source
 
@@ -125,3 +131,17 @@ The Simplified Chinese directory currently has 51 body entries; the English dire
 Google also provides a [consolidated Developer Program Policy](../developer-program-policy/developer-program-policy.en-US.md) effective September 30, 2026, which brings the policy text together. For current requirements, check that consolidated page, applicable topic policies, and live Play Console declarations; this directory remains the topic navigator.
 
 For release and ongoing-operation checks, see the [Google Play Policy Operations Control Register](../google-play-policy-operations/google-play-policy-operations.en-US.md) ([中文](../google-play-policy-operations/google-play-policy-operations.en-US.md)). It maps the 51 topics to data, permissions, regional, billing, review, and deadline controls and states where account- or jurisdiction-specific coverage cannot be closed from public pages.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 9).** The body is the paraphrased directory from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.policy-center`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. Reviewed 2026-10-23. The snapshot reopened both the English directory and the Simplified Chinese `intl/zh-CN` directory. The Chinese directory has 51 body entries and the English directory has 52. Android XR appears only in the English directory. The “Latest Information” cards differ: Simplified Chinese shows April 2026 PolicyBytes, and English shows July 2026. That locale lag is preserved and is not a policy change. The Chinese hub text is an editorial paraphrase. This directory is operational navigation. Linked policy text stays normative on each topic page. No 2027-01-27 date is recorded on this directory. Evidence level: Operational.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.policy-center
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

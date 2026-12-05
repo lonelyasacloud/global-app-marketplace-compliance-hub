@@ -8,19 +8,24 @@ kb_checked_at: 2026-10-24
 review_due: 2027-01-24
 regions: [global]
 topics: [developer-program-policy, consolidated-policy]
-snapshot_id: play.developer-program-policy
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/18258653?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans"
-effective_on: 2026-09-30
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/18258653?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play Developer Program Policy (Consolidated)
 
-> **Import note (Google batch 1).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot. It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the six topics in this batch now point at the hub files. The consolidated Developer Program Policy is effective **September 30, 2026** unless the official page says otherwise. Do not treat older wording as current. The snapshot records that the English body and the readable `hl=zh-Hans` Simplified Chinese body were opened on 2026-10-24, and that the `hl=zh-CN` route returned a fetch error. Evidence level: `normative`.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](developer-program-policy.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/18258653?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 ## Source, effect, and scope
 
@@ -79,3 +84,18 @@ This knowledge base can be described as a bilingual navigation and summary libra
 5. General Android API documentation, Google service terms, payment/ad/game program terms, and third-party SDK terms are included only where directly relevant to Play policy; this is not a recursive crawl of all Google/Android properties.
 
 This library helps locate rules, dates, and implementation guidance. It cannot establish that a particular app is compliant or approved. Use the account-specific Console notices and current official text for final decisions.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 1).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot. It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the six topics in this batch now point at the hub files. The consolidated Developer Program Policy is effective **September 30, 2026** unless the official page says otherwise. Do not treat older wording as current. The snapshot records that the English body and the readable `hl=zh-Hans` Simplified Chinese body were opened on 2026-10-24, and that the `hl=zh-CN` route returned a fetch error. Evidence level: `normative`.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.developer-program-policy
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `effective_on`: 2026-09-30
+
+</details>
+<!-- kb-audit-end -->

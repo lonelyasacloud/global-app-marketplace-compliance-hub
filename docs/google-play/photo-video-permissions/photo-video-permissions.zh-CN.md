@@ -8,18 +8,24 @@ kb_checked_at: 2026-10-23
 review_due: 2027-01-23
 regions: [global]
 topics: [photo-picker, media-permissions, minimum-scope, privacy]
-snapshot_id: play.photo-video-permissions
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/16935362?hl=zh-CN"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/16935362?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/16935362?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # 照片与视频权限、Photo Picker 和最小范围访问
 
-> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.photo-video-permissions`，核对日 2026-10-23），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照 YAML 的 `reviewed_on` 2026-10-23；本次导入没有重新打开线上官方页面。正文保留来源里“2026-10-22 打开共用母页全文”的说法，文末又把改写依据写成 2026-10-23 可访问的官方页面。这两个快照日期不视为政策变更。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照把本页称为按当日可访问官方页面编写的双语改写，没有把这篇主文记为 `hl=zh-CN` 抓取失败。同一母页还写明联系人规则于 2027-01-27 生效；照片与视频的全面合规日在来源中是 2025-05-28，快照记为已经过去。这些日期必须分开。Play 照片与视频权限规则的证据等级是 `normative`。Photo Picker 和其他 Android 存储说明是 implementation note，不能单独证明 Play 分发资格。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](photo-video-permissions.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16935362?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/16935362?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** Google Play 把用户照片视为个人和敏感数据。对于目标 API 33（Android 13）及以上的应用，只有当系统选择器（例如 Android Photo Picker）不足以支持应用核心功能时，才可请求 `READ_MEDIA_IMAGES` 或 `READ_MEDIA_VIDEO`。继续申请这些权限的应用必须在 Play Console 提交声明，说明照片/视频访问需求及 Photo Picker 或其他替代方案为什么不足；Play 会审核访问理由。2025-05-28 的全面合规期限已经过去。
 
@@ -107,3 +113,17 @@ Android 14/API 34 引入 `READ_MEDIA_VISUAL_USER_SELECTED` 和“所选照片访
 - [Google Play User Data](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en)
 
 本页是按 2026-10-23 可访问的官方页面编写的双语改写摘要，不是政策全文副本。Play Console 实际申报和审批状态应由对应应用的开发者账号核实。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.photo-video-permissions`，核对日 2026-10-23），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照 YAML 的 `reviewed_on` 2026-10-23；本次导入没有重新打开线上官方页面。正文保留来源里“2026-10-22 打开共用母页全文”的说法，文末又把改写依据写成 2026-10-23 可访问的官方页面。这两个快照日期不视为政策变更。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照把本页称为按当日可访问官方页面编写的双语改写，没有把这篇主文记为 `hl=zh-CN` 抓取失败。同一母页还写明联系人规则于 2027-01-27 生效；照片与视频的全面合规日在来源中是 2025-05-28，快照记为已经过去。这些日期必须分开。Play 照片与视频权限规则的证据等级是 `normative`。Photo Picker 和其他 Android 存储说明是 implementation note，不能单独证明 Play 分发资格。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.photo-video-permissions
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

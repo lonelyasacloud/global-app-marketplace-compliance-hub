@@ -6,7 +6,6 @@ authority: normative
 status: current
 kb_checked_at: 2026-12-05
 review_due: 2027-03-05
-snapshot_package: 2026-11-10
 regions: [global]
 topics: [payments, subscriptions, storekit, renewal]
 source_url: https://developer.apple.com/cn/app-store/subscriptions/
@@ -18,6 +17,16 @@ owner: payments
 ---
 
 # 自动续期订阅
+
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](subscriptions.en-US.md) · 📍 **导航：** [Apple 平台地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-05` · **下次复核：** `2027-03-05` · **官方入口：** [主来源](https://developer.apple.com/cn/app-store/subscriptions/) · [英文原文](https://developer.apple.com/app-store/subscriptions/)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 ## 核心模型
 
@@ -43,3 +52,14 @@ Apple 订阅页面于 2026-12-05 核查。价格、收益、优惠、店面和�
 - [App Store Connect：订阅信息](https://developer.apple.com/cn/help/app-store-connect/reference/in-app-purchases-and-subscriptions/auto-renewable-subscription-information)
 - [处理订阅计费](https://developer.apple.com/cn/documentation/storekit/handling-subscriptions-billing)
 - [App 内购买项目](in-app-purchase.zh-CN.md)
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+**附加快照与子链接元数据：**
+
+- `snapshot_package`: 2026-11-10
+
+</details>
+<!-- kb-audit-end -->

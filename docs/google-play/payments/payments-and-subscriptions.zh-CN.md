@@ -8,18 +8,24 @@ kb_checked_at: 2026-10-24
 review_due: 2027-01-24
 regions: [global]
 topics: [payments, google-play-billing, subscriptions, alternative-billing, service-fees]
-snapshot_id: play.payments-subscriptions
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9858738?hl=en"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9858738?hl=zh-CN"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9858738?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9858738?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play 付款、计费与订阅政策
 
-> **导入说明（Google batch 1）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写摘要，不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向本批六个专题的相对链接已改到本仓库路径。 本页中文是编辑改写。快照记录英文与简体中文 Payments 帮助正文均已打开；Subscriptions 政策的 `hl=zh-CN` 地址当时不可访问，核对使用了英文页。支持分发地区帮助页的简体中文变体当时不可访问。Merchant guidelines 的英文和简体中文直接入口均返回 Cache miss。EEA External Offers 条款在快照中记录为英文版控制、翻译仅供参考。证据等级：Payments / Subscriptions 政策要求为 `normative`；页内已标明的 Console 操作说明为 operational；Android Billing / API 说明为 implementation note；历史费率与归档对照为 historical。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](payments-and-subscriptions.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9858738?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9858738?hl=zh-CN)
+> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+<!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本专题合并 Payments、Subscriptions 的政策要求及其官方帮助/实现子页。Google Play Billing 是 Play 分发数字商品和服务的默认结算方式；替代计费、站外支付链接属于按国家/地区、产品和项目资格开放的例外。订阅展示、取消和持续价值要求独立适用，即使开发者参加了替代计费项目也不能忽略。
 
@@ -600,3 +606,17 @@ FAQ 的路径是：先在 `build.gradle` 核实 APK 使用的 Billing Library �
 - [Google Play Billing integration guide](https://developer.android.com/google/play/billing/integrate)
 
 相关知识库：[金融服务/贷款/EWA](../financial-services-and-loans/financial-services-and-loans.zh-CN.md)、[加密资产/NFT](../crypto-assets-and-nfts/crypto-assets-and-nfts.zh-CN.md)、年龄限制与儿童安全、[用户数据](../user-data/user-data.zh-CN.md)、[Data safety](../data-safety/data-safety.zh-CN.md)。本页为双语结构化摘要，不是政策全文；账号级项目资格、适用费率和地区法律须另行核实。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 1）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写摘要，不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向本批六个专题的相对链接已改到本仓库路径。 本页中文是编辑改写。快照记录英文与简体中文 Payments 帮助正文均已打开；Subscriptions 政策的 `hl=zh-CN` 地址当时不可访问，核对使用了英文页。支持分发地区帮助页的简体中文变体当时不可访问。Merchant guidelines 的英文和简体中文直接入口均返回 Cache miss。EEA External Offers 条款在快照中记录为英文版控制、翻译仅供参考。证据等级：Payments / Subscriptions 政策要求为 `normative`；页内已标明的 Console 操作说明为 operational；Android Billing / API 说明为 implementation note；历史费率与归档对照为 historical。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.payments-subscriptions
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+</details>
+<!-- kb-audit-end -->

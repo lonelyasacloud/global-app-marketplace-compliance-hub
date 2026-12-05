@@ -6,53 +6,27 @@ authority: operational
 status: current
 kb_checked_at: 2026-10-24
 review_due: 2027-01-24
+effective_date: quality guidance; linked 2027 contacts preview stays on the contacts topic; no 2027-01-27 quality effective date
 regions: [global]
 topics: [app-quality, form-factors, adaptive-apps, android-tv, wear-os, android-auto, automotive, android-xr]
-snapshot_id: play.app-quality-form-factor
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url: "https://support.google.com/googleplay/android-developer/answer/9877021?hl=en"
-source_url_quality_index: "https://support.google.com/googleplay/android-developer/answer/9877021?hl=en"
-source_url_discovery: "https://support.google.com/googleplay/android-developer/answer/9958766?hl=en"
-source_url_android_vitals: "https://support.google.com/googleplay/android-developer/answer/9844486?hl=en"
-source_url_vitals_reporting_api: "https://developers.google.com/play/developer/reporting"
-source_url_vitals_anr_legacy: "https://developer.android.com/topic/performance/vitals/anr.html"
-source_url_vitals_anr_current: "https://developer.android.com/topic/performance/issues/anr"
-source_url_vitals_crashes: "https://developer.android.com/topic/performance/vitals/crash.html"
-source_url_vitals_startup_legacy: "https://developer.android.com/topic/performance/launch-time.html"
-source_url_vitals_startup_current: "https://developer.android.com/topic/performance/vitals/launch-time"
-source_url_vitals_slow_sessions_legacy: "https://developer.android.com/topic/performance/vitals/slow-session"
-source_url_vitals_slow_sessions_current: "https://developer.android.com/topic/performance/issues/slow-session"
-source_url_vitals_ui_testing_legacy: "https://developer.android.com/training/testing/performance.html"
-source_url_vitals_ui_testing_current: "https://developer.android.com/training/testing/fundamentals"
-source_url_vitals_power_manager: "https://developer.android.com/reference/android/os/PowerManager.html"
-source_url_vitals_alarm_manager: "https://developer.android.com/reference/android/app/AlarmManager.html"
-source_url_vitals_diagnostics_optin: "https://support.google.com/accounts/answer/6078260"
-source_url_vitals_surfaceflinger: "https://source.android.com/docs/core/graphics/surfaceflinger-windowmanager"
-source_url_vitals_excessive_battery_legacy: "https://developer.android.com/topic/performance/vitals/excessive-battery-usage"
-source_url_vitals_excessive_battery_current: "https://developer.android.com/topic/performance/issues/excessive-battery-usage"
-source_url_ensuring_quality: "https://support.google.com/googleplay/android-developer/answer/13965279?hl=en"
-source_url_android_quality_overview: "https://developer.android.com/quality"
-source_url_quality_core_value: "https://developer.android.com/quality/core-value"
-source_url_quality_user_experience: "https://developer.android.com/quality/user-experience"
-source_url_quality_technical: "https://developer.android.com/quality/technical"
-source_url_quality_privacy_security: "https://developer.android.com/quality/privacy-and-security"
-source_url_core: "https://developer.android.com/docs/quality-guidelines/core-app-quality"
-source_url_adaptive: "https://developer.android.com/docs/quality-guidelines/adaptive-app-quality"
-source_url_wear: "https://developer.android.com/docs/quality-guidelines/wear-app-quality"
-source_url_tv: "https://developer.android.com/docs/quality-guidelines/tv-app-quality"
-source_url_car: "https://developer.android.com/docs/quality-guidelines/car-app-quality"
-source_url_daydream: "https://developers.google.com/vr/distribute/daydream/app-quality"
-source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9877021?hl=zh-CN"
-source_url_discovery_zh: "https://support.google.com/googleplay/android-developer/answer/9958766?hl=zh-CN"
-effective_date: "quality guidance; linked 2027 contacts preview stays on the contacts topic; no 2027-01-27 quality effective date"
-owner: platform-google
+source_url: https://support.google.com/googleplay/android-developer/answer/9877021?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9877021?hl=zh-CN
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Google Play app quality and form-factor guidelines
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.app-quality-form-factor`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. YAML `reviewed_on` is 2026-10-24. The opening line says October 22, 2026. Those snapshot dates are not a policy change. The English App Discovery article was opened. Its `hl=zh-CN` URL returned Internal Error, so the Chinese discovery summary follows the English body. Android XR appears in the English Developer Policy Center and is absent from the Simplified Chinese policy-center directory recorded in this snapshot. The Chinese hub text is an editorial paraphrase. Descendant cache misses, including Help Community retries and some Vitals videos, are access limits, not policy changes. The linked Contacts permission change is dated 2027-01-27 on the contacts topic. It is not a current quality-guideline effective date. Desktop Preview is an Android Studio preview channel, not a Play effective date. Form-factor acceptance criteria can affect review or distribution for that form factor. Android quality pillars, Vitals thresholds, and frame-rate suggestions are implementation notes and are not universal Play violation thresholds. Linked Play policies remain normative on their own pages. Evidence level: Operational for the Play Help quality index; Implementation note for Android engineering guidance.
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](app-quality-and-form-factor-guidelines.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `quality guidance; linked 2027 contacts preview stays on the contacts topic; no 2027-01-27 quality effective date` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9877021?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9877021?hl=zh-CN)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** The Play Console Help “Other Resources” page is an index, not one policy. It groups content ratings, Families, and Android quality guidelines for different device types. Assess the Developer Program Policy, device-specific quality acceptance criteria, and general implementation recommendations separately: some quality checklists affect review or distribution for that form factor, while recommendations do not automatically become universal Play policy.
 
@@ -282,3 +256,49 @@ The page also has sidebar recommendations for content ratings, Families, and dev
 - [Daydream app quality — Google for Developers](https://developers.google.com/vr/distribute/daydream/app-quality)
 
 This topic maps the accessible Help resource pages and current form-factor guides; it is not a recursive mirror of Android Developers. Before publishing, recheck the guide for the app’s actual device types and category, the latest dates, and the account’s Play Console review result.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.app-quality-form-factor`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. YAML `reviewed_on` is 2026-10-24. The opening line says October 22, 2026. Those snapshot dates are not a policy change. The English App Discovery article was opened. Its `hl=zh-CN` URL returned Internal Error, so the Chinese discovery summary follows the English body. Android XR appears in the English Developer Policy Center and is absent from the Simplified Chinese policy-center directory recorded in this snapshot. The Chinese hub text is an editorial paraphrase. Descendant cache misses, including Help Community retries and some Vitals videos, are access limits, not policy changes. The linked Contacts permission change is dated 2027-01-27 on the contacts topic. It is not a current quality-guideline effective date. Desktop Preview is an Android Studio preview channel, not a Play effective date. Form-factor acceptance criteria can affect review or distribution for that form factor. Android quality pillars, Vitals thresholds, and frame-rate suggestions are implementation notes and are not universal Play violation thresholds. Linked Play policies remain normative on their own pages. Evidence level: Operational for the Play Help quality index; Implementation note for Android engineering guidance.
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.app-quality-form-factor
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_quality_index`: [https://support.google.com/googleplay/android-developer/answer/9877021?hl=en](https://support.google.com/googleplay/android-developer/answer/9877021?hl=en)
+- `source_url_discovery`: [https://support.google.com/googleplay/android-developer/answer/9958766?hl=en](https://support.google.com/googleplay/android-developer/answer/9958766?hl=en)
+- `source_url_android_vitals`: [https://support.google.com/googleplay/android-developer/answer/9844486?hl=en](https://support.google.com/googleplay/android-developer/answer/9844486?hl=en)
+- `source_url_vitals_reporting_api`: [https://developers.google.com/play/developer/reporting](https://developers.google.com/play/developer/reporting)
+- `source_url_vitals_anr_legacy`: [https://developer.android.com/topic/performance/vitals/anr.html](https://developer.android.com/topic/performance/vitals/anr.html)
+- `source_url_vitals_anr_current`: [https://developer.android.com/topic/performance/issues/anr](https://developer.android.com/topic/performance/issues/anr)
+- `source_url_vitals_crashes`: [https://developer.android.com/topic/performance/vitals/crash.html](https://developer.android.com/topic/performance/vitals/crash.html)
+- `source_url_vitals_startup_legacy`: [https://developer.android.com/topic/performance/launch-time.html](https://developer.android.com/topic/performance/launch-time.html)
+- `source_url_vitals_startup_current`: [https://developer.android.com/topic/performance/vitals/launch-time](https://developer.android.com/topic/performance/vitals/launch-time)
+- `source_url_vitals_slow_sessions_legacy`: [https://developer.android.com/topic/performance/vitals/slow-session](https://developer.android.com/topic/performance/vitals/slow-session)
+- `source_url_vitals_slow_sessions_current`: [https://developer.android.com/topic/performance/issues/slow-session](https://developer.android.com/topic/performance/issues/slow-session)
+- `source_url_vitals_ui_testing_legacy`: [https://developer.android.com/training/testing/performance.html](https://developer.android.com/training/testing/performance.html)
+- `source_url_vitals_ui_testing_current`: [https://developer.android.com/training/testing/fundamentals](https://developer.android.com/training/testing/fundamentals)
+- `source_url_vitals_power_manager`: [https://developer.android.com/reference/android/os/PowerManager.html](https://developer.android.com/reference/android/os/PowerManager.html)
+- `source_url_vitals_alarm_manager`: [https://developer.android.com/reference/android/app/AlarmManager.html](https://developer.android.com/reference/android/app/AlarmManager.html)
+- `source_url_vitals_diagnostics_optin`: [https://support.google.com/accounts/answer/6078260](https://support.google.com/accounts/answer/6078260)
+- `source_url_vitals_surfaceflinger`: [https://source.android.com/docs/core/graphics/surfaceflinger-windowmanager](https://source.android.com/docs/core/graphics/surfaceflinger-windowmanager)
+- `source_url_vitals_excessive_battery_legacy`: [https://developer.android.com/topic/performance/vitals/excessive-battery-usage](https://developer.android.com/topic/performance/vitals/excessive-battery-usage)
+- `source_url_vitals_excessive_battery_current`: [https://developer.android.com/topic/performance/issues/excessive-battery-usage](https://developer.android.com/topic/performance/issues/excessive-battery-usage)
+- `source_url_ensuring_quality`: [https://support.google.com/googleplay/android-developer/answer/13965279?hl=en](https://support.google.com/googleplay/android-developer/answer/13965279?hl=en)
+- `source_url_android_quality_overview`: [https://developer.android.com/quality](https://developer.android.com/quality)
+- `source_url_quality_core_value`: [https://developer.android.com/quality/core-value](https://developer.android.com/quality/core-value)
+- `source_url_quality_user_experience`: [https://developer.android.com/quality/user-experience](https://developer.android.com/quality/user-experience)
+- `source_url_quality_technical`: [https://developer.android.com/quality/technical](https://developer.android.com/quality/technical)
+- `source_url_quality_privacy_security`: [https://developer.android.com/quality/privacy-and-security](https://developer.android.com/quality/privacy-and-security)
+- `source_url_core`: [https://developer.android.com/docs/quality-guidelines/core-app-quality](https://developer.android.com/docs/quality-guidelines/core-app-quality)
+- `source_url_adaptive`: [https://developer.android.com/docs/quality-guidelines/adaptive-app-quality](https://developer.android.com/docs/quality-guidelines/adaptive-app-quality)
+- `source_url_wear`: [https://developer.android.com/docs/quality-guidelines/wear-app-quality](https://developer.android.com/docs/quality-guidelines/wear-app-quality)
+- `source_url_tv`: [https://developer.android.com/docs/quality-guidelines/tv-app-quality](https://developer.android.com/docs/quality-guidelines/tv-app-quality)
+- `source_url_car`: [https://developer.android.com/docs/quality-guidelines/car-app-quality](https://developer.android.com/docs/quality-guidelines/car-app-quality)
+- `source_url_daydream`: [https://developers.google.com/vr/distribute/daydream/app-quality](https://developers.google.com/vr/distribute/daydream/app-quality)
+- `source_url_discovery_zh`: [https://support.google.com/googleplay/android-developer/answer/9958766?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/9958766?hl=zh-CN)
+
+</details>
+<!-- kb-audit-end -->

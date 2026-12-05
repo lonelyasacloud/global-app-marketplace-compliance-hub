@@ -6,27 +6,26 @@ authority: historical
 status: historical
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27
 regions: [global]
 topics: [instant-apps, retired-program, deep-links, credential-manager, historical-policy]
-snapshot_id: play.android-instant-apps
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url_policy: "https://support.google.com/googleplay/android-developer/answer/9900182?hl=en"
-source_url_technical_requirements: "https://developer.android.com/topic/google-play-instant/tech-requirements"
-source_url_ux_best_practices: "https://developer.android.com/topic/google-play-instant/best-practices/apps"
-source_url_smart_lock: "https://developers.google.com/identity/smartlock-passwords/android/overview"
-source_url_credential_manager: "https://developer.android.com/training/sign-in/passkeys/"
-source_url_deep_links_console: "https://support.google.com/googleplay/android-developer/answer/12463044"
-source_url_android_app_links: "https://developer.android.com/training/app-links"
-effective_date: "retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27"
 source_url: https://support.google.com/googleplay/android-developer/answer/9904549
-owner: platform-google
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Android Instant Apps（已停用）：政策与历史实现指南
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-instant-apps`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-22。两种语言文件引用的 Instant Apps 帮助页都是英文 `hl=en`。快照没有记录已核对的中文官方政策页，也没有记录 `hl=zh-CN` 抓取失败。中文是编辑改写。该项目已于 2025 年 12 月停用。不能再通过 Google Play 发布 Instant App，Instant API 不再工作，Play 也不再以任何机制提供 Instant Apps。技术和体验页标注 2026-06-24 更新，但仍载明停用通知。这些更新日期不表示项目恢复。没有 2027-01-27。历史 Instant 条款不是现行发布要求。已安装应用仍适用现行开发者计划政策、用户数据和权限规则。证据等级：Historical。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](android-instant-apps.en-US.md) · 📍 **导航：** [Google Play 专题地图](../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!WARNING]
+> **证据等级：** `historical`（历史归档记录） · **状态：** `historical` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **生效日：** `retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9904549)
+> 本页为**历史归档/已退役项目记录**，仅供变更追溯，不作为现行上架强制规则。
+<!-- kb-alert-end -->
 
 **复核日期：2026-10-22。** Google Play 的 Android Instant Apps 政策帮助页仍可打开，但它引用的项目已停止。Android Developers 当前技术清单明确：自 **2025 年 12 月起**，不能再通过 Google Play 发布 Instant App，Google Play services 的 Instant APIs 不再工作，Play 也不再以任何机制向用户提供 Instant App。因此，本专题把 `answer/9900182` 的具体规则作为**历史政策和旧实现资料**保存，不把它们当作当前新应用的上架要求。
 
@@ -79,3 +78,24 @@ risk: medium
 4. 重新按现行 Developer Program Policy、权限/数据政策和具体产品功能检查，不以历史 Instant Apps 清单代替当前政策审查。
 
 本专题是退役政策页、官方技术清单及 UX 指南的双语历史摘要，不是完整原文镜像，也不代表旧 Instant App 可以继续发布或运行。
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-instant-apps`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-22。两种语言文件引用的 Instant Apps 帮助页都是英文 `hl=en`。快照没有记录已核对的中文官方政策页，也没有记录 `hl=zh-CN` 抓取失败。中文是编辑改写。该项目已于 2025 年 12 月停用。不能再通过 Google Play 发布 Instant App，Instant API 不再工作，Play 也不再以任何机制提供 Instant Apps。技术和体验页标注 2026-06-24 更新，但仍载明停用通知。这些更新日期不表示项目恢复。没有 2027-01-27。历史 Instant 条款不是现行发布要求。已安装应用仍适用现行开发者计划政策、用户数据和权限规则。证据等级：Historical。
+
+**附加快照与子链接元数据：**
+
+- `snapshot_id`: play.android-instant-apps
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_policy`: [https://support.google.com/googleplay/android-developer/answer/9900182?hl=en](https://support.google.com/googleplay/android-developer/answer/9900182?hl=en)
+- `source_url_technical_requirements`: [https://developer.android.com/topic/google-play-instant/tech-requirements](https://developer.android.com/topic/google-play-instant/tech-requirements)
+- `source_url_ux_best_practices`: [https://developer.android.com/topic/google-play-instant/best-practices/apps](https://developer.android.com/topic/google-play-instant/best-practices/apps)
+- `source_url_smart_lock`: [https://developers.google.com/identity/smartlock-passwords/android/overview](https://developers.google.com/identity/smartlock-passwords/android/overview)
+- `source_url_credential_manager`: [https://developer.android.com/training/sign-in/passkeys/](https://developer.android.com/training/sign-in/passkeys/)
+- `source_url_deep_links_console`: [https://support.google.com/googleplay/android-developer/answer/12463044](https://support.google.com/googleplay/android-developer/answer/12463044)
+- `source_url_android_app_links`: [https://developer.android.com/training/app-links](https://developer.android.com/training/app-links)
+
+</details>
+<!-- kb-audit-end -->

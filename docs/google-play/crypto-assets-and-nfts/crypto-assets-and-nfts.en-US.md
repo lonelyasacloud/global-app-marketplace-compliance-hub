@@ -6,30 +6,26 @@ authority: normative
 status: current
 kb_checked_at: 2026-10-22
 review_due: 2027-01-22
+effective_date: current rules; Liechtenstein, Iceland, and Norway “Starting July 2026” has passed; no 2027-01-27 on this page
 regions: [global]
 topics: [crypto-assets, nft, blockchain, software-wallet, financial-features]
-snapshot_id: play.crypto-assets-and-nfts
-snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
-coverage_status: "detailed-summary"
-source_url_country_requirements: "https://support.google.com/googleplay/android-developer/answer/16329703?hl=en"
-source_url_blockchain_policy: "https://support.google.com/googleplay/android-developer/answer/13607354?hl=en"
-source_url_financial_declaration: "https://support.google.com/googleplay/android-developer/answer/13849271?hl=en"
-source_url_gambling: "https://support.google.com/googleplay/android-developer/answer/9877032?hl=en"
-source_url_gambling_pilots: "https://support.google.com/googleplay/android-developer/answer/12918670?hl=en"
-source_url_one_time_products: "https://support.google.com/googleplay/android-developer/answer/16430488?hl=en"
-source_url_metadata: "https://support.google.com/googleplay/android-developer/answer/9898842?hl=en"
-source_url_country_distribution: "https://support.google.com/googleplay/android-developer/answer/7550024?hl=en"
-source_url_country_requirements_zh: "https://support.google.com/googleplay/android-developer/answer/16329703?hl=zh-CN"
-source_url_country_distribution_zh: "https://support.google.com/googleplay/android-developer/answer/7550024?hl=zh-CN"
-effective_date: "current rules; Liechtenstein, Iceland, and Norway “Starting July 2026” has passed; no 2027-01-27 on this page"
 source_url: https://support.google.com/googleplay/android-developer/answer/16329703?hl=en
-owner: platform-google
+coverage_status: detailed-summary
 risk: medium
+owner: platform-google
 ---
 
 # Crypto Exchanges, Software Wallets, and NFTs
 
-> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.crypto-assets-and-nfts`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-22. The snapshot reopened the English exchange and software-wallet country page and the English country-distribution guide. The corresponding Simplified Chinese Help URLs were inaccessible. The Chinese summary is based on those English bodies and is not a line-by-line review of the Chinese pages. That access failure is not a policy change. The Chinese YAML still lists `hl=zh-CN` URLs for related policies; the bodies recorded as opened in the link table are English. The source labels Liechtenstein, Iceland, and Norway as included “Starting July 2026.” That date has passed as of the review. The real-money gaming pilot page’s effective date 2026-06-04 has passed, and that page said there were no active pilots. Those dates are not a 2027-01-27 preview. No 2027-01-27 date is recorded. Exchange and wallet eligibility, the financial-features declaration, and Blockchain-based Content are separate `normative` requirements. Non-custodial wallets are outside the special exchanges and wallets policy and are not exempt from the other rules. The country table lists credentials named by Play. It is not a complete statement of local law. Country targeting for testing tracks is operational guidance and does not replace a license.**
+<!-- kb-nav-start -->
+🌐 **Language:** [简体中文](crypto-assets-and-nfts.zh-CN.md) · 📍 **Navigate:** [Google Play Map](../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
+<!-- kb-nav-end -->
+
+<!-- kb-alert-start -->
+> [!NOTE]
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `current rules; Liechtenstein, Iceland, and Norway “Starting July 2026” has passed; no 2027-01-27 on this page` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16329703?hl=en)
+> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+<!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** Google Play treats crypto-exchange/software-wallet market eligibility, financial-feature declarations, blockchain-based assets, and NFT game mechanics as related but distinct requirements. The country table below summarizes credentials listed by Play; it is not a complete statement of local law and does not establish that a particular developer or app is licensed.
 
@@ -131,3 +127,27 @@ This table records body links from the policy pages above and key descendants op
 6. Sign in to Play Console to verify declaration status, country forms, review notices, and current eligibility. Public pages cannot establish an app's or account's approval status.
 
 This is a paraphrased snapshot of official policy reviewed on October 22, 2026. Crypto licensing, MiCA/local implementation, Console fields, and gaming pilots can change; recheck official sources and regulators for each target market. This is not legal advice or a verbatim copy.
+
+<!-- kb-audit-start -->
+<details>
+<summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
+
+> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.crypto-assets-and-nfts`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-22. The snapshot reopened the English exchange and software-wallet country page and the English country-distribution guide. The corresponding Simplified Chinese Help URLs were inaccessible. The Chinese summary is based on those English bodies and is not a line-by-line review of the Chinese pages. That access failure is not a policy change. The Chinese YAML still lists `hl=zh-CN` URLs for related policies; the bodies recorded as opened in the link table are English. The source labels Liechtenstein, Iceland, and Norway as included “Starting July 2026.” That date has passed as of the review. The real-money gaming pilot page’s effective date 2026-06-04 has passed, and that page said there were no active pilots. Those dates are not a 2027-01-27 preview. No 2027-01-27 date is recorded. Exchange and wallet eligibility, the financial-features declaration, and Blockchain-based Content are separate `normative` requirements. Non-custodial wallets are outside the special exchanges and wallets policy and are not exempt from the other rules. The country table lists credentials named by Play. It is not a complete statement of local law. Country targeting for testing tracks is operational guidance and does not replace a license.**
+
+**Additional snapshot & sub-source metadata:**
+
+- `snapshot_id`: play.crypto-assets-and-nfts
+- `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+- `source_url_country_requirements`: [https://support.google.com/googleplay/android-developer/answer/16329703?hl=en](https://support.google.com/googleplay/android-developer/answer/16329703?hl=en)
+- `source_url_blockchain_policy`: [https://support.google.com/googleplay/android-developer/answer/13607354?hl=en](https://support.google.com/googleplay/android-developer/answer/13607354?hl=en)
+- `source_url_financial_declaration`: [https://support.google.com/googleplay/android-developer/answer/13849271?hl=en](https://support.google.com/googleplay/android-developer/answer/13849271?hl=en)
+- `source_url_gambling`: [https://support.google.com/googleplay/android-developer/answer/9877032?hl=en](https://support.google.com/googleplay/android-developer/answer/9877032?hl=en)
+- `source_url_gambling_pilots`: [https://support.google.com/googleplay/android-developer/answer/12918670?hl=en](https://support.google.com/googleplay/android-developer/answer/12918670?hl=en)
+- `source_url_one_time_products`: [https://support.google.com/googleplay/android-developer/answer/16430488?hl=en](https://support.google.com/googleplay/android-developer/answer/16430488?hl=en)
+- `source_url_metadata`: [https://support.google.com/googleplay/android-developer/answer/9898842?hl=en](https://support.google.com/googleplay/android-developer/answer/9898842?hl=en)
+- `source_url_country_distribution`: [https://support.google.com/googleplay/android-developer/answer/7550024?hl=en](https://support.google.com/googleplay/android-developer/answer/7550024?hl=en)
+- `source_url_country_requirements_zh`: [https://support.google.com/googleplay/android-developer/answer/16329703?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/16329703?hl=zh-CN)
+- `source_url_country_distribution_zh`: [https://support.google.com/googleplay/android-developer/answer/7550024?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/7550024?hl=zh-CN)
+
+</details>
+<!-- kb-audit-end -->

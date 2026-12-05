@@ -8,43 +8,27 @@ kb_checked_at: 2026-12-05
 review_due: 2027-03-05
 regions: [global]
 topics: [navigation, bilingual, coverage, operations]
-source_url: https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub
 coverage_status: editorial-index
 risk: medium
 owner: docs-ops
 ---
 
-# 知识库导航
+# 文档目录总览（Docs Index）
 
-这是中文入口；English version is [here](README.en-US.md)。
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](README.en-US.md) · 📍 **导航：** [知识库总导航](navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../README.zh-CN.md)
+<!-- kb-nav-end -->
 
-英文官方平台页面是效力来源。中文页面用于便利阅读；如果官方中文页落后于英文页，专题会记录差异。摘要和编辑译文不替代当前原文。
+欢迎进入合规知识库文档目录。所有业务专题均按双语配对维护，支持在 GitHub 页面内一键切换中英文。
 
-## 快速入口
+## 核心目录入口
 
-- [提交前快速检查](operations/pre-submission/quick-check.zh-CN.md)
-- [隐私基线](shared/privacy-data-protection/privacy-baseline.zh-CN.md)
-- [Google Play Data Safety 基线](google-play/data-safety/data-safety-baseline.zh-CN.md)
-- [Apple 审核准备](apple-app-store/app-review-guidelines/review-readiness.zh-CN.md)
-- [双语知识库导航](navigation/knowledge-base-map.zh-CN.md)
-
-## 平台地图
-
-- [Apple App Store 地图](apple-app-store/README.zh-CN.md)
-- [Google Play 地图](google-play/README.zh-CN.md)
-- [共性控制](shared/README.zh-CN.md)
-- [地区要求](regions/README.zh-CN.md)
-- [运营与截止日期](operations/deadlines/README.zh-CN.md)
-
-## 维护文档
-
-- [覆盖与缺口矩阵](governance/content-coverage-and-gap-matrix.zh-CN.md)
-- [质量门禁与自动化](governance/quality-gates-and-automation.zh-CN.md)
-- [发布就绪检查清单](governance/release-readiness.zh-CN.md)
-- [来源与编辑政策](governance/source-and-editorial-policy.zh-CN.md)
-- [运营升级设计](superpowers/specs/2026-12-05-knowledge-base-operations-upgrade-design.zh-CN.md)
-- [按任务拆解的开发计划](superpowers/plans/2026-12-05-knowledge-base-operations-upgrade.zh-CN.md)
-
-## 证据规则
-
-使用专题做发布决策前，先阅读范围、状态、核查日期、来源链接和覆盖边界。本仓库是运营知识库，不是审核通过保证或法律意见。
+| 目录模块 | 内容说明 | 专题规模 |
+| --- | --- | ---: |
+| [navigation/](navigation/knowledge-base-map.zh-CN.md) | 双语知识库全景导航地图 | 全景入口 |
+| [apple-app-store/](apple-app-store/README.zh-CN.md) | Apple App Store 5 大合规域专题全集 | 21 对 |
+| [google-play/](google-play/README.zh-CN.md) | Google Play 7 大业务域专题全集 | 87 对 |
+| [shared/](shared/README.zh-CN.md) | 跨平台共性控制与双端横向对照矩阵 | 4 对 |
+| [regions/](regions/README.zh-CN.md) | 中国大陆、欧盟、美国、巴西上架合规地图 | 4 对 |
+| [operations/](operations/README.md) | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [截止日期](operations/deadlines/README.zh-CN.md) · [拒审与申诉](operations/rejection-and-appeals/README.zh-CN.md) | 3 组 |
+| [governance/](governance/README.md) | [来源与编辑政策](governance/source-and-editorial-policy.zh-CN.md) · [覆盖矩阵](governance/content-coverage-and-gap-matrix.zh-CN.md) · [质量门禁](governance/quality-gates-and-automation.zh-CN.md) · [发布就绪](governance/release-readiness.zh-CN.md) | 4 组 |

@@ -2,45 +2,44 @@
 id: governance.quality-gates-automation
 platform: shared
 language: zh-CN
-authority: operational
+authority: editorial
 status: current
 kb_checked_at: 2026-12-05
 review_due: 2027-01-05
 regions: [global]
 topics: [quality-gates, ci, source-health, coverage, automation]
-source_url: https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub
-coverage_status: governance-summary
+coverage_status: governance-doc
 risk: high
 owner: docs-ops
 ---
 
-# 质量门禁与自动化
+# 质量门禁与政策监控自动化
 
-## PR 确定性门禁
+<!-- kb-nav-start -->
+🌐 **语言 / Language：** [English](quality-gates-and-automation.en-US.md) · 📍 **导航：** [文档目录](../README.zh-CN.md) · [知识库总导航](../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../README.zh-CN.md)
+<!-- kb-nav-end -->
 
-以下检查不依赖网络：
+本页定义仓库的离线确定性 PR 门禁与上游政策持续监控闭环。核心原则：**自动化严格守护结构一致性、链接完整性与上游变更发现；人工评审最终决定政策解读、适用边界与法律口径。**
+
+## 1. 离线确定性 PR 门禁（无外网依赖）
+
+每次 Push 与 Pull Request 在 `.github/workflows/validate-docs.yml`（Python 3.12）中执行：
 
 ```bash
 python3 -m unittest discover -s tests -v
 python3 scripts/validate_kb.py
-python3 scripts/check_links.py --root docs
+python3 scripts/check_links.py --root .
 python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 ```
 
-CI 使用 Python 3.12 并上传覆盖率产物。`mkdocs build --strict` 仍是站点渲染门禁，不能由 Markdown 链接检查替代。
+- **`validate_kb.py`**：校验双语 `.zh-CN.md` / `.en-US.md` 成对存在、全局稳定 `id` 唯一性、受控词表（`authority` / `status` / `risk` / `coverage_status` / `owner`）、双语元数据一致性、ISO 日期语义、页内语言切换链接以及**零孤儿专题页面**。
+- **`check_links.py --root .`**：覆盖仓库根目录与 `docs/` 全量 Markdown 相对路径、GFM 标题 `#anchor` 锚点及同语言互链一致性检查。
+- **`build_coverage_report.py`**：生成平台分布、风险分布、状态统计与 30 天待复核队列，并直接写入 GitHub Actions `$GITHUB_STEP_SUMMARY` 可视化面板。
 
-## 来源健康
+## 2. 上游政策增量监控雷达（Policy Watch Pipeline）
 
-`.github/workflows/source-health.yml` 每周和手动运行。`scripts/check_source_health.py` 以有界并发检查公开 URL，并区分 HTTP 错误、超时、网络失败和限流，同时保持报告顺序确定。它不会改写内容、登录或自动创建 issue。
+`.github/workflows/source-health.yml` 按计划任务与手动触发运行 `scripts/watch_upstream.py`：
 
-## 质量契约
-
-- 每个本地化页面都有对应语言页面和稳定核心元数据。
-- 新增高风险页面必须有来源、复核日期、范围、证据边界、负责人和风险标签。
-- 未来日期不能写成当前义务。
-- 外部访问失败是复核信号，不是政策变化。
-- 政策含义、翻译强度、地区适用性和法律结论由人工决定。
-
-## 当前度量缺口
-
-截至 2026-12-05，覆盖率报告显示本地化页面缺少 front matter `source_url`、`coverage_status` 或 `owner` 的数量均为 0。后续缺口转为稳定 source ID 目录、锚点语义和逐来源内容变化检测；这些不在本轮的最小可用门禁内。
+1. **上游总阀门与规范指纹监控**：对照 `data/watch/sources.json` 与 `data/watch/baseline.json`，检查 Apple Developer News RSS、Apple《App Review Guidelines》更新日期与章节正文指纹、Google Play 政策公告栏、截止日期表及合并版政策核心章节指纹。
+2. **四类信号分级**：严格区分 `CONTENT_CHANGED`（正文或更新日期变化）、`NEW_ANNOUNCEMENT`（新公告条目）、`REVIEW_DUE`（本地专题复核到期）与 `ACCESS_ISSUE`（429/超时/网络波动，绝不误判为政策变更）。
+3. **GitHub Issue 自动派单**：发现需人工复核的变更或到期专题时，自动输出 Job Summary 并创建/更新去重的维护 Issue（附带受影响的本地 `blob/main/...` 文件链接），由维护者核对官方原文后提交双语更新 PR。
