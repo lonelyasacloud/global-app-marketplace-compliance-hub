@@ -117,3 +117,11 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before adding or updating content. For t
 - [Apple Developer Program](https://developer.apple.com/programs/)
 - [Google Play Developer Policy Center](https://play.google.com/about/developer-content-policy/)
 - [Google Play User Data policy](https://support.google.com/googleplay/android-developer/answer/10144311)
+
+---
+
+## About LonelyCloud Labs
+
+本项目由 LonelyCloud Labs 发起并维护。
+
+LonelyCloud Labs is an independent software and research lab focused on privacy compliance, regulatory research, and practical software tools.
