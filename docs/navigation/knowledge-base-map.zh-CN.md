@@ -4,8 +4,8 @@ platform: shared
 language: zh-CN
 authority: editorial
 status: current
-kb_checked_at: 2026-12-05
-review_due: 2027-03-05
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [global]
 topics: [navigation, apple, google-play, operations, regions]
 coverage_status: editorial-index
@@ -27,7 +27,7 @@ owner: docs-ops
 - **双端横向对照（4 对）：** [跨平台共性控制总入口](../shared/README.zh-CN.md) · [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
 - **异常处理与时间线：** [拒审响应与申诉手册](../operations/rejection-and-appeals/README.zh-CN.md) · [政策截止日期与预告管理](../operations/deadlines/README.zh-CN.md)
 
-## 2. Apple App Store 核心导航（共 21 对专题）
+## 2. Apple App Store 核心导航（共 23 对专题）
 
 👉 **[进入 Apple App Store 5 大领域完整地图](../apple-app-store/README.zh-CN.md)**
 
@@ -35,7 +35,7 @@ owner: docs-ops
 - **隐私与权限：** [Privacy Manifest](../apple-app-store/privacy/privacy-manifest.zh-CN.md) · [Required Reason API](../apple-app-store/privacy/required-reason-api.zh-CN.md) · [App Privacy Details](../apple-app-store/privacy/app-privacy-details.zh-CN.md) · [ATT 跟踪授权](../apple-app-store/privacy/app-tracking-transparency.zh-CN.md) · [账户删除](../apple-app-store/privacy/account-deletion.zh-CN.md)
 - **商业化与安全：** [App 内购买（IAP）](../apple-app-store/payments/in-app-purchase.zh-CN.md) · [自动续期订阅](../apple-app-store/payments/subscriptions.zh-CN.md) · [外部购买路径](../apple-app-store/payments/external-purchase.zh-CN.md) · [儿童与 UGC](../apple-app-store/safety/children-and-ugc.zh-CN.md) · [年龄分级](../apple-app-store/age-ratings/age-ratings.zh-CN.md) · [地区店面条款](../apple-app-store/regional/terms-and-storefronts.zh-CN.md)
 
-## 3. Google Play 核心导航（共 87 对专题）
+## 3. Google Play 核心导航（共 89 对专题）
 
 👉 **[进入 Google Play 7 大业务域完整地图](../google-play/README.zh-CN.md)**
 

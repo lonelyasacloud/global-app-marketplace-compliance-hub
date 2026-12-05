@@ -16,6 +16,8 @@ Topic pages store authority as a lowercase token: `normative`, `operational`, `r
 | Apple External Purchase | Apple | Normative | Live check 2026-12-05; snapshot context 2026-11-10 | https://developer.apple.com/documentation/storekit/external-purchase |
 | Apple account deletion | Apple | Normative / operational | Live check 2026-12-05; snapshot context 2026-11-10 | https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/ |
 | Apple regional terms and EU storefront changes | Apple | Normative / operational | Live check 2026-12-05; snapshot context 2026-11-10 | https://developer.apple.com/support/apps-in-the-eu |
+| Apple App Store Submitting SDK & minimum OS requirements | Apple | Normative | Live check 2026-12-06 | https://developer.apple.com/app-store/submitting/ |
+| Apple Tax, SaaS attribute & storefront price updates | Apple | Operational / agreement exhibits | Live check 2026-12-06 (2026-11-17 notice & 2026-11-18 Schedule 2/3 Exhibits) | https://developer.apple.com/news/?id=4o5ie73a |
 | Apple App Store Connect Help | Apple | Operational | 2026-11-10 supplied snapshot | https://developer.apple.com/help/app-store-connect/ |
 | Apple China mainland compliance information | Apple | Normative and operational | Rechecked 2026-11-27 | https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/ |
 | Apple China mainland availability statuses | Apple | Operational | Rechecked 2026-11-27 | https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-submission-statuses/ |
@@ -46,6 +48,8 @@ Topic pages store authority as a lowercase token: `normative`, `operational`, `r
 | Android Instant Apps | Google Play | Historical | 2026-10-24 supplied snapshot, Google batch 8; program retired December 2025 | https://support.google.com/googleplay/android-developer/answer/9900182?hl=en |
 | App Security Improvement program | Google Play | Historical campaign record | 2026-10-24 supplied snapshot, Google batch 8 | https://developer.android.com/privacy-and-security/googleplay-asi |
 | Google Play Shorts | Google Play | Operational | 2026-10-24 supplied snapshot, Google batch 8 | https://support.google.com/googleplay/android-developer/answer/18611720?hl=en |
+| Google Play Trader status declaration | Google Play | Normative / operational | Live check 2026-12-06 (deadline 2027-02-01; display 2027-03-01) | https://support.google.com/googleplay/android-developer/answer/17594752?hl=en |
+| Android Developers Blog: Large-screen & foldable game quality | Google Play / Android | Operational blog preview | Live check 2026-12-06 (2026-11-18 post; Apr/Aug 2027 milestones) | https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play |
 | Regional regulators and legislation | Regional | Regulatory | Verify per topic | See each regional document |
 
 ## Status vocabulary

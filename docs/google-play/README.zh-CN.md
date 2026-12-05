@@ -4,8 +4,8 @@ platform: google-play
 language: zh-CN
 authority: editorial
 status: current
-kb_checked_at: 2026-12-05
-review_due: 2027-03-05
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [global]
 topics: [google-play, policy, data-safety, payments, release]
 coverage_status: entry-map
@@ -19,12 +19,12 @@ owner: platform-google
 🌐 **语言 / Language：** [English](README.en-US.md) · 📍 **导航：** [文档目录](../README.zh-CN.md) · [知识库总导航](../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../README.zh-CN.md)
 <!-- kb-nav-end -->
 
-本目录按研发与合规决策路径，将全部 **87 对 Google Play 双语专题**划分为 **7 大业务域**，涵盖强制政策、控制台申报、Android API 实现边界、地区专项计划及历史政策档案。
+本目录按研发与合规决策路径，将全部 **89 对 Google Play 双语专题**划分为 **7 大业务域**，涵盖强制政策、控制台申报、Android API 实现边界、地区专项计划及历史政策档案。
 
 > [!IMPORTANT]
 > 英文官方政策页、Play Console Help 与当前《开发者分发协议》是效力基准；**2027-01-27** 等未来生效预告已在对应专题内与现行规则严格隔离。
 
-## 1. 核心协议、合并版政策与政策中心（6 篇）
+## 1. 核心协议、合并版政策与政策中心（7 篇）
 
 | 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
 | --- | --- | --- | --- | --- | --- |
@@ -34,6 +34,7 @@ owner: platform-google
 | [Google Play 开发者政策中心](google-play-developer-policy-center/google-play-developer-policy-center.zh-CN.md) | `operational` | `current` | `medium` | `2026-10-23` | [English](google-play-developer-policy-center/google-play-developer-policy-center.en-US.md) |
 | [Google Play 政策执行控制总表](google-play-policy-operations/google-play-policy-operations.zh-CN.md) | `operational` | `current` | `medium` | `2026-10-24` | [English](google-play-policy-operations/google-play-policy-operations.en-US.md) |
 | [Google Play Console 服务条款](play-console-terms/play-console-terms.zh-CN.md) | `normative` | `current` | `medium` | `2026-10-22` | [English](play-console-terms/play-console-terms.en-US.md) |
+| [Google Play 交易者身份声明（Trader Status）与全球联系信息公开要求](trader-status-declaration/trader-status-declaration.zh-CN.md) | `normative` | `future-dated` | `high` | `2026-12-06` | [English](trader-status-declaration/trader-status-declaration.en-US.md) |
 
 ## 2. 用户数据、Data Safety、账户删除与 SDK 供应链（9 篇）
 
@@ -108,7 +109,7 @@ owner: platform-google
 | [Google Play 预测市场真钱功能试点](prediction-market-pilot/prediction-market-pilot.zh-CN.md) | `operational` | `current` | `medium` | `2026-10-22` | [English](prediction-market-pilot/prediction-market-pilot.en-US.md) |
 | [Google Play 真钱赌博、游戏与竞赛](real-money-gambling/real-money-gambling.zh-CN.md) | `normative` | `current` | `medium` | `2026-10-23` | [English](real-money-gambling/real-money-gambling.en-US.md) |
 
-## 7. Play Console 运营、提审发布、申诉与生态档案（33 篇）
+## 7. Play Console 运营、提审发布、申诉与生态档案（34 篇）
 
 | 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
 | --- | --- | --- | --- | --- | --- |
@@ -127,6 +128,7 @@ owner: platform-google
 | [Apps Experience 与 revamped Level Up 自愿计划](apps-experience-and-level-up/apps-experience-and-level-up.zh-CN.md) | `operational` | `current` | `medium` | `2026-10-23` | [English](apps-experience-and-level-up/apps-experience-and-level-up.en-US.md) |
 | [Google Play 自定义受众与 Grouping API](custom-audiences-and-grouping-api/custom-audiences-and-grouping-api.zh-CN.md) | `operational` | `current` | `medium` | `2026-10-23` | [English](custom-audiences-and-grouping-api/custom-audiences-and-grouping-api.en-US.md) |
 | [Google Play 执行处置、申诉与 EEA 调解](enforcement-and-appeals/enforcement-and-appeals.zh-CN.md) | `operational` | `current` | `medium` | `2026-10-23` | [English](enforcement-and-appeals/enforcement-and-appeals.en-US.md) |
+| [Google Play 游戏大屏与折叠屏上架质量新规预告（2027 年 4 月](games-foldables-and-large-screens/games-foldables-and-large-screens.zh-CN.md) | `operational` | `future-dated` | `high` | `2026-12-06` | [English](games-foldables-and-large-screens/games-foldables-and-large-screens.en-US.md) |
 | [Google Play 政策公告子链接清单与分析](google-play-announcement-resources/google-play-announcement-resources.zh-CN.md) | `operational` | `current` | `medium` | `2026-10-24` | [English](google-play-announcement-resources/google-play-announcement-resources.en-US.md) |
 | [Google Play 政策公告汇编](google-play-policy-announcements/google-play-policy-announcements.zh-CN.md) | `historical` | `current` | `medium` | `2026-10-24` | [English](google-play-policy-announcements/google-play-policy-announcements.en-US.md) |
 | [Google Play 政策档案与历史版本索引](google-play-policy-archive/google-play-policy-archive.zh-CN.md) | `historical` | `current` | `medium` | `2026-10-22` | [English](google-play-policy-archive/google-play-policy-archive.en-US.md) |

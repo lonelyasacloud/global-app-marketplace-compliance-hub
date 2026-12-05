@@ -4,7 +4,7 @@ platform: apple
 language: zh-CN
 authority: operational
 status: current
-kb_checked_at: 2026-11-09
+kb_checked_at: 2026-12-06
 review_due: 2027-02-09
 regions: [global]
 topics: [review, metadata, privacy, payments, age-rating, submission]
@@ -22,7 +22,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-11-09` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/news/?id=yxkh08us)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/news/?id=yxkh08us)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
@@ -32,7 +32,7 @@ owner: platform-apple
 
 ## A. 包体与运行
 
-- [ ] 当前构建在目标设备和系统版本上完成真实设备测试；无崩溃、阻塞缺陷、占位内容或空页面。
+- [ ] 当前构建在目标设备和系统版本上完成真实设备测试；无崩溃、阻塞缺陷、占位内容或空页面。现行上传门槛为 26 SDK 与最低 iOS 13；**自 2027 年 4 月起，上传至 App Store Connect 的 iOS/iPadOS 构建须使用 27 SDK 或更高版本且最低目标系统提高至 iOS 15**（见[SDK 与最低目标系统要求](sdk-and-os-requirements.zh-CN.md)）。
 - [ ] 登录、核心流程、付费内容和必要后端服务在审核期间均可用。
 - [ ] 提交的构建与元数据对应；新功能和重大变化已在审核备注中写明位置和步骤。
 - [ ] 若需要特定硬件、区域、账号、二维码、网络或配置，提供可复现方式和必要证据。
@@ -64,6 +64,7 @@ owner: platform-apple
 - [ ] **地区敏感：** 外部支付、外链和替代分发只在适用店面、平台和授权范围启用；对应协议已接受。
 - [ ] 订阅页清楚列出价格、周期、试用、自动续订、权益和取消方式；获得已付费权益不需要额外无关任务。
 - [ ] **地区敏感：** 若在台湾 iOS/iPadOS 店面销售标准 IAP 或付费 App，按 2026-10-31 起 26% 的费率复核收入、税务和结算记录。不要把该调整外推到其他店面。见[台湾店面公告](https://developer.apple.com/news/?id=w9mxlhek)和[许可协议摘要](../developer-program/license-agreement.zh-CN.md)。
+- [ ] **2026-11 / 2027-01 税务与价格核查：** 核对 2026-12-03 自动均衡更新后的店面价格，并在 2027-01-01 加州销售税生效前在 Pricing and Availability 核对适用类别的 `SaaS` 税务属性。见[税务、SaaS 属性与价格更新](../payments/tax-and-price-updates.zh-CN.md)。
 - [ ] 若提供自动续期订阅，确认 App Store Connect 的多席位购买、Apple Business Manager 与 Apple School Manager 组织购买、群组席位分配和移除，以及沙盒测试。不提供时，核对是否应关闭对应渠道。见[企业与学校订阅公告](https://developer.apple.com/news/?id=yfo21au)。
 - [ ] **仅在启用时：** 订阅挽留信息的文案准确、相关且适合所有受众；不得写具体价格或折扣、强迫性或无法验证的结果。图片和优惠与订阅资格、地区设置一致，并提交审核。见[挽留信息公告](https://developer.apple.com/news/?id=fk9ps3gv)。
 - [ ] **地区敏感：** 金融、医疗、VPN、赌博、加密资产、募款等受监管业务具备相应主体资格、许可、地理限制和证明文件。

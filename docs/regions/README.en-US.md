@@ -4,8 +4,8 @@ platform: regional
 language: en-US
 authority: editorial
 status: current
-kb_checked_at: 2026-12-05
-review_due: 2027-03-05
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [EU, US, CN, BR, global]
 topics: [regions, storefront, legal, payments, distribution]
 coverage_status: entry-map

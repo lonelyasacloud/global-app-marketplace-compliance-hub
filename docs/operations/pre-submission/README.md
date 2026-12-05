@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [提交前快速检查](quick-check.zh-CN.md) | [Pre-submission Quick Check](quick-check.en-US.md) | `operational` | `current` | `2026-11-26` |
+| [提交前快速检查](quick-check.zh-CN.md) | [Pre-submission Quick Check](quick-check.en-US.md) | `operational` | `current` | `2026-12-06` |

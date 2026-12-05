@@ -17,8 +17,8 @@ import normalize_github_ux  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
-CHECKED_DATE = "2026-12-05"
-REVIEW_DUE = "2027-03-05"
+CHECKED_DATE = "2026-12-06"
+REVIEW_DUE = "2027-03-06"
 
 APPLE_GROUPS = [
     (
@@ -63,6 +63,7 @@ GOOGLE_GROUPS = [
             "developer-program-policy",
             "google-play-developer-policy-center",
             "play-console-terms",
+            "trader-status-declaration",
             "app-policy-scope-intake",
             "google-play-policy-operations",
         },

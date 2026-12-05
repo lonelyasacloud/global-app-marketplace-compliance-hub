@@ -4,8 +4,8 @@ platform: apple
 language: en-US
 authority: editorial
 status: current
-kb_checked_at: 2026-12-05
-review_due: 2027-03-05
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [global]
 topics: [apple, app-review, privacy, payments, regional]
 coverage_status: entry-map
@@ -19,7 +19,7 @@ owner: platform-apple
 🌐 **Language:** [简体中文](README.zh-CN.md) · 📍 **Navigate:** [Docs Index](../README.en-US.md) · [Knowledge-Base Map](../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../README.en-US.md)
 <!-- kb-nav-end -->
 
-This directory organizes all **21 paired bilingual Apple topics** across **5 compliance domains** covering App Review Guidelines, privacy manifests, StoreKit/billing, child safety, and submission workflows.
+This directory organizes all **23 paired bilingual Apple topics** across **5 compliance domains** covering App Review Guidelines, privacy manifests, StoreKit/billing, child safety, and submission workflows.
 
 > [!IMPORTANT]
 > Live English Apple documentation and the current Apple Developer Program License Agreement control. For China mainland ICP filing rules and community-recorded support boundaries, see [Apple China Mainland Distribution](../regions/china/apple-app-store-release.en-US.md).
@@ -50,6 +50,7 @@ This directory organizes all **21 paired bilingual Apple topics** across **5 com
 | [External Purchase and Alternative Payment Paths](payments/external-purchase.en-US.md) | `normative` | `partial` | `high` | `2026-12-05` | [简体中文](payments/external-purchase.zh-CN.md) |
 | [In-App Purchase](payments/in-app-purchase.en-US.md) | `normative` | `current` | `high` | `2026-12-05` | [简体中文](payments/in-app-purchase.zh-CN.md) |
 | [Auto-Renewable Subscriptions](payments/subscriptions.en-US.md) | `normative` | `current` | `high` | `2026-12-05` | [简体中文](payments/subscriptions.zh-CN.md) |
+| [App Store Tax, SaaS Attribute & Storefront Price Updates (Nov 2026 Notice & Jan 2027 California Tax)](payments/tax-and-price-updates.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](payments/tax-and-price-updates.zh-CN.md) |
 
 ## 4. Content Safety, Age Ratings & Regional Storefronts
 
@@ -64,10 +65,11 @@ This directory organizes all **21 paired bilingual Apple topics** across **5 com
 | Topic | Authority | Status | Risk | Checked | 中文对照 |
 | --- | --- | --- | --- | --- | --- |
 | [Community Evidence and Failure Patterns](community-evidence/community-evidence.en-US.md) | `community` | `current` | `medium` | `2026-11-09` | [简体中文](community-evidence/community-evidence.zh-CN.md) |
-| [Developer Program License Agreement Summary](developer-program/license-agreement.en-US.md) | `operational` | `current` | `medium` | `2026-11-09` | [简体中文](developer-program/license-agreement.zh-CN.md) |
+| [Developer Program License Agreement Summary](developer-program/license-agreement.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](developer-program/license-agreement.zh-CN.md) |
 | [News Body Links and Target-Page Analysis](news/news-link-targets.en-US.md) | `operational` | `partial` | `medium` | `2026-11-09` | [简体中文](news/news-link-targets.zh-CN.md) |
-| [Apple Developer News Index](news/news-rss-index.en-US.md) | `operational` | `partial` | `medium` | `2026-11-09` | [简体中文](news/news-rss-index.zh-CN.md) |
-| [Pre-submission Checklist](pre-submission/submission-checklist.en-US.md) | `operational` | `current` | `medium` | `2026-11-09` | [简体中文](pre-submission/submission-checklist.zh-CN.md) |
+| [Apple Developer News Index](news/news-rss-index.en-US.md) | `operational` | `partial` | `medium` | `2026-12-06` | [简体中文](news/news-rss-index.zh-CN.md) |
+| [App Store Submission SDK & Minimum OS Target Requirements (April 2027 Update)](pre-submission/sdk-and-os-requirements.en-US.md) | `normative` | `future-dated` | `high` | `2026-12-06` | [简体中文](pre-submission/sdk-and-os-requirements.zh-CN.md) |
+| [Pre-submission Checklist](pre-submission/submission-checklist.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](pre-submission/submission-checklist.zh-CN.md) |
 | [Review Materials, Submission Objects, and Timing](review-workflow/review-workflow.en-US.md) | `operational` | `current` | `medium` | `2026-11-09` | [简体中文](review-workflow/review-workflow.zh-CN.md) |
 
 ## Official Portals

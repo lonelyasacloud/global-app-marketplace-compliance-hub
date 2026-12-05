@@ -4,7 +4,7 @@ platform: shared
 language: zh-CN
 authority: operational
 status: current
-kb_checked_at: 2026-11-26
+kb_checked_at: 2026-12-06
 review_due: 2027-02-26
 regions: [global]
 topics: [pre-submission, quick-check]
@@ -22,7 +22,7 @@ owner: release
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-11-26` · **下次复核：** `2027-02-26` · **官方入口：** [主来源](https://developer.apple.com/app-store/review/guidelines/)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-26` · **官方入口：** [主来源](https://developer.apple.com/app-store/review/guidelines/)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
@@ -42,8 +42,8 @@ owner: release
 ## Apple 重点
 
 - [ ] App Review Information 包含核心用途、测试账号、特殊硬件、地区和复现步骤。
-- [ ] Privacy Manifest、Required Reason API、第三方 SDK 清单已检查。
-- [ ] ATT、登录、账户删除、IAP、订阅和外部购买规则按适用店面核对。
+- [ ] Privacy Manifest、Required Reason API、第三方 SDK 清单，以及[构建 SDK 与最低目标系统门槛](../../apple-app-store/pre-submission/sdk-and-os-requirements.zh-CN.md)（现行 iOS 13 / 26 SDK；2027-04 起 iOS 15 / 27 SDK）已检查。
+- [ ] ATT、登录、账户删除、IAP、订阅、外部购买及[税务类别/SaaS 属性](../../apple-app-store/payments/tax-and-price-updates.zh-CN.md)按适用店面核对。
 - [ ] 年龄分级、儿童、UGC、健康、金融、VPN、赌博和其他受监管能力有证明材料。
 - [ ] 截图、预览、素材、名称、描述和价格与当前版本一致。
 - [ ] 如果选择中国大陆店面，已核对 ICP 备案/许可适用性与 App Store Connect 当前合规状态；无自有联网功能且仅调用 IAP 的社区例外记录只能作为个案支持路径，不能替代正式备案。
@@ -54,7 +54,7 @@ owner: release
 - [ ] SMS、通话记录、联系人、位置、照片/视频、无障碍和其他敏感权限已完成资格与申报核对。
 - [ ] Target API、Play Billing、内容分级、目标受众和 Families 要求已核对。
 - [ ] 新个人开发者账号的测试轨道和持续时间要求已核验。
-- [ ] Play Console 中的 App content、政策声明和发布轨道状态已记录。
+- [ ] Play Console 中的 App content、政策声明、发布轨道状态，以及 **[2027-02-01 前必填的交易者身份声明（Trader Status）](../../google-play/trader-status-declaration/trader-status-declaration.zh-CN.md)**（特别注意个人 Trader 账号自 2027-03-01 起全球公开电话与地址）已核验；游戏类产品已纳入[大屏与折叠屏截图/Tier 3 排期](../../google-play/games-foldables-and-large-screens/games-foldables-and-large-screens.zh-CN.md)。
 
 ## 证据记录
 

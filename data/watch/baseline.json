@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T16:06:02Z",
+  "updated_at": "2026-12-05T16:53:41Z",
   "note": "Run `python3 scripts/watch_upstream.py --update-baseline` in a network-enabled environment after human verification of upstream changes to advance fingerprints.",
   "entries": {
     "apple.developer-news-rss": {
       "kind": "rss",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "seen_guids": [
         "https://developer.apple.com/news/?id=asa-winners-2026",
         "https://developer.apple.com/news/?id=4o5ie73a",
@@ -32,7 +32,7 @@
     },
     "apple.app-review-guidelines": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "e5215388016d2323bef32ed0631c7ba77294768782647c723d8af0b5d38cb93a",
       "declared_date": "October 16, 2026",
       "final_url": "https://developer.apple.com/app-store/review/guidelines/",
@@ -40,7 +40,7 @@
     },
     "apple.privacy-manifest": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "602c0268d468aa6783b8cff63f039807fd823dd58f68df3054f16058a6eb48cd",
       "declared_date": null,
       "final_url": "https://developer.apple.com/documentation/bundleresources/adding-a-privacy-manifest-to-your-app-or-third-party-sdk",
@@ -48,7 +48,7 @@
     },
     "apple.third-party-sdk-requirements": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "c6b04c6e1c336227ce4d160c02149cf112dfb9770c0014dc1390b8f011c243a6",
       "declared_date": null,
       "final_url": "https://developer.apple.com/support/third-party-SDK-requirements/",
@@ -56,7 +56,7 @@
     },
     "apple.app-privacy-details": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "0dad486e78e4a6f443213f7aa7ff1bd36446f901d19d1d5df6183021e6c3114b",
       "declared_date": null,
       "final_url": "https://developer.apple.com/app-store/app-privacy-details/",
@@ -64,7 +64,7 @@
     },
     "apple.user-privacy-att": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "8cf8df1d31756b4d43c66e3aa73468d8f0d5ffb04099cdd21473ffc100c77ca1",
       "declared_date": null,
       "final_url": "https://developer.apple.com/app-store/user-privacy-and-data-use/",
@@ -72,7 +72,7 @@
     },
     "apple.account-deletion": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "285136cedd046fd54a4c55c60f4ac8f8bbc4249016d37a18de8b126eb3d78bcf",
       "declared_date": null,
       "final_url": "https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/",
@@ -80,7 +80,7 @@
     },
     "apple.apps-in-the-eu": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "95fb44c7bfa7878e515c9f2d78c26f86d1d8e5f920ab1d473fed590401af983e",
       "declared_date": "August 18, 2026",
       "final_url": "https://developer.apple.com/support/apps-in-the-eu",
@@ -88,7 +88,7 @@
     },
     "apple.asc-compliance-info": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "f8084ff3ac264c4efa926199fa55edf0742bcf4b50c8ce609775561110c8bcb2",
       "declared_date": null,
       "final_url": "https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/",
@@ -96,7 +96,7 @@
     },
     "apple.asc-release-notes": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "4c41a25cf7e2e81b33d4b49babebcebef87c4e22623efb3efbd78c15f9493948",
       "declared_date": null,
       "final_url": "https://developer.apple.com/help/app-store-connect/release-notes/",
@@ -104,7 +104,7 @@
     },
     "google-play.policy-announcements": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "691e289bedf91f83d4e48c9176266db96bc9773236d832432f90362a57c9db64",
       "declared_date": "December 16, 2020",
       "final_url": "https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en",
@@ -112,7 +112,7 @@
     },
     "google-play.policy-deadlines": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "0dd0b28386d067d8a0ee334e59f22fc832079e7a048665686b089cdda746d804",
       "declared_date": null,
       "final_url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en",
@@ -120,7 +120,7 @@
     },
     "google-play.consolidated-policy": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "3a9e2db932a0bb6d3cb59753f0050d81158961c99d6a6718ed06af02475fda59",
       "declared_date": null,
       "final_url": "https://play.google/developer-content-policy/",
@@ -128,7 +128,7 @@
     },
     "google-play.user-data": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "64c926e2b6752bb7bc1a3e19025917a9ab58899fc76851cb516e79983a2e5a30",
       "declared_date": null,
       "final_url": "https://support.google.com/googleplay/android-developer/answer/10144311?hl=en",
@@ -136,7 +136,7 @@
     },
     "google-play.data-safety": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "457b0f7757594ec909b83f7f16b2894d3ffe759461d9a79958548b867c47e26a",
       "declared_date": null,
       "final_url": "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en",
@@ -144,7 +144,7 @@
     },
     "google-play.payments": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "02cf481c76bf2ed151baf05b9797d148ea98484d0f2d00cb6c7074d554d6b137",
       "declared_date": null,
       "final_url": "https://support.google.com/googleplay/android-developer/answer/9858738?hl=en",
@@ -152,7 +152,7 @@
     },
     "google-play.sensitive-permissions": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "3cc5a91095de8a2c2d0c02be6dfc0e3aa2e34cd453dfcbdd4fdaea3ba469e6eb",
       "declared_date": "January 27, 2027",
       "final_url": "https://support.google.com/googleplay/android-developer/answer/16558241?hl=en",
@@ -160,7 +160,7 @@
     },
     "google-play.target-api": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "bf4bfcb024217e7976072f6df503e2ca1a7d22a98fc6f1f4d28479c8307c6d22",
       "declared_date": null,
       "final_url": "https://support.google.com/googleplay/android-developer/answer/16561298?hl=en",
@@ -168,7 +168,7 @@
     },
     "google-play.account-deletion": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "eb45344dea802179cf09ee81b82284ebfad329d6eae21faa6cccdd3be27690f3",
       "declared_date": null,
       "final_url": "https://support.google.com/googleplay/android-developer/answer/13327111?hl=en",
@@ -176,7 +176,7 @@
     },
     "google-play.eea-conditions": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "669a02e51793c38f38e50680554424f18cf1ad25eefa382aa0f718e802fbd3ad",
       "declared_date": null,
       "final_url": "https://support.google.com/googleplay/android-developer/answer/14659200?hl=en",
@@ -184,10 +184,63 @@
     },
     "google-play.us-external-links": {
       "kind": "html_fingerprint",
-      "checked_at": "2026-12-05T16:06:02Z",
+      "checked_at": "2026-12-05T16:53:41Z",
       "content_hash": "8b726a7de5237b3233bef613fbf7abf318eb5d69e1db7844b60db281eea1ed3f",
       "declared_date": null,
       "final_url": "https://support.google.com/googleplay/android-developer/answer/15582165?hl=en",
+      "consecutive_failures": 0
+    },
+    "apple.submitting": {
+      "kind": "html_fingerprint",
+      "checked_at": "2026-12-05T16:53:41Z",
+      "content_hash": "da4235351dbfc388b72e390dce414ade43e6e135669665bdc254bf9f7813dd93",
+      "declared_date": null,
+      "final_url": "https://developer.apple.com/app-store/submitting/",
+      "consecutive_failures": 0
+    },
+    "apple.upcoming-requirements": {
+      "kind": "html_fingerprint",
+      "checked_at": "2026-12-05T16:53:41Z",
+      "content_hash": "e101c924e3309b3d8440b78b4d48efebef65bc1331afec4ceaf79e83e01d93de",
+      "declared_date": null,
+      "final_url": "https://developer.apple.com/support/upcoming-requirements/",
+      "consecutive_failures": 0
+    },
+    "apple.license-agreement-terms": {
+      "kind": "html_fingerprint",
+      "checked_at": "2026-12-05T16:53:41Z",
+      "content_hash": "a39bba288a7a64933f3449d998a4aca0b89cbc372c9440c4662f22c00385aad0",
+      "declared_date": "October 1, 2026",
+      "final_url": "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/",
+      "consecutive_failures": 0
+    },
+    "android.developers-blog-feed": {
+      "kind": "rss",
+      "checked_at": "2026-12-05T16:53:41Z",
+      "seen_guids": [
+        "tag:developer.android.com,2026-12-04:/blog/posts/the-first-beta-of-android-18",
+        "tag:developer.android.com,2026-11-19:/blog/posts/android-developer-verification-2027",
+        "tag:developer.android.com,2026-11-18:/blog/posts/google-play-adaptive-quality-standards",
+        "tag:developer.android.com,2026-11-18:/blog/posts/elevating-game-quality-foldables-large-screens-google-play",
+        "tag:developer.android.com,2026-11-16:/blog/posts/beyond-the-app-google-play-buyer-reach",
+        "tag:developer.android.com,2026-11-04:/blog/posts/build-for-every-screen-jetpack-compose-updates"
+      ],
+      "consecutive_failures": 0
+    },
+    "android.distribute-play-policies": {
+      "kind": "html_fingerprint",
+      "checked_at": "2026-12-05T16:53:41Z",
+      "content_hash": "eb5749adfbaa76b0edbf935005c63ce29e0d6bad3f659da30cc4db3f3e4193c8",
+      "declared_date": null,
+      "final_url": "https://developer.android.com/distribute/play-policies",
+      "consecutive_failures": 0
+    },
+    "google-play.trader-declaration": {
+      "kind": "html_fingerprint",
+      "checked_at": "2026-12-05T16:53:41Z",
+      "content_hash": "b8228cac0041d9dafdd3e572b69aa9165627198db2fc4fc244d9e1d7017ccc69",
+      "declared_date": "March 1, 2027",
+      "final_url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en",
       "consecutive_failures": 0
     }
   }

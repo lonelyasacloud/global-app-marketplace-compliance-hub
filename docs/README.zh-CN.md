@@ -4,8 +4,8 @@ platform: shared
 language: zh-CN
 authority: editorial
 status: current
-kb_checked_at: 2026-12-05
-review_due: 2027-03-05
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [global]
 topics: [navigation, bilingual, coverage, operations]
 coverage_status: editorial-index
@@ -26,8 +26,8 @@ owner: docs-ops
 | 目录模块 | 内容说明 | 专题规模 |
 | --- | --- | ---: |
 | [navigation/](navigation/knowledge-base-map.zh-CN.md) | 双语知识库全景导航地图 | 全景入口 |
-| [apple-app-store/](apple-app-store/README.zh-CN.md) | Apple App Store 5 大合规域专题全集 | 21 对 |
-| [google-play/](google-play/README.zh-CN.md) | Google Play 7 大业务域专题全集 | 87 对 |
+| [apple-app-store/](apple-app-store/README.zh-CN.md) | Apple App Store 5 大合规域专题全集 | 23 对 |
+| [google-play/](google-play/README.zh-CN.md) | Google Play 7 大业务域专题全集 | 89 对 |
 | [shared/](shared/README.zh-CN.md) | 跨平台共性控制与双端横向对照矩阵 | 4 对 |
 | [regions/](regions/README.zh-CN.md) | 中国大陆、欧盟、美国、巴西上架合规地图 | 4 对 |
 | [operations/](operations/README.md) | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [截止日期](operations/deadlines/README.zh-CN.md) · [拒审与申诉](operations/rejection-and-appeals/README.zh-CN.md) | 3 组 |

@@ -4,8 +4,8 @@ platform: shared
 language: en-US
 authority: editorial
 status: current
-kb_checked_at: 2026-12-05
-review_due: 2027-03-05
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [global]
 topics: [shared, privacy, account, ugc, sdk, payments]
 coverage_status: entry-map

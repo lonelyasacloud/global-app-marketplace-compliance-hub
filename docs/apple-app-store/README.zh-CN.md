@@ -4,8 +4,8 @@ platform: apple
 language: zh-CN
 authority: editorial
 status: current
-kb_checked_at: 2026-12-05
-review_due: 2027-03-05
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [global]
 topics: [apple, app-review, privacy, payments, regional]
 coverage_status: entry-map
@@ -19,7 +19,7 @@ owner: platform-apple
 🌐 **语言 / Language：** [English](README.en-US.md) · 📍 **导航：** [文档目录](../README.zh-CN.md) · [知识库总导航](../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../README.zh-CN.md)
 <!-- kb-nav-end -->
 
-本目录按 **5 大合规领域** 收录 Apple App Review、App Store Connect、隐私清单、内购订阅、儿童/UGC 及地区店面条款的全部 **21 对双语专题**。
+本目录按 **5 大合规领域** 收录 Apple App Review、App Store Connect、隐私清单、内购订阅、儿童/UGC 及地区店面条款的全部 **23 对双语专题**。
 
 > [!IMPORTANT]
 > 英文官方页面与当前《Apple Developer Program 许可协议》是效力基准；中国大陆上架的 ICP 备案要求与社区个案记录另见 [Apple 中国大陆上架专题](../regions/china/apple-app-store-release.zh-CN.md)。
@@ -50,6 +50,7 @@ owner: platform-apple
 | [外部购买与替代支付路径](payments/external-purchase.zh-CN.md) | `normative` | `partial` | `high` | `2026-12-05` | [English](payments/external-purchase.en-US.md) |
 | [In-App Purchase（App 内购买项目）](payments/in-app-purchase.zh-CN.md) | `normative` | `current` | `high` | `2026-12-05` | [English](payments/in-app-purchase.en-US.md) |
 | [自动续期订阅](payments/subscriptions.zh-CN.md) | `normative` | `current` | `high` | `2026-12-05` | [English](payments/subscriptions.en-US.md) |
+| [App Store 税务、SaaS 属性与店面价格更新（2026-11 公告与 2027-01 加州税改）](payments/tax-and-price-updates.zh-CN.md) | `operational` | `current` | `high` | `2026-12-06` | [English](payments/tax-and-price-updates.en-US.md) |
 
 ## 4. 内容安全、年龄分级与地区店面条款
 
@@ -64,10 +65,11 @@ owner: platform-apple
 | 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
 | --- | --- | --- | --- | --- | --- |
 | [社区经验与故障模式](community-evidence/community-evidence.zh-CN.md) | `community` | `current` | `medium` | `2026-11-09` | [English](community-evidence/community-evidence.en-US.md) |
-| [Developer Program 许可协议摘要](developer-program/license-agreement.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-09` | [English](developer-program/license-agreement.en-US.md) |
+| [Developer Program 许可协议摘要](developer-program/license-agreement.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](developer-program/license-agreement.en-US.md) |
 | [新闻公告直链与目标页分析](news/news-link-targets.zh-CN.md) | `operational` | `partial` | `medium` | `2026-11-09` | [English](news/news-link-targets.en-US.md) |
-| [Apple Developer News 索引](news/news-rss-index.zh-CN.md) | `operational` | `partial` | `medium` | `2026-11-09` | [English](news/news-rss-index.en-US.md) |
-| [上架前检查清单](pre-submission/submission-checklist.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-09` | [English](pre-submission/submission-checklist.en-US.md) |
+| [Apple Developer News 索引](news/news-rss-index.zh-CN.md) | `operational` | `partial` | `medium` | `2026-12-06` | [English](news/news-rss-index.en-US.md) |
+| [App Store 提交构建的 SDK 与最低目标系统要求（2027 年 4 月新门槛）](pre-submission/sdk-and-os-requirements.zh-CN.md) | `normative` | `future-dated` | `high` | `2026-12-06` | [English](pre-submission/sdk-and-os-requirements.en-US.md) |
+| [上架前检查清单](pre-submission/submission-checklist.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](pre-submission/submission-checklist.en-US.md) |
 | [审核材料、提交对象与时间](review-workflow/review-workflow.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-09` | [English](review-workflow/review-workflow.en-US.md) |
 
 ## 官方直达入口

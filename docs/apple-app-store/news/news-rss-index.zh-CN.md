@@ -4,7 +4,7 @@ platform: apple
 language: zh-CN
 authority: operational
 status: partial
-kb_checked_at: 2026-11-09
+kb_checked_at: 2026-12-06
 review_due: 2027-02-09
 regions: [global]
 topics: [news, change-history, deadlines, review]
@@ -22,7 +22,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `partial` · **核查日：** `2026-11-09` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/news/)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `partial` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/news/)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
@@ -66,13 +66,14 @@ owner: platform-apple
 
 | 日期 | 优先级 | 新闻 | 摘要 | 适用提示 |
 | --- | --- | --- | --- | --- |
+| 2026-11-17 | P1 — 税务与店面价格 | [App、App 内购买项目和订阅的税务和价格更新](https://developer.apple.com/cn/news/?id=4o5ie73a) · [English](https://developer.apple.com/news/?id=4o5ie73a) | 博茨瓦纳、喀麦隆、科特迪瓦、卢旺达收益按新税率调整；英文 Schedule 2/3 附录于 2026-11-18 更新；新增 `SaaS` 税务属性且自 2027-01-01 起加州征收销售和使用税；2026-12-03 起五国未设为基准店面的一次性价格更新（自动续期订阅与手动定价不变）。 | 核对 App Store Connect 现行价格、税务类别与 `SaaS` 属性，并确认商务模块协议状态。详见[税务、SaaS 属性与价格更新](../payments/tax-and-price-updates.zh-CN.md)。 |
 | 2026-11-02 | P1 — 年龄分级新字段 | [Upcoming: New age rating content descriptors in App Store Connect](https://developer.apple.com/news/?id=yxkh08us) | 自 2026-11-16 起，年龄分级问卷新增“共享位置”和“约会与恋爱关系”声明。所有 App 须在 2027-01-12 前完成。包含约会与恋爱关系的 App 最低分级为 18+。巴西对共享位置要求 A16，对约会与恋爱关系要求 A18。本行只有英文公告 URL，中文是编辑摘要。 | 在下一次提交或修改年龄分级问卷时补答。现在就盘点实时位置共享、真人约会和带性或恋爱内容的虚拟伴侣。详见[年龄分级](../age-ratings/age-ratings.zh-CN.md)。 |
 | 2026-10-16 | P1 — 规则更新 | [Updated App Review Guidelines are now available](https://developer.apple.com/news/?id=92th7e5i) | 更新涉及用户生成内容与 AI 内容、App Store 创意素材、隐藏功能、外部购买链接，以及人口贩卖或儿童剥削相关处置。本行只有英文公告 URL，中文是编辑摘要。 | 英文指南是当前规则基线。中文指南仍待 Apple 翻译更新。见[审核指南摘要](../app-review-guidelines/guidelines-summary.zh-CN.md)。 |
 | 2026-10-16 | P1 — 执法风险 | [Strengthening App Review Guidelines against nonconsensual intimate imagery and bait-and-switch apps](https://developer.apple.com/news/?id=vvzx6cul) | 公告强调必须主动防止和移除非自愿私密影像，包括 AI 生成内容。审核通过后才启用未申报的有害功能属于 bait-and-switch。相关违规可能导致下架、移出开发者计划或禁止替代分发。本行只有英文公告 URL，中文是编辑摘要。 | 与 2026-10-16 指南更新并读。一篇说明执行风险，一篇定位正式条款。重点看指南 1.2、2.5.19 和第 5 节。 |
 | 2026-10-13 | P1 — 当前协议 | [更新后的《Apple Developer Program 许可协议》现已发布](https://developer.apple.com/cn/news/?id=17mwd36z) · [English](https://developer.apple.com/news/?id=17mwd36z) | 修订了 Apple 软件和服务的安全要求、Live Assistance API、App Replacement Entitlement、CarPlay 与 Apple HomeView 小组件、订阅多席位购买，以及税务数据的报告和使用范围。 | 计划管理员应检查并接受新条款。使用相关 API、CarPlay、小组件或机构订阅的团队应逐项核对。协议摘要见[许可协议](../developer-program/license-agreement.zh-CN.md)。快照中的 `/cn/` 协议页在 2026-11-09 显示英文正文。 |
 | 2026-10-05 | P1 — 提交要求 | [为 iPhone Duo 准备并提交你的 App](https://developer.apple.com/cn/news/?id=kkphp5qo) · [English](https://developer.apple.com/news/?id=kkphp5qo) | 使用 Xcode 27.1 重新构建并检查设备姿态和方向。更新产品页素材。可提前提交优化版截图。从 2027 年 4 月起，提交的 App 和游戏需包含 iPhone Duo 截图。 | 影响提交包、截图资产和兼容性测试计划。把素材迁移安排在 2027-04 之前。 |
 | 2026-10-05 | P1 — 素材政策 | [借助 App Store 上的全新素材展示你的 App](https://developer.apple.com/cn/news/?id=ljpl7kyn) · [English](https://developer.apple.com/news/?id=ljpl7kyn) | App Store 新增产品页顶部和搜索结果创意素材。可用 App Store Connect 素材库统一管理，并在提交前预览不同设备、方向和深色模式。 | 创意素材须与 App 内容、品牌和功能保持准确一致，并遵守指南 2.3.14。 |
-| 2026-09-09 | P1 — SDK 截止日期 | [App Store 现已接受适用于最新版操作系统的 App 和游戏提交](https://developer.apple.com/cn/news/?id=k1mtkt1k) · [English](https://developer.apple.com/news/?id=k1mtkt1k) | 可以提交针对 iOS 27 等新系统的 App。自 2027 年 4 月起，iOS、iPadOS、tvOS、visionOS 和 watchOS 提交需分别使用 27 系列 SDK 或更新版本。 | 把 SDK 最低版本列入发布流水线门禁，并同步升级 CI 和 Xcode。 |
+| 2026-09-09 | P1 — SDK 截止日期 | [App Store 现已接受适用于最新版操作系统的 App 和游戏提交](https://developer.apple.com/cn/news/?id=k1mtkt1k) · [English](https://developer.apple.com/news/?id=k1mtkt1k) | 可以提交针对 iOS 27 等新系统的 App。自 2027 年 4 月起，iOS、iPadOS、tvOS、visionOS 和 watchOS 提交需分别使用 27 系列 SDK 或更新版本；**另据 [Submitting 页](https://developer.apple.com/app-store/submitting/)（2026-12-06 核对），2027 年 4 月起上传的 iOS/iPadOS App 最低目标系统还须提高至 iOS 15 或更高版本**。 | 把 27 SDK 与 `iOS 15` 最低目标系统一并纳入发布流水线排期。详见[SDK 与最低系统要求](../pre-submission/sdk-and-os-requirements.zh-CN.md)。 |
 | 2026-07-09 | P1 — 年龄问卷 | [年龄分级调查问卷现在包含社交媒体问题](https://developer.apple.com/cn/news/?id=tlur8uvi) · [English](https://developer.apple.com/news/?id=tlur8uvi) | 年龄问卷新增社交媒体功能问题。是否属于社交媒体，按对 UGC 的发现、传播和互动能力判断，而不是按 App 类别。未满 13 岁禁用社交功能，会影响该年龄段的“时间额度”分类。 | 自 2026 年 9 月起，提交新 App、更新或替代分发公证时需要回答。见[年龄分级](../age-ratings/age-ratings.zh-CN.md)。 |
 
 ## P2 — 条件适用

@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: editorial
 status: current
-kb_checked_at: 2026-12-05
-review_due: 2027-03-05
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [global]
 topics: [google-play, policy, data-safety, payments, release]
 coverage_status: entry-map
@@ -19,12 +19,12 @@ owner: platform-google
 🌐 **Language:** [简体中文](README.zh-CN.md) · 📍 **Navigate:** [Docs Index](../README.en-US.md) · [Knowledge-Base Map](../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../README.en-US.md)
 <!-- kb-nav-end -->
 
-This directory organizes all **87 paired bilingual Google Play topics** into **7 engineering and compliance domains**, separating binding Developer Program Policies from operational Console workflows, Android SDK notes, future previews, and historical archives.
+This directory organizes all **89 paired bilingual Google Play topics** into **7 engineering and compliance domains**, separating binding Developer Program Policies from operational Console workflows, Android SDK notes, future previews, and historical archives.
 
 > [!IMPORTANT]
 > Live English Google Play policies, Play Console Help, and the Developer Distribution Agreement control. Future-dated previews (such as **2027-01-27** permission changes) are kept strictly separate from current obligations.
 
-## 1. Core Agreements, Consolidated Policy & Policy Center (6 topics)
+## 1. Core Agreements, Consolidated Policy & Policy Center (7 topics)
 
 | Topic | Authority | Status | Risk | Checked | 中文对照 |
 | --- | --- | --- | --- | --- | --- |
@@ -34,6 +34,7 @@ This directory organizes all **87 paired bilingual Google Play topics** into **7
 | [Google Play Developer Policy Center](google-play-developer-policy-center/google-play-developer-policy-center.en-US.md) | `operational` | `current` | `medium` | `2026-10-23` | [简体中文](google-play-developer-policy-center/google-play-developer-policy-center.zh-CN.md) |
 | [Google Play Policy Operations Control Register](google-play-policy-operations/google-play-policy-operations.en-US.md) | `operational` | `current` | `medium` | `2026-10-24` | [简体中文](google-play-policy-operations/google-play-policy-operations.zh-CN.md) |
 | [Google Play Console Terms of Service](play-console-terms/play-console-terms.en-US.md) | `normative` | `current` | `medium` | `2026-10-22` | [简体中文](play-console-terms/play-console-terms.zh-CN.md) |
+| [Google Play Trader Status Declaration & Global Contact Disclosure](trader-status-declaration/trader-status-declaration.en-US.md) | `normative` | `future-dated` | `high` | `2026-12-06` | [简体中文](trader-status-declaration/trader-status-declaration.zh-CN.md) |
 
 ## 2. User Data, Data Safety, Account Deletion & SDK Supply Chain (9 topics)
 
@@ -108,7 +109,7 @@ This directory organizes all **87 paired bilingual Google Play topics** into **7
 | [Google Play Prediction Market Real-Money Pilot](prediction-market-pilot/prediction-market-pilot.en-US.md) | `operational` | `current` | `medium` | `2026-10-22` | [简体中文](prediction-market-pilot/prediction-market-pilot.zh-CN.md) |
 | [Google Play Real-Money Gambling, Games, and Contests](real-money-gambling/real-money-gambling.en-US.md) | `normative` | `current` | `medium` | `2026-10-23` | [简体中文](real-money-gambling/real-money-gambling.zh-CN.md) |
 
-## 7. Play Console, Release Workflow, Appeals & Policy Archives (33 topics)
+## 7. Play Console, Release Workflow, Appeals & Policy Archives (34 topics)
 
 | Topic | Authority | Status | Risk | Checked | 中文对照 |
 | --- | --- | --- | --- | --- | --- |
@@ -127,6 +128,7 @@ This directory organizes all **87 paired bilingual Google Play topics** into **7
 | [Apps Experience and revamped Level Up voluntary programs](apps-experience-and-level-up/apps-experience-and-level-up.en-US.md) | `operational` | `current` | `medium` | `2026-10-23` | [简体中文](apps-experience-and-level-up/apps-experience-and-level-up.zh-CN.md) |
 | [Google Play Custom Audiences and Grouping API](custom-audiences-and-grouping-api/custom-audiences-and-grouping-api.en-US.md) | `operational` | `current` | `medium` | `2026-10-23` | [简体中文](custom-audiences-and-grouping-api/custom-audiences-and-grouping-api.zh-CN.md) |
 | [Google Play enforcement, appeals, and EEA mediation](enforcement-and-appeals/enforcement-and-appeals.en-US.md) | `operational` | `current` | `medium` | `2026-10-23` | [简体中文](enforcement-and-appeals/enforcement-and-appeals.zh-CN.md) |
+| [Google Play Large-Screen & Foldable Quality Requirements for Games (April & August 2027 Preview)](games-foldables-and-large-screens/games-foldables-and-large-screens.en-US.md) | `operational` | `future-dated` | `high` | `2026-12-06` | [简体中文](games-foldables-and-large-screens/games-foldables-and-large-screens.zh-CN.md) |
 | [Google Play Policy Announcement Child-Link Inventory and Analysis](google-play-announcement-resources/google-play-announcement-resources.en-US.md) | `operational` | `current` | `medium` | `2026-10-24` | [简体中文](google-play-announcement-resources/google-play-announcement-resources.zh-CN.md) |
 | [Google Play Policy Announcements Digest](google-play-policy-announcements/google-play-policy-announcements.en-US.md) | `historical` | `current` | `medium` | `2026-10-24` | [简体中文](google-play-policy-announcements/google-play-policy-announcements.zh-CN.md) |
 | [Google Play Policy Archive and Historical Version Index](google-play-policy-archive/google-play-policy-archive.en-US.md) | `historical` | `current` | `medium` | `2026-10-22` | [简体中文](google-play-policy-archive/google-play-policy-archive.zh-CN.md) |

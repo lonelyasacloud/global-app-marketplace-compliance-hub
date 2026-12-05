@@ -4,8 +4,8 @@ platform: shared
 language: en-US
 authority: editorial
 status: current
-kb_checked_at: 2026-12-05
-review_due: 2027-03-05
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [global]
 topics: [navigation, bilingual, coverage, operations]
 coverage_status: editorial-index
@@ -26,8 +26,8 @@ Welcome to the compliance knowledge-base documentation root. Every topic is main
 | Module | Scope | Size |
 | --- | --- | ---: |
 | [navigation/](navigation/knowledge-base-map.en-US.md) | Curated panorama map across all domains | Panorama |
-| [apple-app-store/](apple-app-store/README.en-US.md) | Apple App Store 5-domain topic inventory | 21 pairs |
-| [google-play/](google-play/README.en-US.md) | Google Play 7-domain topic inventory | 87 pairs |
+| [apple-app-store/](apple-app-store/README.en-US.md) | Apple App Store 5-domain topic inventory | 23 pairs |
+| [google-play/](google-play/README.en-US.md) | Google Play 7-domain topic inventory | 89 pairs |
 | [shared/](shared/README.en-US.md) | Cross-platform baselines & side-by-side matrices | 4 pairs |
 | [regions/](regions/README.en-US.md) | China mainland, EU, US, and Brazil release maps | 4 pairs |
 | [operations/](operations/README.md) | [Quick Check](operations/pre-submission/quick-check.en-US.md) · [Deadlines](operations/deadlines/README.en-US.md) · [Rejection & Appeals](operations/rejection-and-appeals/README.en-US.md) | 3 sets |

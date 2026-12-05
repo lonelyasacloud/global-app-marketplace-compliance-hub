@@ -4,8 +4,8 @@ platform: shared
 language: en-US
 authority: editorial
 status: current
-kb_checked_at: 2026-12-05
-review_due: 2027-03-05
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [global]
 topics: [navigation, apple, google-play, operations, regions]
 coverage_status: editorial-index
@@ -27,7 +27,7 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 - **Cross-platform matrices (4 pairs):** [Shared Controls & Matrices](../shared/README.en-US.md) · [Privacy & Data Protection Baseline](../shared/privacy-data-protection/privacy-baseline.en-US.md)
 - **Incident response & timelines:** [Rejection & Appeals Playbook](../operations/rejection-and-appeals/README.en-US.md) · [Policy Deadlines & Previews](../operations/deadlines/README.en-US.md)
 
-## 2. Apple App Store Highlights (21 topic pairs)
+## 2. Apple App Store Highlights (23 topic pairs)
 
 👉 **[Open Full 5-Domain Apple App Store Map](../apple-app-store/README.en-US.md)**
 
@@ -35,7 +35,7 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 - **Privacy & permissions:** [Privacy Manifest](../apple-app-store/privacy/privacy-manifest.en-US.md) · [Required Reason API](../apple-app-store/privacy/required-reason-api.en-US.md) · [App Privacy Details](../apple-app-store/privacy/app-privacy-details.en-US.md) · [App Tracking Transparency](../apple-app-store/privacy/app-tracking-transparency.en-US.md) · [Account Deletion](../apple-app-store/privacy/account-deletion.en-US.md)
 - **Monetization & safety:** [In-App Purchase](../apple-app-store/payments/in-app-purchase.en-US.md) · [Auto-Renewable Subscriptions](../apple-app-store/payments/subscriptions.en-US.md) · [External Purchase](../apple-app-store/payments/external-purchase.en-US.md) · [Children & UGC](../apple-app-store/safety/children-and-ugc.en-US.md) · [Age Ratings](../apple-app-store/age-ratings/age-ratings.en-US.md) · [Regional Storefront Terms](../apple-app-store/regional/terms-and-storefronts.en-US.md)
 
-## 3. Google Play Highlights (87 topic pairs)
+## 3. Google Play Highlights (89 topic pairs)
 
 👉 **[Open Full 7-Domain Google Play Map](../google-play/README.en-US.md)**
 

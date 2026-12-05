@@ -4,7 +4,7 @@ platform: apple
 language: en-US
 authority: operational
 status: current
-kb_checked_at: 2026-11-09
+kb_checked_at: 2026-12-06
 review_due: 2027-02-09
 regions: [global]
 topics: [review, metadata, privacy, payments, age-rating, submission]
@@ -22,7 +22,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-11-09` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/news/?id=yxkh08us)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/news/?id=yxkh08us)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
@@ -32,7 +32,7 @@ It is more detailed than the cross-platform [pre-submission quick check](../../o
 
 ## A. Build and runtime
 
-- [ ] Test the submitted build on real supported devices and OS versions. No crashes, blocking defects, placeholders, or empty screens.
+- [ ] Test the submitted build on real supported devices and OS versions. No crashes, blocking defects, placeholders, or empty screens. Current uploads require SDK 26 and target iOS 13+; **starting April 2027, iOS/iPadOS uploads to App Store Connect must use the 27 SDK+ and target iOS 15+** (see [SDK & Minimum OS Target Requirements](sdk-and-os-requirements.en-US.md)).
 - [ ] Sign-in, core flows, paid content, and required backend services stay available during review.
 - [ ] The build matches its metadata. New features and material changes are located in the review notes.
 - [ ] Provide reproducible steps and evidence for required hardware, regions, accounts, QR codes, networks, or configurations.
@@ -64,6 +64,7 @@ It is more detailed than the cross-platform [pre-submission quick check](../../o
 - [ ] **Region-sensitive:** External payments, links, and alternative distribution are enabled only for eligible storefronts, platforms, and entitlements. Required agreements are accepted.
 - [ ] Subscription screens show price, duration, trial, renewal, benefits, and cancellation. Paid benefits do not depend on an unrelated task.
 - [ ] **Region-sensitive:** If the app sells standard IAP or paid apps on the Taiwan iOS/iPadOS storefront, reconcile revenue, tax, and settlement records at the 26% rate effective 2026-10-31. Do not apply that rate to other storefronts. See the [Taiwan storefront notice](https://developer.apple.com/news/?id=w9mxlhek) and the [license summary](../developer-program/license-agreement.en-US.md).
+- [ ] **Nov 2026 / Jan 2027 tax & pricing check:** Verify live prices following the 2026-12-03 storefront equalization update, and review `SaaS` tax attributes in Pricing and Availability ahead of the 2027-01-01 California sales/use tax change. See [Tax, SaaS Attribute & Storefront Price Updates](../payments/tax-and-price-updates.en-US.md).
 - [ ] If the app offers auto-renewable subscriptions, verify multiseat availability in App Store Connect, organization purchases in Apple Business Manager and Apple School Manager, group seat assignment and removal, and Sandbox testing. If the app does not offer this, check whether those channels should be off. See the [business and school subscription notice](https://developer.apple.com/news/?id=yfo21au).
 - [ ] **Only if enabled:** Retention-message copy is accurate, relevant, and suitable for all audiences. Do not include a specific price or discount, or a coercive or unverifiable outcome. Images and offers match subscription eligibility and storefront settings, and are submitted for review. See the [retention-message notice](https://developer.apple.com/news/?id=fk9ps3gv).
 - [ ] **Region-sensitive:** Regulated financial, medical, VPN, gambling, crypto, and fundraising services have the required provider eligibility, licenses, geographic limits, and documents.

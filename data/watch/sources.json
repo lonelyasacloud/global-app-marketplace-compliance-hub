@@ -19,7 +19,16 @@
     "brazil",
     "compliance",
     "entitlement",
-    "notarization"
+    "notarization",
+    "tax",
+    "price",
+    "google play",
+    "play console",
+    "foldable",
+    "large screen",
+    "target api",
+    "trader",
+    "policy"
   ],
   "sources": [
     {
@@ -30,7 +39,42 @@
       "url": "https://developer.apple.com/news/rss/news.rss",
       "impacted_topic_ids": [
         "apple.news.rss-index",
-        "apple.app-review.guidelines-summary"
+        "apple.app-review.guidelines-summary",
+        "apple.payments.tax-and-price-updates"
+      ]
+    },
+    {
+      "id": "apple.submitting",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple App Store Submitting Requirements (SDK & Minimum OS)",
+      "url": "https://developer.apple.com/app-store/submitting/",
+      "impacted_topic_ids": [
+        "apple.pre-submission.sdk-and-os-requirements",
+        "apple.pre-submission.checklist",
+        "navigation.operations-deadlines"
+      ]
+    },
+    {
+      "id": "apple.upcoming-requirements",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple Upcoming Requirements",
+      "url": "https://developer.apple.com/support/upcoming-requirements/",
+      "impacted_topic_ids": [
+        "apple.pre-submission.sdk-and-os-requirements",
+        "navigation.operations-deadlines"
+      ]
+    },
+    {
+      "id": "apple.license-agreement-terms",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple Developer Program License Agreement & Schedules",
+      "url": "https://developer.apple.com/support/terms/apple-developer-program-license-agreement/",
+      "impacted_topic_ids": [
+        "apple.developer-program.license-agreement",
+        "apple.payments.tax-and-price-updates"
       ]
     },
     {
@@ -130,6 +174,42 @@
       "impacted_topic_ids": [
         "apple.review.workflow",
         "regions.cn.apple-app-store-release"
+      ]
+    },
+    {
+      "id": "android.developers-blog-feed",
+      "platform": "google-play",
+      "kind": "rss",
+      "title": "Android Developers Official Blog Atom Feed",
+      "url": "https://developer.android.com/static/blog/atom.xml",
+      "impacted_topic_ids": [
+        "google-play.games-foldables-large-screens",
+        "google-play.policy-operations",
+        "navigation.operations-deadlines"
+      ]
+    },
+    {
+      "id": "android.distribute-play-policies",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Android Developers: Upcoming Google Play Policies Timeline",
+      "url": "https://developer.android.com/distribute/play-policies",
+      "impacted_topic_ids": [
+        "google-play.policy-operations",
+        "google-play.games-foldables-large-screens",
+        "navigation.operations-deadlines"
+      ]
+    },
+    {
+      "id": "google-play.trader-declaration",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Trader Status Declaration",
+      "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en",
+      "impacted_topic_ids": [
+        "google-play.trader-status-declaration",
+        "google-play.play-console-requirements",
+        "navigation.operations-deadlines"
       ]
     },
     {

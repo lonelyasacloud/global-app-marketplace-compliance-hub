@@ -4,7 +4,7 @@ platform: apple
 language: en-US
 authority: operational
 status: current
-kb_checked_at: 2026-11-09
+kb_checked_at: 2026-12-06
 review_due: 2027-02-09
 regions: [global, CN, EU, JP, BR, TW]
 topics: [agreement, payments, distribution, certificates, regional]
@@ -22,7 +22,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-11-09` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
@@ -68,7 +68,7 @@ The agreement itself is normative. The tables below are operational points, not 
 | Document | Scope | What to check |
 | --- | --- | --- |
 | Schedule 1, App Store distribution of free apps | Apple markets and delivers apps as agent or commissionaire. Covers submission, territory, metadata, the EULA, rights statements, withdrawal, legal responsibility, and App Store discoverability. | Distribution regions, product information, privacy policy, EULA, export, and intellectual-property rights. Exhibit D states that Apple does not guarantee featuring, placement, or rank. |
-| Schedule 2, paid applications and IAP | Applies to paid apps and to goods or services sold through Apple In-App Purchase. Covers transactions, commission, refunds, tax, proceeds, and subscriptions. | Storefront, program eligibility, commission and tax, IAP delivery, and refund responsibility. The October 2026 revision covers multiseat Group Purchases. A November 2026 notice adds retention messages in the subscription cancellation flow: [retention messages](https://developer.apple.com/news/?id=fk9ps3gv). |
+| Schedule 2, paid applications and IAP | Applies to paid apps and to goods or services sold through Apple In-App Purchase. Covers transactions, commission, refunds, tax, proceeds, and subscriptions. | Storefront, program eligibility, commission and tax, IAP delivery, and refund responsibility. The October 2026 revision covers multiseat Group Purchases. A November 2026 notice adds retention messages in the subscription cancellation flow: [retention messages](https://developer.apple.com/news/?id=fk9ps3gv). **On 2026-11-18, Apple updated the English [Exhibits to Schedule 2 and 3 PDF](https://developer.apple.com/support/downloads/terms/exhibits/Exhibits-to-Schedule-2-and-3-English.pdf)** (adding Botswana and Rwanda in Exhibit B); see [Tax, SaaS Attribute & Storefront Price Updates](../payments/tax-and-price-updates.en-US.md). |
 | Schedule 3, Custom App Distribution | Applies to apps distributed to identified institutional customers through Custom App Distribution. Covers customers, delivery, fees, tax, and responsibility. | Customer list and organization, private distribution, orders and payment, the EULA, and tax. The October 2026 revision covers volume purchasing of subscriptions for Apple Business Manager and Apple School Manager. |
 
 ## Attachments

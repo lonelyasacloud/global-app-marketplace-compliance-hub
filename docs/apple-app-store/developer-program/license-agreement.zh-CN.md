@@ -4,7 +4,7 @@ platform: apple
 language: zh-CN
 authority: operational
 status: current
-kb_checked_at: 2026-11-09
+kb_checked_at: 2026-12-06
 review_due: 2027-02-09
 regions: [global, CN, EU, JP, BR, TW]
 topics: [agreement, payments, distribution, certificates, regional]
@@ -22,7 +22,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-11-09` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
@@ -68,7 +68,7 @@ owner: platform-apple
 | 文件 | 作用 | 需核查事项 |
 | --- | --- | --- |
 | Schedule 1，App Store 免费 App 分发 | Apple 作为代理或佣金商营销和交付 App。涵盖提交、地区、元数据、EULA、权利声明、撤回、法律责任和 App Store 可发现性。 | 发行区域、产品信息、隐私政策、EULA、出口与知识产权。Exhibit D 写明 Apple 不保证展示、精选或排名。 |
-| Schedule 2，付费 App 与 IAP | 适用于收费 App 和通过 Apple In-App Purchase 销售的商品或服务。规定交易、佣金、退款、税务、收入结算和订阅。 | 店面、程序资格、佣金与税费、IAP 交付和退款责任。2026-10 修订涉及 Group Purchases 多席位。2026-11 公告新增订阅取消流程中的挽留信息，见[挽留信息公告](https://developer.apple.com/news/?id=fk9ps3gv)。 |
+| Schedule 2，付费 App 与 IAP | 适用于收费 App 和通过 Apple In-App Purchase 销售的商品或服务。规定交易、佣金、退款、税务、收入结算和订阅。 | 店面、程序资格、佣金与税费、IAP 交付和退款责任。2026-10 修订涉及 Group Purchases 多席位。2026-11 公告新增订阅取消流程中的挽留信息，见[挽留信息公告](https://developer.apple.com/news/?id=fk9ps3gv)。**2026-11-18 更新英文[附录 PDF（Exhibits to Schedule 2 and 3）](https://developer.apple.com/support/downloads/terms/exhibits/Exhibits-to-Schedule-2-and-3-English.pdf)**（Exhibit B 新增博茨瓦纳和卢旺达代收税说明），配套 11-17 税务/价格公告、12-03 店面价格更新与 2027-01-01 加州 SaaS 税详见[税务、SaaS 属性与价格更新](../payments/tax-and-price-updates.zh-CN.md)。 |
 | Schedule 3，Custom App Distribution | 适用于通过 Custom App Distribution 向指定机构客户分发的 App。规定客户、交付、收费、税务和责任。 | 客户名单与组织、私有分发、订单与付款、EULA、税务。2026-10 修订涉及 Apple Business Manager 与 Apple School Manager 的批量购买订阅。 |
 
 ## 附件
