@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, sources, guidelines]
 editorial_note: "Operational link catalog, not a policy rule. The catalog crawl inside the snapshot is dated 2026-10-21. kb_checked_at is the package check 2026-11-09. This import did not re-crawl the links. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08. Some form URLs did not resolve, and some design links returned a crawler 404. The supplied /cn/ license URL rendered English on 2026-11-09; that later fact is noted below and does not rewrite the 2026-10-21 catalog row."
+source_url: https://developer.apple.com/app-store/review/guidelines/
+coverage_status: partial-summary
+owner: platform-apple
+risk: medium
 ---
 
 # 指南正文嵌入链接目录 / Embedded Links Index
@@ -142,7 +146,7 @@ editorial_note: "Operational link catalog, not a policy rule. The catalog crawl 
 | 申诉入口 | 英文和中文指南里的入口链接都未能解析 | [向 App Review Board 申诉](https://developer.apple.com/help/app-review/after-submitting-for-review/appeal-to-the-app-review-board) |
 | 指南修改建议表单 | 英文和中文指南里的表单链接都未能解析 | [建议修改审核指南](https://developer.apple.com/help/app-review/after-submitting-for-review/improve-guidelines) |
 
-申诉流程的知识库说明见[拒审与申诉](../../operations/rejection-and-appeals/README.md)。那一页是内部流程，不是 Apple 申诉正文。
+申诉流程的知识库说明见[拒审与申诉](../../operations/rejection-and-appeals/README.zh-CN.md)。那一页是内部流程，不是 Apple 申诉正文。
 
 ## 链接核对备注
 
@@ -150,3 +154,5 @@ editorial_note: "Operational link catalog, not a policy rule. The catalog crawl 
 - 本次核对中，少数指南里的设计或文档链接返回 crawler 404，或只返回需要 JavaScript 的壳。目标 URL 在指南正文中可见时，目录仍保留该 URL。投入使用前应在浏览器里再核对。
 - 付款、替代分发、订阅、隐私和地区资源可以独立于指南正文变化。把某条规则用于一次发布时，重新核对链接页和协议。
 - 公告正文里的另一套链接在[新闻目标页分析](../news/news-link-targets.zh-CN.md)，不要和本目录混成同一份清单。
+
+本次快照包没有这些付款、隐私和地区主题的完整独立页面。当前仓库摘要见 [IAP](../payments/in-app-purchase.zh-CN.md)、[订阅](../payments/subscriptions.zh-CN.md)、[外部购买](../payments/external-purchase.zh-CN.md)和[地区条款](../regional/terms-and-storefronts.zh-CN.md)。

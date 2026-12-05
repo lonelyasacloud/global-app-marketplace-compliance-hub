@@ -15,6 +15,8 @@ source_url: "https://support.google.com/googleplay/android-developer/answer/1585
 source_url_custom_listings: "https://support.google.com/googleplay/android-developer/answer/9867158?hl=en"
 source_url_grouping_api: "https://support.google.com/googleplay/android-developer/answer/14840298?hl=en"
 effective_date: "operational-help; no future Play policy date"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Custom Audiences and Grouping API

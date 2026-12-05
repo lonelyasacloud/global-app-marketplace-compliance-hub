@@ -1,5 +1,7 @@
 # Global App Marketplace Compliance Hub
 
+[English](README.en-US.md) · [简体中文](README.zh-CN.md)
+
 [![Validate knowledge base](https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/actions/workflows/validate-docs.yml/badge.svg)](https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/actions/workflows/validate-docs.yml)
 [![Build documentation site](https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/actions/workflows/docs-site.yml/badge.svg)](https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/actions/workflows/docs-site.yml)
 
@@ -32,28 +34,30 @@ A bilingual, source-backed knowledge base for global mobile app marketplace comp
 | New to the hub / 第一次了解项目 | [Bilingual knowledge-base map / 双语知识库导航](docs/navigation/knowledge-base-map.zh-CN.md) |
 | Preview the experience / 查看 Demo | [Bilingual Demo home / 双语 Demo 首页](docs/demo/home.zh-CN.md) |
 | Preparing a submission / 准备提交 App | [Pre-submission quick check / 提交前快速检查](docs/operations/pre-submission/quick-check.zh-CN.md) |
-| Apple requirements / Apple 规则 | [Apple App Store platform map](docs/apple-app-store/README.md) |
-| Google Play requirements / Google Play 规则 | [Google Play platform map](docs/google-play/README.md) |
-| Shared privacy controls / 共性隐私规则 | [Shared controls](docs/shared/README.md) |
-| App rejected or restricted / App 被拒审或限制 | [Rejection and appeals / 拒审与申诉](docs/operations/rejection-and-appeals/README.md) |
-| Sources and maintenance / 来源与维护 | [Source and editorial policy / 来源与编辑政策](docs/governance/source-and-editorial-policy.md) |
+| Apple requirements / Apple 规则 | [Apple App Store platform map](docs/apple-app-store/README.zh-CN.md) · [English](docs/apple-app-store/README.en-US.md) |
+| Google Play requirements / Google Play 规则 | [Google Play platform map](docs/google-play/README.zh-CN.md) · [English](docs/google-play/README.en-US.md) |
+| Shared privacy controls / 共性隐私规则 | [Shared controls](docs/shared/README.zh-CN.md) · [English](docs/shared/README.en-US.md) |
+| App rejected or restricted / App 被拒审或限制 | [Rejection and appeals / 拒审与申诉](docs/operations/rejection-and-appeals/README.zh-CN.md) · [English](docs/operations/rejection-and-appeals/README.en-US.md) |
+| Sources and maintenance / 来源与维护 | [Source and editorial policy / 来源与编辑政策](docs/governance/source-and-editorial-policy.zh-CN.md) · [English](docs/governance/source-and-editorial-policy.en-US.md) |
+| Upgrade roadmap / 升级路线 | [Operations upgrade design / 运营升级设计](docs/superpowers/specs/2026-12-05-knowledge-base-operations-upgrade-design.zh-CN.md) · [Coverage and gaps / 覆盖与缺口](docs/governance/content-coverage-and-gap-matrix.zh-CN.md) |
 
 ## Repository map
 
 - [docs/navigation/](docs/navigation/): canonical bilingual maps and reader entry points.
-- [docs/apple-app-store/](docs/apple-app-store/): App Review, age ratings, submission, review workflow, developer program, news indexes, and evidence notes.
-- [docs/google-play/](docs/google-play/): Developer Policies, Data Safety, permissions, billing, Play Console, publishing, enforcement, announcements, and platform topics.
-- [docs/shared/](docs/shared/): cross-platform privacy and data-protection controls.
+- [docs/apple-app-store/](docs/apple-app-store/): App Review, privacy, payments, children/UGC, regional terms, age ratings, submission, review workflow, and evidence notes.
+- [docs/google-play/](docs/google-play/): Developer Policies, Data Safety, permissions, billing, Play Console, publishing, enforcement, announcements, source ledger, and platform topics.
+- [docs/shared/](docs/shared/): cross-platform privacy, account, UGC, SDK, and payment controls.
 - [docs/regions/](docs/regions/): jurisdiction maps and regional launch notes.
 - [docs/operations/](docs/operations/): pre-submission checks, deadlines, rejection response, and appeals.
-- [docs/governance/](docs/governance/): source, editorial, and release-readiness rules.
+- [docs/governance/](docs/governance/): source, editorial, coverage, quality-gate, and release-readiness rules.
+- [docs/superpowers/](docs/superpowers/): dated design documents and implementation plans.
 - [data/sources/](data/sources/): dated snapshot inventories and source registry.
-- [scripts/](scripts/): lightweight structural and bilingual metadata validation.
+- [scripts/](scripts/): bilingual validation, local-link checks, metadata migration, coverage reporting, and source-health checks.
 - [mkdocs.yml](mkdocs.yml): documentation-site configuration.
 
 ## Coverage at a glance
 
-The current repository contains more than 100 paired English/Chinese topic pages.
+The current repository contains 128 paired English/Chinese topic pages.
 
 The imported baseline is based on:
 
@@ -64,8 +68,8 @@ The snapshots are evidence inventories, not live-policy guarantees. Before a rel
 
 Known coverage boundaries include:
 
-- Apple Privacy Manifest, Required Reason API, App Privacy Details, ATT, In-App Purchase, subscriptions, external purchase, and regional terms are not yet complete standalone topic pages.
-- Regional requirements are currently organized as a map and launch-note layer; jurisdiction-specific topic coverage is still expanding. China mainland Apple distribution now has a focused ICP topic, with the official requirement separated from a community-recorded support path.
+- Apple Privacy Manifest, Required Reason API, App Privacy Details, ATT, In-App Purchase, subscriptions, external purchase, account deletion, children/UGC, and regional terms now have standalone source-backed summaries. Their eligibility, agreement, and legal boundaries still require live verification.
+- Regional requirements now have partial bilingual maps for the EU, US, Brazil, and China mainland Apple distribution. They are source/eligibility maps rather than complete jurisdictional legal opinions; official requirements remain separate from community-recorded support paths.
 - Some imported pages are editorial indexes, historical records, community evidence, or implementation notes rather than normative platform rules.
 - Future-dated Google Play changes are kept separate from current requirements.
 
@@ -78,7 +82,7 @@ topic.zh-CN.md
 topic.en-US.md
 ```
 
-Localized pages carry metadata for platform, language, authority, status, review date, next review date, regions, and topics. Each localized page must expose an official or clearly identified evidence link. Paired pages must agree on stable ID, platform, authority, and status.
+Localized pages carry metadata for platform, language, authority, status, review date, next review date, regions, topics, source URL, coverage status, risk, and owner. Each localized page must expose an official or clearly identified evidence URL in front matter or the body. Paired pages must agree on stable ID, platform, authority, and status.
 
 Authority labels distinguish:
 
@@ -96,20 +100,24 @@ Every change should pass:
 
 ```bash
 python scripts/validate_kb.py
+python scripts/check_links.py --root docs
+python -m unittest discover -s tests -v
 mkdocs build --strict
 ```
+
+The current upgrade direction is documented in the [operations upgrade design](docs/superpowers/specs/2026-12-05-knowledge-base-operations-upgrade-design.en-US.md), [implementation plan](docs/superpowers/plans/2026-12-05-knowledge-base-operations-upgrade.en-US.md), [coverage and gap matrix](docs/governance/content-coverage-and-gap-matrix.en-US.md), and [quality gates and automation plan](docs/governance/quality-gates-and-automation.en-US.md).
 
 The repository also provides issue forms for [new topics](.github/ISSUE_TEMPLATE/new-topic.yml), [source refreshes](.github/ISSUE_TEMPLATE/source-refresh.yml), and [translation reviews](.github/ISSUE_TEMPLATE/translation-review.yml).
 
 ## Documentation site
 
-The site is built with MkDocs Material and checked on pull requests and pushes to `main`. GitHub Pages deployment is currently a manual workflow after the repository's Pages source is enabled.
+The site is built with MkDocs Material and checked on pull requests and pushes to `main`. GitHub Pages deployment is currently a manual workflow after the repository's Pages source is enabled. A weekly source-health workflow produces a read-only external URL report.
 
 The first site slice keeps the existing explicit `.zh-CN.md` and `.en-US.md` links. Automatic language routing will be considered after the internal link convention is normalized.
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before adding or updating content. For the complete release gate, see [Knowledge Base Release Readiness](docs/governance/release-readiness.md).
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before adding or updating content. For the complete release gate, see [Knowledge Base Release Readiness](docs/governance/release-readiness.zh-CN.md) · [English](docs/governance/release-readiness.en-US.md).
 
 ## Official starting points
 

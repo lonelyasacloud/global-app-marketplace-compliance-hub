@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/10144311?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans"
 effective_date: "current-policy"
+owner: platform-google
+risk: medium
 ---
 
 # User Data

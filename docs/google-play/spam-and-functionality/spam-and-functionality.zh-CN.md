@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/9899034?hl=en"
 effective_date: "current-policy"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 垃圾信息、功能性与用户体验政策

@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/9859455?hl=en"
 effective_date: "operational preparation; 2026-10-27 Contacts/Location tool date kept separate from the 2027-01-27 policy preview; Watch Face Format requirement since January 2026 has passed"
+owner: platform-google
+risk: medium
 ---
 
 # Play Console App content and app review preparation

@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/16302250?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/16302250?hl=zh-Hans"
 effective_date: "2026-08-26"
+owner: platform-google
+risk: medium
 ---
 
 # 年龄限制、匿名聊天与儿童安全

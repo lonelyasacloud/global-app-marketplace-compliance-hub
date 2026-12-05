@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/9858738?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9858738?hl=zh-CN"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 付款、计费与订阅政策

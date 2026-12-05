@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/9888689?hl=en"
 effective_date: "consolidated-policy-2026-09-30-current"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Misrepresentation policy

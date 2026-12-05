@@ -14,6 +14,8 @@ coverage_status: "operational-router"
 source_url: "https://play.google.com/about/developer-content-policy/"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-CN"
 effective_date: "router only; 2027-01-27 kept separate from other deadlines"
+owner: platform-google
+risk: medium
 ---
 
 # 按应用功能定位 Google Play 政策

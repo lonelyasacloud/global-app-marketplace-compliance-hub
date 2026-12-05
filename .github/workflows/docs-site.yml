@@ -40,6 +40,21 @@ jobs:
       - name: Validate knowledge base
         run: python scripts/validate_kb.py
 
+      - name: Run validator unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Check local Markdown links
+        run: python scripts/check_links.py --root docs
+
+      - name: Build coverage report
+        run: python scripts/build_coverage_report.py --docs docs --output-dir build/coverage
+
+      - name: Upload coverage report
+        uses: actions/upload-artifact@v4
+        with:
+          name: knowledge-base-coverage
+          path: build/coverage
+
       - name: Build site
         run: mkdocs build --strict
 

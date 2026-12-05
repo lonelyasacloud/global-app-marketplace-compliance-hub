@@ -15,6 +15,8 @@ source_url: "https://developer.android.com/privacy-and-security/about"
 source_url_permissions: "https://developer.android.com/privacy-and-security/minimize-permission-requests"
 source_url_play_disclosure: "https://support.google.com/googleplay/android-developer/answer/11150561"
 effective_date: "android-checklist; referenced 2027-01-27 Play dates stay on their own topics"
+owner: platform-google
+risk: medium
 ---
 
 # Android 隐私清单、权限最小化与数据保护

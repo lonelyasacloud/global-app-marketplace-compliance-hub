@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/11926878?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play target API requirements and Android migration

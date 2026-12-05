@@ -8,6 +8,10 @@ kb_checked_at: 2026-11-26
 review_due: 2027-02-26
 regions: [global]
 topics: [privacy, sdk, consent, deletion]
+source_url: https://developer.apple.com/app-store/app-privacy-details/
+coverage_status: snapshot-summary
+owner: privacy
+risk: medium
 ---
 
 # 隐私与数据保护基线 / Privacy and Data Protection Baseline
@@ -49,6 +53,6 @@ topics: [privacy, sdk, consent, deletion]
 ## 相关专题
 
 - Google Play：[用户数据](../../google-play/user-data/user-data.zh-CN.md)、[Data safety 表单](../../google-play/data-safety/data-safety.zh-CN.md)、[Data Safety 基线](../../google-play/data-safety/data-safety-baseline.zh-CN.md)、[账号删除](../../google-play/account-deletion/account-deletion.zh-CN.md)。
-- Apple：[审核指南摘要](../../apple-app-store/app-review-guidelines/guidelines-summary.zh-CN.md)。Privacy Manifest、Required Reason API、App Privacy Details 和 ATT 还没有专题页。2026-11-10 快照包没有这些全文。在成篇之前，以上官方链接是入口。
+- Apple：[审核指南摘要](../../apple-app-store/app-review-guidelines/guidelines-summary.zh-CN.md)、[Privacy Manifest](../../apple-app-store/privacy/privacy-manifest.zh-CN.md)、[Required Reason API](../../apple-app-store/privacy/required-reason-api.zh-CN.md)、[App Privacy Details](../../apple-app-store/privacy/app-privacy-details.zh-CN.md)和 [ATT](../../apple-app-store/privacy/app-tracking-transparency.zh-CN.md)。这些 Apple 页面是来源摘要，实时来源和最终 App 证据才是依据。
 
 本页是执行摘要，不是隐私政策或法律意见。

@@ -12,6 +12,8 @@ snapshot_id: external.child-safety-dsa-transparency
 snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "source-backed-summary"
 source_url: "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors"
+owner: platform-google
+risk: medium
 ---
 
 # 儿童安全：DSA 未成年人指南与透明度实践

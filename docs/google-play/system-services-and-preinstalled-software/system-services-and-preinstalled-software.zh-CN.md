@@ -15,6 +15,8 @@ source_url: "https://support.google.com/googleplay/android-developer/answer/1208
 source_url_partner_center: "https://docs.partner.android.com/partners/guides/system-services"
 source_url_en: "https://support.google.com/googleplay/android-developer/answer/12085265?hl=en"
 effective_date: "public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 系统服务与预装软件豁免入口

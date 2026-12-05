@@ -15,6 +15,8 @@ source_url: "https://support.google.com/googleplay/android-developer/answer/1332
 source_url_safe_use: "https://support.google.com/googleplay/android-developer/answer/13326895?hl=en"
 source_url_families_ads_sdk: "https://support.google.com/googleplay/android-developer/answer/12918983?hl=en"
 effective_date: "current-policy; Families new applications paused; no SDK-certification effective date"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play third-party SDK requirements and safe integration

@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "partial-training-resource-index"
 source_url: "https://playacademy.withgoogle.com/courses/google-play-policy/"
 effective_date: "training index; lessons login-gated; not policy text; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Academy Policy Courses and Learning Resources

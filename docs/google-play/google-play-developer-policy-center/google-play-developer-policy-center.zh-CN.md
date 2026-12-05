@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://play.google/developer-content-policy/"
 source_url_zh: "https://play.google/intl/zh-CN/developer-content-policy/"
 effective_date: "directory only; zh-CN latest card April 2026 and English July 2026 kept separate; no 2027-01-27 on this page"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 开发者政策中心

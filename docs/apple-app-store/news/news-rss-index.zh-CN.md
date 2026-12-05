@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global]
 topics: [news, change-history, deadlines, review]
 editorial_note: "Operational and historical news index, not an Apple policy rule. Checked 2026-11-09 (package 2026-11-10). RSS XML was not parsed; the feed boundary is unverified. This import did not re-open live news pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08. Chinese summaries of English-only notices are editorial summaries."
+source_url: https://developer.apple.com/news/
+coverage_status: partial-summary
+owner: platform-apple
+risk: medium
 ---
 
 # Apple Developer News 索引 / Apple Developer News Index

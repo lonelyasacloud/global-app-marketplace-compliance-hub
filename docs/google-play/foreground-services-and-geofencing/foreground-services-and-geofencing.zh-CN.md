@@ -17,6 +17,8 @@ source_url_zh: "https://support.google.com/googleplay/android-developer/answer/1
 source_url_fgs_zh: "https://support.google.com/googleplay/android-developer/answer/13392821?hl=zh-CN"
 source_url_preview: "https://support.google.com/googleplay/android-developer/answer/16965181?hl=en"
 effective_date: "current FGS policy; geofencing FGS change 2027-01-27 kept separate; precise-location compliance 2027-01-27 kept separate"
+owner: platform-google
+risk: medium
 ---
 
 # 前台服务与地理围栏迁移

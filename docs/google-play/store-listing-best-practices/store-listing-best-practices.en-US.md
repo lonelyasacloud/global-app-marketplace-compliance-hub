@@ -52,6 +52,8 @@ source_url_youtube_disable_ads_zh: "https://support.google.com/youtube/answer/63
 source_url_youtube_privacy_zh: "https://support.google.com/youtube/answer/157177?hl=zh-CN"
 source_url_youtube_embed_zh: "https://support.google.com/youtube/answer/6301625?hl=zh-CN"
 effective_date: "current listing guidance; metadata policy is normative; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Store Listing and Asset Best Practices

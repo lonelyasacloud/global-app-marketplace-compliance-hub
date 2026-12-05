@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "operational-register"
 source_url: "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"
 effective_date: "2027-01-27 previews kept separate from other future program dates"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Policy Operations Control Register

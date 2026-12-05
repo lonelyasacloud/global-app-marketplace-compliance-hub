@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, evidence, safety, performance, business, design, legal]
 editorial_note: "Editorial and analytical model from the snapshot checked 2026-11-09 (package 2026-11-10). It is not Apple source text and does not add Apple policy. This import did not re-check live pages. English App Review Guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08."
+source_url: https://developer.apple.com/app-store/review/guidelines/
+coverage_status: snapshot-summary
+owner: platform-apple
+risk: medium
 ---
 
 # App Review Rule Decomposition Model

@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/15191715?hl=en"
 announcement_url: "https://support.google.com/googleplay/android-developer/answer/15327688?hl=en"
 effective_date: "operational guide; 2024-08-28 announcement is historical context; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 上架准备与发布最佳实践

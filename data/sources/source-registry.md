@@ -7,6 +7,15 @@ Topic pages store authority as a lowercase token: `normative`, `operational`, `r
 | Source family | Platform | Authority | Baseline snapshot | Primary entry |
 | --- | --- | --- | --- | --- |
 | Apple App Review Guidelines | Apple | Normative | 2026-11-10 supplied snapshot | https://developer.apple.com/app-store/review/guidelines/ |
+| Apple Privacy Manifest and third-party SDK requirements | Apple | Normative / operational | Live check 2026-12-05; snapshot context 2026-11-10 | https://developer.apple.com/documentation/bundleresources/adding-a-privacy-manifest-to-your-app-or-third-party-sdk |
+| Apple Required Reason API | Apple | Normative | Live check 2026-12-05; snapshot context 2026-11-10 | https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api |
+| Apple App Privacy Details | Apple | Normative | Live check 2026-12-05; snapshot context 2026-11-10 | https://developer.apple.com/app-store/app-privacy-details/ |
+| Apple User Privacy and Data Use / ATT | Apple | Normative / operational | Live check 2026-12-05; snapshot context 2026-11-10 | https://developer.apple.com/app-store/user-privacy-and-data-use/ |
+| Apple In-App Purchase and StoreKit configuration | Apple | Normative / operational | Live check 2026-12-05; snapshot context 2026-11-10 | https://developer.apple.com/help/app-review/before-submitting-for-review/configure-in-app-purchases |
+| Apple auto-renewable subscriptions | Apple | Normative / operational | Live check 2026-12-05; snapshot context 2026-11-10 | https://developer.apple.com/app-store/subscriptions/ |
+| Apple External Purchase | Apple | Normative | Live check 2026-12-05; snapshot context 2026-11-10 | https://developer.apple.com/documentation/storekit/external-purchase |
+| Apple account deletion | Apple | Normative / operational | Live check 2026-12-05; snapshot context 2026-11-10 | https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/ |
+| Apple regional terms and EU storefront changes | Apple | Normative / operational | Live check 2026-12-05; snapshot context 2026-11-10 | https://developer.apple.com/support/apps-in-the-eu |
 | Apple App Store Connect Help | Apple | Operational | 2026-11-10 supplied snapshot | https://developer.apple.com/help/app-store-connect/ |
 | Apple China mainland compliance information | Apple | Normative and operational | Rechecked 2026-11-27 | https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/ |
 | Apple China mainland availability statuses | Apple | Operational | Rechecked 2026-11-27 | https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-submission-statuses/ |
@@ -50,4 +59,4 @@ Topic pages store authority as a lowercase token: `normative`, `operational`, `r
 
 A snapshot is evidence of what was reviewed at that time, not a claim that the live source is unchanged.
 
-Apple topics that were not full texts in the 2026-11-10 package stay unwritten: Privacy Manifest, Required Reason API, App Privacy Details, ATT, in-app purchase, subscriptions, external purchase, and regional terms. A mention in the news index, the embedded-link catalog, or community evidence is not a substitute topic.
+Apple topics that were not full texts in the 2026-11-10 package now have separate source-backed summaries under `docs/apple-app-store/`. Those pages remain summaries with explicit evidence boundaries; a page is not a substitute for the live source, current agreement, entitlement, or regional law.

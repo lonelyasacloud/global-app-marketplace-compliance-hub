@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/9900633?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9900633?hl=zh-Hans"
 effective_date: "current-snapshot"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Families 自认证广告 SDK 计划

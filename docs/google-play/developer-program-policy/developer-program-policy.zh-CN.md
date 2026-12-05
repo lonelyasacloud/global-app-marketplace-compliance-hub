@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/18258653?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans"
 effective_on: 2026-09-30
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 开发者计划政策（合并版）

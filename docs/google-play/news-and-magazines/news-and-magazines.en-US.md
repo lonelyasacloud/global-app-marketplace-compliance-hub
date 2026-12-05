@@ -22,6 +22,8 @@ source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9
 source_url_requirements_zh: "https://support.google.com/googleplay/android-developer/answer/10523915?hl=zh-CN"
 source_url_declaration_zh: "https://support.google.com/googleplay/android-developer/answer/16189314?hl=zh-CN"
 effective_date: "declaration required since 2025-08-27; that start date has passed; no future effective date"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play News and Magazine Apps

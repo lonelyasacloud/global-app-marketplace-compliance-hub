@@ -22,6 +22,9 @@ source_url_country_distribution: "https://support.google.com/googleplay/android-
 source_url_country_requirements_zh: "https://support.google.com/googleplay/android-developer/answer/16329703?hl=zh-CN"
 source_url_country_distribution_zh: "https://support.google.com/googleplay/android-developer/answer/7550024?hl=zh-CN"
 effective_date: "current rules; Liechtenstein, Iceland, and Norway “Starting July 2026” has passed; no 2027-01-27 on this page"
+source_url: https://support.google.com/googleplay/android-developer/answer/16329703?hl=en
+owner: platform-google
+risk: medium
 ---
 
 # Crypto Exchanges, Software Wallets, and NFTs

@@ -15,6 +15,8 @@ source_url: "https://play.google.com/console/terms-of-service/"
 source_url_daa: "https://play.google.com/developer-distribution-agreement.html"
 source_url_api_terms: "https://developers.google.com/android-publisher/terms"
 effective_date: "2020-04-29; English version controls; existing-user changes generally no sooner than 30 days after posting; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Console Terms of Service

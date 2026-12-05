@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, submission, status, deadlines]
 editorial_note: "Imported from the snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. Dates below are the snapshot's recorded deadlines, not a new verification. review_due is the hub recheck date and is separate from Apple deadlines."
+source_url: https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/overview-of-submitting-for-review
+coverage_status: snapshot-summary
+owner: platform-apple
+risk: medium
 ---
 
 # Review Materials, Submission Objects, and Timing
@@ -68,7 +72,7 @@ In Review
 
 The status changes what can still be edited. After Waiting for Review, some screenshots, previews, or In-App Event metadata may be locked. A rejected attached item can be fixed on its own or removed from the submission.
 
-Status definitions: [App and submission statuses](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-submission-statuses/). Evidence and appeal handling after a rejection: [rejection and appeals](../../operations/rejection-and-appeals/README.md). That page is a hub procedure, not Apple’s appeal text.
+Status definitions: [App and submission statuses](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-submission-statuses/). Evidence and appeal handling after a rejection: [rejection and appeals](../../operations/rejection-and-appeals/README.en-US.md). That page is a hub procedure, not Apple’s appeal text.
 
 ## Kinds of dates
 

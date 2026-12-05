@@ -18,6 +18,8 @@ source_url_fair_use: "https://support.google.com/legal/answer/4558992?hl=en"
 source_url_copyright_faq: "https://support.google.com/legal/answer/4558836?hl=en"
 source_url_repeat_infringement: "https://support.google.com/legal/answer/11625144?hl=en"
 effective_date: "current consumer posting policy; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Ratings and Review Posting Policy for Google Play Store Users

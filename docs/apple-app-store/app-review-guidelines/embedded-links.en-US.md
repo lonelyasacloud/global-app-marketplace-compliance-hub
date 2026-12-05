@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, sources, guidelines]
 editorial_note: "Operational link catalog, not a policy rule. The catalog crawl inside the snapshot is dated 2026-10-21. kb_checked_at is the package check 2026-11-09. This import did not re-crawl the links. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08. Some form URLs did not resolve, and some design links returned a crawler 404. The supplied /cn/ license URL rendered English on 2026-11-09; that later fact is noted below and does not rewrite the 2026-10-21 catalog row."
+source_url: https://developer.apple.com/app-store/review/guidelines/
+coverage_status: partial-summary
+owner: platform-apple
+risk: medium
 ---
 
 # Embedded Links Index
@@ -142,7 +146,7 @@ This crawl did not resolve URLs for the forms and entry points below, so no gues
 | Appeal entry point | The entry link did not resolve on either language of the guidelines | [Appeal to the App Review Board](https://developer.apple.com/help/app-review/after-submitting-for-review/appeal-to-the-app-review-board) |
 | Guideline-change suggestion form | The form link did not resolve on either language of the guidelines | [Suggest changes to the guidelines](https://developer.apple.com/help/app-review/after-submitting-for-review/improve-guidelines) |
 
-The hub procedure for appeals is [rejection and appeals](../../operations/rejection-and-appeals/README.md). That page is an internal workflow, not Apple’s appeal text.
+The hub procedure for appeals is [rejection and appeals](../../operations/rejection-and-appeals/README.en-US.md). That page is an internal workflow, not Apple’s appeal text.
 
 ## Link-check notes
 
@@ -150,3 +154,5 @@ The hub procedure for appeals is [rejection and appeals](../../operations/reject
 - During this check, a small number of design or documentation links in the guidelines returned a crawler 404 or a JavaScript-only shell. The catalog keeps the URL when it was visible in the guideline body. Verify it in a browser before relying on it.
 - Payment, alternative-distribution, subscription, privacy, and region-specific resources can change independently of the guidelines. Recheck the linked page and the agreement before applying a rule to a release.
 - A separate set of announcement-body links is in the [news target-page analysis](../news/news-link-targets.en-US.md). Do not merge the two catalogs.
+
+The snapshot package did not contain full standalone pages for these payment, privacy, and regional topics. The current repository summaries are [IAP](../payments/in-app-purchase.en-US.md), [subscriptions](../payments/subscriptions.en-US.md), [external purchase](../payments/external-purchase.en-US.md), and [regional terms](../regional/terms-and-storefronts.en-US.md).

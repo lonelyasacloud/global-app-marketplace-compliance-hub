@@ -20,6 +20,8 @@ source_url_app_transfer: "https://support.google.com/googleplay/android-develope
 source_url_policy_blog: "https://android-developers.googleblog.com/2026/04/giving-users-clearer-choice-and-everyone-a-safer-more-trusted-app-ecosystem.html"
 source_url_transfer_form: "https://support.google.com/googleplay/android-developer/contact/general_contact"
 effective_date: "official feature required from 2026-05-27, which has passed; announcement 30-day wording kept separate; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play developer account ownership transfer

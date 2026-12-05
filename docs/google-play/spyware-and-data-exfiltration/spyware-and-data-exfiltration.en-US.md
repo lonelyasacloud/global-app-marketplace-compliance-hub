@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/14745000?hl=en"
 effective_date: "current-policy"
+owner: platform-google
+risk: medium
 ---
 
 # Spyware, Data Exfiltration, and Monitoring Apps

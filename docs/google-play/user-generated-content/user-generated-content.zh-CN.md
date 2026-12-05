@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/9876937?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9876937?hl=zh-Hans"
 effective_date: "current-policy"
+owner: platform-google
+risk: medium
 ---
 
 # 用户生成内容（UGC）与内容审核

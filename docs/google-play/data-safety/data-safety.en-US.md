@@ -14,6 +14,8 @@ coverage_status: "detailed-summary-faq-and-direct-links-reviewed-partial-descend
 source_url: "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10787469?hl=zh-CN"
 effective_date: "current-form"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Data safety form

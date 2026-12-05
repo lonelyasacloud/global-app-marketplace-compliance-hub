@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, safety, privacy, payments, metadata, ugc, kids]
 editorial_note: "English App Review Guidelines page updated 2026-10-16; Simplified Chinese official page in the snapshot shows 2026-06-08. Chinese wording for newer English rules is an editorial translation, not Apple's published Chinese text. Snapshot checked 2026-11-09; package dated 2026-11-10. Guideline-page comparison inside the snapshot is dated 2026-10-21. This import did not re-check live pages."
+source_url: https://developer.apple.com/app-store/review/guidelines/
+coverage_status: snapshot-summary
+owner: platform-apple
+risk: medium
 ---
 
 # App 审核指南摘要 / App Review Guidelines Summary

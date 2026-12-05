@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/18611720?hl=en"
 source_url_2: "https://support.google.com/googleplay/android-developer/answer/17165227?hl=en"
 effective_date: "creative and review guidance; built-in captions planned for the end of 2026; manage-guide display was US-only on the review date; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Shorts Creative, Content Review, and Technical Guide

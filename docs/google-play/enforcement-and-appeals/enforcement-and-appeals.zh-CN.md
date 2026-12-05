@@ -12,6 +12,8 @@ snapshot_id: play.enforcement-and-appeals
 snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/9899234?hl=en"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 执行处置、申诉与 EEA 调解

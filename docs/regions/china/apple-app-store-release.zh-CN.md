@@ -11,6 +11,8 @@ topics: [china-mainland, icp-filing, distribution, app-store-connect]
 source_url: https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/
 snapshot_id: apple.china-mainland.icp-community-record.2026-11-27
 coverage_status: official requirement plus community-recorded exception workflow
+owner: platform-apple
+risk: medium
 ---
 
 # Apple 中国大陆上架：ICP 备案与无备案例外申请

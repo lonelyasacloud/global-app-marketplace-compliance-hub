@@ -19,6 +19,9 @@ source_url_issue_tracker_subscribe: "https://developers.google.com/issue-tracker
 source_url_issue_tracker_edit: "https://developers.google.com/issue-tracker/guides/edit-issue-ui"
 source_url_android_security_updates: "https://source.android.com/docs/security/overview/updates-resources"
 effective_date: "Android 17 platform preview and feedback path; not a Play permission rule; the 2027-01-27 contacts and location preview stays on the contacts topic"
+source_url: https://android-developers.googleblog.com/2026/03/location-privacy.html
+owner: platform-google
+risk: medium
 ---
 
 # Android 17 位置隐私与测试反馈链

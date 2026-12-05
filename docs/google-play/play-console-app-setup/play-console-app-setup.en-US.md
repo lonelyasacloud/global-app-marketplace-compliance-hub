@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/9859152?hl=en"
 source_url_search_discoverability: "https://support.google.com/googleplay/android-developer/answer/4448378?hl=en"
 effective_date: "operational setup; Personal-account closed-test gate applies to accounts created after 2023-11-13; target-API extension 2026-11-01 kept separate from 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Create and set up an app in Google Play Console

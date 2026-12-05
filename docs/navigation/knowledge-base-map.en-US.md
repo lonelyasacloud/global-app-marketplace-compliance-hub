@@ -8,6 +8,10 @@ kb_checked_at: 2026-11-27
 review_due: 2027-02-27
 regions: [global]
 topics: [navigation, apple, google-play, operations, regions]
+source_url: https://developer.apple.com/app-store/review/guidelines/
+coverage_status: snapshot-summary
+owner: privacy
+risk: medium
 ---
 
 # Knowledge Base Map
@@ -20,14 +24,14 @@ topics: [navigation, apple, google-play, operations, regions]
 - [Review readiness for Apple](../apple-app-store/app-review-guidelines/review-readiness.en-US.md)
 - [Data Safety baseline for Google Play](../google-play/data-safety/data-safety-baseline.en-US.md)
 - [Privacy and data protection baseline](../shared/privacy-data-protection/privacy-baseline.en-US.md)
-- [Rejection and appeals](../operations/rejection-and-appeals/README.md)
-- [Policy deadlines and future changes](../operations/deadlines/README.md)
+- [Rejection and appeals](../operations/rejection-and-appeals/README.en-US.md)
+- [Policy deadlines and future changes](../operations/deadlines/README.en-US.md)
 
 ## Browse by platform
 
 ### Apple App Store
 
-- [Apple platform map](../apple-app-store/README.md)
+- [Apple platform map](../apple-app-store/README.en-US.md)
 - [App Review Guidelines summary](../apple-app-store/app-review-guidelines/guidelines-summary.en-US.md)
 - [Submission checklist](../apple-app-store/pre-submission/submission-checklist.en-US.md)
 - [Review workflow](../apple-app-store/review-workflow/review-workflow.en-US.md)
@@ -35,7 +39,7 @@ topics: [navigation, apple, google-play, operations, regions]
 
 ### Google Play
 
-- [Google Play platform map](../google-play/README.md)
+- [Google Play platform map](../google-play/README.en-US.md)
 - [Developer Program Policy](../google-play/developer-program-policy/developer-program-policy.en-US.md)
 - [User Data](../google-play/user-data/user-data.en-US.md)
 - [Data Safety](../google-play/data-safety/data-safety.en-US.md)
@@ -44,10 +48,10 @@ topics: [navigation, apple, google-play, operations, regions]
 
 ## Browse by cross-platform concern
 
-- [Shared controls](../shared/README.md)
+- [Shared controls](../shared/README.en-US.md)
 - [Privacy and data protection](../shared/privacy-data-protection/privacy-baseline.en-US.md)
-- [Regional requirements](../regions/README.md)
-- [Operations and release workflows](../operations/deadlines/README.md)
+- [Regional requirements](../regions/README.en-US.md)
+- [Operations and release workflows](../operations/deadlines/README.en-US.md)
 
 ## Language and evidence rules
 

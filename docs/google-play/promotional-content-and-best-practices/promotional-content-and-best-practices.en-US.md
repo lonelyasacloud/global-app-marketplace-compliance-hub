@@ -24,6 +24,9 @@ source_url_animation: "https://support.google.com/googleplay/android-developer/a
 source_url_dating: "https://support.google.com/googleplay/android-developer/answer/15678263"
 source_url_pdf: "https://services.google.com/fh/files/helpcenter/google_play_promotional_content_guidelines.pdf"
 effective_date: "operational promotional-content guidance; no 2027-01-27"
+source_url: https://support.google.com/googleplay/android-developer/answer/15322603
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Promotional Content and Event Asset Best Practices

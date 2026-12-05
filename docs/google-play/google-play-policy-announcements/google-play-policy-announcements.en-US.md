@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "announcement-digest"
 source_url: "https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en"
 effective_date: "historical notices 2016-03 through 2026-07-15; four deadline rows effective 2027-01-27 are upcoming"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Policy Announcements Digest

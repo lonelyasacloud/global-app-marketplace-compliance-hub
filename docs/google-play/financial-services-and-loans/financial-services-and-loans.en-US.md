@@ -20,6 +20,8 @@ source_url_update_thailand: "https://support.google.com/googleplay/android-devel
 source_url_update_ewa: "https://support.google.com/googleplay/android-developer/answer/17134731?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9876821?hl=zh-CN"
 effective_date: "current policy; Thailand existing-app date 2026-03-04 has passed; no 2027-01-27 on this page"
+owner: platform-google
+risk: medium
 ---
 
 # Financial features declaration, personal loans, and earned wage access

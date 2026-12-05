@@ -15,6 +15,8 @@ source_url: "https://support.google.com/googleplay/android-developer/answer/1208
 source_url_partner_center: "https://docs.partner.android.com/partners/guides/system-services"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-CN"
 effective_date: "public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play System Services and Pre-installed Software Exemption

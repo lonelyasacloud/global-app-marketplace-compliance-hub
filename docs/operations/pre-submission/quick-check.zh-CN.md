@@ -8,6 +8,10 @@ kb_checked_at: 2026-11-26
 review_due: 2027-02-26
 regions: [global]
 topics: [pre-submission, quick-check]
+source_url: https://developer.apple.com/app-store/review/guidelines/
+coverage_status: snapshot-summary
+owner: privacy
+risk: medium
 ---
 
 # 提交前快速检查 / Pre-submission Quick Check

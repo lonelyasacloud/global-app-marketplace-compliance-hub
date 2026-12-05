@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global]
 topics: [community, review, testing]
 editorial_note: "Community-evidence layer from the snapshot checked 2026-11-09 (package 2026-11-10). Not an Apple official rule. Quora was blocked by robots.txt in that pass and is excluded. This import did not re-check forums or live official pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08."
+source_url: https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/
+coverage_status: snapshot-summary
+owner: platform-apple
+risk: medium
 ---
 
 # 社区经验与故障模式 / Community Evidence and Failure Patterns
@@ -69,7 +73,7 @@ editorial_note: "Community-evidence layer from the snapshot checked 2026-11-09 (
 - [Required Reason API](https://developer.apple.com/documentation/bundleresources/describing-use-of-required-reason-api)
 - [User Privacy and Data Use](https://developer.apple.com/app-store/user-privacy-and-data-use/)
 
-Privacy Manifest 和 Required Reason API 的详细主题不在本次快照包中，仍未导入。
+本次快照包没有 Privacy Manifest 和 Required Reason API 的完整专题；当前仓库已提供 [Privacy Manifest](../privacy/privacy-manifest.zh-CN.md) 与 [Required Reason API](../privacy/required-reason-api.zh-CN.md) 的独立来源摘要。社区代码和报告仍不能当作 Apple 规则。
 
 ## Reddit 和 CSDN 的使用规则
 

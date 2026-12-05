@@ -39,6 +39,8 @@ source_url_transfer_order_refund_zh: "https://developers.google.com/android-publ
 source_url_voided_purchases_zh: "https://developers.google.com/android-publisher/voided-purchases?hl=zh-CN"
 source_url_voided_purchases_list_zh: "https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.voidedpurchases/list?hl=zh-CN"
 effective_date: "requirements article effective 2026-09-30; target-API extension 2026-11-01 was still ahead of the 2026-10-24 review and is not 2027-01-27; fee rollout includes 2027-09-30 for other regions"
+owner: platform-google
+risk: medium
 ---
 
 # Play Console Requirements

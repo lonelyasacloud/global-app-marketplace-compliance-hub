@@ -21,6 +21,8 @@ source_url_india_online_gaming_act: "https://www.meity.gov.in/static/uploads/202
 source_url_vietnam_game_licensing: "https://giayphep.abei.gov.vn/"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-CN"
 effective_date: "Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 特定国家/地区分发要求

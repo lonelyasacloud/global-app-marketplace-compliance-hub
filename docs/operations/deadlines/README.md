@@ -1,5 +1,7 @@
 # Policy Deadlines / 政策日期
 
+语言版本：[English](README.en-US.md) · [简体中文](README.zh-CN.md)。本文件是双语兼容入口。
+
 日期记录必须区分：
 
 - 生效日期

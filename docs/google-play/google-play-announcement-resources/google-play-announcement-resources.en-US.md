@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "operational-catalog"
 source_url: "https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en"
 effective_date: "historical notice catalog; 2027-01-27 preview stays on the SMS topic"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Policy Announcement Child-Link Inventory and Analysis

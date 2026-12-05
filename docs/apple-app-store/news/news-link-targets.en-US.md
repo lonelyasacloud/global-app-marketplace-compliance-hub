@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global]
 topics: [news, sources, change-history]
 editorial_note: "Operational and historical source-to-target index, not an Apple policy rule. Checked 2026-11-09 (package 2026-11-10). RSS XML was not parsed. Many targets were only partially read or not read. This import did not re-open the live pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08. The supplied /cn/ license URL rendered English on 2026-11-09. Where the snapshot wrote a relation only in Chinese, this page uses the English wording of that note."
+source_url: https://developer.apple.com/news/
+coverage_status: partial-summary
+owner: platform-apple
+risk: medium
 ---
 
 # News Body Links and Target-Page Analysis
@@ -538,4 +542,4 @@ The knowledge-base check date is 2026-11-09 (package dated 2026-11-10). This imp
 6. For age ratings, keep questionnaire facts, content frequency, social features, and regional requirements together. T42 is the workflow, T43 defines the answers, and T41 is the Korea regulator source. The hub page is [age ratings](../age-ratings/age-ratings.en-US.md).
 7. Targets marked unread or partial stay unverified. When they can be read, record the actual content. Do not treat the link label as confirmed policy.
 
-This catalog does not create Privacy Manifest, Required Reason API, IAP, external-purchase, or regional-terms topics. Those full sources are not in this snapshot package. Rows that mention payments or privacy only locate the announcement’s own links.
+This catalog is still only an announcement-target map; it does not replace the separate [Privacy Manifest](../privacy/privacy-manifest.en-US.md), [Required Reason API](../privacy/required-reason-api.en-US.md), [IAP](../payments/in-app-purchase.en-US.md), [external-purchase](../payments/external-purchase.en-US.md), or [regional-terms](../regional/terms-and-storefronts.en-US.md) summaries. Those full sources were not in the snapshot package. Rows that mention payments or privacy only locate the announcement’s own links.

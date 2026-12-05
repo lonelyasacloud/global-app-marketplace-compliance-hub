@@ -8,6 +8,10 @@ kb_checked_at: 2026-11-26
 review_due: 2027-02-26
 regions: [global]
 topics: [privacy, sdk, consent, deletion]
+source_url: https://developer.apple.com/app-store/app-privacy-details/
+coverage_status: snapshot-summary
+owner: privacy
+risk: medium
 ---
 
 # Privacy and Data Protection Baseline
@@ -49,6 +53,6 @@ Retain the data-flow diagram, SDK inventory, permission matrix, consent and with
 ## Related hub pages
 
 - Google Play: [User Data](../../google-play/user-data/user-data.en-US.md), [Data safety form](../../google-play/data-safety/data-safety.en-US.md), [Data Safety baseline](../../google-play/data-safety/data-safety-baseline.en-US.md), [account deletion](../../google-play/account-deletion/account-deletion.en-US.md).
-- Apple: [guidelines summary](../../apple-app-store/app-review-guidelines/guidelines-summary.en-US.md). Privacy Manifest, Required Reason API, App Privacy Details, and ATT are not topic pages. The 2026-11-10 snapshot did not include those full texts. The official links above are the pointers until those topics exist.
+- Apple: [guidelines summary](../../apple-app-store/app-review-guidelines/guidelines-summary.en-US.md), [Privacy Manifest](../../apple-app-store/privacy/privacy-manifest.en-US.md), [Required Reason API](../../apple-app-store/privacy/required-reason-api.en-US.md), [App Privacy Details](../../apple-app-store/privacy/app-privacy-details.en-US.md), and [ATT](../../apple-app-store/privacy/app-tracking-transparency.en-US.md). The Apple pages are source-backed summaries; the live sources and final app evidence control.
 
 This page is an operational summary, not a privacy policy or legal advice.

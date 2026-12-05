@@ -16,6 +16,8 @@ source_url_java: "https://developer.android.com/guide/playcore/asset-delivery/in
 source_url_native: "https://developer.android.com/guide/playcore/asset-delivery/integrate-native"
 source_url_unity: "https://developer.android.com/guide/playcore/asset-delivery/integrate-unity"
 effective_date: "implementation guidance; the narrow dataSync foreground-service exception stays on the device-abuse and foreground-service topics; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Play Asset Delivery：政策边界、交付模式与实现核查

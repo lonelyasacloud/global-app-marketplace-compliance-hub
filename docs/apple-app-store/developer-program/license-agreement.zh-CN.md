@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global, CN, EU, JP, BR, TW]
 topics: [agreement, payments, distribution, certificates, regional]
 editorial_note: "Snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. The supplied /cn/ license URL rendered English. The October 13, 2026 amendment notice said a translation would follow within one month. This Chinese page is an editorial summary, not Apple's published translation or legal advice. The separate App Review Guidelines gap (English 2026-10-16 vs Simplified Chinese 2026-06-08) is disclosed in the guidelines summary."
+source_url: https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/
+coverage_status: snapshot-summary
+owner: platform-apple
+risk: medium
 ---
 
 # Developer Program 许可协议摘要 / License Agreement Summary

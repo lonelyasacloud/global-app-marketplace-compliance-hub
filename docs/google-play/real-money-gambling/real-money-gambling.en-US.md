@@ -18,6 +18,8 @@ source_url_country_allowances: "https://support.google.com/googleplay/android-de
 source_url_common_violations: "https://support.google.com/googleplay/android-developer/answer/13381106?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9877032?hl=zh-CN"
 effective_date: "current policy; ended pilots are historical; no 2027-01-27 on this page"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Real-Money Gambling, Games, and Contests

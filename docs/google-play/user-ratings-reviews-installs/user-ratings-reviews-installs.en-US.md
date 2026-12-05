@@ -20,6 +20,8 @@ source_url_store_listing_topic_zh: "https://support.google.com/googleplay/androi
 source_url_in_app_review_api_zh: "https://developer.android.com/guide/playcore/in-app-review?hl=zh-cn"
 source_url_in_app_review_kotlin_java_zh: "https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=zh-cn"
 effective_date: "current developer policy; Chinese Help cache miss; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Ratings, Reviews, and Installs Policy

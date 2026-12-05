@@ -8,6 +8,10 @@ kb_checked_at: 2026-11-27
 review_due: 2027-02-27
 regions: [global]
 topics: [demo, navigation, search]
+source_url: https://developer.apple.com/app-store/review/guidelines/
+coverage_status: snapshot-summary
+owner: privacy
+risk: medium
 ---
 
 # Global App Marketplace Compliance Hub
@@ -20,10 +24,10 @@ topics: [demo, navigation, search]
 
 ## 选择入口
 
-- [Apple App Store](../apple-app-store/README.md) — 审核指南、年龄分级、提交和申诉。
-- [Google Play](../google-play/README.md) — 政策、Data Safety、权限、付款、发布和执行。
-- [地区要求](../regions/README.md) — 司法辖区地图和地区发布说明。
-- [运营流程](../operations/deadlines/README.md) — 发布检查、截止日期和拒审处理。
+- [Apple App Store](../apple-app-store/README.zh-CN.md) — 审核指南、年龄分级、提交和申诉。
+- [Google Play](../google-play/README.zh-CN.md) — 政策、Data Safety、权限、付款、发布和执行。
+- [地区要求](../regions/README.zh-CN.md) — 司法辖区地图和地区发布说明。
+- [运营流程](../operations/deadlines/README.zh-CN.md) — 发布检查、截止日期和拒审处理。
 
 ## 常用操作
 
@@ -31,7 +35,7 @@ topics: [demo, navigation, search]
 - [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
 - [Google Play Data Safety 基线](../google-play/data-safety/data-safety-baseline.zh-CN.md)
 - [Apple 审核准备](../apple-app-store/app-review-guidelines/review-readiness.zh-CN.md)
-- [拒审与申诉](../operations/rejection-and-appeals/README.md)
+- [拒审与申诉](../operations/rejection-and-appeals/README.zh-CN.md)
 
 ## 如何阅读专题页
 
@@ -50,6 +54,6 @@ topics: [demo, navigation, search]
 优先官方来源；明确核查日期；把现行要求与未来生效变更分开；披露部分覆盖和无法访问的来源页面。
 
 - [知识库导航](../navigation/knowledge-base-map.zh-CN.md)
-- [来源与编辑政策](../governance/source-and-editorial-policy.md)
+- [来源与编辑政策](../governance/source-and-editorial-policy.zh-CN.md)
 - [Apple App Store 官方审核指南](https://developer.apple.com/app-store/review/guidelines/)
 - [Google Play 官方政策](https://play.google.com/about/developer-content-policy/)

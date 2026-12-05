@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "detailed-reference-summary"
 source_url: "https://github.com/android/skills/tree/main/play/play-policy-insights"
 effective_date: "official developer tool updated 2026-07-13; not Play policy text"
+owner: platform-google
+risk: medium
 ---
 
 # Android Play Policy Insights 技能：代码审查辅助、资源清单与范围边界

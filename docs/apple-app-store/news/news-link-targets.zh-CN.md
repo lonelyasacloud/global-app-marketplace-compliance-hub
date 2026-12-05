@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global]
 topics: [news, sources, change-history]
 editorial_note: "Operational and historical source-to-target index, not an Apple policy rule. Checked 2026-11-09 (package 2026-11-10). RSS XML was not parsed. Many targets were only partially read or not read. This import did not re-open the live pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08. The supplied /cn/ license URL rendered English on 2026-11-09."
+source_url: https://developer.apple.com/news/
+coverage_status: partial-summary
+owner: platform-apple
+risk: medium
 ---
 
 # 新闻公告直链与目标页分析 / News Body Links and Target-Page Analysis
@@ -540,4 +544,4 @@ editorial_note: "Operational and historical source-to-target index, not an Apple
 6. 年龄分级要把问卷事实、内容频率、社交功能和地区要求放在一起维护。T42 是填写流程，T43 是答案含义，T41 是韩国监管来源。知识库页是[年龄分级](../age-ratings/age-ratings.zh-CN.md)。
 7. 标为未读或部分的目标仍然未经完整核实。恢复可读后再补录正文，不要仅凭链接标题把它视为已核实政策。
 
-本目录不建立 Privacy Manifest、Required Reason API、IAP、外部购买或地区条款专题。这些全文不在本次快照包中。提到付款或隐私的行，只定位该公告自己的链接。
+本目录仍只是公告目标映射，不能替代独立的 [Privacy Manifest](../privacy/privacy-manifest.zh-CN.md)、[Required Reason API](../privacy/required-reason-api.zh-CN.md)、[IAP](../payments/in-app-purchase.zh-CN.md)、[外部购买](../payments/external-purchase.zh-CN.md)或[地区条款](../regional/terms-and-storefronts.zh-CN.md)摘要。这些全文不在本次快照包中。提到付款或隐私的行，只定位该公告自己的链接。

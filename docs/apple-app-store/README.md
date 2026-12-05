@@ -1,6 +1,8 @@
 # Apple App Store / Apple 应用商店
 
-本目录整理 Apple App Review、App Store Connect 和相关开发者协议的双语摘要与执行材料。
+语言版本：[English](README.en-US.md) · [简体中文](README.zh-CN.md)。本文件是双语兼容入口；新增内容请分别维护语言版本。
+
+本目录整理 Apple App Review、App Store Connect、隐私、付款、儿童安全、地区条款和相关开发者协议的双语摘要与执行材料。英文官方页面和当前协议是效力来源。
 
 ## Priority reading path / 推荐阅读顺序
 
@@ -9,11 +11,12 @@
 3. [Review readiness / 审核准备](app-review-guidelines/review-readiness.zh-CN.md)（[English](app-review-guidelines/review-readiness.en-US.md)），以及更完整的 [pre-submission checklist / 上架前检查清单](pre-submission/submission-checklist.zh-CN.md)（[English](pre-submission/submission-checklist.en-US.md)）。跨平台短清单仍是 [quick check / 快速检查](../operations/pre-submission/quick-check.zh-CN.md)。
 4. [China mainland distribution / 中国大陆上架](../regions/china/apple-app-store-release.zh-CN.md)（[English](../regions/china/apple-app-store-release.en-US.md)）：先看 Apple 官方 ICP 和许可要求，再单独阅读标明为社区记录的无备案联系支持路径。
 4. [Review workflow / 审核材料、提交对象与时间](review-workflow/review-workflow.zh-CN.md)（[English](review-workflow/review-workflow.en-US.md)）
-5. App Privacy Details、Privacy Manifest 和 Required Reason API 仍未单独成篇。本次快照包没有这些主题的全文。上架清单里有相关检查项；社区经验页只把官方文档当作排错回指，不是规则正文。
+5. 高风险专题现在按能力独立成篇：[App Privacy Details](privacy/app-privacy-details.zh-CN.md)、[Privacy Manifest](privacy/privacy-manifest.zh-CN.md)、[Required Reason API](privacy/required-reason-api.zh-CN.md)、[ATT](privacy/app-tracking-transparency.zh-CN.md)、[账户删除](privacy/account-deletion.zh-CN.md)。这些页是来源摘要和证据清单，不是 Apple 原文。
 6. [Age ratings / 年龄分级](age-ratings/age-ratings.zh-CN.md)（[English](age-ratings/age-ratings.en-US.md)）。按议题查找指南正文里的官方链接时，用 [embedded-link catalog / 正文链接目录](app-review-guidelines/embedded-links.zh-CN.md)（[English](app-review-guidelines/embedded-links.en-US.md)）。该目录不是规则。
-7. [Developer Program license summary / 许可协议摘要](developer-program/license-agreement.zh-CN.md)（[English](developer-program/license-agreement.en-US.md)）。付款、订阅、外部购买和地区条款的专题页仍未导入，本次快照包里没有这些主题的全文。
-8. UGC、儿童、受监管类别、安全与知识产权：先读指南摘要中的对应节。单独的儿童专题不在本次快照包中。
-9. 审核状态见审核流程主题；拒审与申诉见 [rejection and appeals / 拒审与申诉](../operations/rejection-and-appeals/README.md)
+7. [Developer Program license summary / 许可协议摘要](developer-program/license-agreement.zh-CN.md)（[English](developer-program/license-agreement.en-US.md)）。付款、订阅和外部购买现在分别见 [IAP](payments/in-app-purchase.zh-CN.md)、[subscriptions](payments/subscriptions.zh-CN.md)、[external purchase](payments/external-purchase.zh-CN.md)。
+8. UGC、儿童、受监管类别、安全与知识产权：先读 [children and UGC / 儿童与 UGC](safety/children-and-ugc.zh-CN.md)，再回到指南摘要中的对应节。
+9. 地区差异见 [regional terms and storefronts / 地区条款与店面](regional/terms-and-storefronts.zh-CN.md)；中国大陆的官方要求和社区个案仍在独立页面中分开。
+9. 审核状态见审核流程主题；拒审与申诉见 [rejection and appeals / 拒审与申诉](../operations/rejection-and-appeals/README.zh-CN.md)
 10. 变更监控先看 [Apple news index / 新闻索引](news/news-rss-index.zh-CN.md)（[English](news/news-rss-index.en-US.md)），再按需打开 [news link targets / 公告目标页](news/news-link-targets.zh-CN.md)（[English](news/news-link-targets.en-US.md)）。二者是操作性索引和历史索引，不是政策规则。RSS 边界在快照中未核实。
 11. [Community evidence / 社区经验](community-evidence/community-evidence.zh-CN.md)（[English](community-evidence/community-evidence.en-US.md)）只用于发现测试场景，不能写成 Apple 规则。
 

@@ -21,6 +21,8 @@ source_url_en: "https://developer.android.com/docs/quality-guidelines/android-xr
 source_url_chinese_en: "https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn"
 source_url_immersive_chinese_en: "https://developer.android.com/docs/quality-guidelines/android-xr/immersive?hl=zh-cn"
 effective_date: "Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Android XR 应用质量与政策要求

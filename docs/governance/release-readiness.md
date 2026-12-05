@@ -1,5 +1,7 @@
 # Knowledge Base Release Readiness
 
+Language versions: [English](release-readiness.en-US.md) · [简体中文](release-readiness.zh-CN.md)。This unsuffixed file is a compatibility entry; maintain the language-specific pages.
+
 Use this checklist before merging a policy import, translation update, navigation change, or site configuration change.
 
 ## Content and evidence

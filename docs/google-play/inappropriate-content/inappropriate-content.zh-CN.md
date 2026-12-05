@@ -12,6 +12,8 @@ snapshot_id: play.inappropriate-content
 snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/9878810?hl=en"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 不当内容政策

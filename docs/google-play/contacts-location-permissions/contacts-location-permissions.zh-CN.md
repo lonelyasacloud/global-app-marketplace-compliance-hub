@@ -15,6 +15,8 @@ source_url: "https://support.google.com/googleplay/android-developer/answer/1690
 source_url_minimum_scope: "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"
 source_url_location: "https://support.google.com/googleplay/android-developer/answer/17033915?hl=en"
 effective_date: "preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS date is 2027 with no exact day"
+owner: platform-google
+risk: medium
 ---
 
 # 联系人与前台位置权限：最小范围和替代方案

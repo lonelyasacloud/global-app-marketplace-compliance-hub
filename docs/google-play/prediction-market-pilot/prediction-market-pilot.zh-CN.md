@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/16902027?hl=en"
 source_url_application: "https://support.google.com/googleplay/android-developer/contact/Application_Pilot_Program_for_Prediction_Market_Apps"
 effective_date: "pilot; 2026-06-01 deadline for apps already on Play has passed; no recorded end date; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 预测市场真钱功能试点

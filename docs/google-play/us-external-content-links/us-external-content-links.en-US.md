@@ -25,6 +25,8 @@ source_url_external_links_form: "https://support.google.com/googleplay/android-d
 source_url_program_terms: "https://support.google.com/googleplay/android-developer/answer/16471405"
 source_url_external_offers_eea: "https://support.google.com/googleplay/android-developer/answer/14372887?hl=en"
 effective_date: "ECL terms effective 2025-12-09; other qualifying transactions from 2026-10-01; successful-download reporting deadline 2026-12-01 kept separate from 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play External Content Links program for the US

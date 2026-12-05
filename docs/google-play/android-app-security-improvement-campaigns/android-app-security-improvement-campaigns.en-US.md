@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "partial-recursive-summary"
 source_url: "https://developer.android.com/privacy-and-security/googleplay-asi"
 effective_date: "campaign table dates are historical start dates, not current universal deadlines; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play App Security Improvement campaigns and remediation guide

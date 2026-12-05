@@ -8,6 +8,10 @@ kb_checked_at: 2026-11-27
 review_due: 2027-02-27
 regions: [global]
 topics: [demo, data-safety, release-readiness]
+source_url: https://support.google.com/googleplay/android-developer/answer/10144311
+coverage_status: snapshot-summary
+owner: platform-google
+risk: medium
 ---
 
 # Demo 专题页：Google Play Data Safety

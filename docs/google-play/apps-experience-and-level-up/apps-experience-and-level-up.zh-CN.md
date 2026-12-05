@@ -30,6 +30,9 @@ source_url_premium_growth_tools: "https://google.play/business/guides/premium-gr
 source_url_youtube_play_videos: "https://support.google.com/googleplay/android-developer/answer/15501235"
 source_url_promotional_content: "https://support.google.com/googleplay/android-developer/topic/12932623"
 effective_date: "voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview"
+source_url: https://developer.android.com/distribute/aep/aep-req-phishing-resistant-auth
+owner: platform-google
+risk: medium
 ---
 
 # Apps Experience 与 revamped Level Up 自愿计划

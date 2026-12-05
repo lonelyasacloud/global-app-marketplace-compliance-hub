@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global]
 topics: [community, review, testing]
 editorial_note: "Community-evidence layer from the snapshot checked 2026-11-09 (package 2026-11-10). Not an Apple official rule. Quora was blocked by robots.txt in that pass and is excluded. This import did not re-check forums or live official pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08."
+source_url: https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/
+coverage_status: snapshot-summary
+owner: platform-apple
+risk: medium
 ---
 
 # Community Evidence and Failure Patterns
@@ -61,7 +65,7 @@ A recurring rejection pattern in community reports is a missing report, block, f
 
 ### 4. Privacy supply chain
 
-Forum reports often mention ITMS-91061, a missing privacy manifest, an undeclared Required Reason API, or a third-party SDK that triggers a permission string. Those are community troubleshooting clues. This snapshot does not contain a Privacy Manifest or Required Reason API topic, and this page does not treat those codes or reports as a re-checked Apple rule.
+Forum reports often mention ITMS-91061, a missing privacy manifest, an undeclared Required Reason API, or a third-party SDK that triggers a permission string. Those are community troubleshooting clues. Use the separate [Privacy Manifest](../privacy/privacy-manifest.en-US.md) and [Required Reason API](../privacy/required-reason-api.en-US.md) summaries for current source pointers; this page still does not treat community codes or reports as Apple rules.
 
 Point the clues back to:
 

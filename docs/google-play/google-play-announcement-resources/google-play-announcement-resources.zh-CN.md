@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "operational-catalog"
 source_url: "https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en"
 effective_date: "historical notice catalog; 2027-01-27 preview stays on the SMS topic"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 政策公告子链接清单与分析
@@ -219,7 +221,7 @@ Hub 页的 6 项 Updates and Other Resources Help 侧栏另行记录；它不是
 
 ## 目录边界
 
-快照还包含公告 1–58 的逐目标子页面分析。那部分分析没有复制进本仓库。请打开上方目录中的官方公告地址，再进入所链的本仓库专题。快照中的递归链接图和逐 URL 审计 CSV 没有导入。
+快照还包含公告 1–58 的逐目标子页面分析。那部分分析没有复制进本仓库。请打开上方目录中的官方公告地址，再进入所链的本仓库专题。快照中的递归链接图和逐 URL 审计 CSV 没有导入；仓库级链接边界见[政策链接图](../source-ledger/policy-link-graph.zh-CN.md)。
 
 2026-07-15 公告已打开的 SMS 与通话记录子页写明，通过 `READ_CALL_LOG` 做电话账号验证于 2027-01-27 结束。该预告留在[SMS 与通话记录](../sms-call-log/sms-call-log.zh-CN.md)专题。它不是现行规则，也不与[执行控制总表](../google-play-policy-operations/google-play-policy-operations.zh-CN.md)中的其他未来日期合并。
 

@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/12564964?hl=en"
 source_url_android_guide: "https://developer.android.com/develop/connectivity/vpn"
 effective_date: "current-policy; 2023-08-31 declaration date is historical"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play VpnService Policy and Android VPN Implementation

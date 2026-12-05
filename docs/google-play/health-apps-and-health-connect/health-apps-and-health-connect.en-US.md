@@ -16,6 +16,8 @@ source_url_zh: "https://support.google.com/googleplay/android-developer/answer/1
 source_url_declaration: "https://support.google.com/googleplay/android-developer/answer/14738291?hl=en"
 source_url_declaration_zh: "https://support.google.com/googleplay/android-developer/answer/14738291?hl=zh-Hans"
 effective_date: "current-policy; consolidated policy 2026-09-30 already current; Medical Records Play policy still being developed"
+owner: platform-google
+risk: medium
 ---
 
 # Health apps, health data, and Health Connect

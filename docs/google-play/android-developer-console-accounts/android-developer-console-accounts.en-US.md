@@ -33,6 +33,8 @@ source_url_google_terms: "https://policies.google.com/terms"
 source_url_dnb_lookup: "https://my.dnb.com/lookup"
 source_url_dnb_expedited: "https://www.dnb.com/en-us/marketing/dunsfile.html"
 effective_date: "ADC ToS effective 2025-11-11, last updated 2026-03-27 UTC; 20-device and 50-device texts kept separate; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Android Developer Console Accounts, Identity Verification, and Terms

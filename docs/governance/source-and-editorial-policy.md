@@ -1,5 +1,7 @@
 # Source and Editorial Policy / 来源与编辑政策
 
+Language versions: [English](source-and-editorial-policy.en-US.md) · [简体中文](source-and-editorial-policy.zh-CN.md)。本文件是双语兼容入口；正文以语言版本为维护对象。
+
 ## Evidence levels
 
 | Level | Meaning | How it is used |
@@ -28,7 +30,7 @@ Every high-risk conclusion should record:
 
 Localized pages use the same stable ID and should agree on platform, authority, and status. The validator also requires review-tracking metadata: `kb_checked_at`, `review_due`, `regions`, and `topics`. Existing pages may use the repository's legacy authority labels such as `regulatory`, `historical`, `implementation-note`, and `community`; new pages should prefer the shorter canonical labels where they fit.
 
-A source URL may be stored in front matter when useful, but the enforceable repository rule is that every localized page exposes at least one Markdown link to an official or clearly identified evidence source. Pages with partial coverage, unavailable sources, or language gaps must say so explicitly.
+A source URL may be stored in front matter or exposed as a Markdown link. The enforceable repository rule is that every localized page exposes at least one official or clearly identified evidence source. Pages with partial coverage, unavailable sources, or language gaps must say so explicitly.
 
 High-risk topics should be rechecked monthly and immediately after a platform announcement, enforcement change, or known effective-date transition. The owner of a pull request is responsible for recording the review date and unresolved questions.
 

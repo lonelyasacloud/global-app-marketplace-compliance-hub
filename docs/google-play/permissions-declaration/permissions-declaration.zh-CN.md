@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/9214102?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9214102?hl=zh-CN"
 effective_date: "current-as-reviewed"
+owner: platform-google
+risk: medium
 ---
 
 # Play Console 权限声明与审核

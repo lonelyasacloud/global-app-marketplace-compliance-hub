@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global, AU, BR, KR, VN]
 topics: [age-rating, kids, regional, ugc]
 editorial_note: "Snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. Age-rating help pages are cited in English and Simplified Chinese; the snapshot does not record a date lag between those two help pages. Shared Location and Dating and Relationships deadlines come from the English news notice of 2026-11-02. Chinese wording of that notice is an editorial summary, not a claim that Apple published this Chinese text. The separate App Review Guidelines language gap (English 2026-10-16 vs Simplified Chinese 2026-06-08) is disclosed in the guidelines summary."
+source_url: https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions
+coverage_status: snapshot-summary
+owner: platform-apple
+risk: medium
 ---
 
 # Age Rating Values and Definitions

@@ -46,6 +46,8 @@ source_url_daydream: "https://developers.google.com/vr/distribute/daydream/app-q
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/9877021?hl=zh-CN"
 source_url_discovery_zh: "https://support.google.com/googleplay/android-developer/answer/9958766?hl=zh-CN"
 effective_date: "quality guidance; linked 2027 contacts preview stays on the contacts topic; no 2027-01-27 quality effective date"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play app quality and form-factor guidelines

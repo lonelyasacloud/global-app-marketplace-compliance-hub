@@ -1,5 +1,7 @@
 # Bilingual Compliance Knowledge Base Design
 
+Language versions: [English](2026-11-27-bilingual-compliance-knowledge-base-design.en-US.md) · [简体中文](2026-11-27-bilingual-compliance-knowledge-base-design.zh-CN.md)。This canonical design remains as an internal record; maintain localized reading entries for user-facing access.
+
 ## Intent
 
 Turn `global-app-marketplace-compliance-hub` into a maintainable bilingual knowledge base for product, engineering, legal, and operations teams shipping mobile apps globally.

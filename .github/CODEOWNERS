@@ -1,0 +1,11 @@
+# Role-based ownership for the public knowledge base.
+# Replace or extend these entries with named maintainers when the team assigns them.
+* @lonelyasacloud
+/docs/apple-app-store/ @lonelyasacloud
+/docs/google-play/ @lonelyasacloud
+/docs/shared/ @lonelyasacloud
+/docs/regions/ @lonelyasacloud
+/docs/operations/ @lonelyasacloud
+/docs/governance/ @lonelyasacloud
+/scripts/ @lonelyasacloud
+/.github/ @lonelyasacloud

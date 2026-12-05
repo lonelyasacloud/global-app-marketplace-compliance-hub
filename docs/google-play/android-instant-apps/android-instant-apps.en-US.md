@@ -19,6 +19,9 @@ source_url_credential_manager: "https://developer.android.com/training/sign-in/p
 source_url_deep_links_console: "https://support.google.com/googleplay/android-developer/answer/12463044"
 source_url_android_app_links: "https://developer.android.com/training/app-links"
 effective_date: "retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27"
+source_url: https://support.google.com/googleplay/android-developer/answer/9904549
+owner: platform-google
+risk: medium
 ---
 
 # Android Instant Apps (retired): policy and historical implementation guide

@@ -1,0 +1,38 @@
+---
+id: governance.source-editorial-policy
+platform: shared
+language: en-US
+authority: editorial
+status: current
+kb_checked_at: 2026-12-05
+review_due: 2027-01-05
+regions: [global]
+topics: [sources, editorial, translation, public-repository]
+source_url: https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub
+coverage_status: governance-policy
+risk: high
+owner: docs-ops
+---
+
+# Source and Editorial Policy
+
+## Evidence levels
+
+- **Normative:** current Apple/Google rule, agreement, or official policy.
+- **Operational:** official help, Console, submission, or workflow guidance.
+- **Regulatory:** law, regulator, or government source.
+- **Implementation note:** practical advice derived from sources and labelled as advice.
+- **Community evidence:** used to discover test cases only.
+- **Historical:** superseded, archived, or older translation used for change history.
+
+## Source record
+
+High-risk conclusions record URL, publisher/title, source language, source update date, knowledge-base review date, status, platform/region, reviewer, and unresolved questions. A page may contain a summary, but the official source remains the authority.
+
+## Translation and conflict
+
+English and Chinese pages share a stable ID but are not assumed to be identical. If an official localized page lags, state the gap and label editorial translation. When sources conflict, keep obligations separate; do not merge platform policy, local law, community evidence, and internal controls into one rule.
+
+## Public-repository safety
+
+Never publish credentials, customer data, private legal advice, unreleased enforcement details, private support notices, or confidential vendor materials.

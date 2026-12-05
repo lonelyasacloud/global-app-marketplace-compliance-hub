@@ -18,6 +18,8 @@ source_url_unicode_standard: "https://www.unicode.org/reports/tr51/"
 source_url_android_guide: "https://developer.android.com/develop/ui/views/text-and-emoji/emoji2"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-CN"
 effective_date: "current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Android Emoji support policy

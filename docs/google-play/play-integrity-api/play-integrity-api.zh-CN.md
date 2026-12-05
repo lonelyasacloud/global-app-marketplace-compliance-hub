@@ -16,6 +16,8 @@ source_url_overview: "https://developer.android.com/google/play/integrity/overvi
 source_url_terms: "https://developer.android.com/google/play/integrity/terms"
 source_url_device_recall: "https://developer.android.com/google/play/integrity/device-recall"
 effective_date: "API terms and implementation guidance; not a Play content-policy effective date; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Integrity API：数据边界、反滥用与实施实践

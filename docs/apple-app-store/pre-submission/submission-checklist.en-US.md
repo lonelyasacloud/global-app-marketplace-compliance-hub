@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, metadata, privacy, payments, age-rating, submission]
 editorial_note: "Imported from the snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. Checklist items are implementation notes derived from Apple guidelines and Help. Chinese wording for post-2026-06-08 English guideline changes is an editorial translation. The shorter cross-platform gate remains docs/operations/pre-submission/quick-check."
+source_url: https://developer.apple.com/news/?id=yxkh08us
+coverage_status: snapshot-summary
+owner: platform-apple
+risk: medium
 ---
 
 # Pre-submission Checklist

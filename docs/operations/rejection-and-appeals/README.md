@@ -1,5 +1,7 @@
 # Rejection and Appeals / 拒审与申诉
 
+语言版本：[English](README.en-US.md) · [简体中文](README.zh-CN.md)。本文件是双语兼容入口；请维护对应语言页面。
+
 ## First response
 
 1. Preserve the exact notice, timestamp, app version, platform, storefront, track, and reviewer message.

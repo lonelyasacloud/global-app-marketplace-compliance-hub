@@ -1,5 +1,7 @@
 # Bilingual Compliance Knowledge Base Implementation Plan
 
+Language versions: [English](2026-11-27-bilingual-compliance-knowledge-base.en-US.md) · [简体中文](2026-11-27-bilingual-compliance-knowledge-base.zh-CN.md)。This canonical plan remains as a historical mixed-language record; maintain localized reading entries for user-facing access.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** Turn the existing bilingual Markdown repository into a discoverable GitHub knowledge base and prepare a generated documentation site without creating a second content source.

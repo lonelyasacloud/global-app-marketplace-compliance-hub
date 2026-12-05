@@ -12,6 +12,8 @@ snapshot_id: play.child-safety-regional-reporting
 snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "directory-summary"
 source_url: "https://support.google.com/websearch/answer/148666?hl=en"
+owner: platform-google
+risk: medium
 ---
 
 # Child safety regional reporting directory

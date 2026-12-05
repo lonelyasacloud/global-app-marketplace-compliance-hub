@@ -33,6 +33,8 @@ source_url_file_protection: "https://support.google.com/books/partner/answer/170
 source_url_add_single_book: "https://support.google.com/books/partner/answer/3289675"
 source_url_narrator_library: "https://support.google.com/books/partner/table/10957334"
 effective_date: "publisher policy; EAA product changes recorded from 2025-06-28; not an Android app-review policy; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Books 出版内容政策

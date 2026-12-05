@@ -1,5 +1,7 @@
 # Knowledge Base Map / 知识库导航
 
+语言版本：[English](README.en-US.md) · [简体中文](README.zh-CN.md)。本文件是双语兼容入口；新增内容请分别维护语言版本。
+
 英文官方页面是效力来源。中文页面是便利阅读；官方中文落后于英文时，差距写在该专题里。摘要加官方链接，不替代当前原文。
 
 > Reader guide: use this page for curated entry points; use the platform maps for complete topic inventories; use the source registry and snapshot files for evidence history.
@@ -20,17 +22,24 @@
 - [Bilingual Demo home / 双语 Demo 首页](demo/home.zh-CN.md) · [English](demo/home.en-US.md)
 - [Demo topic page / Demo 专题页](demo/topic-page.zh-CN.md) · [English](demo/topic-page.en-US.md)
 
+## Maintenance and roadmap / 维护与路线图
+
+- [Operations upgrade design / 知识库运营升级设计](superpowers/specs/2026-12-05-knowledge-base-operations-upgrade-design.zh-CN.md) · [English](superpowers/specs/2026-12-05-knowledge-base-operations-upgrade-design.en-US.md)
+- [Implementation plan / 按任务拆解的开发计划](superpowers/plans/2026-12-05-knowledge-base-operations-upgrade.zh-CN.md) · [English](superpowers/plans/2026-12-05-knowledge-base-operations-upgrade.en-US.md)
+- [Content coverage and gap matrix / 内容覆盖与缺口矩阵](governance/content-coverage-and-gap-matrix.zh-CN.md) · [English](governance/content-coverage-and-gap-matrix.en-US.md)
+- [Quality gates and automation / 质量门禁与自动化](governance/quality-gates-and-automation.zh-CN.md) · [English](governance/quality-gates-and-automation.en-US.md)
+
 
 ## 1. Shared controls / 共性控制
 
 适用于两个平台的控制目标。平台义务仍以各自专题为准。
 
-- [Shared controls](shared/README.md)
+- [Shared controls](shared/README.zh-CN.md) · [English](shared/README.en-US.md)
 - [Privacy and data protection baseline / 隐私基线](shared/privacy-data-protection/privacy-baseline.zh-CN.md) · [English](shared/privacy-data-protection/privacy-baseline.en-US.md)
 
 ## 2. Apple App Store
 
-完整清单在 [Apple platform map](apple-app-store/README.md)。
+完整清单在 [Apple platform map](apple-app-store/README.zh-CN.md) · [English](apple-app-store/README.en-US.md)。
 
 - [App Review Guidelines summary / 审核指南摘要](apple-app-store/app-review-guidelines/guidelines-summary.zh-CN.md) · [English](apple-app-store/app-review-guidelines/guidelines-summary.en-US.md)
 - [Review readiness / 审核准备](apple-app-store/app-review-guidelines/review-readiness.zh-CN.md) · [English](apple-app-store/app-review-guidelines/review-readiness.en-US.md)
@@ -44,11 +53,11 @@
 - [News link targets / 公告目标页](apple-app-store/news/news-link-targets.zh-CN.md) · [English](apple-app-store/news/news-link-targets.en-US.md)
 - [Community evidence / 社区经验](apple-app-store/community-evidence/community-evidence.zh-CN.md) · [English](apple-app-store/community-evidence/community-evidence.en-US.md)（不能覆盖官方规则）
 
-这些主题不在 2026-11-10 快照包的全文里，仍未成篇：Privacy Manifest、Required Reason API、App Privacy Details、ATT、In-App Purchase、subscriptions、external purchase、regional terms。协议层只见到许可协议摘要。审核备注、演示账号、截图和元数据见审核准备与上架清单，没有单独专题。
+Apple 高风险能力现在已经独立成篇：Privacy Manifest、Required Reason API、App Privacy Details、ATT、In-App Purchase、subscriptions、external purchase、account deletion、children/UGC 和 regional terms。它们仍是来源摘要和证据清单，不是平台原文；协议、店面资格和地区法律要在发布前重新核对。
 
 ## 3. Google Play
 
-完整清单、证据等级、语言差异，以及和 2027-01-27 分开的日期，都在 [Google Play platform map](google-play/README.md)。下面只列阅读入口。
+完整清单、证据等级、语言差异，以及和 2027-01-27 分开的日期，都在 [Google Play platform map](google-play/README.zh-CN.md) · [English](google-play/README.en-US.md)。来源审计见 [source ledger](google-play/source-ledger/source-ledger.zh-CN.md) · [English](google-play/source-ledger/source-ledger.en-US.md)。下面只列阅读入口。
 
 - [Developer Distribution Agreement](google-play/developer-distribution-agreement/developer-distribution-agreement.zh-CN.md) · [English](google-play/developer-distribution-agreement/developer-distribution-agreement.en-US.md)
 - [Consolidated Developer Program Policy](google-play/developer-program-policy/developer-program-policy.zh-CN.md) · [English](google-play/developer-program-policy/developer-program-policy.en-US.md)（快照记录除另有说明外自 2026-09-30 起生效）
@@ -64,9 +73,9 @@
 ## 4. Operations / 运营流程
 
 - [Pre-submission quick check](operations/pre-submission/quick-check.zh-CN.md) · [English](operations/pre-submission/quick-check.en-US.md)
-- [Rejection and appeals](operations/rejection-and-appeals/README.md)
-- [Regional map](regions/README.md)（地区目录还没有单独的司法辖区专题）
-- [Policy deadlines](operations/deadlines/README.md)
+- [Rejection and appeals](operations/rejection-and-appeals/README.zh-CN.md) · [English](operations/rejection-and-appeals/README.en-US.md)
+- [Regional map](regions/README.zh-CN.md) · [English](regions/README.en-US.md)（地区地图仍在扩展）
+- [Policy deadlines](operations/deadlines/README.zh-CN.md) · [English](operations/deadlines/README.en-US.md)
 
 ## 5. How to read a page / 如何阅读
 

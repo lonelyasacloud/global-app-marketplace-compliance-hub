@@ -16,6 +16,8 @@ source_url_zh: "https://support.google.com/googleplay/android-developer/answer/1
 source_url_disclosure: "https://support.google.com/googleplay/android-developer/answer/11150561?hl=en"
 source_url_cnil_pdf: "https://www.cnil.fr/sites/cnil/files/2025-04/recommandation-applications-mobiles-modifiee.pdf"
 effective_date: "reference-compilation; not a Play policy; Privacy Shield is historical"
+owner: platform-google
+risk: medium
 ---
 
 # 用户数据政策的外部法律与参考资源

@@ -1,5 +1,7 @@
 # Contributing / 贡献指南
 
+[English](CONTRIBUTING.en-US.md) · [简体中文](CONTRIBUTING.zh-CN.md)
+
 本仓库是一个公开的双语合规知识库。提交内容前，请确保材料已经脱敏，并且所有重要结论都有可访问的来源。
 
 ## 文档要求

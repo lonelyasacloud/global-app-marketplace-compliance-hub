@@ -14,6 +14,8 @@ coverage_status: "detailed-archive-index"
 source_url: "https://support.google.com/googleplay/android-developer/answer/13386702?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/13386702?hl=zh-CN"
 effective_date: "historical PDFs labeled 2016-03 through 2026-08-26; not current policy"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 政策档案与历史版本索引

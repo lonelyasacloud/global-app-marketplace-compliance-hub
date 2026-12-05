@@ -13,6 +13,8 @@ snapshot_package: "GooglePlay-KnowledgeBase-2026-10-24-review.zip"
 coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/17367361?hl=en"
 effective_date: "current Play versionCode ceiling 2100000000; AAB dates August 2021 and June 2023 are historical format requirements; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Version Codes, App Bundles, and Device Filtering

@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://play.google.com/about/developer-distribution-agreement.html"
 source_url_zh: "https://play.google/intl/ALL_cn/developer-distribution-agreement.html"
 effective_on: 2025-09-15
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 开发者分发协议

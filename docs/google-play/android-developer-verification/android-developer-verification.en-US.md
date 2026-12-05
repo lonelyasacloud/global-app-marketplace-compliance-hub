@@ -36,6 +36,8 @@ source_url_limited_distribution_en_zh: "https://developer.android.com/developer-
 source_url_play_console_zh: "https://developer.android.com/developer-verification/guides/google-play-console?hl=zh-cn"
 source_url_faq_zh: "https://developer.android.com/developer-verification/guides/faq?hl=zh-cn"
 effective_date: "device enforcement began 2026-09-30 in Brazil, Indonesia, Singapore, and Thailand; global expansion is 2027 and beyond, not 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Android developer verification and package registration

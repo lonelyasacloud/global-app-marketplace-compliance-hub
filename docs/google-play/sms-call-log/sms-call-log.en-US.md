@@ -14,6 +14,8 @@ coverage_status: "detailed-summary"
 source_url: "https://support.google.com/googleplay/android-developer/answer/10208820?hl=en"
 source_url_zh: "https://support.google.com/googleplay/android-developer/answer/10208820?hl=zh-CN"
 effective_date: "mixed-current-and-2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # SMS and Call Log permissions

@@ -8,6 +8,10 @@ kb_checked_at: 2026-11-26
 review_due: 2027-02-26
 regions: [global]
 topics: [data-safety, privacy, sdk, disclosure]
+source_url: https://support.google.com/googleplay/android-developer/answer/10144311
+coverage_status: snapshot-summary
+owner: platform-google
+risk: medium
 ---
 
 # Google Play Data Safety 基线

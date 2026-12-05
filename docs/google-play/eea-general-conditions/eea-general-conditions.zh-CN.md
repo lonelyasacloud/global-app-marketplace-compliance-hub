@@ -17,6 +17,8 @@ source_url_external_offers: "https://support.google.com/googleplay/android-devel
 source_url_eea_alternative_billing: "https://support.google.com/googleplay/android-developer/answer/12348241?hl=en"
 source_url_cedr: "https://www.cedr.com/mediation-services/schemes/platform-to-business-services/google-play-mediation-scheme"
 effective_date: "access conditions; 2026-06-30 fee cutover recorded; parent and child fee text stay separate; no 2027-01-27"
+owner: platform-google
+risk: medium
 ---
 
 # Google Play 欧洲经济区（EEA）通用访问条件

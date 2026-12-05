@@ -10,6 +10,10 @@ snapshot_package: 2026-11-10
 regions: [global]
 topics: [review, submission, status, deadlines]
 editorial_note: "Imported from the snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. Dates below are the snapshot's recorded deadlines, not a new verification. review_due is the hub recheck date and is separate from Apple deadlines."
+source_url: https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/overview-of-submitting-for-review
+coverage_status: snapshot-summary
+owner: platform-apple
+risk: medium
 ---
 
 # 审核材料、提交对象与时间 / Review Materials, Submission Objects, and Timing
@@ -68,7 +72,7 @@ In Review
 
 状态会影响还能修改什么。进入 Waiting for Review 之后，部分截图、预览或 In-App Event 元数据可能不能再改。被拒绝的附属项目可以单独修复，或从提交中移除。
 
-状态定义见[App 与提交状态](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-submission-statuses/)。拒审后的证据和申诉路径见[拒审与申诉](../../operations/rejection-and-appeals/README.md)。该页是仓库里的执行说明，不是 Apple 申诉规则原文。
+状态定义见[App 与提交状态](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-submission-statuses/)。拒审后的证据和申诉路径见[拒审与申诉](../../operations/rejection-and-appeals/README.zh-CN.md)。该页是仓库里的执行说明，不是 Apple 申诉规则原文。
 
 ## 时间类型
 
