@@ -166,6 +166,7 @@ AI_LLM_PATTERNS = (
 )
 
 EXTERNAL_PAYMENT_SDK_PATTERNS = (
+    "Stripe",
     "StripePaymentSheet",
     "StripeApplePay",
     "@stripe/stripe-react-native",
@@ -173,6 +174,7 @@ EXTERNAL_PAYMENT_SDK_PATTERNS = (
     "Braintree",
     "PayPalCheckout",
     "AlipaySDK",
+    "WechatPay",
     "WechatOpenSDK",
 )
 
@@ -610,9 +612,9 @@ def scan_repository(app_root: Path) -> dict[str, Any]:
             has_health = any("healthkit" in signal for _, signal in entitlement_signals)
             has_vpn = any("networking" in signal for _, signal in entitlement_signals)
             health_zh = "核对 HealthKit 健康数据零广告/数据经纪使用、医疗准确性与来源引用。" if has_health else ""
-            vpn_zh = "核对 `NEVPNManager`、连接前隐私披露、隧道范围与地区合法性。" if has_vpn else ""
+            vpn_zh = "核对 Apple Guideline 5.4 仅组织账号可提供 VPN 的硬门槛、`NEVPNManager`、连接前隐私披露、隧道范围与地区合法性。" if has_vpn else ""
             health_en = "Verify zero-ad/data-broker use of HealthKit data, medical accuracy, and citations." if has_health else ""
-            vpn_en = "Verify `NEVPNManager`, pre-connection privacy disclosure, tunnel scope, and regional legality." if has_vpn else ""
+            vpn_en = "Verify Apple's Guideline 5.4 hard gate that VPN apps may only be offered by developers enrolled as an Organization, plus `NEVPNManager`, pre-connection privacy disclosure, tunnel scope, and regional legality." if has_vpn else ""
             findings.append(
                 {
                     "severity": "HIGH",

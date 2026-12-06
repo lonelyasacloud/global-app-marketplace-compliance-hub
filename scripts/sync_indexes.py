@@ -469,7 +469,7 @@ This directory organizes all **{len(topics)} paired bilingual Google Play topics
     return len(topics)
 
 
-def _sync_regions_and_shared(docs_root: Path, repo_root: Path) -> tuple[int, int]:
+def _sync_regions_and_shared(docs_root: Path, repo_root: Path) -> tuple[int, int, int, int]:
     # Regions
     reg_dir = docs_root / "regions"
     reg_topics = _collect_section_topics(reg_dir)
@@ -649,7 +649,7 @@ For teams shipping on both iOS and Android, this directory provides unified cont
     _write_normalized(sh_dir / "README.zh-CN.md", sh_zh, docs_root, repo_root)
     _write_normalized(sh_dir / "README.en-US.md", sh_en, docs_root, repo_root)
     _write_normalized(sh_dir / "README.md", sh_compat, docs_root, repo_root)
-    return len(reg_topics), len(sh_topics)
+    return len(reg_topics), len(sh_topics), len(matrix_topics), len(vertical_topics)
 
 
 def _sync_root_navigation(
@@ -660,6 +660,8 @@ def _sync_root_navigation(
     google_count: int,
     reg_count: int,
     shared_count: int,
+    shared_matrix_count: int,
+    vertical_count: int,
 ) -> None:
     map_dir = docs_root / "navigation"
     kb_map_zh = f"""---
@@ -684,8 +686,8 @@ owner: docs-ops
 ## 1. 提审实操与跨平台横向对照
 
 - **发版前必查：** [提交前快速检查门禁](../operations/pre-submission/quick-check.zh-CN.md) · [Apple 上架前检查清单](../apple-app-store/pre-submission/submission-checklist.zh-CN.md) · [Google Play 上架准备](../google-play/app-publishing-readiness/app-publishing-readiness.zh-CN.md)
-- **双端横向对照（{shared_count} 对）：** [跨平台共性控制总入口](../shared/README.zh-CN.md) · [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
-- **五大高风险出海垂直赛道：** [AI 伴侣](../shared/verticals/ai-companion-and-generative-apps.zh-CN.md) · [短剧订阅](../shared/verticals/short-drama-and-content-subscriptions.zh-CN.md) · [语聊直播](../shared/verticals/voice-chat-live-and-social-tipping.zh-CN.md) · [金融与 Web3](../shared/verticals/fintech-lending-and-crypto.zh-CN.md) · [VPN 与健康硬件](../shared/verticals/vpn-utility-and-health-hardware.zh-CN.md)
+- **双端横向对照矩阵（{shared_matrix_count} 对）：** [跨平台共性控制总入口](../shared/README.zh-CN.md) · [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
+- **高风险出海垂直赛道（{vertical_count} 对）：** [AI 伴侣](../shared/verticals/ai-companion-and-generative-apps.zh-CN.md) · [短剧订阅](../shared/verticals/short-drama-and-content-subscriptions.zh-CN.md) · [语聊直播](../shared/verticals/voice-chat-live-and-social-tipping.zh-CN.md) · [金融与 Web3](../shared/verticals/fintech-lending-and-crypto.zh-CN.md) · [VPN 与健康硬件](../shared/verticals/vpn-utility-and-health-hardware.zh-CN.md)
 - **异常处理、简报与研发工具：** [拒审响应与申诉手册](../operations/rejection-and-appeals/README.zh-CN.md) · [政策截止日期与预告管理](../operations/deadlines/README.zh-CN.md) · [双周合规动态简报](../operations/digests/README.zh-CN.md) · [代码仓提审预检 Skill](../operations/preflight-skill/preflight-skill.zh-CN.md) · [提审与弹窗模板库](../operations/templates/README.zh-CN.md)
 
 ## 2. Apple App Store 核心导航（共 {apple_count} 对专题）
@@ -742,8 +744,8 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 ## 1. Release Operations & Cross-Platform Matrices
 
 - **Pre-submission gates:** [Pre-Submission Quick Check](../operations/pre-submission/quick-check.en-US.md) · [Apple Submission Checklist](../apple-app-store/pre-submission/submission-checklist.en-US.md) · [Google Play Publishing Readiness](../google-play/app-publishing-readiness/app-publishing-readiness.en-US.md)
-- **Cross-platform matrices ({shared_count} pairs):** [Shared Controls & Matrices](../shared/README.en-US.md) · [Privacy & Data Protection Baseline](../shared/privacy-data-protection/privacy-baseline.en-US.md)
-- **Five high-risk outbound verticals:** [AI companions](../shared/verticals/ai-companion-and-generative-apps.en-US.md) · [Short-drama subscriptions](../shared/verticals/short-drama-and-content-subscriptions.en-US.md) · [Voice chat/live social](../shared/verticals/voice-chat-live-and-social-tipping.en-US.md) · [Fintech & Web3](../shared/verticals/fintech-lending-and-crypto.en-US.md) · [VPN & health hardware](../shared/verticals/vpn-utility-and-health-hardware.en-US.md)
+- **Cross-platform matrices ({shared_matrix_count} pairs):** [Shared Controls & Matrices](../shared/README.en-US.md) · [Privacy & Data Protection Baseline](../shared/privacy-data-protection/privacy-baseline.en-US.md)
+- **High-risk outbound vertical playbooks ({vertical_count} pairs):** [AI companions](../shared/verticals/ai-companion-and-generative-apps.en-US.md) · [Short-drama subscriptions](../shared/verticals/short-drama-and-content-subscriptions.en-US.md) · [Voice chat/live social](../shared/verticals/voice-chat-live-and-social-tipping.en-US.md) · [Fintech & Web3](../shared/verticals/fintech-lending-and-crypto.en-US.md) · [VPN & health hardware](../shared/verticals/vpn-utility-and-health-hardware.en-US.md)
 - **Incident response, digests & repo scanner:** [Rejection & Appeals Playbook](../operations/rejection-and-appeals/README.en-US.md) · [Policy Deadlines & Previews](../operations/deadlines/README.en-US.md) · [Bi-Weekly Compliance Digests](../operations/digests/README.en-US.md) · [Repo Compliance Preflight Skill](../operations/preflight-skill/preflight-skill.en-US.md) · [Submission & UI Templates](../operations/templates/README.en-US.md)
 
 ## 2. Apple App Store Highlights ({apple_count} topic pairs)
@@ -927,7 +929,9 @@ def _sync_subdirectory_readmes(docs_root: Path) -> int:
 def sync_all(docs_root: Path = DOCS, repo_root: Path = ROOT) -> dict[str, int]:
     apple_count = _sync_apple_maps(docs_root, repo_root)
     google_count = _sync_google_maps(docs_root, repo_root)
-    reg_count, shared_count = _sync_regions_and_shared(docs_root, repo_root)
+    reg_count, shared_count, shared_matrix_count, vertical_count = _sync_regions_and_shared(
+        docs_root, repo_root
+    )
     _sync_root_navigation(
         docs_root,
         repo_root,
@@ -935,6 +939,8 @@ def sync_all(docs_root: Path = DOCS, repo_root: Path = ROOT) -> dict[str, int]:
         google_count=google_count,
         reg_count=reg_count,
         shared_count=shared_count,
+        shared_matrix_count=shared_matrix_count,
+        vertical_count=vertical_count,
     )
     subdir_count = _sync_subdirectory_readmes(docs_root)
     return {

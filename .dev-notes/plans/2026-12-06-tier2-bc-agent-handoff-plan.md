@@ -1,7 +1,7 @@
 # Tier-2 (Directions B + C) Implementation Handoff Plan (For Delegated Coding Agent)
 
 > **Instructions for the Executing Agent:**
-> Read [`.dev-notes/specs/2026-12-06-tier2-bc-verticals-and-3-1-x-design.md`](../specs/2026-12-06-tier2-bc-verticals-and-3-1-x-design.md) first. Execute Tasks 1 through 6 sequentially. Follow all controlled vocabulary, same-locale link, Python 3.9, and sanitization invariants. At Task 6, stage and commit **both** the feature files and `.dev-notes/` so the working tree ends completely clean.
+> Read [`.dev-notes/specs/2026-12-06-tier2-bc-verticals-and-3-1-x-design.md`](../specs/2026-12-06-tier2-bc-verticals-and-3-1-x-design.md) first. Execute Tasks 1 through 5 sequentially. Follow all controlled vocabulary, same-locale link, Python 3.9, and sanitization invariants. At Task 5, stage and commit **both** the feature files and `.dev-notes/` so the working tree ends completely clean.
 
 ---
 

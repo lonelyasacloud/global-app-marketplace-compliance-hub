@@ -179,6 +179,70 @@ class ScanAppRepoTests(unittest.TestCase):
             "docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering",
         )
 
+    def test_generic_stripe_dependency_signal_flags_ios_payment_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            ios = app / "ios"
+            ios.mkdir()
+            (ios / "Package.resolved").write_text(
+                '{"pins":[{"identity":"stripe","location":"https://github.com/stripe/stripe-ios"}]}',
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        matches = [
+            finding
+            for finding in report["findings"]
+            if finding.get("rule_id") == "ios-external-payment-sdk"
+        ]
+        self.assertEqual(len(matches), 1)
+        self.assertIn("Stripe", matches[0]["evidence"])
+
+    def test_generic_wechatpay_dependency_signal_flags_cross_platform_payment_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            (app / "package.json").write_text(
+                json.dumps(
+                    {
+                        "dependencies": {
+                            "react-native": "0.76.0",
+                            "wechatpay": "1.0.0",
+                        }
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        matches = [
+            finding
+            for finding in report["findings"]
+            if finding.get("rule_id") == "ios-external-payment-sdk"
+        ]
+        self.assertEqual(len(matches), 1)
+        self.assertIn("WechatPay", matches[0]["evidence"])
+
+    def test_wechat_login_sdk_without_payment_signal_does_not_flag_payment_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            ios = app / "ios"
+            ios.mkdir()
+            (ios / "Podfile.lock").write_text(
+                "PODS:\n  - WechatOpenSDK (2.0.0)\n",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        self.assertFalse(
+            any(
+                finding.get("rule_id") == "ios-external-payment-sdk"
+                for finding in report["findings"]
+            )
+        )
+
     def test_android_only_external_payment_sdk_does_not_trigger_ios_rule(self):
         with tempfile.TemporaryDirectory() as tmp:
             app = Path(tmp)
@@ -228,6 +292,46 @@ class ScanAppRepoTests(unittest.TestCase):
             matches[0]["topic_stem"],
             "docs/shared/verticals/vpn-utility-and-health-hardware",
         )
+
+    def test_healthkit_only_entitlement_flags_vertical_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            ios = app / "ios"
+            ios.mkdir()
+            (ios / "Health.entitlements").write_text(
+                "<plist><dict><key>com.apple.developer.healthkit</key><true/></dict></plist>\n",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        matches = [
+            finding
+            for finding in report["findings"]
+            if finding.get("rule_id") == "ios-vpn-or-healthkit-entitlement"
+        ]
+        self.assertEqual(len(matches), 1)
+        self.assertIn("healthkit", matches[0]["evidence"])
+
+    def test_vpn_only_entitlement_flags_vertical_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            ios = app / "ios"
+            ios.mkdir()
+            (ios / "VPN.entitlements").write_text(
+                "<plist><dict><key>com.apple.developer.networking.vpn.api</key><array/></dict></plist>\n",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        matches = [
+            finding
+            for finding in report["findings"]
+            if finding.get("rule_id") == "ios-vpn-or-healthkit-entitlement"
+        ]
+        self.assertEqual(len(matches), 1)
+        self.assertIn("networking.vpn.api", matches[0]["evidence"])
 
     def test_flutter_social_login_without_apple_sign_in_flags_guideline_48(self):
         with tempfile.TemporaryDirectory() as tmp:

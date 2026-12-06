@@ -104,8 +104,8 @@ For `3.1.3(d)`, record all four facts: live, synchronous, two real people, and s
 - Exchanges, custodial wallets, and financial services require storefront-specific licensing, disclosures, and account-entity checks; do not state that they are globally available by default.
 - Do not mine cryptocurrency on the device or use hidden background scripts to consume resources for mining.
 - NFTs may be displayed, minted, or transferred where permitted, but must not bypass IAP to unlock app features, digital content, membership, or game functionality.
-- Offerwalls, task walls, install-for-reward flows, paid five-star reviews, and virtual currency for positive ratings are high-risk incentivized behavior.
-- Remove “rate us to unlock,” “share for a draw,” and “install another app for VIP” behavior from remote configuration; disabling it only for reviewers is not a control.
+- Under Apple's unacceptable-business-model and review-integrity boundary, `3.2.2(vi)` **prohibits** offerwalls, task walls, install-for-reward flows, paid five-star reviews, and virtual currency or other rewards for positive ratings. These are not merely “high-risk” patterns; they are prohibited incentivized and review-manipulation behavior.
+- Remote configuration, customer-support flows, error pages, reviewer-only switches, or disabling the behavior only for reviewers do not make it acceptable. Remove it from the product, code, server configuration, and operational copy entirely.
 
 ## 5. Storefront entitlement boundary
 

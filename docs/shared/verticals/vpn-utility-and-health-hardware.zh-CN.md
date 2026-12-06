@@ -33,7 +33,7 @@ owner: privacy
 
 | 前置问题 | Apple App Store | Google Play | Go/No-Go |
 | --- | --- | --- | --- |
-| VPN 主体 | 由真实服务商或组织提交，明确 `NEVPNManager` 功能和日志责任 | 使用 `VpnService` 的应用需要组织账号及合规服务主体 | 个人账号或广告 SDK 壳不得冒充 VPN 服务 |
+| VPN 主体 | **Apple Guideline 5.4 硬性要求：VPN App 只能由已加入 Organization（组织）开发者计划的开发者提供**；并明确 `NEVPNManager` 功能和日志责任 | 使用 `VpnService` 的应用需要组织账号及合规服务主体 | 个人账号或广告 SDK 壳不得冒充 VPN 服务；缺少 Apple 组织账号即 No-Go |
 | 健康/医疗主体 | HealthKit、医疗建议和硬件测量要有真实产品/责任主体 | Health Apps Declaration、隐私政策和受监管类别可能要求组织账号 | 未完成健康声明与许可评估不得上线 |
 | 硬件 | `2.1` 审核要能看到真实设备、配对和关键功能 | BLE、Health Connect 和设备数据权限最小化 | 没有可操作设备或模拟路径不完整即 No-Go |
 | 数据责任 | VPN 流量、健康数据和诊疗信息分别列出收集、处理和删除 | Data safety、Health Connect 声明和隐私政策一致 | 不把 VPN/健康数据交给广告或数据经纪商 |
@@ -45,7 +45,7 @@ VPN 与健康功能不能共用一个模糊的“安全工具”叙述。商店�
 | 控制维度 | Apple App Store | Google Play | 证据 |
 | --- | --- | --- | --- |
 | VPN 核心功能 | 使用官方 `NEVPNManager`/Network Extension API，先披露数据收集和日志 | `VpnService` 仅用于 VPN 是核心用户功能的应用 | 架构图、API、功能入口 |
-| VPN 账号 | 服务主体、隐私责任和分发账号一致 | `VpnService` 组织账号要求、验证和政策声明 | 账号/主体材料 |
+| VPN 账号 | **5.4 组织账号硬门槛：不得用 Individual 账号提供 VPN**；服务主体、隐私责任和分发账号一致 | `VpnService` 组织账号要求、验证和政策声明 | Organization 账号、主体与资格材料 |
 | VPN 流量 | 说明路由范围、端点、加密、日志和第三方共享 | Prominent Disclosure、Data safety、隧道加密和最小范围 | 流量矩阵、披露录屏 |
 | VPN 广告/拦截 | 不卖或滥用流量、DNS、广告数据 | 禁止广告欺诈、代理 SDK 变现、篡改广告或媒体流 | SDK 清单、网络测试 |
 | HealthKit | `5.1.3` 健康数据不得用于广告、营销或数据经纪 | 对应 Health Connect 数据类型和用途必须明确 | HealthKit/Connect 申报 |
@@ -92,7 +92,7 @@ VPN 与健康功能不能共用一个模糊的“安全工具”叙述。商店�
 ## 5. 地区与店面高风险点
 
 - Google Play `VpnService` 组织账号、VPN 核心功能和 Verified VPN/政策上下文要按当前目标店面核对；不同国家对 VPN/加密服务的合法性可能不同。
-- Apple `5.4` VPN 及中国大陆等地区的电信、网络、加密、医疗器械和远程诊疗规则必须分别评估；地区禁用应可审计。
+- Apple `5.4` 的硬门槛是：VPN App 只能由已加入 Organization（组织）开发者计划的开发者提供；另须分别评估中国大陆等地区的电信、网络、加密、医疗器械和远程诊疗规则，地区禁用应可审计。
 - HealthKit/Health Connect 数据跨境、医疗器械许可、健康声明和数据保留可能按 EU、美国、中国大陆、日本、韩国和拉美不同。
 - 医疗广告、健康报告、设备电商、订阅价格和免责声明必须本地化；不使用全球“医学级”“保证准确”素材。
 - 设备固件、供应商、SDK、VPN 节点或健康数据字段改变时，重新进行权限、隐私、硬件视频和地区审查。
@@ -103,7 +103,7 @@ VPN 与健康功能不能共用一个模糊的“安全工具”叙述。商店�
 - [ ] 用 [醒目披露与权限弹窗模板](../../operations/templates/prominent-disclosure-and-permission-modals.zh-CN.md) 展示连接前 VPN 披露、蓝牙、相机、位置和麦克风文案。
 - [ ] 提供未剪辑或轻量剪辑的物理设备视频：开机、配对、用户动作、传感器/同步结果、失败回退和数据删除。
 - [ ] 附上 HealthKit/Health Connect 数据类型、最小权限、隐私政策、Health Apps Declaration 和医疗许可/验证引用。
-- [ ] 证明 VPN 使用官方 API、组织账号、加密隧道、流量范围、日志/共享边界和不篡改广告/视频。
+- [ ] 证明 VPN 使用官方 API、**Apple 5.4 Organization 开发者账号（Individual 账号不得提供 VPN）**、加密隧道、流量范围、日志/共享边界和不篡改广告/视频。
 - [ ] 录制订阅购买、恢复、取消、VPN 连接前同意、健康数据撤回和账号删除。
 - [ ] 为每个地区记录 VPN/医疗合法性、实体责任主体、数据出口、禁用配置和复核人。
 

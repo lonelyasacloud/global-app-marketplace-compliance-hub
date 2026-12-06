@@ -190,6 +190,14 @@ class SyncIndexesTests(unittest.TestCase):
             self.assertIn("## 2. 高风险出海垂直赛道双端一页通（1 对）", shared_map)
             self.assertIn("guideline-3-1-x-monetization-and-steering.zh-CN.md", root_map)
             self.assertIn("AI 伴侣", root_map)
+            self.assertIn("双端横向对照矩阵（1 对）", root_map)
+            self.assertIn("高风险出海垂直赛道（1 对）", root_map)
+
+            root_map_en = (docs / "navigation" / "knowledge-base-map.en-US.md").read_text(
+                encoding="utf-8"
+            )
+            self.assertIn("Cross-platform matrices (1 pairs)", root_map_en)
+            self.assertIn("High-risk outbound vertical playbooks (1 pairs)", root_map_en)
 
 
 if __name__ == "__main__":

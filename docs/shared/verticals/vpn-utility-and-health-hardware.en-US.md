@@ -33,7 +33,7 @@ This page covers consumer/enterprise VPNs, network-security utilities, fitness t
 
 | Prerequisite | Apple App Store | Google Play | Go/No-Go |
 | --- | --- | --- | --- |
-| VPN entity | The real provider or organization submits and explains `NEVPNManager` use and logging | `VpnService` apps need an organization account and compliant service entity | An individual account or ad-SDK shell cannot impersonate a VPN provider |
+| VPN entity | **Apple Guideline 5.4 hard requirement: a VPN app may only be offered by a developer enrolled as an Organization**; explain `NEVPNManager` use and logging | `VpnService` apps need an organization account and compliant service entity | An individual account or ad-SDK shell cannot impersonate a VPN provider; no Apple Organization account means No-Go |
 | Health/medical entity | HealthKit, medical advice, and device measurements need a real product and responsible entity | Health Apps Declaration, privacy policy, and regulated categories may require an organization account | No health declaration or license review means No-Go |
 | Hardware | `2.1` review must show a real device, pairing, and core feature | BLE, Health Connect, and device data permissions are least privilege | No operable device or incomplete simulation path means No-Go |
 | Data responsibility | Separate VPN traffic, health data, and clinical information collection, processing, and deletion | Data safety, Health Connect declaration, and privacy policy agree | Do not send VPN/health data to advertising or data brokers |
@@ -45,7 +45,7 @@ VPN and health functions must not share a vague “security utility” story. St
 | Control | Apple App Store | Google Play | Evidence |
 | --- | --- | --- | --- |
 | VPN core | Use official `NEVPNManager`/Network Extension APIs and disclose collection/logging before connection | `VpnService` only when VPN is the core user-facing function | Architecture, API, entry point |
-| VPN account | Provider, privacy owner, and distribution account agree | Organization-account requirement, verification, and policy declaration | Entity/account material |
+| VPN account | **5.4 organization-account gate: an Individual account may not offer a VPN**; provider, privacy owner, and distribution account agree | Organization-account requirement, verification, and policy declaration | Organization account, entity, and eligibility material |
 | VPN traffic | State routing scope, endpoint, encryption, logging, and sharing | Prominent Disclosure, Data safety, tunnel encryption, and minimum scope | Traffic matrix, disclosure recording |
 | Ads/interception | Do not sell or abuse traffic, DNS, or advertising data | Ban ad-fraud, proxy-SDK monetization, ad or media manipulation | SDK inventory, network test |
 | HealthKit | `5.1.3`: no advertising, marketing, or data-broker use of health data | Health Connect data types and purposes are explicit | HealthKit/Connect declaration |
@@ -92,7 +92,7 @@ Never use a simulated device, empty data, temporary VPN node, or hidden log for 
 ## 5. Regional and storefront landmines
 
 - Check Google Play `VpnService` organization-account, VPN-core, and verified-VPN/policy context for each target storefront; VPN and encryption legality varies.
-- Review Apple `5.4`, telecom, network, encryption, medical-device, and telehealth requirements separately for mainland China and every target market; regional blocks must be auditable.
+- Apple `5.4` is a hard gate: a VPN app may only be offered by a developer enrolled as an Organization; separately review telecom, network, encryption, medical-device, and telehealth requirements for mainland China and every target market, with auditable regional blocks.
 - HealthKit/Health Connect transfer, medical-device licensing, health declarations, and retention can differ across EU, US, mainland China, Japan, Korea, and Latin America.
 - Localize medical advertising, health reports, device commerce, subscription price, and disclaimers; do not ship global “medical grade” or “guaranteed accuracy” creative.
 - Re-run permission, privacy, hardware-video, and regional review when firmware, vendor, SDK, VPN node, or health data fields change.
@@ -103,7 +103,7 @@ Never use a simulated device, empty data, temporary VPN node, or hidden log for 
 - [ ] Use the [Prominent Disclosure & Permission Modal Templates](../../operations/templates/prominent-disclosure-and-permission-modals.en-US.md) for pre-connection VPN, Bluetooth, camera, location, and microphone copy.
 - [ ] Provide an unedited or lightly edited physical-device video: boot, pairing, user action, sensor/sync result, failure fallback, and deletion.
 - [ ] Attach HealthKit/Health Connect data types, minimum permissions, privacy policy, Health Apps Declaration, and medical license/validation citations.
-- [ ] Prove official VPN APIs, organization account, encrypted tunnel, traffic scope, logging/sharing boundary, and no ad/video manipulation.
+- [ ] Prove official VPN APIs, **an Apple 5.4 Organization developer account (an Individual account may not offer a VPN)**, encrypted tunnel, traffic scope, logging/sharing boundary, and no ad/video manipulation.
 - [ ] Record subscription purchase, restore, cancellation, pre-connection consent, health-data withdrawal, and account deletion.
 - [ ] Record VPN/medical legality, responsible entity, data transfer, disable configuration, and owner for each storefront.
 
