@@ -40,6 +40,32 @@ owner: privacy
 
 
 class SyncIndexesTests(unittest.TestCase):
+    def test_clean_zh_title_preserves_parenthesized_slashes_and_requires_english_suffix(self):
+        self.assertEqual(
+            sync_indexes._clean_zh_title("东南亚（印尼 / 越南 / 新加坡）应用商店发布地图"),
+            "东南亚（印尼 / 越南 / 新加坡）应用商店发布地图",
+        )
+        self.assertEqual(
+            sync_indexes._clean_zh_title("（2027 年 4 月 / 8 月）"),
+            "（2027 年 4 月 / 8 月）",
+        )
+        self.assertEqual(
+            sync_indexes._clean_zh_title("标题（内部 / 外部） / English Title"),
+            "标题（内部 / 外部）",
+        )
+        self.assertEqual(
+            sync_indexes._clean_zh_title("标题(内部 / 外部) / English Title"),
+            "标题(内部 / 外部)",
+        )
+        self.assertEqual(
+            sync_indexes._clean_zh_title("仅输出中文报告 / 仅输出英文报告"),
+            "仅输出中文报告 / 仅输出英文报告",
+        )
+        self.assertEqual(
+            sync_indexes._clean_zh_title("提交前快速检查 / Pre-submission Quick Check"),
+            "提交前快速检查",
+        )
+
     def test_sync_all_creates_categorized_maps_and_subdir_readmes(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)

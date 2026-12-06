@@ -172,8 +172,22 @@ def _extract_h1(markdown_text: str) -> str:
 
 
 def _clean_zh_title(raw_title: str) -> str:
-    if " / " in raw_title:
-        return raw_title.split(" / ", 1)[0].strip()
+    parenthesis_depth = 0
+    for index, char in enumerate(raw_title):
+        if char in "（(":
+            parenthesis_depth += 1
+            continue
+        if char in "）)":
+            parenthesis_depth = max(0, parenthesis_depth - 1)
+            continue
+        if parenthesis_depth or raw_title[index : index + 3] != " / ":
+            continue
+
+        suffix = raw_title[index + 3 :].strip()
+        letters = [character for character in suffix if character.isalpha()]
+        latin_letters = [character for character in letters if character.isascii()]
+        if latin_letters and len(latin_letters) > len(letters) - len(latin_letters):
+            return raw_title[:index].strip()
     return raw_title
 
 

@@ -9,7 +9,7 @@
 | [欧盟应用商店发布地图](eu/app-marketplace-release.zh-CN.md) | `regulatory` | `partial` | `high` | `2026-12-05` | [English](eu/app-marketplace-release.en-US.md) |
 | [日本应用商店发布地图](japan/app-marketplace-release.zh-CN.md) | `regulatory` | `current` | `high` | `2026-12-06` | [English](japan/app-marketplace-release.en-US.md) |
 | [韩国应用商店发布地图](south-korea/app-marketplace-release.zh-CN.md) | `regulatory` | `current` | `high` | `2026-12-06` | [English](south-korea/app-marketplace-release.en-US.md) |
-| [东南亚（印尼](southeast-asia/app-marketplace-release.zh-CN.md) | `regulatory` | `current` | `high` | `2026-12-06` | [English](southeast-asia/app-marketplace-release.en-US.md) |
+| [东南亚（印尼 / 越南 / 新加坡）应用商店发布地图](southeast-asia/app-marketplace-release.zh-CN.md) | `regulatory` | `current` | `high` | `2026-12-06` | [English](southeast-asia/app-marketplace-release.en-US.md) |
 | [英国应用商店发布地图](uk/app-marketplace-release.zh-CN.md) | `regulatory` | `current` | `high` | `2026-12-06` | [English](uk/app-marketplace-release.en-US.md) |
 | [美国应用商店发布地图](us/app-marketplace-release.zh-CN.md) | `regulatory` | `partial` | `high` | `2026-12-05` | [English](us/app-marketplace-release.en-US.md) |
 | [美国州级年龄保障与双端 Age Signal API 对照](us/state-age-assurance-and-apis.zh-CN.md) | `regulatory` | `current` | `high` | `2026-12-06` | [English](us/state-age-assurance-and-apis.en-US.md) |
