@@ -19,7 +19,7 @@ owner: platform-google
 🌐 **语言 / Language：** [English](README.en-US.md) · 📍 **导航：** [文档目录](../README.zh-CN.md) · [知识库总导航](../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../README.zh-CN.md)
 <!-- kb-nav-end -->
 
-本目录按研发与合规决策路径，将全部 **89 对 Google Play 双语专题**划分为 **7 大业务域**，涵盖强制政策、控制台申报、Android API 实现边界、地区专项计划及历史政策档案。
+本目录按研发与合规决策路径，将全部 **91 对 Google Play 双语专题**划分为 **7 大业务域**，涵盖强制政策、控制台申报、Android API 实现边界、地区专项计划及历史政策档案。
 
 > [!IMPORTANT]
 > 英文官方政策页、Play Console Help 与当前《开发者分发协议》是效力基准；**2027-01-27** 等未来生效预告已在对应专题内与现行规则严格隔离。
@@ -109,11 +109,12 @@ owner: platform-google
 | [Google Play 预测市场真钱功能试点](prediction-market-pilot/prediction-market-pilot.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](prediction-market-pilot/prediction-market-pilot.en-US.md) |
 | [Google Play 真钱赌博、游戏与竞赛](real-money-gambling/real-money-gambling.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-06` | [English](real-money-gambling/real-money-gambling.en-US.md) |
 
-## 7. Play Console 运营、提审发布、申诉与生态档案（34 篇）
+## 7. Play Console 运营、提审发布、申诉与生态档案（36 篇）
 
 | 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
 | --- | --- | --- | --- | --- | --- |
 | [Google Play 开发者账号所有权转移](account-ownership-transfer/account-ownership-transfer.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](account-ownership-transfer/account-ownership-transfer.en-US.md) |
+| [Google Play “Action Required”邮件分流、真伪核验与限期整改手册](action-required-email-triage/action-required-email-triage.zh-CN.md) | `operational` | `current` | `high` | `2026-12-06` | [English](action-required-email-triage/action-required-email-triage.en-US.md) |
 | [Google Play App Security Improvement 安全改进活动与整改指南](android-app-security-improvement-campaigns/android-app-security-improvement-campaigns.zh-CN.md) | `historical` | `current` | `medium` | `2026-10-23` | [English](android-app-security-improvement-campaigns/android-app-security-improvement-campaigns.en-US.md) |
 | [Android Developer Console 账号、身份核验与服务条款](android-developer-console-accounts/android-developer-console-accounts.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](android-developer-console-accounts/android-developer-console-accounts.en-US.md) |
 | [Android 开发者验证与应用包注册](android-developer-verification/android-developer-verification.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](android-developer-verification/android-developer-verification.en-US.md) |
@@ -126,6 +127,7 @@ owner: platform-google
 | [Play Console App content 与应用审核准备](app-review-preparation/app-review-preparation.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](app-review-preparation/app-review-preparation.en-US.md) |
 | [Google Play 版本号、App Bundle 与设备筛选](app-version-codes-and-apk-distribution/app-version-codes-and-apk-distribution.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](app-version-codes-and-apk-distribution/app-version-codes-and-apk-distribution.en-US.md) |
 | [Apps Experience 与 revamped Level Up 自愿计划](apps-experience-and-level-up/apps-experience-and-level-up.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](apps-experience-and-level-up/apps-experience-and-level-up.en-US.md) |
+| [Google Play 高频拒审排障剧本](common-rejection-playbooks/common-rejection-playbooks.zh-CN.md) | `operational` | `current` | `high` | `2026-12-06` | [English](common-rejection-playbooks/common-rejection-playbooks.en-US.md) |
 | [Google Play 自定义受众与 Grouping API](custom-audiences-and-grouping-api/custom-audiences-and-grouping-api.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](custom-audiences-and-grouping-api/custom-audiences-and-grouping-api.en-US.md) |
 | [Google Play 执行处置、申诉与 EEA 调解](enforcement-and-appeals/enforcement-and-appeals.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](enforcement-and-appeals/enforcement-and-appeals.en-US.md) |
 | [Google Play 游戏大屏与折叠屏上架质量新规预告（2027 年 4 月](games-foldables-and-large-screens/games-foldables-and-large-screens.zh-CN.md) | `operational` | `future-dated` | `high` | `2026-12-06` | [English](games-foldables-and-large-screens/games-foldables-and-large-screens.en-US.md) |

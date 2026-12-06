@@ -24,24 +24,26 @@ owner: docs-ops
 ## 1. 提审实操与跨平台横向对照
 
 - **发版前必查：** [提交前快速检查门禁](../operations/pre-submission/quick-check.zh-CN.md) · [Apple 上架前检查清单](../apple-app-store/pre-submission/submission-checklist.zh-CN.md) · [Google Play 上架准备](../google-play/app-publishing-readiness/app-publishing-readiness.zh-CN.md)
-- **双端横向对照（4 对）：** [跨平台共性控制总入口](../shared/README.zh-CN.md) · [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
+- **双端横向对照（6 对）：** [跨平台共性控制总入口](../shared/README.zh-CN.md) · [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
 - **异常处理、简报与研发工具：** [拒审响应与申诉手册](../operations/rejection-and-appeals/README.zh-CN.md) · [政策截止日期与预告管理](../operations/deadlines/README.zh-CN.md) · [双周合规动态简报](../operations/digests/README.zh-CN.md) · [代码仓提审预检 Skill](../operations/preflight-skill/preflight-skill.zh-CN.md)
 
-## 2. Apple App Store 核心导航（共 23 对专题）
+## 2. Apple App Store 核心导航（共 27 对专题）
 
-👉 **[进入 Apple App Store 5 大领域完整地图](../apple-app-store/README.zh-CN.md)**
+👉 **[进入 Apple App Store 6 大领域完整地图](../apple-app-store/README.zh-CN.md)**
 
 - **指南与流程：** [App 审核指南摘要](../apple-app-store/app-review-guidelines/guidelines-summary.zh-CN.md) · [审核准备](../apple-app-store/app-review-guidelines/review-readiness.zh-CN.md) · [审核流程与时间](../apple-app-store/review-workflow/review-workflow.zh-CN.md)
 - **隐私与权限：** [Privacy Manifest](../apple-app-store/privacy/privacy-manifest.zh-CN.md) · [Required Reason API](../apple-app-store/privacy/required-reason-api.zh-CN.md) · [App Privacy Details](../apple-app-store/privacy/app-privacy-details.zh-CN.md) · [ATT 跟踪授权](../apple-app-store/privacy/app-tracking-transparency.zh-CN.md) · [账户删除](../apple-app-store/privacy/account-deletion.zh-CN.md)
 - **商业化与安全：** [App 内购买（IAP）](../apple-app-store/payments/in-app-purchase.zh-CN.md) · [自动续期订阅](../apple-app-store/payments/subscriptions.zh-CN.md) · [外部购买路径](../apple-app-store/payments/external-purchase.zh-CN.md) · [儿童与 UGC](../apple-app-store/safety/children-and-ugc.zh-CN.md) · [年龄分级](../apple-app-store/age-ratings/age-ratings.zh-CN.md) · [地区店面条款](../apple-app-store/regional/terms-and-storefronts.zh-CN.md)
+- **高频拒审与申诉：** [2.1/2.5.19 完整性](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.zh-CN.md) · [4.2/4.3 功能与设计垃圾](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.zh-CN.md) · [4.8 登录](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.zh-CN.md)
 
-## 3. Google Play 核心导航（共 89 对专题）
+## 3. Google Play 核心导航（共 91 对专题）
 
 👉 **[进入 Google Play 7 大业务域完整地图](../google-play/README.zh-CN.md)**
 
 - **协议与总纲：** [开发者分发协议（DDA）](../google-play/developer-distribution-agreement/developer-distribution-agreement.zh-CN.md) · [合并版开发者计划政策](../google-play/developer-program-policy/developer-program-policy.zh-CN.md) · [政策执行控制总表](../google-play/google-play-policy-operations/google-play-policy-operations.zh-CN.md)
 - **数据与权限：** [用户数据（User Data）](../google-play/user-data/user-data.zh-CN.md) · [Data Safety 基线](../google-play/data-safety/data-safety-baseline.zh-CN.md) · [数据安全表单详解](../google-play/data-safety/data-safety.zh-CN.md) · [敏感权限与 API](../google-play/sensitive-permissions/sensitive-permissions.zh-CN.md) · [账号删除](../google-play/account-deletion/account-deletion.zh-CN.md) · [第三方 SDK 要求](../google-play/sdk-requirements/sdk-requirements.zh-CN.md)
 - **商业化、发布与申诉：** [付款、计费与订阅](../google-play/payments/payments-and-subscriptions.zh-CN.md) · [目标 API 级别](../google-play/target-api/target-api-level.zh-CN.md) · [测试、审核与发布流程](../google-play/publishing/play-release-workflow.zh-CN.md) · [执行处置与申诉](../google-play/enforcement-and-appeals/enforcement-and-appeals.zh-CN.md)
+- **Action Required 与拒审排障：** [邮件分流](../google-play/action-required-email-triage/action-required-email-triage.zh-CN.md) · [高频拒审排障](../google-play/common-rejection-playbooks/common-rejection-playbooks.zh-CN.md)
 
 ## 4. 重点国家与地区合规（共 4 对专题）
 

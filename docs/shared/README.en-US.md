@@ -24,14 +24,16 @@ For teams shipping on both iOS and Android, this directory provides unified cont
 > [!NOTE]
 > Passing review on one store never automatically satisfies the other. Use these crosswalks to unify engineering and privacy data-flow intake, then verify store-specific rules in each platform topic.
 
-## Cross-Platform Baselines & Matrices (4 pairs)
+## Cross-Platform Baselines & Matrices (6 pairs)
 
 | Topic | Authority | Status | Risk | Checked | 中文对照 |
 | --- | --- | --- | --- | --- | --- |
 | [Dual-Store Account & Data Deletion Matrix (Apple 5.1.1(v) ↔ Google Play)](account-lifecycle/account-deletion-matrix.en-US.md) | `operational` | `current` | `high` | `2026-12-05` | [简体中文](account-lifecycle/account-deletion-matrix.zh-CN.md) |
+| [AIGC and UGC Moderation Risk Matrix](ai-and-ugc/aigc-and-ugc-moderation-matrix.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](ai-and-ugc/aigc-and-ugc-moderation-matrix.zh-CN.md) |
 | [Dual-Store Billing, Subscriptions & External Links Matrix (Apple IAP ↔ Google Play Billing)](payments-and-links/billing-and-external-links-matrix.en-US.md) | `operational` | `current` | `high` | `2026-12-05` | [简体中文](payments-and-links/billing-and-external-links-matrix.zh-CN.md) |
 | [Privacy and Data Protection Baseline](privacy-data-protection/privacy-baseline.en-US.md) | `normative` | `current` | `medium` | `2026-12-06` | [简体中文](privacy-data-protection/privacy-baseline.zh-CN.md) |
 | [Apple App Privacy Details ↔ Google Play Data Safety Crosswalk](privacy-data-protection/privacy-labels-vs-data-safety.en-US.md) | `operational` | `current` | `high` | `2026-12-05` | [简体中文](privacy-data-protection/privacy-labels-vs-data-safety.zh-CN.md) |
+| [Third-Party SDK Compliance Governance Matrix](sdk-governance/third-party-sdk-compliance-matrix.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](sdk-governance/third-party-sdk-compliance-matrix.zh-CN.md) |
 
 ## Platform-Specific Deep Dives
 
@@ -39,3 +41,5 @@ For teams shipping on both iOS and Android, this directory provides unified cont
 - **Account & data deletion:** [Apple Account Deletion](../apple-app-store/privacy/account-deletion.en-US.md) ↔ [Google Play Account Deletion](../google-play/account-deletion/account-deletion.en-US.md)
 - **Billing, subscriptions & external links:** [Apple IAP](../apple-app-store/payments/in-app-purchase.en-US.md) · [Subscriptions](../apple-app-store/payments/subscriptions.en-US.md) · [External Purchase](../apple-app-store/payments/external-purchase.en-US.md) ↔ [Google Play Payments & Subscriptions](../google-play/payments/payments-and-subscriptions.en-US.md) · [EEA Conditions](../google-play/eea-general-conditions/eea-general-conditions.en-US.md) · [US ECL](../google-play/us-external-content-links/us-external-content-links.en-US.md)
 - **Children & UGC moderation:** [Apple Children & UGC](../apple-app-store/safety/children-and-ugc.en-US.md) ↔ [Google Play UGC](../google-play/user-generated-content/user-generated-content.en-US.md) · [Child Safety](../google-play/age-restricted-child-safety/age-restricted-child-safety.en-US.md)
+- **Third-party SDK supply chain:** [SDK Compliance Matrix](sdk-governance/third-party-sdk-compliance-matrix.en-US.md) ↔ [Apple SDK Requirements](../apple-app-store/pre-submission/sdk-and-os-requirements.en-US.md) · [Google Play SDK Requirements](../google-play/sdk-requirements/sdk-requirements.en-US.md)
+- **AIGC and UGC moderation:** [AIGC/UGC Moderation Matrix](ai-and-ugc/aigc-and-ugc-moderation-matrix.en-US.md) ↔ [Apple Children & UGC](../apple-app-store/safety/children-and-ugc.en-US.md) · [Google Play AI-Generated Content](../google-play/ai-generated-content/ai-generated-content.en-US.md)

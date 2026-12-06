@@ -27,7 +27,7 @@ owner: operations
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
-To turn this knowledge base directly into a developer workflow tool, the repository ships a zero-dependency **read-only static compliance scanner and AI Agent Skill** under [`skills/app-store-compliance-preflight/`](../../../skills/app-store-compliance-preflight/README.md).
+To turn this knowledge base directly into a developer workflow tool, the repository ships a zero-dependency **read-only static compliance scanner and AI Agent Skill** under [`skills/app-store-compliance-preflight/`](../../../skills/app-store-compliance-preflight/README.md), plus a reusable GitHub Composite Action.
 
 ## 1. What Does It Detect Automatically?
 
@@ -35,21 +35,42 @@ To turn this knowledge base directly into a developer workflow tool, the reposit
 | --- | --- | --- |
 | **iOS / Apple** | `project.pbxproj`, `Info.plist`, `PrivacyInfo.xcprivacy`, `*.entitlements`, `Podfile*`, `Package.resolved` | • `IPHONEOS_DEPLOYMENT_TARGET` below today's `iOS 13` floor or **April 2027 `iOS 15` gate**<br>• Missing `PrivacyInfo.xcprivacy` bundle manifest<br>• `Sign in with Apple` entitlement → in-app deletion + server-side token revocation check<br>• `NSUserTrackingUsageDescription` → ATT & App Privacy Details alignment |
 | **Android / Google Play** | `AndroidManifest.xml`, `build.gradle`, `build.gradle.kts`, `libs.versions.toml` | • `targetSdk` below phone/tablet `API 36` submission requirement<br>• 9 restricted/sensitive permission families (`ACCESS_BACKGROUND_LOCATION`, SMS/Call Log, `QUERY_ALL_PACKAGES`, Photo/Video Picker, Contacts/Location `2027-01-27` preview, `VpnService` Organization account, FGS, AAID, Health Connect)<br>• Game projects → **Apr 2027 foldable screenshots** & **Aug 2027 Tier 3 Ready** roadmap<br>• **Feb 1, 2027 Trader Status Declaration** reminder |
+| **Flutter / React Native / Expo / Unity** | `pubspec.yaml`, `pubspec.lock`, `package.json`, `app.json`, `app.config.*`, `ProjectSettings/ProjectSettings.asset` | • Emits `detected_platforms` and framework dependency signals<br>• Detects third-party login without Apple Sign in with Apple and links the 4.8 playbook<br>• Detects ad/attribution/analytics lockfile signals and links the dual-store SDK matrix<br>• Detects OpenAI, Anthropic, Gemini SDKs or API hosts and links the AIGC/UGC matrix<br>• Reads Unity iOS and Android targets without replacing native build verification |
 
 ## 2. Option A: Run Standalone via CLI (Offline, Zero Dependencies)
 
-Run on any developer machine or CI runner with Python 3.10+:
+Run on any developer machine or CI runner with Python 3.9+:
 
 ```bash
 # Generate bilingual Markdown preflight report
-python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py /path/to/your-app-repo --lang both
+python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py --repo /path/to/your-app-repo --lang bilingual --format markdown
 
 # English-only / Chinese-only / structured JSON output
 python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py /path/to/your-app-repo --lang en-US
 python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py /path/to/your-app-repo --json
+
+# Write a CI report and return 2 when a BLOCKER is found
+python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py \
+  --repo /path/to/your-app-repo --lang bilingual --format markdown \
+  --output compliance-preflight-report.md --fail-on-blocker
 ```
 
-## 3. Option B: Install as an AI Coding Agent Skill
+## 3. Option B: Reuse the GitHub Composite Action
+
+Call the Action from a workflow in a mobile app repository. It writes `compliance-preflight-report.md` and appends the Markdown report to the GitHub Job Summary. Set `fail-on-blocker: 'true'` to return exit code 2 when a `BLOCKER` finding is present.
+
+```yaml
+steps:
+  - uses: actions/checkout@v4
+  - name: Marketplace compliance preflight
+    uses: lonelyasacloud/global-app-marketplace-compliance-hub/.github/actions/compliance-preflight@main
+    with:
+      target-dir: .
+      lang: bilingual
+      fail-on-blocker: 'true'
+```
+
+## 4. Option C: Install as an AI Coding Agent Skill
 
 Symlink or copy [`skills/app-store-compliance-preflight`](../../../skills/app-store-compliance-preflight/SKILL.md) into your coding agent's skills directory (for example `.agents/skills/` or `.claude/skills/`):
 
@@ -61,7 +82,7 @@ ln -s "$(pwd)/skills/app-store-compliance-preflight" ~/.agents/skills/app-store-
 Then ask your coding agent inside any mobile app repo:
 > "Run `app-store-compliance-preflight` on this project and list submission blockers, required Console declarations, and upcoming 2027 gates."
 
-## 4. Safety & Operational Boundaries
+## 5. Safety & Operational Boundaries
 
 - The scanner is strictly **read-only and offline**—it never reads private keys/secrets or uploads source code anywhere.
 - Static checks catch manifest and build-setting gaps early, but do not replace runtime network/SDK testing, the [Pre-Submission Quick Check](../pre-submission/quick-check.en-US.md), or live official policy verification.

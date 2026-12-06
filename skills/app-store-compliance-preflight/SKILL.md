@@ -22,11 +22,16 @@ Use this skill when a user asks to audit an iOS, Android, Flutter, React Native,
 Execute the bundled Python 3 stdlib scanner against the target mobile project root:
 
 ```bash
-python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py /path/to/mobile-app-repo --lang both
+python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py --repo /path/to/mobile-app-repo --lang bilingual --format markdown
 ```
 
 - Pass `--lang zh-CN` for Simplified Chinese output, `--lang en-US` for English output, or `--lang both` for bilingual output.
+- Pass `--repo PATH` as the named target form, `--format markdown|json`, and `--output FILE` for CI artifacts.
+- Pass `--fail-on-blocker` to return exit code `2` when a `BLOCKER` finding exists; the default remains non-failing for local compatibility.
+- `--lang bilingual` is an alias for `--lang both` and is the default used by the reusable Action.
 - Pass `--json` if you need structured findings for deeper code inspection.
+
+The scanner emits `detected_platforms` and framework signals for Flutter (`pubspec.yaml`), React Native/Expo (`package.json`, `app.json`, `app.config.*`), and Unity (`ProjectSettings/ProjectSettings.asset`). It inspects `Podfile.lock`, `Package.resolved`, Gradle files, `pubspec.lock`, and Node/package configuration for third-party login, ad/attribution/analytics, and AI/LLM indicators.
 
 ### Step 2: Inspect Triggered Code Surfaces / 复核命中的代码与配置上下文
 
@@ -42,6 +47,22 @@ For each finding emitted by `scan_app_repo.py`, verify the surrounding implement
   - For each flagged `<uses-permission>` (`ACCESS_BACKGROUND_LOCATION`, `READ_SMS`, `READ_CALL_LOG`, `READ_CONTACTS`, `ACCESS_FINE_LOCATION`, `READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO`, `QUERY_ALL_PACKAGES`, `BIND_VPN_SERVICE`, `FOREGROUND_SERVICE_*`), verify whether a system picker / narrower API can replace the permission, or whether prominent in-app disclosure + Play Console declaration video is prepared.
   - If account creation exists, verify **both** in-app deletion and an external web deletion URL for Play Console.
   - Remind the team to verify **Google Play Trader Status Declaration** (`2027-02-01` deadline; personal Trader phone/address public globally `2027-03-01`).
+
+### Reusable GitHub Composite Action
+
+The repository ships `.github/actions/compliance-preflight/action.yml` for pull-request workflows:
+
+```yaml
+steps:
+  - uses: actions/checkout@v4
+  - uses: lonelyasacloud/global-app-marketplace-compliance-hub/.github/actions/compliance-preflight@main
+    with:
+      target-dir: .
+      lang: bilingual
+      fail-on-blocker: 'true'
+```
+
+The Action writes `compliance-preflight-report.md`, appends it to `$GITHUB_STEP_SUMMARY` when available, and preserves the scanner's exit code.
 
 ### Step 3: Cross-Reference Hub Topics & Produce Report / 对照知识库输出预检报告
 

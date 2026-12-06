@@ -1,0 +1,43 @@
+name: App Marketplace Compliance Preflight
+description: Run the read-only bilingual iOS, Android, Flutter, React Native, Expo, and Unity compliance scanner.
+
+inputs:
+  target-dir:
+    description: Repository-relative path of the mobile app to scan.
+    required: false
+    default: .
+  lang:
+    description: "Report language: bilingual, zh-CN, or en-US."
+    required: false
+    default: bilingual
+  fail-on-blocker:
+    description: Return exit code 2 when a BLOCKER finding is detected.
+    required: false
+    default: 'false'
+
+runs:
+  using: composite
+  steps:
+    - name: Run compliance preflight scanner
+      shell: bash
+      env:
+        PREFLIGHT_TARGET: ${{ inputs.target-dir }}
+        PREFLIGHT_LANG: ${{ inputs.lang }}
+        PREFLIGHT_FAIL_ON_BLOCKER: ${{ inputs.fail-on-blocker }}
+      run: |
+        set +e
+        extra_args=()
+        if [ "$PREFLIGHT_FAIL_ON_BLOCKER" = "true" ]; then
+          extra_args+=(--fail-on-blocker)
+        fi
+        python3 "${{ github.action_path }}/../../../skills/app-store-compliance-preflight/scripts/scan_app_repo.py" \
+          --repo "$PREFLIGHT_TARGET" \
+          --lang "$PREFLIGHT_LANG" \
+          --format markdown \
+          --output compliance-preflight-report.md \
+          "${extra_args[@]}"
+        status=$?
+        if [ -n "${GITHUB_STEP_SUMMARY:-}" ] && [ -f compliance-preflight-report.md ]; then
+          cat compliance-preflight-report.md >> "$GITHUB_STEP_SUMMARY"
+        fi
+        exit "$status"

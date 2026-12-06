@@ -5,9 +5,9 @@
 | 模块 / Module | 中文入口 | English Entry |
 | --- | --- | --- |
 | 全景导航 / Panorama Map | [knowledge-base-map.zh-CN.md](navigation/knowledge-base-map.zh-CN.md) | [knowledge-base-map.en-US.md](navigation/knowledge-base-map.en-US.md) |
-| Apple App Store (23 pairs) | [Apple 分组地图](apple-app-store/README.zh-CN.md) | [Apple Categorized Map](apple-app-store/README.en-US.md) |
-| Google Play (89 pairs) | [Google Play 7 大领域地图](google-play/README.zh-CN.md) | [Google Play 7-Domain Map](google-play/README.en-US.md) |
-| 跨平台对照 / Shared (4 pairs) | [共性控制与双端矩阵](shared/README.zh-CN.md) | [Shared Controls & Matrices](shared/README.en-US.md) |
+| Apple App Store (27 pairs) | [Apple 分组地图](apple-app-store/README.zh-CN.md) | [Apple Categorized Map](apple-app-store/README.en-US.md) |
+| Google Play (91 pairs) | [Google Play 7 大领域地图](google-play/README.zh-CN.md) | [Google Play 7-Domain Map](google-play/README.en-US.md) |
+| 跨平台对照 / Shared (6 pairs) | [共性控制与双端矩阵](shared/README.zh-CN.md) | [Shared Controls & Matrices](shared/README.en-US.md) |
 | 重点地区 / Regions (4 pairs) | [地区合规地图](regions/README.zh-CN.md) | [Regional Compliance Maps](regions/README.en-US.md) |
 | 发布运营 / Operations | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [拒审申诉](operations/rejection-and-appeals/README.zh-CN.md) | [Quick Check](operations/pre-submission/quick-check.en-US.md) · [Appeals](operations/rejection-and-appeals/README.en-US.md) |
 | 治理规范 / Governance | [治理文档目录](governance/README.md) | [Governance Directory](governance/README.md) |

@@ -46,10 +46,16 @@ APPLE_GROUPS = [
         {"safety", "age-ratings", "regional"},
     ),
     (
+        "rejections",
+        "6. 高频拒审条款拆解与排障手册",
+        "6. High-Frequency Rejection Playbooks",
+        {"rejections"},
+    ),
+    (
         "workflow-news",
         "5. 提审准备、审核流程、协议与动态证据",
         "5. Pre-Submission, Review Workflow, Agreements & Evidence",
-        {"pre-submission", "review-workflow", "developer-program", "news", "community-evidence"},
+        set(),  # explicit catch-all for workflow, agreement, news, and other topics
     ),
 ]
 
@@ -217,11 +223,7 @@ def _partition_topics(
             assigned.add(item["stem"])
         grouped.append((slug, zh_heading, en_heading, bucket))
     last_slug, last_zh, last_en, last_folders = group_defs[-1]
-    remaining = [
-        t
-        for t in topics
-        if t["stem"] not in assigned and (not last_folders or t["top_folder"] in last_folders or True)
-    ]
+    remaining = [t for t in topics if t["stem"] not in assigned and (not last_folders or t["top_folder"] in last_folders)]
     grouped.append((last_slug, last_zh, last_en, remaining))
     return grouped
 
@@ -262,6 +264,7 @@ def _sync_apple_maps(docs_root: Path, repo_root: Path) -> int:
     sec_dir = docs_root / "apple-app-store"
     topics = _collect_section_topics(sec_dir)
     grouped = _partition_topics(topics, APPLE_GROUPS)
+    grouped.sort(key=lambda item: int(item[1].split(".", 1)[0]))
 
     zh_sections = "\n\n".join(
         f"## {zh_h}\n\n{_render_topic_table(items, 'zh-CN')}"
@@ -291,7 +294,7 @@ owner: platform-apple
 
 # Apple App Store 专题地图
 
-本目录按 **5 大合规领域** 收录 Apple App Review、App Store Connect、隐私清单、内购订阅、儿童/UGC 及地区店面条款的全部 **{len(topics)} 对双语专题**。
+本目录按 **6 大合规领域** 收录 Apple App Review、App Store Connect、隐私清单、内购订阅、儿童/UGC、拒审排障及地区店面条款的全部 **{len(topics)} 对双语专题**。
 
 > [!IMPORTANT]
 > 英文官方页面与当前《Apple Developer Program 许可协议》是效力基准；中国大陆上架的 ICP 备案要求与社区个案记录另见 [Apple 中国大陆上架专题](../regions/china/apple-app-store-release.zh-CN.md)。
@@ -322,7 +325,7 @@ owner: platform-apple
 
 # Apple App Store Topic Map
 
-This directory organizes all **{len(topics)} paired bilingual Apple topics** across **5 compliance domains** covering App Review Guidelines, privacy manifests, StoreKit/billing, child safety, and submission workflows.
+This directory organizes all **{len(topics)} paired bilingual Apple topics** across **6 compliance domains** covering App Review Guidelines, privacy manifests, StoreKit/billing, child safety, rejection playbooks, and submission workflows.
 
 > [!IMPORTANT]
 > Live English Apple documentation and the current Apple Developer Program License Agreement control. For China mainland ICP filing rules and community-recorded support boundaries, see [Apple China Mainland Distribution](../regions/china/apple-app-store-release.en-US.md).
@@ -340,7 +343,7 @@ This directory organizes all **{len(topics)} paired bilingual Apple topics** acr
 
 🌐 **选择语言版本 / Choose Language:** **[简体中文完整分组地图](README.zh-CN.md)** · **[English Categorized Map](README.en-US.md)** · 🏠 [返回上级 / Docs Root](../README.md)
 
-本目录共收录 **{len(topics)} 对中英双语专题**，涵盖 5 大领域：
+本目录共收录 **{len(topics)} 对中英双语专题**，涵盖 6 大领域：
 
 | 领域 / Domain | 简体中文入口 | English Entry |
 | --- | --- | --- |
@@ -349,6 +352,7 @@ This directory organizes all **{len(topics)} paired bilingual Apple topics** acr
 | 3. 内购、订阅与外部购买 / Payments & External Purchase | [支付子目录](payments/README.md) | [Payments Folder](payments/README.md) |
 | 4. 内容安全、年龄分级与店面 / Safety, Age Ratings & Regional | [安全子目录](safety/README.md) · [中国大陆 ICP](../regions/china/apple-app-store-release.zh-CN.md) | [Safety Folder](safety/README.md) · [China ICP](../regions/china/apple-app-store-release.en-US.md) |
 | 5. 提审清单、流程与动态证据 / Submission, Workflow & News | [提审清单](pre-submission/submission-checklist.zh-CN.md) | [Submission Checklist](pre-submission/submission-checklist.en-US.md) |
+| 6. 高频拒审条款拆解与排障 / High-Frequency Rejection Playbooks | [拒审专题](rejections/README.md) | [Rejection Playbooks](rejections/README.md) |
 """
 
     _write_normalized(sec_dir / "README.zh-CN.md", zh_doc, docs_root, repo_root)
@@ -455,6 +459,8 @@ This directory organizes all **{len(topics)} paired bilingual Google Play topics
 - [数据安全表单与基线 / Data Safety](data-safety/data-safety.zh-CN.md) · [English](data-safety/data-safety.en-US.md)
 - [付款、计费与订阅 / Payments & Subscriptions](payments/payments-and-subscriptions.zh-CN.md) · [English](payments/payments-and-subscriptions.en-US.md)
 - [政策执行控制总表 / Policy Operations Register](google-play-policy-operations/google-play-policy-operations.zh-CN.md) · [English](google-play-policy-operations/google-play-policy-operations.en-US.md)
+- [Action Required 邮件分流 / Action Required Email Triage](action-required-email-triage/action-required-email-triage.zh-CN.md) · [English](action-required-email-triage/action-required-email-triage.en-US.md)
+- [高频拒审排障 / Common Rejection Playbooks](common-rejection-playbooks/common-rejection-playbooks.zh-CN.md) · [English](common-rejection-playbooks/common-rejection-playbooks.en-US.md)
 """
 
     _write_normalized(sec_dir / "README.zh-CN.md", zh_doc, docs_root, repo_root)
@@ -576,6 +582,8 @@ owner: privacy
 - **账号与数据删除：** [Apple 账户删除](../apple-app-store/privacy/account-deletion.zh-CN.md) ↔ [Google Play 账号删除](../google-play/account-deletion/account-deletion.zh-CN.md)
 - **内购、订阅与外链：** [Apple IAP](../apple-app-store/payments/in-app-purchase.zh-CN.md) · [订阅](../apple-app-store/payments/subscriptions.zh-CN.md) · [外部购买](../apple-app-store/payments/external-purchase.zh-CN.md) ↔ [Google Play 付款与订阅](../google-play/payments/payments-and-subscriptions.zh-CN.md) · [EEA 条件](../google-play/eea-general-conditions/eea-general-conditions.zh-CN.md) · [美国 ECL](../google-play/us-external-content-links/us-external-content-links.zh-CN.md)
 - **儿童与 UGC 治理：** [Apple 儿童与 UGC](../apple-app-store/safety/children-and-ugc.zh-CN.md) ↔ [Google Play UGC](../google-play/user-generated-content/user-generated-content.zh-CN.md) · [儿童安全](../google-play/age-restricted-child-safety/age-restricted-child-safety.zh-CN.md)
+- **第三方 SDK 供应链治理：** [双端 SDK 合规矩阵](sdk-governance/third-party-sdk-compliance-matrix.zh-CN.md) ↔ [Apple SDK 要求](../apple-app-store/pre-submission/sdk-and-os-requirements.zh-CN.md) · [Google Play SDK 要求](../google-play/sdk-requirements/sdk-requirements.zh-CN.md)
+- **AIGC 与 UGC 审核治理：** [双端 AIGC/UGC 矩阵](ai-and-ugc/aigc-and-ugc-moderation-matrix.zh-CN.md) ↔ [Apple 儿童与 UGC](../apple-app-store/safety/children-and-ugc.zh-CN.md) · [Google Play AI 生成内容](../google-play/ai-generated-content/ai-generated-content.zh-CN.md)
 """
 
     sh_en = f"""---
@@ -610,6 +618,8 @@ For teams shipping on both iOS and Android, this directory provides unified cont
 - **Account & data deletion:** [Apple Account Deletion](../apple-app-store/privacy/account-deletion.en-US.md) ↔ [Google Play Account Deletion](../google-play/account-deletion/account-deletion.en-US.md)
 - **Billing, subscriptions & external links:** [Apple IAP](../apple-app-store/payments/in-app-purchase.en-US.md) · [Subscriptions](../apple-app-store/payments/subscriptions.en-US.md) · [External Purchase](../apple-app-store/payments/external-purchase.en-US.md) ↔ [Google Play Payments & Subscriptions](../google-play/payments/payments-and-subscriptions.en-US.md) · [EEA Conditions](../google-play/eea-general-conditions/eea-general-conditions.en-US.md) · [US ECL](../google-play/us-external-content-links/us-external-content-links.en-US.md)
 - **Children & UGC moderation:** [Apple Children & UGC](../apple-app-store/safety/children-and-ugc.en-US.md) ↔ [Google Play UGC](../google-play/user-generated-content/user-generated-content.en-US.md) · [Child Safety](../google-play/age-restricted-child-safety/age-restricted-child-safety.en-US.md)
+- **Third-party SDK supply chain:** [SDK Compliance Matrix](sdk-governance/third-party-sdk-compliance-matrix.en-US.md) ↔ [Apple SDK Requirements](../apple-app-store/pre-submission/sdk-and-os-requirements.en-US.md) · [Google Play SDK Requirements](../google-play/sdk-requirements/sdk-requirements.en-US.md)
+- **AIGC and UGC moderation:** [AIGC/UGC Moderation Matrix](ai-and-ugc/aigc-and-ugc-moderation-matrix.en-US.md) ↔ [Apple Children & UGC](../apple-app-store/safety/children-and-ugc.en-US.md) · [Google Play AI-Generated Content](../google-play/ai-generated-content/ai-generated-content.en-US.md)
 """
 
     sh_compat = f"""# Shared Controls / 跨平台共性控制与对照矩阵
@@ -661,11 +671,12 @@ owner: docs-ops
 
 ## 2. Apple App Store 核心导航（共 {apple_count} 对专题）
 
-👉 **[进入 Apple App Store 5 大领域完整地图](../apple-app-store/README.zh-CN.md)**
+👉 **[进入 Apple App Store 6 大领域完整地图](../apple-app-store/README.zh-CN.md)**
 
 - **指南与流程：** [App 审核指南摘要](../apple-app-store/app-review-guidelines/guidelines-summary.zh-CN.md) · [审核准备](../apple-app-store/app-review-guidelines/review-readiness.zh-CN.md) · [审核流程与时间](../apple-app-store/review-workflow/review-workflow.zh-CN.md)
 - **隐私与权限：** [Privacy Manifest](../apple-app-store/privacy/privacy-manifest.zh-CN.md) · [Required Reason API](../apple-app-store/privacy/required-reason-api.zh-CN.md) · [App Privacy Details](../apple-app-store/privacy/app-privacy-details.zh-CN.md) · [ATT 跟踪授权](../apple-app-store/privacy/app-tracking-transparency.zh-CN.md) · [账户删除](../apple-app-store/privacy/account-deletion.zh-CN.md)
 - **商业化与安全：** [App 内购买（IAP）](../apple-app-store/payments/in-app-purchase.zh-CN.md) · [自动续期订阅](../apple-app-store/payments/subscriptions.zh-CN.md) · [外部购买路径](../apple-app-store/payments/external-purchase.zh-CN.md) · [儿童与 UGC](../apple-app-store/safety/children-and-ugc.zh-CN.md) · [年龄分级](../apple-app-store/age-ratings/age-ratings.zh-CN.md) · [地区店面条款](../apple-app-store/regional/terms-and-storefronts.zh-CN.md)
+- **高频拒审与申诉：** [2.1/2.5.19 完整性](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.zh-CN.md) · [4.2/4.3 功能与设计垃圾](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.zh-CN.md) · [4.8 登录](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.zh-CN.md)
 
 ## 3. Google Play 核心导航（共 {google_count} 对专题）
 
@@ -674,6 +685,7 @@ owner: docs-ops
 - **协议与总纲：** [开发者分发协议（DDA）](../google-play/developer-distribution-agreement/developer-distribution-agreement.zh-CN.md) · [合并版开发者计划政策](../google-play/developer-program-policy/developer-program-policy.zh-CN.md) · [政策执行控制总表](../google-play/google-play-policy-operations/google-play-policy-operations.zh-CN.md)
 - **数据与权限：** [用户数据（User Data）](../google-play/user-data/user-data.zh-CN.md) · [Data Safety 基线](../google-play/data-safety/data-safety-baseline.zh-CN.md) · [数据安全表单详解](../google-play/data-safety/data-safety.zh-CN.md) · [敏感权限与 API](../google-play/sensitive-permissions/sensitive-permissions.zh-CN.md) · [账号删除](../google-play/account-deletion/account-deletion.zh-CN.md) · [第三方 SDK 要求](../google-play/sdk-requirements/sdk-requirements.zh-CN.md)
 - **商业化、发布与申诉：** [付款、计费与订阅](../google-play/payments/payments-and-subscriptions.zh-CN.md) · [目标 API 级别](../google-play/target-api/target-api-level.zh-CN.md) · [测试、审核与发布流程](../google-play/publishing/play-release-workflow.zh-CN.md) · [执行处置与申诉](../google-play/enforcement-and-appeals/enforcement-and-appeals.zh-CN.md)
+- **Action Required 与拒审排障：** [邮件分流](../google-play/action-required-email-triage/action-required-email-triage.zh-CN.md) · [高频拒审排障](../google-play/common-rejection-playbooks/common-rejection-playbooks.zh-CN.md)
 
 ## 4. 重点国家与地区合规（共 {reg_count} 对专题）
 
@@ -716,11 +728,12 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 
 ## 2. Apple App Store Highlights ({apple_count} topic pairs)
 
-👉 **[Open Full 5-Domain Apple App Store Map](../apple-app-store/README.en-US.md)**
+👉 **[Open Full 6-Domain Apple App Store Map](../apple-app-store/README.en-US.md)**
 
 - **Guidelines & workflow:** [App Review Guidelines Summary](../apple-app-store/app-review-guidelines/guidelines-summary.en-US.md) · [Review Readiness](../apple-app-store/app-review-guidelines/review-readiness.en-US.md) · [Review Workflow & Timing](../apple-app-store/review-workflow/review-workflow.en-US.md)
 - **Privacy & permissions:** [Privacy Manifest](../apple-app-store/privacy/privacy-manifest.en-US.md) · [Required Reason API](../apple-app-store/privacy/required-reason-api.en-US.md) · [App Privacy Details](../apple-app-store/privacy/app-privacy-details.en-US.md) · [App Tracking Transparency](../apple-app-store/privacy/app-tracking-transparency.en-US.md) · [Account Deletion](../apple-app-store/privacy/account-deletion.en-US.md)
 - **Monetization & safety:** [In-App Purchase](../apple-app-store/payments/in-app-purchase.en-US.md) · [Auto-Renewable Subscriptions](../apple-app-store/payments/subscriptions.en-US.md) · [External Purchase](../apple-app-store/payments/external-purchase.en-US.md) · [Children & UGC](../apple-app-store/safety/children-and-ugc.en-US.md) · [Age Ratings](../apple-app-store/age-ratings/age-ratings.en-US.md) · [Regional Storefront Terms](../apple-app-store/regional/terms-and-storefronts.en-US.md)
+- **High-frequency rejection & appeals:** [2.1/2.5.19 completeness](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.en-US.md) · [4.2/4.3 functionality and spam](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.en-US.md) · [4.8 login](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.en-US.md)
 
 ## 3. Google Play Highlights ({google_count} topic pairs)
 
@@ -729,6 +742,7 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 - **Agreements & core policy:** [Developer Distribution Agreement](../google-play/developer-distribution-agreement/developer-distribution-agreement.en-US.md) · [Consolidated Developer Program Policy](../google-play/developer-program-policy/developer-program-policy.en-US.md) · [Policy Operations Control Register](../google-play/google-play-policy-operations/google-play-policy-operations.en-US.md)
 - **Data & permissions:** [User Data](../google-play/user-data/user-data.en-US.md) · [Data Safety Baseline](../google-play/data-safety/data-safety-baseline.en-US.md) · [Data Safety Form](../google-play/data-safety/data-safety.en-US.md) · [Sensitive Permissions & APIs](../google-play/sensitive-permissions/sensitive-permissions.en-US.md) · [Account Deletion](../google-play/account-deletion/account-deletion.en-US.md) · [Third-Party SDK Requirements](../google-play/sdk-requirements/sdk-requirements.en-US.md)
 - **Billing, release & appeals:** [Payments, Billing & Subscriptions](../google-play/payments/payments-and-subscriptions.en-US.md) · [Target API Level](../google-play/target-api/target-api-level.en-US.md) · [Testing, Review & Release Workflow](../google-play/publishing/play-release-workflow.en-US.md) · [Enforcement & Appeals](../google-play/enforcement-and-appeals/enforcement-and-appeals.en-US.md)
+- **Action Required & rejection triage:** [Email Triage](../google-play/action-required-email-triage/action-required-email-triage.en-US.md) · [Common Rejection Playbooks](../google-play/common-rejection-playbooks/common-rejection-playbooks.en-US.md)
 
 ## 4. Regional Compliance Maps ({reg_count} topic pairs)
 
@@ -770,7 +784,7 @@ owner: docs-ops
 | 目录模块 | 内容说明 | 专题规模 |
 | --- | --- | ---: |
 | [navigation/](navigation/knowledge-base-map.zh-CN.md) | 双语知识库全景导航地图 | 全景入口 |
-| [apple-app-store/](apple-app-store/README.zh-CN.md) | Apple App Store 5 大合规域专题全集 | {apple_count} 对 |
+| [apple-app-store/](apple-app-store/README.zh-CN.md) | Apple App Store 6 大合规域专题全集 | {apple_count} 对 |
 | [google-play/](google-play/README.zh-CN.md) | Google Play 7 大业务域专题全集 | {google_count} 对 |
 | [shared/](shared/README.zh-CN.md) | 跨平台共性控制与双端横向对照矩阵 | {shared_count} 对 |
 | [regions/](regions/README.zh-CN.md) | 中国大陆、欧盟、美国、巴西上架合规地图 | {reg_count} 对 |
@@ -802,7 +816,7 @@ Welcome to the compliance knowledge-base documentation root. Every topic is main
 | Module | Scope | Size |
 | --- | --- | ---: |
 | [navigation/](navigation/knowledge-base-map.en-US.md) | Curated panorama map across all domains | Panorama |
-| [apple-app-store/](apple-app-store/README.en-US.md) | Apple App Store 5-domain topic inventory | {apple_count} pairs |
+| [apple-app-store/](apple-app-store/README.en-US.md) | Apple App Store 6-domain topic inventory | {apple_count} pairs |
 | [google-play/](google-play/README.en-US.md) | Google Play 7-domain topic inventory | {google_count} pairs |
 | [shared/](shared/README.en-US.md) | Cross-platform baselines & side-by-side matrices | {shared_count} pairs |
 | [regions/](regions/README.en-US.md) | China mainland, EU, US, and Brazil release maps | {reg_count} pairs |

@@ -19,7 +19,7 @@ owner: platform-google
 🌐 **Language:** [简体中文](README.zh-CN.md) · 📍 **Navigate:** [Docs Index](../README.en-US.md) · [Knowledge-Base Map](../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../README.en-US.md)
 <!-- kb-nav-end -->
 
-This directory organizes all **89 paired bilingual Google Play topics** into **7 engineering and compliance domains**, separating binding Developer Program Policies from operational Console workflows, Android SDK notes, future previews, and historical archives.
+This directory organizes all **91 paired bilingual Google Play topics** into **7 engineering and compliance domains**, separating binding Developer Program Policies from operational Console workflows, Android SDK notes, future previews, and historical archives.
 
 > [!IMPORTANT]
 > Live English Google Play policies, Play Console Help, and the Developer Distribution Agreement control. Future-dated previews (such as **2027-01-27** permission changes) are kept strictly separate from current obligations.
@@ -109,11 +109,12 @@ This directory organizes all **89 paired bilingual Google Play topics** into **7
 | [Google Play Prediction Market Real-Money Pilot](prediction-market-pilot/prediction-market-pilot.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](prediction-market-pilot/prediction-market-pilot.zh-CN.md) |
 | [Google Play Real-Money Gambling, Games, and Contests](real-money-gambling/real-money-gambling.en-US.md) | `normative` | `current` | `medium` | `2026-12-06` | [简体中文](real-money-gambling/real-money-gambling.zh-CN.md) |
 
-## 7. Play Console, Release Workflow, Appeals & Policy Archives (34 topics)
+## 7. Play Console, Release Workflow, Appeals & Policy Archives (36 topics)
 
 | Topic | Authority | Status | Risk | Checked | 中文对照 |
 | --- | --- | --- | --- | --- | --- |
 | [Google Play developer account ownership transfer](account-ownership-transfer/account-ownership-transfer.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](account-ownership-transfer/account-ownership-transfer.zh-CN.md) |
+| [Google Play “Action Required” Email Triage, Phishing Verification & Deadline Runbook](action-required-email-triage/action-required-email-triage.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](action-required-email-triage/action-required-email-triage.zh-CN.md) |
 | [Google Play App Security Improvement campaigns and remediation guide](android-app-security-improvement-campaigns/android-app-security-improvement-campaigns.en-US.md) | `historical` | `current` | `medium` | `2026-10-23` | [简体中文](android-app-security-improvement-campaigns/android-app-security-improvement-campaigns.zh-CN.md) |
 | [Android Developer Console Accounts, Identity Verification, and Terms](android-developer-console-accounts/android-developer-console-accounts.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](android-developer-console-accounts/android-developer-console-accounts.zh-CN.md) |
 | [Android developer verification and package registration](android-developer-verification/android-developer-verification.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](android-developer-verification/android-developer-verification.zh-CN.md) |
@@ -126,6 +127,7 @@ This directory organizes all **89 paired bilingual Google Play topics** into **7
 | [Play Console App content and app review preparation](app-review-preparation/app-review-preparation.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](app-review-preparation/app-review-preparation.zh-CN.md) |
 | [Google Play Version Codes, App Bundles, and Device Filtering](app-version-codes-and-apk-distribution/app-version-codes-and-apk-distribution.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](app-version-codes-and-apk-distribution/app-version-codes-and-apk-distribution.zh-CN.md) |
 | [Apps Experience and revamped Level Up voluntary programs](apps-experience-and-level-up/apps-experience-and-level-up.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](apps-experience-and-level-up/apps-experience-and-level-up.zh-CN.md) |
+| [Google Play Common Rejection Troubleshooting Playbooks](common-rejection-playbooks/common-rejection-playbooks.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](common-rejection-playbooks/common-rejection-playbooks.zh-CN.md) |
 | [Google Play Custom Audiences and Grouping API](custom-audiences-and-grouping-api/custom-audiences-and-grouping-api.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](custom-audiences-and-grouping-api/custom-audiences-and-grouping-api.zh-CN.md) |
 | [Google Play enforcement, appeals, and EEA mediation](enforcement-and-appeals/enforcement-and-appeals.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](enforcement-and-appeals/enforcement-and-appeals.zh-CN.md) |
 | [Google Play Large-Screen & Foldable Quality Requirements for Games (April & August 2027 Preview)](games-foldables-and-large-screens/games-foldables-and-large-screens.en-US.md) | `operational` | `future-dated` | `high` | `2026-12-06` | [简体中文](games-foldables-and-large-screens/games-foldables-and-large-screens.zh-CN.md) |

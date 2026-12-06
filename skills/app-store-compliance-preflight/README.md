@@ -5,10 +5,16 @@
 本目录封装了面向 AI 编程助手（Antigravity、Claude Code、Cursor、Codex、Gemini CLI 等）与本地 CI 的**双端代码仓提审合规预检技能**：
 
 - **[SKILL.md](SKILL.md)** — 标准 Agent Skill 指令文件（只读脱敏审计工作流）。
-- **[scripts/scan_app_repo.py](scripts/scan_app_repo.py)** — 零第三方依赖的 iOS / Android 工程静态合规扫描脚本，自动识别 `IPHONEOS_DEPLOYMENT_TARGET`、`PrivacyInfo.xcprivacy`、Sign in with Apple、ATT、`targetSdk`、9 类 Android 高风险权限、Play Billing 及游戏折叠屏要求，并精确输出指向本知识库双语专题的修复指南链接。
+- **[scripts/scan_app_repo.py](scripts/scan_app_repo.py)** — 零第三方依赖的 iOS / Android / Flutter / React Native / Expo / Unity 工程静态合规扫描脚本，自动识别目标系统、隐私清单、登录、ATT、`targetSdk`、高风险权限、Play Billing、第三方 SDK 锁文件、AI/LLM API 和游戏配置，并输出指向本知识库双语专题的修复指南链接。
+- **[Reusable GitHub Action](../../.github/actions/compliance-preflight/action.yml)** — 在 PR workflow 中写入 Job Summary 和 `compliance-preflight-report.md`，可选在 `BLOCKER` 时失败。
 
 ## 快速运行 / Quick Start
 
 ```bash
-python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py /path/to/your-mobile-app --lang both
+python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py --repo /path/to/your-mobile-app --lang bilingual --format markdown
+
+# CI / local gate: write a report and return 2 for BLOCKER findings
+python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py \
+  --repo /path/to/your-mobile-app --lang bilingual \
+  --output compliance-preflight-report.md --fail-on-blocker
 ```

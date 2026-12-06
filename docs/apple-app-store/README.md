@@ -2,7 +2,7 @@
 
 🌐 **选择语言版本 / Choose Language:** **[简体中文完整分组地图](README.zh-CN.md)** · **[English Categorized Map](README.en-US.md)** · 🏠 [返回上级 / Docs Root](../README.md)
 
-本目录共收录 **23 对中英双语专题**，涵盖 5 大领域：
+本目录共收录 **27 对中英双语专题**，涵盖 6 大领域：
 
 | 领域 / Domain | 简体中文入口 | English Entry |
 | --- | --- | --- |
@@ -11,3 +11,4 @@
 | 3. 内购、订阅与外部购买 / Payments & External Purchase | [支付子目录](payments/README.md) | [Payments Folder](payments/README.md) |
 | 4. 内容安全、年龄分级与店面 / Safety, Age Ratings & Regional | [安全子目录](safety/README.md) · [中国大陆 ICP](../regions/china/apple-app-store-release.zh-CN.md) | [Safety Folder](safety/README.md) · [China ICP](../regions/china/apple-app-store-release.en-US.md) |
 | 5. 提审清单、流程与动态证据 / Submission, Workflow & News | [提审清单](pre-submission/submission-checklist.zh-CN.md) | [Submission Checklist](pre-submission/submission-checklist.en-US.md) |
+| 6. 高频拒审条款拆解与排障 / High-Frequency Rejection Playbooks | [拒审专题](rejections/README.md) | [Rejection Playbooks](rejections/README.md) |

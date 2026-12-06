@@ -97,6 +97,113 @@ ANDROID_PERMISSION_RULES = [
     ),
 ]
 
+FRAMEWORK_DEPENDENCIES = {
+    "flutter": {
+        "google_mobile_ads",
+        "sign_in_with_apple",
+        "google_sign_in",
+        "flutter_facebook_auth",
+        "webview_flutter",
+        "geolocator",
+        "permission_handler",
+        "openai_dart",
+    },
+    "react-native": {
+        "@invertase/react-native-apple-authentication",
+        "@react-native-google-signin/google-signin",
+        "react-native-fbsdk-next",
+        "react-native-webview",
+        "react-native-google-mobile-ads",
+        "openai",
+        "@anthropic-ai/sdk",
+        "@google/generative-ai",
+    },
+}
+
+SOCIAL_LOGIN_PATTERNS = (
+    "GoogleSignIn",
+    "FBSDKLoginKit",
+    "WechatOpenSDK",
+    "google_sign_in",
+    "flutter_facebook_auth",
+    "@react-native-google-signin",
+    "react-native-fbsdk",
+)
+
+APPLE_SIGN_IN_PATTERNS = (
+    "com.apple.developer.applesignin",
+    "sign_in_with_apple",
+    "apple-authentication",
+    "@invertase/react-native-apple-authentication",
+)
+
+SDK_SUPPLY_CHAIN_PATTERNS = (
+    "Google-Mobile-Ads-SDK",
+    "google_mobile_ads",
+    "react-native-google-mobile-ads",
+    "AppsFlyerFramework",
+    "appsflyer",
+    "Adjust",
+    "FirebaseAnalytics",
+    "firebase_analytics",
+    "FacebookCore",
+    "com.google.android.gms:play-services-ads",
+)
+
+AI_LLM_PATTERNS = (
+    "openai",
+    "api.openai.com",
+    "anthropic",
+    "api.anthropic.com",
+    "gemini",
+    "generativelanguage.googleapis.com",
+    "openai_dart",
+    "@google/generative-ai",
+    "@anthropic-ai/sdk",
+)
+
+TEXT_SUFFIXES = {
+    ".asset",
+    ".c",
+    ".cpp",
+    ".cs",
+    ".dart",
+    ".entitlements",
+    ".gradle",
+    ".h",
+    ".hpp",
+    ".java",
+    ".js",
+    ".jsx",
+    ".json",
+    ".kt",
+    ".kts",
+    ".lock",
+    ".m",
+    ".mm",
+    ".plist",
+    ".properties",
+    ".pbxproj",
+    ".resolved",
+    ".swift",
+    ".toml",
+    ".ts",
+    ".tsx",
+    ".xcprivacy",
+    ".xml",
+    ".yaml",
+    ".yml",
+}
+TEXT_NAMES = {
+    "AndroidManifest.xml",
+    "Podfile",
+    "ProjectSettings.asset",
+    "pubspec.yaml",
+    "app.config.js",
+    "app.config.ts",
+    "app.json",
+}
+
 
 def _walk_files(root: Path) -> list[Path]:
     files: list[Path] = []
@@ -113,10 +220,49 @@ def _parse_version_float(raw: str) -> Optional[float]:
     return float(m.group(1)) if m else None
 
 
+def _read_text(path: Path) -> str:
+    try:
+        return path.read_text(encoding="utf-8", errors="ignore")
+    except OSError:
+        return ""
+
+
+def _is_text_candidate(path: Path) -> bool:
+    return path.name in TEXT_NAMES or path.suffix.lower() in TEXT_SUFFIXES
+
+
+def _relative(path: Path, root: Path) -> str:
+    return path.relative_to(root).as_posix()
+
+
+def _match_inventory(
+    texts: dict[Path, str],
+    patterns: tuple[str, ...],
+    root: Path,
+) -> list[dict[str, str]]:
+    matches: list[dict[str, str]] = []
+    for path, text in texts.items():
+        for pattern in patterns:
+            if re.search(re.escape(pattern), text, flags=re.IGNORECASE):
+                matches.append({"path": _relative(path, root), "signal": pattern})
+    return matches
+
+
+def _known_dependencies(text: str, names: set[str]) -> list[str]:
+    found: list[str] = []
+    for name in sorted(names):
+        if re.search(re.escape(name), text, flags=re.IGNORECASE):
+            found.append(name)
+    return found
+
+
 def scan_repository(app_root: Path) -> dict[str, Any]:
     files = _walk_files(app_root)
     findings: list[dict[str, str]] = []
     detected_platforms: set[str] = set()
+    framework_details: dict[str, dict[str, Any]] = {}
+
+    text_by_path = {path: _read_text(path) for path in files if _is_text_candidate(path)}
 
     pbxprojs = [p for p in files if p.name == "project.pbxproj"]
     podfiles = [p for p in files if p.name in {"Podfile", "Podfile.lock", "Package.resolved"}]
@@ -127,7 +273,87 @@ def scan_repository(app_root: Path) -> dict[str, Any]:
     manifests = [p for p in files if p.name == "AndroidManifest.xml"]
     gradles = [p for p in files if p.name in {"build.gradle", "build.gradle.kts", "libs.versions.toml"}]
 
-    is_ios = bool(pbxprojs or plists or xcprivacies or entitlements or any(p.name.startswith("Podfile") for p in podfiles))
+    pubspecs = [p for p in files if p.name in {"pubspec.yaml", "pubspec.lock"}]
+    package_jsons = [p for p in files if p.name == "package.json"]
+    cross_platform_configs = [
+        p for p in files if p.name in {"app.json", "app.config.js", "app.config.ts"}
+    ]
+    unity_settings = [
+        p for p in files if p.as_posix().endswith("ProjectSettings/ProjectSettings.asset")
+    ]
+
+    # --- Cross-platform framework discovery ---
+    for pubspec in [p for p in pubspecs if p.name == "pubspec.yaml"]:
+        text = text_by_path[pubspec]
+        if re.search(r"(?m)^\s*flutter\s*:\s*$", text) or re.search(r"sdk\s*:\s*flutter", text):
+            detected_platforms.add("flutter")
+            framework_details["flutter"] = {
+                "files": [_relative(pubspec, app_root)],
+                "dependencies": _known_dependencies(text, FRAMEWORK_DEPENDENCIES["flutter"]),
+            }
+
+    package_text = "\n".join(text_by_path[p] for p in package_jsons + cross_platform_configs)
+    package_dependencies: set[str] = set()
+    for package_json in package_jsons:
+        try:
+            payload = json.loads(text_by_path[package_json])
+        except json.JSONDecodeError:
+            payload = {}
+        for key in ("dependencies", "devDependencies", "peerDependencies", "optionalDependencies"):
+            values = payload.get(key, {}) if isinstance(payload, dict) else {}
+            if isinstance(values, dict):
+                package_dependencies.update(str(name) for name in values)
+
+    is_react_native = bool(
+        "react-native" in package_dependencies
+        or re.search(r"react-native", package_text, flags=re.IGNORECASE)
+    )
+    is_expo = bool("expo" in package_dependencies or re.search(r"\bexpo\b", package_text, flags=re.IGNORECASE))
+    if is_react_native:
+        detected_platforms.add("react-native")
+        framework_details["react-native"] = {
+            "files": [_relative(p, app_root) for p in package_jsons + cross_platform_configs],
+            "dependencies": sorted(
+                dependency
+                for dependency in package_dependencies
+                if dependency in FRAMEWORK_DEPENDENCIES["react-native"] or dependency == "react-native"
+            ),
+            "config_signals": sorted(
+                signal
+                for signal in ("ios.infoPlist", "android.permissions")
+                if re.search(re.escape(signal), package_text, flags=re.IGNORECASE)
+            ),
+        }
+    if is_expo:
+        detected_platforms.add("expo")
+        framework_details["expo"] = {
+            "files": [_relative(p, app_root) for p in package_jsons + cross_platform_configs],
+            "dependencies": sorted(dependency for dependency in package_dependencies if dependency == "expo"),
+            "config_signals": sorted(
+                signal
+                for signal in ("ios.infoPlist", "android.permissions")
+                if re.search(re.escape(signal), package_text, flags=re.IGNORECASE)
+            ),
+        }
+
+    for settings in unity_settings:
+        text = text_by_path[settings]
+        ios_targets = re.findall(r"(?m)^iPhoneTargetOSVersion:\s*([^\s]+)", text)
+        android_targets = re.findall(r"(?m)^AndroidTargetSdkVersion:\s*(\d+)", text)
+        detected_platforms.add("unity")
+        framework_details["unity"] = {
+            "files": [_relative(settings, app_root)],
+            "iOS targets": ios_targets,
+            "Android target SDKs": android_targets,
+        }
+
+    is_ios = bool(
+        pbxprojs
+        or plists
+        or xcprivacies
+        or entitlements
+        or any(p.name.startswith("Podfile") or p.name == "Package.resolved" for p in podfiles)
+    )
     is_android = bool(manifests or gradles)
 
     # --- iOS Checks ---
@@ -311,12 +537,85 @@ def scan_repository(app_root: Path) -> dict[str, Any]:
             }
         )
 
+    # --- Cross-platform SDK, authentication, and AI checks ---
+    dependency_paths = set(
+        podfiles
+        + gradles
+        + pubspecs
+        + package_jsons
+        + cross_platform_configs
+        + entitlements
+        + manifests
+    )
+    dependency_texts = {path: text_by_path[path] for path in dependency_paths}
+
+    social_matches = _match_inventory(dependency_texts, SOCIAL_LOGIN_PATTERNS, app_root)
+    apple_sign_in_matches = _match_inventory(dependency_texts, APPLE_SIGN_IN_PATTERNS, app_root)
+    if social_matches and not apple_sign_in_matches:
+        evidence = ", ".join(
+            f"`{item['path']}` ({item['signal']})" for item in social_matches[:6]
+        )
+        findings.append(
+            {
+                "severity": "HIGH",
+                "platform": "apple",
+                "evidence": evidence,
+                "title_zh": "检测到第三方社交登录但未检测到 Sign in with Apple",
+                "title_en": "Third-Party Social Login Detected Without Sign in with Apple",
+                "detail_zh": "若第三方登录用于创建或认证主要账号，须评估 Guideline 4.8 的触发条件、官方豁免、按钮层级及 Private Email Relay；不要把登录按钮藏在二级菜单作为规避方案。",
+                "detail_en": "If social login creates or authenticates the primary account, assess Guideline 4.8, official exemptions, button prominence, and Private Email Relay; hiding the button is not a workaround.",
+                "topic_stem": "docs/apple-app-store/rejections/guideline-4-8-sign-in-with-apple",
+            }
+        )
+
+    sdk_matches = _match_inventory(dependency_texts, SDK_SUPPLY_CHAIN_PATTERNS, app_root)
+    if sdk_matches:
+        evidence = ", ".join(
+            f"`{item['path']}` ({item['signal']})" for item in sdk_matches[:8]
+        )
+        findings.append(
+            {
+                "severity": "CHECK",
+                "platform": "shared",
+                "evidence": evidence,
+                "title_zh": "检测到高风险广告/归因/分析 SDK：执行双端供应链审计",
+                "title_en": "High-Risk Ad/Attribution/Analytics SDK Detected: Run Dual-Store Supply-Chain Audit",
+                "detail_zh": "对照 Apple Privacy Manifest、Required Reason API、ATT 与 Google Play SDK Index、Data Safety、AD_ID 和合并 Manifest；儿童/家庭受众还要核对广告 SDK 资格。",
+                "detail_en": "Reconcile Apple Privacy Manifest, Required Reason API, ATT, Google Play SDK Index, Data Safety, AD_ID, and the merged manifest; review Families eligibility for child-directed apps.",
+                "topic_stem": "docs/shared/sdk-governance/third-party-sdk-compliance-matrix",
+            }
+        )
+
+    ai_scan_texts = {
+        path: text
+        for path, text in text_by_path.items()
+        if path.suffix.lower() not in {".md", ".rst", ".txt"}
+    }
+    ai_matches = _match_inventory(ai_scan_texts, AI_LLM_PATTERNS, app_root)
+    if ai_matches:
+        evidence = ", ".join(
+            f"`{item['path']}` ({item['signal']})" for item in ai_matches[:8]
+        )
+        findings.append(
+            {
+                "severity": "HIGH",
+                "platform": "shared",
+                "evidence": evidence,
+                "title_zh": "检测到第三方 AI/LLM 客户端或 API：核对数据共享同意与 AIGC 举报",
+                "title_en": "Third-Party AI/LLM Client or API Detected: Verify Sharing Consent and AIGC Reporting",
+                "detail_zh": "Apple 5.1.2(i) 要求在传输前明确说明供应商、字段和用途并取得许可；同时为每条 AI 输出提供 Guideline 1.2 举报、过滤、屏蔽和删除控制。",
+                "detail_en": "Apple 5.1.2(i) requires pre-transmission disclosure and permission for provider, fields, and purpose; every AI output also needs Guideline 1.2 reporting, filtering, blocking, and removal controls.",
+                "topic_stem": "docs/shared/ai-and-ugc/aigc-and-ugc-moderation-matrix",
+            }
+        )
+
     severity_rank = {"BLOCKER": 0, "HIGH": 1, "UPCOMING_GATE": 2, "CHECK": 3}
     findings.sort(key=lambda item: (severity_rank.get(item["severity"], 9), item["platform"]))
 
     return {
         "scanned_root": str(app_root),
         "detected_platforms": sorted(detected_platforms),
+        "framework_details": framework_details,
         "finding_count": len(findings),
         "findings": findings,
     }
@@ -334,8 +633,18 @@ def render_markdown(report: dict[str, Any], lang: str = "both") -> str:
         "> Disclaimer: Static preflight checks surface engineering & Console gates early; they do not replace live policy review or legal counsel.",
         "",
     ]
+    for framework, details in sorted(report.get("framework_details", {}).items()):
+        signals: list[str] = []
+        for key in ("dependencies", "config_signals", "iOS targets", "Android target SDKs"):
+            values = details.get(key, [])
+            if values:
+                signals.append(f"{key}: {', '.join(str(value) for value in values)}")
+        suffix = f" — {'; '.join(signals)}" if signals else ""
+        lines.append(f"- **Framework signal / 跨端框架信号:** `{framework}`{suffix}")
+    if report.get("framework_details"):
+        lines.append("")
     if not report["findings"]:
-        lines.append("No iOS or Android project manifests were detected in the target directory.")
+        lines.append("No compliance findings were detected in the target directory.")
         return "\n".join(lines) + "\n"
 
     badge = {"BLOCKER": "🔴 BLOCKER", "HIGH": "🟠 HIGH", "UPCOMING_GATE": "🗓️ UPCOMING", "CHECK": "🟡 CHECK"}
@@ -378,16 +687,39 @@ def render_markdown(report: dict[str, Any], lang: str = "both") -> str:
 
 def main(argv: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("target", type=Path, help="Path to target iOS / Android app repository")
-    parser.add_argument("--lang", choices=("zh-CN", "en-US", "both"), default="both")
+    parser.add_argument("target", nargs="?", type=Path, help="Path to target iOS / Android app repository")
+    parser.add_argument("--repo", type=Path, help="Path to target app repository (named form)")
+    parser.add_argument("--lang", choices=("zh-CN", "en-US", "both", "bilingual"), default="both")
+    parser.add_argument("--format", choices=("markdown", "json"), default="markdown")
+    parser.add_argument("--output", type=Path, help="Write the report to this file instead of stdout")
     parser.add_argument("--json", action="store_true", help="Output structured JSON instead of Markdown")
+    parser.add_argument(
+        "--fail-on-blocker",
+        action="store_true",
+        help="Return exit code 2 when at least one BLOCKER finding is present",
+    )
     args = parser.parse_args(argv)
 
-    report = scan_repository(args.target.resolve())
-    if args.json:
-        print(json.dumps(report, ensure_ascii=False, indent=2))
+    target = args.repo or args.target
+    if target is None:
+        parser.error("a target path or --repo is required")
+
+    report = scan_repository(target.resolve())
+    output_format = "json" if args.json else args.format
+    if output_format == "json":
+        output_text = json.dumps(report, ensure_ascii=False, indent=2) + "\n"
     else:
-        print(render_markdown(report, lang=args.lang))
+        render_lang = "both" if args.lang == "bilingual" else args.lang
+        output_text = render_markdown(report, lang=render_lang)
+
+    if args.output:
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        args.output.write_text(output_text, encoding="utf-8")
+    else:
+        print(output_text, end="")
+
+    if args.fail_on_blocker and any(f["severity"] == "BLOCKER" for f in report["findings"]):
+        return 2
     return 0
 
 

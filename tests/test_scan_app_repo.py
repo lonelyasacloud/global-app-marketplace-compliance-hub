@@ -1,4 +1,5 @@
 import importlib.util
+import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -58,6 +59,149 @@ class ScanAppRepoTests(unittest.TestCase):
         self.assertTrue(any("Trader Status" in t for t in titles))
         self.assertIn("查看中文实操指南", md_zh)
         self.assertIn("Open English Guide", md_en)
+
+    def test_flutter_social_login_without_apple_sign_in_flags_guideline_48(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            (app / "pubspec.yaml").write_text(
+                """name: demo
+dependencies:
+  flutter:
+    sdk: flutter
+  google_sign_in: ^6.2.0
+  webview_flutter: ^4.8.0
+""",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        self.assertIn("flutter", report["detected_platforms"])
+        self.assertIn("google_sign_in", report["framework_details"]["flutter"]["dependencies"])
+        self.assertTrue(
+            any(
+                f["topic_stem"] == "docs/apple-app-store/rejections/guideline-4-8-sign-in-with-apple"
+                and f["severity"] == "HIGH"
+                for f in report["findings"]
+            )
+        )
+
+    def test_react_native_ai_api_flags_aigc_moderation_matrix(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            (app / "package.json").write_text(
+                json.dumps(
+                    {
+                        "dependencies": {
+                            "react-native": "0.76.0",
+                            "@react-native-google-signin/google-signin": "13.0.0",
+                            "openai": "4.0.0",
+                        }
+                    }
+                ),
+                encoding="utf-8",
+            )
+            (app / "app.config.js").write_text(
+                "module.exports = { extra: { llmHost: 'https://api.openai.com/v1' } };\n",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        self.assertIn("react-native", report["detected_platforms"])
+        self.assertTrue(
+            any(
+                f["topic_stem"] == "docs/shared/ai-and-ugc/aigc-and-ugc-moderation-matrix"
+                and f["severity"] == "HIGH"
+                for f in report["findings"]
+            )
+        )
+
+    def test_ad_or_analytics_lockfiles_flag_sdk_governance_matrix(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            ios = app / "ios"
+            ios.mkdir()
+            (ios / "Podfile.lock").write_text(
+                "PODS:\n  - Google-Mobile-Ads-SDK (11.0.0)\n  - FirebaseAnalytics (10.0.0)\n",
+                encoding="utf-8",
+            )
+            android = app / "android"
+            android.mkdir()
+            (android / "build.gradle.kts").write_text(
+                'implementation("com.google.android.gms:play-services-ads:23.0.0")\n',
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        self.assertTrue(
+            any(
+                f["topic_stem"] == "docs/shared/sdk-governance/third-party-sdk-compliance-matrix"
+                for f in report["findings"]
+            )
+        )
+
+    def test_unity_project_targets_are_reported_as_framework_signals(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            settings = app / "ProjectSettings" / "ProjectSettings.asset"
+            settings.parent.mkdir()
+            settings.write_text(
+                "iPhoneTargetOSVersion: 15.0\nAndroidTargetSdkVersion: 36\n",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        self.assertEqual(report["detected_platforms"], ["unity"])
+        self.assertEqual(report["framework_details"]["unity"]["iOS targets"], ["15.0"])
+        self.assertEqual(report["framework_details"]["unity"]["Android target SDKs"], ["36"])
+
+    def test_fail_on_blocker_returns_two_and_clean_scan_returns_zero(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            clean = root / "clean"
+            clean.mkdir()
+            (clean / "pubspec.yaml").write_text("name: clean\n", encoding="utf-8")
+            clean_report = root / "clean-report.md"
+            clean_rc = scanner.main(
+                [
+                    "--repo",
+                    str(clean),
+                    "--format",
+                    "markdown",
+                    "--output",
+                    str(clean_report),
+                    "--fail-on-blocker",
+                ]
+            )
+
+            blocked = root / "blocked"
+            blocked.mkdir()
+            (blocked / "build.gradle.kts").write_text(
+                "android { defaultConfig { targetSdk = 34 } }\n",
+                encoding="utf-8",
+            )
+            blocked_report = root / "blocked-report.md"
+            blocked_rc = scanner.main(
+                [
+                    "--repo",
+                    str(blocked),
+                    "--format",
+                    "markdown",
+                    "--output",
+                    str(blocked_report),
+                    "--fail-on-blocker",
+                ]
+            )
+            clean_exists = clean_report.exists()
+            blocked_exists = blocked_report.exists()
+
+        self.assertEqual(clean_rc, 0)
+        self.assertEqual(blocked_rc, 2)
+        self.assertTrue(clean_exists)
+        self.assertTrue(blocked_exists)
 
 
 if __name__ == "__main__":

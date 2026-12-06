@@ -64,6 +64,43 @@ class SyncIndexesTests(unittest.TestCase):
             self.assertTrue((docs / "google-play" / "user-data" / "README.md").exists())
             self.assertTrue((docs / "apple-app-store" / "privacy" / "README.md").exists())
 
+    def test_tier1_topics_have_dedicated_navigation_and_fast_paths(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            docs = repo / "docs"
+            for name in ["README.zh-CN.md", "README.en-US.md", "README.md"]:
+                (repo / name).write_text("# Home\n", encoding="utf-8")
+            _stub_pair(docs / "apple-app-store" / "rejections", "completeness", "apple.rejections.completeness", "apple")
+            _stub_pair(docs / "google-play" / "action-required-email-triage", "triage", "gp.triage", "google-play")
+            _stub_pair(docs / "google-play" / "common-rejection-playbooks", "playbooks", "gp.playbooks", "google-play")
+            _stub_pair(docs / "shared" / "sdk-governance", "sdk-matrix", "shared.sdk", "shared")
+            _stub_pair(docs / "shared" / "ai-and-ugc", "ai-matrix", "shared.ai", "shared")
+            for section in [
+                "operations/rejection-and-appeals",
+                "operations/deadlines",
+                "operations/pre-submission",
+                "governance",
+                "navigation",
+                "regions",
+            ]:
+                (docs / section).mkdir(parents=True, exist_ok=True)
+
+            sync_indexes.sync_all(docs, repo)
+
+            apple_map = (docs / "apple-app-store" / "README.zh-CN.md").read_text(encoding="utf-8")
+            google_index = (docs / "google-play" / "README.md").read_text(encoding="utf-8")
+            shared_map = (docs / "shared" / "README.zh-CN.md").read_text(encoding="utf-8")
+            root_map = (docs / "navigation" / "knowledge-base-map.zh-CN.md").read_text(encoding="utf-8")
+
+            self.assertIn("6. 高频拒审条款拆解与排障手册", apple_map)
+            self.assertIn("6 compliance domains", (docs / "apple-app-store" / "README.en-US.md").read_text(encoding="utf-8"))
+            self.assertIn("action-required-email-triage", google_index)
+            self.assertIn("common-rejection-playbooks", google_index)
+            self.assertIn("SDK", shared_map)
+            self.assertIn("AIGC", shared_map)
+            self.assertIn("Action Required", root_map)
+            self.assertIn("高频拒审", root_map)
+
 
 if __name__ == "__main__":
     unittest.main()

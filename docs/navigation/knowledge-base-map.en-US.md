@@ -24,24 +24,26 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 ## 1. Release Operations & Cross-Platform Matrices
 
 - **Pre-submission gates:** [Pre-Submission Quick Check](../operations/pre-submission/quick-check.en-US.md) · [Apple Submission Checklist](../apple-app-store/pre-submission/submission-checklist.en-US.md) · [Google Play Publishing Readiness](../google-play/app-publishing-readiness/app-publishing-readiness.en-US.md)
-- **Cross-platform matrices (4 pairs):** [Shared Controls & Matrices](../shared/README.en-US.md) · [Privacy & Data Protection Baseline](../shared/privacy-data-protection/privacy-baseline.en-US.md)
+- **Cross-platform matrices (6 pairs):** [Shared Controls & Matrices](../shared/README.en-US.md) · [Privacy & Data Protection Baseline](../shared/privacy-data-protection/privacy-baseline.en-US.md)
 - **Incident response, digests & repo scanner:** [Rejection & Appeals Playbook](../operations/rejection-and-appeals/README.en-US.md) · [Policy Deadlines & Previews](../operations/deadlines/README.en-US.md) · [Bi-Weekly Compliance Digests](../operations/digests/README.en-US.md) · [Repo Compliance Preflight Skill](../operations/preflight-skill/preflight-skill.en-US.md)
 
-## 2. Apple App Store Highlights (23 topic pairs)
+## 2. Apple App Store Highlights (27 topic pairs)
 
-👉 **[Open Full 5-Domain Apple App Store Map](../apple-app-store/README.en-US.md)**
+👉 **[Open Full 6-Domain Apple App Store Map](../apple-app-store/README.en-US.md)**
 
 - **Guidelines & workflow:** [App Review Guidelines Summary](../apple-app-store/app-review-guidelines/guidelines-summary.en-US.md) · [Review Readiness](../apple-app-store/app-review-guidelines/review-readiness.en-US.md) · [Review Workflow & Timing](../apple-app-store/review-workflow/review-workflow.en-US.md)
 - **Privacy & permissions:** [Privacy Manifest](../apple-app-store/privacy/privacy-manifest.en-US.md) · [Required Reason API](../apple-app-store/privacy/required-reason-api.en-US.md) · [App Privacy Details](../apple-app-store/privacy/app-privacy-details.en-US.md) · [App Tracking Transparency](../apple-app-store/privacy/app-tracking-transparency.en-US.md) · [Account Deletion](../apple-app-store/privacy/account-deletion.en-US.md)
 - **Monetization & safety:** [In-App Purchase](../apple-app-store/payments/in-app-purchase.en-US.md) · [Auto-Renewable Subscriptions](../apple-app-store/payments/subscriptions.en-US.md) · [External Purchase](../apple-app-store/payments/external-purchase.en-US.md) · [Children & UGC](../apple-app-store/safety/children-and-ugc.en-US.md) · [Age Ratings](../apple-app-store/age-ratings/age-ratings.en-US.md) · [Regional Storefront Terms](../apple-app-store/regional/terms-and-storefronts.en-US.md)
+- **High-frequency rejection & appeals:** [2.1/2.5.19 completeness](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.en-US.md) · [4.2/4.3 functionality and spam](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.en-US.md) · [4.8 login](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.en-US.md)
 
-## 3. Google Play Highlights (89 topic pairs)
+## 3. Google Play Highlights (91 topic pairs)
 
 👉 **[Open Full 7-Domain Google Play Map](../google-play/README.en-US.md)**
 
 - **Agreements & core policy:** [Developer Distribution Agreement](../google-play/developer-distribution-agreement/developer-distribution-agreement.en-US.md) · [Consolidated Developer Program Policy](../google-play/developer-program-policy/developer-program-policy.en-US.md) · [Policy Operations Control Register](../google-play/google-play-policy-operations/google-play-policy-operations.en-US.md)
 - **Data & permissions:** [User Data](../google-play/user-data/user-data.en-US.md) · [Data Safety Baseline](../google-play/data-safety/data-safety-baseline.en-US.md) · [Data Safety Form](../google-play/data-safety/data-safety.en-US.md) · [Sensitive Permissions & APIs](../google-play/sensitive-permissions/sensitive-permissions.en-US.md) · [Account Deletion](../google-play/account-deletion/account-deletion.en-US.md) · [Third-Party SDK Requirements](../google-play/sdk-requirements/sdk-requirements.en-US.md)
 - **Billing, release & appeals:** [Payments, Billing & Subscriptions](../google-play/payments/payments-and-subscriptions.en-US.md) · [Target API Level](../google-play/target-api/target-api-level.en-US.md) · [Testing, Review & Release Workflow](../google-play/publishing/play-release-workflow.en-US.md) · [Enforcement & Appeals](../google-play/enforcement-and-appeals/enforcement-and-appeals.en-US.md)
+- **Action Required & rejection triage:** [Email Triage](../google-play/action-required-email-triage/action-required-email-triage.en-US.md) · [Common Rejection Playbooks](../google-play/common-rejection-playbooks/common-rejection-playbooks.en-US.md)
 
 ## 4. Regional Compliance Maps (4 topic pairs)
 

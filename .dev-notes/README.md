@@ -10,3 +10,5 @@ This directory archives historical architecture designs and implementation plans
 - [2026-11-27 Implementation Plan](plans/2026-11-27-bilingual-compliance-knowledge-base.md)
 - [2026-12-05 Knowledge Base Operations Upgrade Design](specs/2026-12-05-knowledge-base-operations-upgrade-design.md)
 - [2026-12-05 Implementation Plan](plans/2026-12-05-knowledge-base-operations-upgrade.md)
+- [2026-12-06 Tier-1 Rejections, Matrices & Preflight Architecture Design](specs/2026-12-06-tier1-rejections-matrices-and-preflight-design.md)
+- [2026-12-06 Tier-1 Agent Handoff Implementation Plan](plans/2026-12-06-tier1-agent-handoff-plan.md)
