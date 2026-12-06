@@ -85,7 +85,7 @@ If Console offers an extension, record its scope and new date. An extension chan
 
 Identity verification and Trader declaration are account-level tasks and cannot be fixed by uploading another app build.
 
-This handoff records **2027-02-01** as the Trader deadline and **2027-03-01** for public display; confirm dates on the official page before execution.
+The current official help page lists **2027-02-01** as the Trader deadline and **2027-03-01** for public display; confirm dates on the official page before execution.
 
 Inactivity notices commonly use a 60 / 30 / 7-day ladder. Follow the timer shown in Account details and retain completion evidence.
 
@@ -109,7 +109,7 @@ Preserve safe email metadata if needed, then report through an official help rou
 | Warning | A 7 / 14 / 30 / 60+ day remediation window | Record the deadline and timezone; submit early |
 | Removal | The app is removed from the store | Fix every related issue and use the Console appeal or resubmission path |
 | Suspension | The app is suspended and the account records an enforcement strike | Do not bypass it with a new package name; review the account and related apps |
-| Account termination | The account and catalog may be terminated | Follow the notice's appeal route; the handoff calls out a 180-day appeal window |
+| Account termination | The account and catalog may be terminated | Follow the notice's appeal route and use the appeal deadline shown by the official help page |
 
 After a fix is submitted, an `In review` banner can remain visible until the review finishes. Do not upload duplicate builds simply because the old banner has not disappeared.
 

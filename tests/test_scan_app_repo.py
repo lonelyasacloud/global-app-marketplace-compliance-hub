@@ -86,6 +86,70 @@ dependencies:
             )
         )
 
+    def test_pure_android_social_login_does_not_flag_guideline_48(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            android_dir = app / "android" / "app"
+            android_dir.mkdir(parents=True)
+            (android_dir / "build.gradle.kts").write_text(
+                'dependencies { implementation("com.google.android.gms:play-services-auth:21.0.0") }\n'
+                "// GoogleSignIn is an Android-only login provider in this app.\n",
+                encoding="utf-8",
+            )
+            (android_dir / "AndroidManifest.xml").write_text(
+                "<manifest><application /></manifest>\n",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        self.assertEqual(report["detected_platforms"], ["android"])
+        self.assertFalse(
+            any(
+                f["topic_stem"] == "docs/apple-app-store/rejections/guideline-4-8-sign-in-with-apple"
+                for f in report["findings"]
+            )
+        )
+
+    def test_compliance_preflight_config_suppresses_finding_with_reason(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            (app / "pubspec.yaml").write_text(
+                """name: demo
+dependencies:
+  flutter:
+    sdk: flutter
+  google_sign_in: ^6.2.0
+""",
+                encoding="utf-8",
+            )
+            (app / ".compliance-preflight.json").write_text(
+                json.dumps(
+                    {
+                        "ignore_topics": [
+                            "docs/apple-app-store/rejections/guideline-4-8-sign-in-with-apple"
+                        ],
+                        "exemption_reason": "Android-only release; Apple login is not shipped.",
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+            markdown = scanner.render_markdown(report, lang="both")
+
+        self.assertEqual(report["ignored_finding_count"], 1)
+        self.assertEqual(report["ignore_config"]["exemption_reason"], "Android-only release; Apple login is not shipped.")
+        self.assertFalse(
+            any(
+                f["topic_stem"] == "docs/apple-app-store/rejections/guideline-4-8-sign-in-with-apple"
+                for f in report["findings"]
+            )
+        )
+        self.assertIn("Ignored checks / 已忽略项", markdown)
+        self.assertIn("guideline-4-8-sign-in-with-apple", markdown)
+        self.assertIn("Android-only release; Apple login is not shipped.", markdown)
+
     def test_react_native_ai_api_flags_aigc_moderation_matrix(self):
         with tempfile.TemporaryDirectory() as tmp:
             app = Path(tmp)

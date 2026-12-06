@@ -30,6 +30,13 @@ A source-backed, bilingual compliance knowledge base for global mobile app relea
 
 ---
 
+## ✨ Tier-1 Release Readiness Capabilities
+
+- **Apple high-frequency rejection playbooks:** [Rejection map](docs/apple-app-store/rejections/README.md) covers integrity and hardware demos, WebView/template apps, Sign in with Apple, and UGC plus third-party LLM consent paths.
+- **Google Play `Action Required` triage:** [Email triage guide](docs/google-play/action-required-email-triage/action-required-email-triage.en-US.md) separates five response tracks, the 30-second phishing verification gate, and countdown handling; [common rejection playbooks](docs/google-play/common-rejection-playbooks/common-rejection-playbooks.en-US.md) cover stale test-track artifacts, test accounts, sensitive permissions, Data Safety, SDK, and metadata remediation.
+- **Cross-platform matrices:** [Third-party SDK governance](docs/shared/sdk-governance/third-party-sdk-compliance-matrix.en-US.md) and [AIGC/UGC moderation](docs/shared/ai-and-ugc/aigc-and-ugc-moderation-matrix.en-US.md) map Apple Privacy Manifest/ATT controls to Google Play SDK Index/Data Safety controls.
+- **One-line GitHub Action integration:** `uses: lonelyasacloud/global-app-marketplace-compliance-hub/.github/actions/compliance-preflight@main`; see the [Action definition](.github/actions/compliance-preflight/action.yml).
+
 ## 🗂️ Repository Directory Guide
 
 - **[docs/apple-app-store/](docs/apple-app-store/README.en-US.md)** — App Review Guidelines summary, Privacy Manifest, Required Reason API, App Privacy Details, ATT, In-App Purchase, auto-renewable subscriptions, external purchase, account deletion, children/UGC, age ratings, regional terms, and submission workflows.

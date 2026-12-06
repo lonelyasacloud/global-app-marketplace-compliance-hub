@@ -30,6 +30,13 @@
 
 ---
 
+## ✨ 第一梯队提审能力
+
+- **Apple 高频拒审拆解：** [拒审专题地图](docs/apple-app-store/rejections/README.md) 覆盖完整性与硬件演示、WebView/模板应用、Sign in with Apple，以及 UGC 与第三方大模型数据共享同意。
+- **Google Play `Action Required` 分流：** [邮件分流手册](docs/google-play/action-required-email-triage/action-required-email-triage.zh-CN.md) 区分 5 类处置链路、30 秒钓鱼验真、倒计时阶梯；[常见拒审剧本](docs/google-play/common-rejection-playbooks/common-rejection-playbooks.zh-CN.md) 覆盖测试轨道残包、测试账号、敏感权限、Data Safety、SDK 与元数据排障。
+- **双端横向矩阵：** [第三方 SDK 治理矩阵](docs/shared/sdk-governance/third-party-sdk-compliance-matrix.zh-CN.md) 与 [AIGC/UGC 审核风控矩阵](docs/shared/ai-and-ugc/aigc-and-ugc-moderation-matrix.zh-CN.md) 对照 Apple Privacy Manifest/ATT 与 Google Play SDK Index/Data Safety。
+- **GitHub Action 一行接入：** `uses: lonelyasacloud/global-app-marketplace-compliance-hub/.github/actions/compliance-preflight@main`；详见 [Action 定义](.github/actions/compliance-preflight/action.yml)。
+
 ## 🗂️ 仓库目录导航
 
 - **[docs/apple-app-store/](docs/apple-app-store/README.zh-CN.md)**：覆盖《App 审核指南》摘要、Privacy Manifest、Required Reason API、App 隐私详情、ATT、内购（IAP）、自动续期订阅、外部购买、账号删除、儿童与 UGC、年龄分级、地区店面条款及提审流程。

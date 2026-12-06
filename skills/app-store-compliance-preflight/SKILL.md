@@ -33,6 +33,24 @@ python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py --repo /p
 
 The scanner emits `detected_platforms` and framework signals for Flutter (`pubspec.yaml`), React Native/Expo (`package.json`, `app.json`, `app.config.*`), and Unity (`ProjectSettings/ProjectSettings.asset`). It inspects `Podfile.lock`, `Package.resolved`, Gradle files, `pubspec.lock`, and Node/package configuration for third-party login, ad/attribution/analytics, and AI/LLM indicators.
 
+### Optional Repository-Local Suppressions / 可选的项目级忽略配置
+
+If a target repository has a documented, reviewed exception, place `.compliance-preflight.json` at its root:
+
+```json
+{
+  "ignore_topics": [
+    "docs/apple-app-store/rejections/guideline-4-8-sign-in-with-apple"
+  ],
+  "ignore_rules": ["guideline-4-8-sign-in-with-apple"],
+  "exemption_reason": "Android-only release; Apple login is not shipped."
+}
+```
+
+`ignore_topics` matches a knowledge-base topic stem; `ignore_rules` matches a scanner rule ID. The report keeps active findings separate, shows the ignored count, and prints the exemption reason. Use suppressions only for a reviewed exception—they do not remove the underlying policy obligation. The Apple Guideline 4.8 social-login check is emitted only when iOS or a cross-platform target (Flutter, React Native, Expo, or Unity) is detected; a pure native Android repository will not trigger it.
+
+`ignore_topics` 匹配知识库专题 stem，`ignore_rules` 匹配扫描器规则 ID。报告会将已忽略项与当前命中项分开，并显示忽略数量和豁免原因。忽略配置只适用于已审核的明确例外，不会消除潜在政策义务。Apple Guideline 4.8 社交登录检查仅在检测到 iOS 或 Flutter、React Native、Expo、Unity 等跨端目标时触发；纯 Android 原生仓库不会触发该项。
+
 ### Step 2: Inspect Triggered Code Surfaces / 复核命中的代码与配置上下文
 
 For each finding emitted by `scan_app_repo.py`, verify the surrounding implementation in the app codebase:

@@ -34,6 +34,13 @@ A bilingual, source-backed compliance knowledge base for global mobile app relea
 
 ---
 
+## ✨ Tier-1 Release Readiness / 第一梯队提审能力
+
+- **Apple App Store / Apple App Store：** [高频拒审拆解](docs/apple-app-store/rejections/README.md) covers integrity and hardware demos, WebView/template apps, Sign in with Apple, and UGC/privacy consent paths / 覆盖完整性与硬件演示、WebView/模板应用、Apple 登录及 UGC/隐私同意路径。
+- **Google Play / Google Play：** [Action Required 邮件分流](docs/google-play/action-required-email-triage/action-required-email-triage.zh-CN.md) and [common rejection playbooks](docs/google-play/common-rejection-playbooks/common-rejection-playbooks.zh-CN.md) separate five notification tracks, phishing verification, and recurring remediation traps / 区分五类通知链路、钓鱼验真与高频排障陷阱。
+- **Shared matrices / 跨平台矩阵：** [third-party SDK governance](docs/shared/sdk-governance/third-party-sdk-compliance-matrix.zh-CN.md) and [AIGC/UGC moderation](docs/shared/ai-and-ugc/aigc-and-ugc-moderation-matrix.zh-CN.md) align Apple declarations with Google Play SDK/Data Safety controls / 对齐 Apple 申报与 Google Play SDK、Data Safety 控制。
+- **Reusable preflight / 可复用预检：** add the composite Action in one line: `uses: lonelyasacloud/global-app-marketplace-compliance-hub/.github/actions/compliance-preflight@main` (see [Action usage](.github/actions/compliance-preflight/action.yml)).
+
 ## 🗂️ Repository Map / 仓库目录结构
 
 - **[docs/apple-app-store/](docs/apple-app-store/)** — App Review Guidelines, Privacy Manifest, Required Reason API, App Privacy Details, ATT, IAP, subscriptions, external purchase, account deletion, children/UGC, age ratings, regional terms, and review workflows.

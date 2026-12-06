@@ -55,6 +55,22 @@ python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py \
   --output compliance-preflight-report.md --fail-on-blocker
 ```
 
+### Optional: Repository-Local Suppressions
+
+If the app has a reviewed and documented exception, place `.compliance-preflight.json` at the root of the target repository:
+
+```json
+{
+  "ignore_topics": [
+    "docs/apple-app-store/rejections/guideline-4-8-sign-in-with-apple"
+  ],
+  "ignore_rules": ["guideline-4-8-sign-in-with-apple"],
+  "exemption_reason": "Android-only release; Apple login is not shipped."
+}
+```
+
+`ignore_topics` matches a knowledge-base topic stem, while `ignore_rules` matches a scanner rule ID. The report shows the ignored-check count, matched rules, and exemption reason; malformed configuration remains visible as a warning and does not silently broaden the suppression. Suppressions are for reviewed exceptions only and do not waive the underlying policy. The Apple Guideline 4.8 social-login check runs only when iOS or a cross-platform target (Flutter, React Native, Expo, or Unity) is detected, so a pure native Android repository will not be flagged for Google/WeChat-style login.
+
 ## 3. Option B: Reuse the GitHub Composite Action
 
 Call the Action from a workflow in a mobile app repository. It writes `compliance-preflight-report.md` and appends the Markdown report to the GitHub Job Summary. Set `fail-on-blocker: 'true'` to return exit code 2 when a `BLOCKER` finding is present.

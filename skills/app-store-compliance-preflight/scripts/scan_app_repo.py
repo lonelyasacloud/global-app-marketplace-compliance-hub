@@ -256,13 +256,64 @@ def _known_dependencies(text: str, names: set[str]) -> list[str]:
     return found
 
 
+def _load_ignore_config(app_root: Path) -> dict[str, Any]:
+    config_path = app_root / ".compliance-preflight.json"
+    config: dict[str, Any] = {
+        "path": str(config_path) if config_path.is_file() else None,
+        "ignore_topics": set(),
+        "ignore_rules": set(),
+        "exemption_reason": "",
+        "error": None,
+    }
+    if not config_path.is_file():
+        return config
+
+    try:
+        payload = json.loads(_read_text(config_path))
+    except json.JSONDecodeError as exc:
+        config["error"] = f"Invalid JSON: {exc.msg}"
+        return config
+    if not isinstance(payload, dict):
+        config["error"] = "The root value must be a JSON object"
+        return config
+
+    for key in ("ignore_topics", "ignore_rules"):
+        values = payload.get(key, [])
+        if isinstance(values, list):
+            config[key] = {str(value).strip() for value in values if str(value).strip()}
+        elif values:
+            config["error"] = f"{key} must be a JSON array"
+    reason = payload.get("exemption_reason", "")
+    if isinstance(reason, str):
+        config["exemption_reason"] = reason.strip()
+    elif reason:
+        config["error"] = "exemption_reason must be a JSON string"
+    return config
+
+
+def _public_ignore_config(config: dict[str, Any]) -> dict[str, Any]:
+    return {
+        "path": config["path"],
+        "ignore_topics": sorted(config["ignore_topics"]),
+        "ignore_rules": sorted(config["ignore_rules"]),
+        "exemption_reason": config["exemption_reason"],
+        "error": config["error"],
+    }
+
+
 def scan_repository(app_root: Path) -> dict[str, Any]:
     files = _walk_files(app_root)
     findings: list[dict[str, str]] = []
     detected_platforms: set[str] = set()
     framework_details: dict[str, dict[str, Any]] = {}
+    ignore_config = _load_ignore_config(app_root)
+    ignore_config_path = app_root / ".compliance-preflight.json"
 
-    text_by_path = {path: _read_text(path) for path in files if _is_text_candidate(path)}
+    text_by_path = {
+        path: _read_text(path)
+        for path in files
+        if _is_text_candidate(path) and path != ignore_config_path
+    }
 
     pbxprojs = [p for p in files if p.name == "project.pbxproj"]
     podfiles = [p for p in files if p.name in {"Podfile", "Podfile.lock", "Package.resolved"}]
@@ -551,7 +602,10 @@ def scan_repository(app_root: Path) -> dict[str, Any]:
 
     social_matches = _match_inventory(dependency_texts, SOCIAL_LOGIN_PATTERNS, app_root)
     apple_sign_in_matches = _match_inventory(dependency_texts, APPLE_SIGN_IN_PATTERNS, app_root)
-    if social_matches and not apple_sign_in_matches:
+    apple_or_cross_platform = any(
+        platform in detected_platforms for platform in ("ios", "flutter", "react-native", "expo", "unity")
+    )
+    if social_matches and not apple_sign_in_matches and apple_or_cross_platform:
         evidence = ", ".join(
             f"`{item['path']}` ({item['signal']})" for item in social_matches[:6]
         )
@@ -565,6 +619,7 @@ def scan_repository(app_root: Path) -> dict[str, Any]:
                 "detail_zh": "若第三方登录用于创建或认证主要账号，须评估 Guideline 4.8 的触发条件、官方豁免、按钮层级及 Private Email Relay；不要把登录按钮藏在二级菜单作为规避方案。",
                 "detail_en": "If social login creates or authenticates the primary account, assess Guideline 4.8, official exemptions, button prominence, and Private Email Relay; hiding the button is not a workaround.",
                 "topic_stem": "docs/apple-app-store/rejections/guideline-4-8-sign-in-with-apple",
+                "rule_id": "guideline-4-8-sign-in-with-apple",
             }
         )
 
@@ -583,13 +638,14 @@ def scan_repository(app_root: Path) -> dict[str, Any]:
                 "detail_zh": "对照 Apple Privacy Manifest、Required Reason API、ATT 与 Google Play SDK Index、Data Safety、AD_ID 和合并 Manifest；儿童/家庭受众还要核对广告 SDK 资格。",
                 "detail_en": "Reconcile Apple Privacy Manifest, Required Reason API, ATT, Google Play SDK Index, Data Safety, AD_ID, and the merged manifest; review Families eligibility for child-directed apps.",
                 "topic_stem": "docs/shared/sdk-governance/third-party-sdk-compliance-matrix",
+                "rule_id": "third-party-sdk-compliance-matrix",
             }
         )
 
     ai_scan_texts = {
         path: text
         for path, text in text_by_path.items()
-        if path.suffix.lower() not in {".md", ".rst", ".txt"}
+        if path.suffix.lower() not in {".md", ".rst", ".txt"} and path != ignore_config_path
     }
     ai_matches = _match_inventory(ai_scan_texts, AI_LLM_PATTERNS, app_root)
     if ai_matches:
@@ -606,8 +662,30 @@ def scan_repository(app_root: Path) -> dict[str, Any]:
                 "detail_zh": "Apple 5.1.2(i) 要求在传输前明确说明供应商、字段和用途并取得许可；同时为每条 AI 输出提供 Guideline 1.2 举报、过滤、屏蔽和删除控制。",
                 "detail_en": "Apple 5.1.2(i) requires pre-transmission disclosure and permission for provider, fields, and purpose; every AI output also needs Guideline 1.2 reporting, filtering, blocking, and removal controls.",
                 "topic_stem": "docs/shared/ai-and-ugc/aigc-and-ugc-moderation-matrix",
+                "rule_id": "aigc-and-ugc-moderation-matrix",
             }
         )
+
+    ignored_findings: list[dict[str, str]] = []
+    active_findings: list[dict[str, str]] = []
+    for finding in findings:
+        matched_by: list[str] = []
+        if finding["topic_stem"] in ignore_config["ignore_topics"]:
+            matched_by.append("ignore_topics")
+        if finding.get("rule_id") in ignore_config["ignore_rules"]:
+            matched_by.append("ignore_rules")
+        if matched_by:
+            ignored_findings.append(
+                {
+                    "severity": finding["severity"],
+                    "topic_stem": finding["topic_stem"],
+                    "rule_id": finding.get("rule_id", ""),
+                    "matched_by": ", ".join(matched_by),
+                }
+            )
+        else:
+            active_findings.append(finding)
+    findings = active_findings
 
     severity_rank = {"BLOCKER": 0, "HIGH": 1, "UPCOMING_GATE": 2, "CHECK": 3}
     findings.sort(key=lambda item: (severity_rank.get(item["severity"], 9), item["platform"]))
@@ -616,6 +694,9 @@ def scan_repository(app_root: Path) -> dict[str, Any]:
         "scanned_root": str(app_root),
         "detected_platforms": sorted(detected_platforms),
         "framework_details": framework_details,
+        "ignore_config": _public_ignore_config(ignore_config),
+        "ignored_finding_count": len(ignored_findings),
+        "ignored_findings": ignored_findings,
         "finding_count": len(findings),
         "findings": findings,
     }
@@ -629,10 +710,26 @@ def render_markdown(report: dict[str, Any], lang: str = "both") -> str:
         f"- **Scanned project / 扫描目录:** `{report['scanned_root']}`",
         f"- **Detected platforms / 识别平台:** `{platforms}`",
         f"- **Triggered checks / 命中检查项:** `{report['finding_count']}`",
+        f"- **Ignored checks / 已忽略项:** `{report.get('ignored_finding_count', 0)}`",
         "",
         "> Disclaimer: Static preflight checks surface engineering & Console gates early; they do not replace live policy review or legal counsel.",
         "",
     ]
+    ignore_config = report.get("ignore_config", {})
+    if ignore_config.get("path"):
+        lines.append(f"- **Ignore config / 忽略配置:** `{ignore_config['path']}`")
+        if ignore_config.get("exemption_reason"):
+            lines.append(f"- **Exemption reason / 豁免原因:** {ignore_config['exemption_reason']}")
+        if ignore_config.get("error"):
+            lines.append(f"- **Ignore config warning / 忽略配置警告:** {ignore_config['error']}")
+        lines.append("")
+    for ignored in report.get("ignored_findings", []):
+        identifier = ignored.get("rule_id") or ignored.get("topic_stem")
+        lines.append(
+            f"- **Ignored rule / 已忽略规则:** `{identifier}` ({ignored.get('matched_by', 'configured')})"
+        )
+    if report.get("ignored_findings"):
+        lines.append("")
     for framework, details in sorted(report.get("framework_details", {}).items()):
         signals: list[str] = []
         for key in ("dependencies", "config_signals", "iOS targets", "Android target SDKs"):
@@ -644,7 +741,10 @@ def render_markdown(report: dict[str, Any], lang: str = "both") -> str:
     if report.get("framework_details"):
         lines.append("")
     if not report["findings"]:
-        lines.append("No compliance findings were detected in the target directory.")
+        if report.get("ignored_finding_count", 0):
+            lines.append("No active compliance findings were detected; review the ignored checks above.")
+        else:
+            lines.append("No compliance findings were detected in the target directory.")
         return "\n".join(lines) + "\n"
 
     badge = {"BLOCKER": "🔴 BLOCKER", "HIGH": "🟠 HIGH", "UPCOMING_GATE": "🗓️ UPCOMING", "CHECK": "🟡 CHECK"}

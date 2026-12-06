@@ -55,6 +55,22 @@ python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py \
   --output compliance-preflight-report.md --fail-on-blocker
 ```
 
+### 可选：项目级忽略配置
+
+如果业务仓库存在已经评审并留痕的明确例外，可在被扫描仓库根目录放置 `.compliance-preflight.json`：
+
+```json
+{
+  "ignore_topics": [
+    "docs/apple-app-store/rejections/guideline-4-8-sign-in-with-apple"
+  ],
+  "ignore_rules": ["guideline-4-8-sign-in-with-apple"],
+  "exemption_reason": "Android-only release; Apple login is not shipped."
+}
+```
+
+`ignore_topics` 按知识库专题 stem 匹配，`ignore_rules` 按扫描器规则 ID 匹配。报告会显示已忽略检查项的数量、对应规则和豁免原因；配置错误会以警告保留，不会静默扩大豁免范围。该配置只适用于已审核的例外，不会替代政策判断。Apple Guideline 4.8 社交登录检查仅在识别到 iOS 或 Flutter、React Native、Expo、Unity 等跨端目标时触发，纯 Android 原生仓库不会因为 Google/微信等第三方登录被误报。
+
 ## 3. 方式二：复用 GitHub Composite Action
 
 在业务仓库的 workflow 中调用本仓库的 Action。Action 会把报告写入 `compliance-preflight-report.md`，并在 GitHub Job Summary 中追加 Markdown；设置 `fail-on-blocker: 'true'` 后，命中 `BLOCKER` 返回退出码 2。
