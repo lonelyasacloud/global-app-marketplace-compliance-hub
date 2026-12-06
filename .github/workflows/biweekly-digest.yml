@@ -1,0 +1,123 @@
+name: Bi-weekly compliance digest
+
+on:
+  schedule:
+    - cron: "30 2 1,15 * *"
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Optional digest start date (YYYY-MM-DD)"
+        required: false
+        type: string
+      dry_run:
+        description: "Generate and validate without opening or updating a PR"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  digest:
+    name: Build bi-weekly digest and pull request
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate paired digest documents
+        env:
+          INPUT_SINCE: ${{ inputs.since }}
+        run: |
+          mkdir -p build/digest
+          if [ -n "${INPUT_SINCE:-}" ]; then
+            python scripts/build_digest_draft.py \
+              --since "$INPUT_SINCE" \
+              --write-docs \
+              --skip-if-empty \
+              --broadcast-out build/digest/broadcast.txt
+          else
+            python scripts/build_digest_draft.py \
+              --auto-since \
+              --write-docs \
+              --skip-if-empty \
+              --broadcast-out build/digest/broadcast.txt
+          fi
+
+      - name: Normalize, sync, and validate knowledge base
+        run: |
+          python scripts/normalize_github_ux.py
+          python scripts/sync_indexes.py
+          python scripts/validate_kb.py
+          python scripts/check_links.py --root .
+
+      - name: Append digest preview to workflow summary
+        if: always()
+        run: |
+          if [ -f build/digest/broadcast.txt ]; then
+            cat build/digest/broadcast.txt >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Detect documentation changes
+        id: changes
+        run: |
+          if [ -n "$(git status --porcelain docs/)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push digest branch
+        id: branch
+        if: ${{ inputs.dry_run != true && steps.changes.outputs.changed == 'true' }}
+        run: |
+          BRANCH="chore/biweekly-digest-$(date -u +%F)"
+          git fetch origin main
+          git checkout -B "$BRANCH" origin/main
+          git add docs/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: publish bi-weekly compliance digest"
+          git push --force-with-lease origin "$BRANCH"
+          echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
+
+      - name: Create or update digest pull request
+        id: pull-request
+        if: ${{ inputs.dry_run != true && steps.changes.outputs.changed == 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="${{ steps.branch.outputs.branch }}"
+          PR_URL=$(gh pr list --state open --head "$BRANCH" --json url --jq '.[0].url // empty')
+          if [ -n "$PR_URL" ]; then
+            gh pr edit "$PR_URL" \
+              --title "chore: publish bi-weekly compliance digest" \
+              --body-file build/digest/broadcast.txt
+          else
+            PR_URL=$(gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "chore: publish bi-weekly compliance digest" \
+              --body-file build/digest/broadcast.txt)
+          fi
+          echo "url=$PR_URL" >> "$GITHUB_OUTPUT"
+          echo "### Digest PR" >> "$GITHUB_STEP_SUMMARY"
+          echo "$PR_URL" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Notify digest pull request
+        if: ${{ inputs.dry_run != true && steps.pull-request.outputs.url != '' && hashFiles('build/digest/broadcast.txt') != '' }}
+        env:
+          COMPLIANCE_WEBHOOK_URL: ${{ secrets.COMPLIANCE_WEBHOOK_URL }}
+        run: |
+          python scripts/notify_webhook.py \
+            --non-blocking \
+            --title "[Compliance Hub] Bi-Weekly Digest PR Ready" \
+            --body-file build/digest/broadcast.txt \
+            --url "${{ steps.pull-request.outputs.url }}"

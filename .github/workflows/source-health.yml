@@ -63,3 +63,21 @@ jobs:
           else
             gh issue create --title "$ISSUE_TITLE" --label "$LABEL_NAME" --body-file build/policy-watch/issue-body.md
           fi
+
+      - name: Notify actionable policy radar issue
+        if: always() && hashFiles('build/policy-watch/issue-body.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          COMPLIANCE_WEBHOOK_URL: ${{ secrets.COMPLIANCE_WEBHOOK_URL }}
+        run: |
+          ISSUE_URL=$(gh issue list \
+            --state open \
+            --label compliance-watch \
+            --search '"[Policy Radar] Upstream Policy Changes & Review Queue" in:title' \
+            --json url \
+            --jq '.[0].url // empty')
+          python scripts/notify_webhook.py \
+            --non-blocking \
+            --title "[Policy Radar] Actionable Apple/Google Policy Change Detected" \
+            --body-file build/policy-watch/issue-body.md \
+            --url "$ISSUE_URL"

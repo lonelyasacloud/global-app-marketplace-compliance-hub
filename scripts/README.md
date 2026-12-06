@@ -13,6 +13,10 @@
 | [sync_indexes.py](sync_indexes.py) | 自动同步 Apple 5 大领域、Google Play 7 大业务域专题地图及全目录 `README.md` 引导卡 | `python3 scripts/sync_indexes.py` |
 | [build_coverage_report.py](build_coverage_report.py) | 生成平台/风险/状态分布与 30 天待复核队列报告（JSON + Markdown） | `python3 scripts/build_coverage_report.py` |
 | [watch_upstream.py](watch_upstream.py) | 监控 Apple/Google 官方 RSS、目录新增链接（`link_inventory`）、核心规范去噪指纹及到期复核队列 | `python3 scripts/watch_upstream.py --offline-only` |
-| [build_digest_draft.py](build_digest_draft.py) | 汇总指定日期以来更新或即将生效的双语专题，自动生成双周简报草稿与 IM 发群通知卡 | `python3 scripts/build_digest_draft.py --since 2026-12-01` |
+| [build_digest_draft.py](build_digest_draft.py) | 汇总指定日期以来更新或即将生效的双语专题，成对落盘双周简报、幂等更新归档并生成 IM 发群通知卡 | `python3 scripts/build_digest_draft.py --auto-since --write-docs --skip-if-empty --broadcast-out build/digest/broadcast.txt` |
+| [notify_webhook.py](notify_webhook.py) | 自适应飞书、企微、钉钉、Slack、Discord 与通用 HTTPS Webhook；未配置时静默退出 | `python3 scripts/notify_webhook.py --dry-run --webhook-url https://example.invalid/hook --title Test --body Hello` |
+| [local_radar_agent_sync.py](local_radar_agent_sync.py) | 无告警零 Token 本地门控；有 `[Policy Radar]` 告警时生成固定任务提示词并可调用本地 Agent CLI | `python3 scripts/local_radar_agent_sync.py --print-launchd` |
 | [check_source_health.py](check_source_health.py) | 并发巡检文档正文与来源台账中的全量公开 URL 可达性 | `python3 scripts/check_source_health.py --limit 50` |
 | [backfill_metadata.py](backfill_metadata.py) | 为新增页面幂等补齐默认元数据与受控覆盖状态 | `python3 scripts/backfill_metadata.py --dry-run` |
+
+云端闭环由 [`source-health.yml`](../.github/workflows/source-health.yml) 与 [`biweekly-digest.yml`](../.github/workflows/biweekly-digest.yml) 驱动；在 GitHub Actions Secret 中设置 `COMPLIANCE_WEBHOOK_URL` 即可接收策略雷达和简报 PR 通知。完整配置见[自动化巡检与群推送](../docs/operations/automation/automation-and-webhooks.zh-CN.md)。

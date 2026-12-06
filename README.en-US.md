@@ -26,6 +26,7 @@ A source-backed, bilingual compliance knowledge base for global mobile app relea
 | Respond to an app rejection, warning, or enforcement | [Rejection & Appeals Playbook](docs/operations/rejection-and-appeals/README.en-US.md) |
 | Track upcoming effective dates and migration windows | [Policy Deadlines & Previews](docs/operations/deadlines/README.en-US.md) |
 | Share bi-weekly policy updates with product & eng | [Bi-Weekly Compliance Digests](docs/operations/digests/README.en-US.md) · [Latest Issue (2026-12-06)](docs/operations/digests/2026-12-06-biweekly-digest.en-US.md) |
+| Configure policy radar, digest PRs, and team notifications | [Automated Radar, Digest PRs & Webhooks](docs/operations/automation/automation-and-webhooks.en-US.md) |
 | Scan a local iOS / Android repo before submission | [Repo Compliance Preflight Skill & Static Scanner](docs/operations/preflight-skill/preflight-skill.en-US.md) |
 | Copy submission, appeal, and compliance UI text | [Copy-Paste Template Library](docs/operations/templates/README.en-US.md) |
 
@@ -55,7 +56,7 @@ A source-backed, bilingual compliance knowledge base for global mobile app relea
 - **[docs/google-play/](docs/google-play/README.en-US.md)** — Organized into 7 domains covering the Developer Distribution Agreement, Consolidated Policy, User Data, Data Safety, sensitive permissions, Play Billing & external links, child safety & Families, Play Console & publishing, appeals, and historical policy archives.
 - **[docs/shared/](docs/shared/README.en-US.md)** — Cross-platform privacy baseline plus side-by-side crosswalks for Privacy Details ↔ Data Safety, dual-store account deletion, and billing/external-purchase rules.
 - **[docs/regions/](docs/regions/README.en-US.md)** — 9 paired regional topics covering China mainland, the EU, the US (including state age APIs), Japan, South Korea, the UK, Southeast Asia (Indonesia / Vietnam / Singapore), and Brazil.
-- **[docs/operations/](docs/operations/)** — Pre-submission release gate, policy deadline governance, and rejection/appeal response workflows.
+- **[docs/operations/](docs/operations/)** — Pre-submission release gate, policy deadline governance, rejection/appeal response workflows, and automated digest operations.
 - **[docs/governance/](docs/governance/)** — [Source & Editorial Policy](docs/governance/source-and-editorial-policy.en-US.md), [Coverage & Gap Matrix](docs/governance/content-coverage-and-gap-matrix.en-US.md), [Quality Gates & Automation](docs/governance/quality-gates-and-automation.en-US.md), and [Release Readiness](docs/governance/release-readiness.en-US.md).
 - **[data/](data/)** — Human-readable [Source Registry](data/sources/source-registry.md), upstream policy watch definitions (`data/watch/`), and baseline snapshot inventories.
 - **[scripts/](scripts/README.md)** — Zero-dependency Python 3.12 tools for metadata validation, local link & anchor verification, GitHub UX normalization, index generation, digest drafting, coverage reporting, and upstream policy change detection.
@@ -89,6 +90,8 @@ python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 ```
 
 Scheduled runs of `scripts/watch_upstream.py` (`.github/workflows/source-health.yml`) monitor Apple Developer News RSS, App Review Guidelines, Google Play policy announcements/deadlines, normalized upstream fingerprints, and local `review_due` queues—publishing Job Summaries and opening deduplicated review issues when upstream changes are detected.
+
+See [Automated Radar, Digest PRs & Webhooks](docs/operations/automation/automation-and-webhooks.en-US.md) for the maintenance loop: optionally set the `COMPLIANCE_WEBHOOK_URL` GitHub Secret, let `biweekly-digest.yml` open reviewable digest PRs, and use `local_radar_agent_sync.py` as a zero-idle-token local Agent gate.
 
 Read [CONTRIBUTING.en-US.md](CONTRIBUTING.en-US.md) and [SECURITY.md](SECURITY.md) before contributing.
 

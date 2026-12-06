@@ -21,6 +21,8 @@ owner: operations
 
 This directory archives **Apple App Store and Google Play compliance change digests**, pairing an **engineering/product impact matrix** with **ready-to-copy team broadcast cards** (use GitHub's code-block Copy button to paste directly into Slack, Teams, Feishu, WeCom, or release emails).
 
+See [Automated Radar, Digest PRs & Webhooks](../automation/automation-and-webhooks.en-US.md) for the closed loop: the cloud workflow places each new digest in a pull request, `COMPLIANCE_WEBHOOK_URL` optionally forwards the PR and broadcast card to a team channel, and [`local_radar_agent_sync.py`](../../../scripts/local_radar_agent_sync.py) invokes a local Agent only when a `[Policy Radar]` alert exists.
+
 ## Published Digests
 
 | Issue Date | Window & Key Updates | English Digest | 中文简报 |
@@ -32,7 +34,7 @@ This directory archives **Apple App Store and Google Play compliance change dige
 After adding or refreshing topics in the hub, generate a bilingual digest draft and broadcast card via:
 
 ```bash
-python3 scripts/build_digest_draft.py --since 2026-12-01 --output build/digest-draft.md
+python3 scripts/build_digest_draft.py --auto-since --write-docs --skip-if-empty --broadcast-out build/digest/broadcast.txt
 ```
 
 Related pages: [Policy Deadlines & Upcoming Timeline](../deadlines/README.en-US.md) · [Pre-Submission Quick Check](../pre-submission/quick-check.en-US.md)

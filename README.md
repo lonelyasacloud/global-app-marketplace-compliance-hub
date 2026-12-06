@@ -30,6 +30,7 @@ A bilingual, source-backed compliance knowledge base for global mobile app relea
 | **Rejected or restricted / 拒审整改与申诉** | [拒审响应与申诉手册](docs/operations/rejection-and-appeals/README.zh-CN.md) | [Rejection & Appeals Playbook](docs/operations/rejection-and-appeals/README.en-US.md) |
 | **Upcoming changes / 政策生效日与期限** | [政策截止日期与预告](docs/operations/deadlines/README.zh-CN.md) | [Policy Deadlines & Previews](docs/operations/deadlines/README.en-US.md) |
 | **Bi-weekly digest / 双周动态与群通知卡** | [最新双周合规简报（含发群模板）](docs/operations/digests/2026-12-06-biweekly-digest.zh-CN.md) | [Latest Bi-Weekly Digest & Broadcast](docs/operations/digests/2026-12-06-biweekly-digest.en-US.md) |
+| **Automated operations / 日常运维自动化** | [自动化巡检与群推送](docs/operations/automation/automation-and-webhooks.zh-CN.md) | [Automated Radar, Digest PRs & Webhooks](docs/operations/automation/automation-and-webhooks.en-US.md) |
 | **Scan your app repo / 代码仓提审预检** | [提审合规预检 Skill 与扫描器](docs/operations/preflight-skill/preflight-skill.zh-CN.md) | [Repo Compliance Preflight Skill](docs/operations/preflight-skill/preflight-skill.en-US.md) |
 | **Copy-paste submission & UI templates / 可复制提交与弹窗模板** | [模板库](docs/operations/templates/README.zh-CN.md) | [Template Library](docs/operations/templates/README.en-US.md) |
 
@@ -65,7 +66,7 @@ A bilingual, source-backed compliance knowledge base for global mobile app relea
 - **[docs/google-play/](docs/google-play/)** — Developer Distribution Agreement, Consolidated Policy, User Data, Data Safety, sensitive permissions, Play Billing, EEA/US external links, child safety, Play Console operations, appeals, and historical policy archives.
 - **[docs/shared/](docs/shared/)** — Cross-platform privacy baseline, Privacy Details ↔ Data Safety crosswalk, dual-store account deletion matrix, and billing/external-link comparison.
 - **[docs/regions/](docs/regions/)** — 9 paired regional maps for China mainland, EU, US (including state age APIs), Japan, South Korea, UK, Southeast Asia, and Brazil / 覆盖中国大陆、欧盟、美国（含州级年龄 API）、日本、韩国、英国、东南亚与巴西。
-- **[docs/operations/](docs/operations/)** — Pre-submission release gate, policy deadline rules, and rejection/appeal evidence playbooks.
+- **[docs/operations/](docs/operations/)** — Pre-submission release gate, policy deadline rules, rejection/appeal evidence playbooks, and automated digest/webhook operations.
 - **[docs/governance/](docs/governance/)** — Editorial & source policy, coverage/gap matrix, quality gates, and release readiness checklist.
 - **[data/](data/)** — Source registry ([source-registry.md](data/sources/source-registry.md)), upstream policy watch configuration (`data/watch/`), and historical snapshot inventories.
 - **[scripts/](scripts/)** — Zero-dependency Python 3.12 tools for bilingual validation, GitHub link/anchor verification, UX normalization, index syncing, digest drafting, coverage reporting, and upstream policy monitoring.
@@ -101,6 +102,8 @@ python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 ```
 
 Upstream official feeds, policy announcement pages, guideline fingerprints, and overdue `review_due` queues are monitored via `scripts/watch_upstream.py` and `.github/workflows/source-health.yml`, surfacing actionable review alerts via GitHub Actions Job Summaries and deduplicated GitHub Issues without silently mutating policy text.
+
+For the maintenance loop, see [Automated Radar, Digest PRs & Webhooks](docs/operations/automation/automation-and-webhooks.en-US.md): set the optional `COMPLIANCE_WEBHOOK_URL` Secret for team notifications, let `biweekly-digest.yml` open reviewable digest PRs, and use `local_radar_agent_sync.py` for a zero-idle-token local Agent gate.
 
 ## 🤝 Contributing & Security / 贡献与安全
 

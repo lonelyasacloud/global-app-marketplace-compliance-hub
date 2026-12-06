@@ -26,6 +26,7 @@
 | 收到拒审、下架、警告或需要申诉 | [拒审响应与申诉实操指南](docs/operations/rejection-and-appeals/README.zh-CN.md) |
 | 排查即将生效的新规与迁移截止日 | [政策截止日期与未来预告](docs/operations/deadlines/README.zh-CN.md) |
 | 查看近期平台更新并一键复制发产研群 | [双周合规动态简报中心](docs/operations/digests/README.zh-CN.md) · [最新一期（2026-12-06）](docs/operations/digests/2026-12-06-biweekly-digest.zh-CN.md) |
+| 配置政策雷达、双周 PR 与群推送 | [自动化巡检与群推送](docs/operations/automation/automation-and-webhooks.zh-CN.md) |
 | 用 AI / 脚本直接扫描本地 iOS & Android 代码仓 | [App 代码仓提审合规预检 Skill 与扫描器](docs/operations/preflight-skill/preflight-skill.zh-CN.md) |
 | 直接复制提审、申诉与合规弹窗文案 | [可复制模板库](docs/operations/templates/README.zh-CN.md) |
 
@@ -55,7 +56,7 @@
 - **[docs/google-play/](docs/google-play/README.zh-CN.md)**：按 7 大业务域收录开发者分发协议、合并版政策、用户数据（User Data）、Data Safety、敏感权限、Play 结算与外部链接、未成年人保护、Play Console 账号与提审、违规申诉及历史政策档案。
 - **[docs/shared/](docs/shared/README.zh-CN.md)**：跨平台隐私基线，以及双端隐私申报映射、双端账号删除对比、双端支付与外链合规对比矩阵。
 - **[docs/regions/](docs/regions/README.zh-CN.md)**：9 对地区专题覆盖中国大陆、欧盟、美国（含州级年龄 API）、日本、韩国、英国、东南亚（印尼 / 越南 / 新加坡）与巴西。
-- **[docs/operations/](docs/operations/)**：提审前门禁检查、截止日期管理规则、拒审证据包与申诉路径。
+- **[docs/operations/](docs/operations/)**：提审前门禁检查、截止日期管理规则、拒审证据包、申诉路径与双周简报自动化闭环。
 - **[docs/governance/](docs/governance/)**：[来源与编辑政策](docs/governance/source-and-editorial-policy.zh-CN.md)、[内容覆盖与缺口矩阵](docs/governance/content-coverage-and-gap-matrix.zh-CN.md)、[质量门禁与自动化](docs/governance/quality-gates-and-automation.zh-CN.md)、[发布就绪检查](docs/governance/release-readiness.zh-CN.md)。
 - **[data/](data/)**：[来源台账](data/sources/source-registry.md)、上游政策监控配置（`data/watch/`）及快照审计清单。
 - **[scripts/](scripts/README.md)**：零第三方依赖的 Python 3.12 质量校验、全库链接/锚点检查、GitHub 阅读体验标准化、简报草稿生成、覆盖率报表与上游政策变更监控工具。
@@ -89,6 +90,8 @@ python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 ```
 
 此外，仓库通过 `scripts/watch_upstream.py` 与定时工作流 `.github/workflows/source-health.yml` 持续监控 Apple Developer News RSS、App Review Guidelines、Google Play 政策公告与截止日期表的增量变化及本地到期复核队列，自动输出 GitHub Actions 可视化摘要并创建去重维护 Issue。
+
+日常闭环见[自动化巡检与群推送](docs/operations/automation/automation-and-webhooks.zh-CN.md)：可选配置 GitHub Secret `COMPLIANCE_WEBHOOK_URL` 接收策略雷达和简报 PR 通知，`biweekly-digest.yml` 自动打开可审阅 PR；本地 `local_radar_agent_sync.py` 在无告警时零 Token 快速退出。
 
 参与贡献前请阅读 [贡献指南](CONTRIBUTING.zh-CN.md) 与 [安全及脱敏规范](SECURITY.md)。
 

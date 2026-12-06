@@ -164,9 +164,9 @@ class SyncIndexesTests(unittest.TestCase):
 
             self.assertIn("../operations/templates/README.zh-CN.md", zh_map)
             self.assertIn("operations/templates/README.zh-CN.md", docs_zh)
-            self.assertIn("6 组", docs_zh)
+            self.assertIn("7 组", docs_zh)
             self.assertIn("operations/templates/README.en-US.md", docs_en)
-            self.assertIn("6 sets", docs_en)
+            self.assertIn("7 sets", docs_en)
             self.assertIn("operations/templates/README.zh-CN.md", docs_compat)
             self.assertTrue((docs / "operations" / "templates" / "README.md").exists())
 
@@ -295,6 +295,52 @@ class SyncIndexesTests(unittest.TestCase):
             docs_en = (docs / "README.en-US.md").read_text(encoding="utf-8")
             self.assertIn("中国大陆、欧盟、美国（含州级年龄 API）、日本、韩国、英国、东南亚与巴西", docs_zh)
             self.assertIn("China, EU, US (including state age APIs), Japan, South Korea, UK, Southeast Asia, and Brazil", docs_en)
+
+    def test_automation_guide_is_wired_into_navigation_and_operations_count(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            docs = repo / "docs"
+            for name in ["README.zh-CN.md", "README.en-US.md", "README.md"]:
+                (repo / name).write_text("# Home\n", encoding="utf-8")
+            _stub_pair(
+                docs / "operations" / "automation",
+                "automation-and-webhooks",
+                "operations.automation.pipeline",
+                "operations",
+            )
+            for section in [
+                "apple-app-store",
+                "google-play",
+                "regions",
+                "shared",
+                "operations/deadlines",
+                "operations/digests",
+                "operations/rejection-and-appeals",
+                "operations/pre-submission",
+                "operations/templates",
+                "operations/automation",
+                "governance",
+                "navigation",
+            ]:
+                (docs / section).mkdir(parents=True, exist_ok=True)
+
+            sync_indexes.sync_all(docs, repo)
+
+            root_map_zh = (docs / "navigation" / "knowledge-base-map.zh-CN.md").read_text(
+                encoding="utf-8"
+            )
+            root_map_en = (docs / "navigation" / "knowledge-base-map.en-US.md").read_text(
+                encoding="utf-8"
+            )
+            docs_zh = (docs / "README.zh-CN.md").read_text(encoding="utf-8")
+            docs_en = (docs / "README.en-US.md").read_text(encoding="utf-8")
+
+            self.assertIn("automation/automation-and-webhooks.zh-CN.md", root_map_zh)
+            self.assertIn("automation/automation-and-webhooks.en-US.md", root_map_en)
+            self.assertIn("operations/automation/automation-and-webhooks.zh-CN.md", docs_zh)
+            self.assertIn("operations/automation/automation-and-webhooks.en-US.md", docs_en)
+            self.assertIn("7 组", docs_zh)
+            self.assertIn("7 sets", docs_en)
 
 
 if __name__ == "__main__":

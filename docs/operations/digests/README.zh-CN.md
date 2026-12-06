@@ -21,6 +21,8 @@ owner: operations
 
 本目录按双周或重大政策窗口归档 **Apple App Store 与 Google Play 最新合规动态简报**，每期同时提供**结构化影响矩阵**与**一键复制发群通知卡**（可直接点击代码块右上角复制按钮粘贴至飞书、企业微信、钉钉或邮件群）。
 
+自动化闭环见[自动化巡检与群推送](../automation/automation-and-webhooks.zh-CN.md)：云端工作流会将新简报放入 Pull Request，`COMPLIANCE_WEBHOOK_URL` 可选地把 PR 与广播卡推送到团队群；本地 [`local_radar_agent_sync.py`](../../../scripts/local_radar_agent_sync.py) 只在存在 `[Policy Radar]` 告警时唤起 Agent。
+
 ## 已发布简报归档
 
 | 期次日期 | 覆盖窗口与核心事项 | 中文简报 | English Digest |
@@ -32,7 +34,7 @@ owner: operations
 每次在知识库合入新专题或刷新政策后，可运行以下脚本一键导出草稿与群通知模板：
 
 ```bash
-python3 scripts/build_digest_draft.py --since 2026-12-01 --output build/digest-draft.md
+python3 scripts/build_digest_draft.py --auto-since --write-docs --skip-if-empty --broadcast-out build/digest/broadcast.txt
 ```
 
 关联页面：[政策截止日期与近期里程碑总表](../deadlines/README.zh-CN.md) · [提交前快速检查](../pre-submission/quick-check.zh-CN.md)
