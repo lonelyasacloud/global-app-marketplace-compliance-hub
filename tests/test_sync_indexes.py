@@ -144,6 +144,53 @@ class SyncIndexesTests(unittest.TestCase):
             self.assertIn("operations/templates/README.zh-CN.md", docs_compat)
             self.assertTrue((docs / "operations" / "templates" / "README.md").exists())
 
+    def test_shared_map_splits_verticals_and_highlights_bc_routes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            docs = repo / "docs"
+            for name in ["README.zh-CN.md", "README.en-US.md", "README.md"]:
+                (repo / name).write_text("# Home\n", encoding="utf-8")
+            _stub_pair(
+                docs / "shared" / "sdk-governance",
+                "sdk-matrix",
+                "shared.sdk",
+                "shared",
+            )
+            _stub_pair(
+                docs / "shared" / "verticals",
+                "vertical-pack",
+                "shared.vertical",
+                "shared",
+            )
+            _stub_pair(
+                docs / "apple-app-store" / "rejections",
+                "guideline-3-1-x-monetization-and-steering",
+                "apple.rejections.monetization-and-steering",
+                "apple",
+            )
+            for section in [
+                "apple-app-store",
+                "google-play",
+                "regions",
+                "operations/rejection-and-appeals",
+                "operations/pre-submission",
+                "operations/deadlines",
+                "operations/templates",
+                "governance",
+                "navigation",
+            ]:
+                (docs / section).mkdir(parents=True, exist_ok=True)
+
+            sync_indexes.sync_all(docs, repo)
+
+            shared_map = (docs / "shared" / "README.zh-CN.md").read_text(encoding="utf-8")
+            root_map = (docs / "navigation" / "knowledge-base-map.zh-CN.md").read_text(encoding="utf-8")
+
+            self.assertIn("## 1. 通用控制基线与双端横向对照矩阵（1 对）", shared_map)
+            self.assertIn("## 2. 高风险出海垂直赛道双端一页通（1 对）", shared_map)
+            self.assertIn("guideline-3-1-x-monetization-and-steering.zh-CN.md", root_map)
+            self.assertIn("AI 伴侣", root_map)
+
 
 if __name__ == "__main__":
     unittest.main()

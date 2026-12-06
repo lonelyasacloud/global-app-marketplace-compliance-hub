@@ -24,17 +24,18 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 ## 1. Release Operations & Cross-Platform Matrices
 
 - **Pre-submission gates:** [Pre-Submission Quick Check](../operations/pre-submission/quick-check.en-US.md) · [Apple Submission Checklist](../apple-app-store/pre-submission/submission-checklist.en-US.md) · [Google Play Publishing Readiness](../google-play/app-publishing-readiness/app-publishing-readiness.en-US.md)
-- **Cross-platform matrices (6 pairs):** [Shared Controls & Matrices](../shared/README.en-US.md) · [Privacy & Data Protection Baseline](../shared/privacy-data-protection/privacy-baseline.en-US.md)
+- **Cross-platform matrices (11 pairs):** [Shared Controls & Matrices](../shared/README.en-US.md) · [Privacy & Data Protection Baseline](../shared/privacy-data-protection/privacy-baseline.en-US.md)
+- **Five high-risk outbound verticals:** [AI companions](../shared/verticals/ai-companion-and-generative-apps.en-US.md) · [Short-drama subscriptions](../shared/verticals/short-drama-and-content-subscriptions.en-US.md) · [Voice chat/live social](../shared/verticals/voice-chat-live-and-social-tipping.en-US.md) · [Fintech & Web3](../shared/verticals/fintech-lending-and-crypto.en-US.md) · [VPN & health hardware](../shared/verticals/vpn-utility-and-health-hardware.en-US.md)
 - **Incident response, digests & repo scanner:** [Rejection & Appeals Playbook](../operations/rejection-and-appeals/README.en-US.md) · [Policy Deadlines & Previews](../operations/deadlines/README.en-US.md) · [Bi-Weekly Compliance Digests](../operations/digests/README.en-US.md) · [Repo Compliance Preflight Skill](../operations/preflight-skill/preflight-skill.en-US.md) · [Submission & UI Templates](../operations/templates/README.en-US.md)
 
-## 2. Apple App Store Highlights (27 topic pairs)
+## 2. Apple App Store Highlights (28 topic pairs)
 
 👉 **[Open Full 6-Domain Apple App Store Map](../apple-app-store/README.en-US.md)**
 
 - **Guidelines & workflow:** [App Review Guidelines Summary](../apple-app-store/app-review-guidelines/guidelines-summary.en-US.md) · [Review Readiness](../apple-app-store/app-review-guidelines/review-readiness.en-US.md) · [Review Workflow & Timing](../apple-app-store/review-workflow/review-workflow.en-US.md)
 - **Privacy & permissions:** [Privacy Manifest](../apple-app-store/privacy/privacy-manifest.en-US.md) · [Required Reason API](../apple-app-store/privacy/required-reason-api.en-US.md) · [App Privacy Details](../apple-app-store/privacy/app-privacy-details.en-US.md) · [App Tracking Transparency](../apple-app-store/privacy/app-tracking-transparency.en-US.md) · [Account Deletion](../apple-app-store/privacy/account-deletion.en-US.md)
 - **Monetization & safety:** [In-App Purchase](../apple-app-store/payments/in-app-purchase.en-US.md) · [Auto-Renewable Subscriptions](../apple-app-store/payments/subscriptions.en-US.md) · [External Purchase](../apple-app-store/payments/external-purchase.en-US.md) · [Children & UGC](../apple-app-store/safety/children-and-ugc.en-US.md) · [Age Ratings](../apple-app-store/age-ratings/age-ratings.en-US.md) · [Regional Storefront Terms](../apple-app-store/regional/terms-and-storefronts.en-US.md)
-- **High-frequency rejection & appeals:** [2.1/2.5.19 completeness](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.en-US.md) · [4.2/4.3 functionality and spam](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.en-US.md) · [4.8 login](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.en-US.md)
+- **High-frequency rejection & appeals:** [2.1/2.5.19 completeness](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.en-US.md) · [3.1.x monetization rejections](../apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.en-US.md) · [4.2/4.3 functionality and spam](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.en-US.md) · [4.8 login](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.en-US.md)
 
 ## 3. Google Play Highlights (91 topic pairs)
 

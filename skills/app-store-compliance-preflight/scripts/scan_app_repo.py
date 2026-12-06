@@ -165,6 +165,17 @@ AI_LLM_PATTERNS = (
     "@anthropic-ai/sdk",
 )
 
+EXTERNAL_PAYMENT_SDK_PATTERNS = (
+    "StripePaymentSheet",
+    "StripeApplePay",
+    "@stripe/stripe-react-native",
+    "flutter_stripe",
+    "Braintree",
+    "PayPalCheckout",
+    "AlipaySDK",
+    "WechatOpenSDK",
+)
+
 TEXT_SUFFIXES = {
     ".asset",
     ".c",
@@ -257,6 +268,24 @@ def _match_inventory(
         for pattern in patterns:
             if re.search(re.escape(pattern), text, flags=re.IGNORECASE):
                 matches.append({"path": _relative(path, root), "signal": pattern})
+    return matches
+
+
+def _match_external_payment_sdks(
+    texts: dict[Path, str],
+    root: Path,
+) -> list[dict[str, str]]:
+    """Find checkout SDKs without treating a pure WeChat login SDK as payment."""
+    matches: list[dict[str, str]] = []
+    for path, text in texts.items():
+        for pattern in EXTERNAL_PAYMENT_SDK_PATTERNS:
+            if not re.search(re.escape(pattern), text, flags=re.IGNORECASE):
+                continue
+            if pattern == "WechatOpenSDK" and not re.search(
+                r"(?:wechat\s*pay|wxpay|payment|pay)", text, flags=re.IGNORECASE
+            ):
+                continue
+            matches.append({"path": _relative(path, root), "signal": pattern})
     return matches
 
 
@@ -566,6 +595,38 @@ def scan_repository(app_root: Path) -> dict[str, Any]:
                 )
                 break
 
+        entitlement_signals: list[tuple[str, str]] = []
+        for ent in entitlements:
+            ent_txt = ent.read_text(encoding="utf-8", errors="ignore")
+            for signal in (
+                "com.apple.developer.healthkit",
+                "com.apple.developer.networking.vpn.api",
+                "com.apple.developer.networking.networkextension",
+            ):
+                if signal in ent_txt:
+                    entitlement_signals.append((ent.relative_to(app_root).as_posix(), signal))
+        if entitlement_signals:
+            evidence = ", ".join(f"`{path}` ({signal})" for path, signal in entitlement_signals[:8])
+            has_health = any("healthkit" in signal for _, signal in entitlement_signals)
+            has_vpn = any("networking" in signal for _, signal in entitlement_signals)
+            health_zh = "核对 HealthKit 健康数据零广告/数据经纪使用、医疗准确性与来源引用。" if has_health else ""
+            vpn_zh = "核对 `NEVPNManager`、连接前隐私披露、隧道范围与地区合法性。" if has_vpn else ""
+            health_en = "Verify zero-ad/data-broker use of HealthKit data, medical accuracy, and citations." if has_health else ""
+            vpn_en = "Verify `NEVPNManager`, pre-connection privacy disclosure, tunnel scope, and regional legality." if has_vpn else ""
+            findings.append(
+                {
+                    "severity": "HIGH",
+                    "platform": "apple",
+                    "evidence": evidence,
+                    "title_zh": "检测到 HealthKit 或 VPN Network Extension entitlement：执行垂直赛道门禁",
+                    "title_en": "HealthKit or VPN Network Extension Entitlement Detected: Run Vertical Gate",
+                    "detail_zh": f"{health_zh} {vpn_zh} 同时核对硬件配对视频（Guideline 2.1）、隐私政策、数据最小化和账号/地区资格。",
+                    "detail_en": f"{health_en} {vpn_en} Also verify the hardware-pairing video (Guideline 2.1), privacy policy, data minimization, and account/storefront eligibility.",
+                    "topic_stem": "docs/shared/verticals/vpn-utility-and-health-hardware",
+                    "rule_id": "ios-vpn-or-healthkit-entitlement",
+                }
+            )
+
         for pl in plists:
             pl_txt = pl.read_text(encoding="utf-8", errors="ignore")
             if "NSUserTrackingUsageDescription" in pl_txt:
@@ -688,11 +749,39 @@ def scan_repository(app_root: Path) -> dict[str, Any]:
     )
     dependency_texts = {path: text_by_path[path] for path in dependency_paths}
 
+    payment_dependency_paths = set(
+        podfiles + pubspecs + package_jsons + cross_platform_configs
+    )
+    payment_dependency_texts = {
+        path: text_by_path[path] for path in payment_dependency_paths
+    }
+
     social_matches = _match_inventory(dependency_texts, SOCIAL_LOGIN_PATTERNS, app_root)
     apple_sign_in_matches = _match_inventory(dependency_texts, APPLE_SIGN_IN_PATTERNS, app_root)
     apple_or_cross_platform = any(
         platform in detected_platforms for platform in ("ios", "flutter", "react-native", "expo", "unity")
     )
+    external_payment_matches = _match_external_payment_sdks(
+        payment_dependency_texts, app_root
+    )
+    if external_payment_matches and apple_or_cross_platform:
+        evidence = ", ".join(
+            f"`{item['path']}` ({item['signal']})"
+            for item in external_payment_matches[:8]
+        )
+        findings.append(
+            {
+                "severity": "CHECK",
+                "platform": "apple",
+                "evidence": evidence,
+                "title_zh": "检测到 iOS/跨端外部支付 SDK：核对 Guideline 3.1.x 商业化边界",
+                "title_en": "iOS/Cross-Platform External Payment SDK Detected: Review Guideline 3.1.x Boundaries",
+                "detail_zh": "Stripe、Braintree、PayPal、支付宝或微信支付等 SDK 只能用于适用的 `3.1.3(d)` 实时一对一真人服务、`3.1.3(e)` 实体/线下服务或已获批的地区 entitlement；不得用来销售数字商品、coins 或订阅。",
+                "detail_en": "Stripe, Braintree, PayPal, Alipay, or WeChat checkout SDKs are permitted only for eligible `3.1.3(d)` live one-to-one human services, `3.1.3(e)` physical/offline services, or enrolled regional entitlements—not digital goods, coins, or subscriptions.",
+                "topic_stem": "docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering",
+                "rule_id": "ios-external-payment-sdk",
+            }
+        )
     if social_matches and not apple_sign_in_matches and apple_or_cross_platform:
         evidence = ", ".join(
             f"`{item['path']}` ({item['signal']})" for item in social_matches[:6]

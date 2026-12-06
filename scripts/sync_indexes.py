@@ -547,8 +547,12 @@ This directory maps jurisdiction-specific regulatory frameworks, storefront term
     # Shared
     sh_dir = docs_root / "shared"
     sh_topics = _collect_section_topics(sh_dir)
-    sh_zh_table = _render_topic_table(sh_topics, "zh-CN")
-    sh_en_table = _render_topic_table(sh_topics, "en-US")
+    matrix_topics = [t for t in sh_topics if t["top_folder"] != "verticals"]
+    vertical_topics = [t for t in sh_topics if t["top_folder"] == "verticals"]
+    sh_matrix_zh_table = _render_topic_table(matrix_topics, "zh-CN")
+    sh_matrix_en_table = _render_topic_table(matrix_topics, "en-US")
+    sh_vertical_zh_table = _render_topic_table(vertical_topics, "zh-CN")
+    sh_vertical_en_table = _render_topic_table(vertical_topics, "en-US")
 
     sh_zh = f"""---
 id: navigation.shared-controls
@@ -572,9 +576,13 @@ owner: privacy
 > [!NOTE]
 > 一个平台审核通过并不代表自动满足另一平台的要求；横向矩阵用于统一研发与隐私盘点口径，提交前仍须逐平台核对对应专题。
 
-## 跨平台基线与对照矩阵（{len(sh_topics)} 对）
+## 1. 通用控制基线与双端横向对照矩阵（{len(matrix_topics)} 对）
 
-{sh_zh_table}
+{sh_matrix_zh_table}
+
+## 2. 高风险出海垂直赛道双端一页通（{len(vertical_topics)} 对）
+
+{sh_vertical_zh_table}
 
 ## 双端对应单平台深度专题速查
 
@@ -608,9 +616,13 @@ For teams shipping on both iOS and Android, this directory provides unified cont
 > [!NOTE]
 > Passing review on one store never automatically satisfies the other. Use these crosswalks to unify engineering and privacy data-flow intake, then verify store-specific rules in each platform topic.
 
-## Cross-Platform Baselines & Matrices ({len(sh_topics)} pairs)
+## 1. Functional Baselines & Crosswalk Matrices ({len(matrix_topics)} pairs)
 
-{sh_en_table}
+{sh_matrix_en_table}
+
+## 2. High-Risk Outbound Vertical Playbooks ({len(vertical_topics)} pairs)
+
+{sh_vertical_en_table}
 
 ## Platform-Specific Deep Dives
 
@@ -626,7 +638,13 @@ For teams shipping on both iOS and Android, this directory provides unified cont
 
 🌐 **选择语言 / Language:** **[简体中文对照索引](README.zh-CN.md)** · **[English Shared Controls](README.en-US.md)** · 🏠 [返回上级 / Docs Root](../README.md)
 
-{_render_topic_table(sh_topics, 'zh-CN')}
+## 1. 通用控制基线与双端横向对照矩阵（{len(matrix_topics)} 对）
+
+{_render_topic_table(matrix_topics, 'zh-CN')}
+
+## 2. 高风险出海垂直赛道双端一页通（{len(vertical_topics)} 对）
+
+{_render_topic_table(vertical_topics, 'zh-CN')}
 """
     _write_normalized(sh_dir / "README.zh-CN.md", sh_zh, docs_root, repo_root)
     _write_normalized(sh_dir / "README.en-US.md", sh_en, docs_root, repo_root)
@@ -667,6 +685,7 @@ owner: docs-ops
 
 - **发版前必查：** [提交前快速检查门禁](../operations/pre-submission/quick-check.zh-CN.md) · [Apple 上架前检查清单](../apple-app-store/pre-submission/submission-checklist.zh-CN.md) · [Google Play 上架准备](../google-play/app-publishing-readiness/app-publishing-readiness.zh-CN.md)
 - **双端横向对照（{shared_count} 对）：** [跨平台共性控制总入口](../shared/README.zh-CN.md) · [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
+- **五大高风险出海垂直赛道：** [AI 伴侣](../shared/verticals/ai-companion-and-generative-apps.zh-CN.md) · [短剧订阅](../shared/verticals/short-drama-and-content-subscriptions.zh-CN.md) · [语聊直播](../shared/verticals/voice-chat-live-and-social-tipping.zh-CN.md) · [金融与 Web3](../shared/verticals/fintech-lending-and-crypto.zh-CN.md) · [VPN 与健康硬件](../shared/verticals/vpn-utility-and-health-hardware.zh-CN.md)
 - **异常处理、简报与研发工具：** [拒审响应与申诉手册](../operations/rejection-and-appeals/README.zh-CN.md) · [政策截止日期与预告管理](../operations/deadlines/README.zh-CN.md) · [双周合规动态简报](../operations/digests/README.zh-CN.md) · [代码仓提审预检 Skill](../operations/preflight-skill/preflight-skill.zh-CN.md) · [提审与弹窗模板库](../operations/templates/README.zh-CN.md)
 
 ## 2. Apple App Store 核心导航（共 {apple_count} 对专题）
@@ -676,7 +695,7 @@ owner: docs-ops
 - **指南与流程：** [App 审核指南摘要](../apple-app-store/app-review-guidelines/guidelines-summary.zh-CN.md) · [审核准备](../apple-app-store/app-review-guidelines/review-readiness.zh-CN.md) · [审核流程与时间](../apple-app-store/review-workflow/review-workflow.zh-CN.md)
 - **隐私与权限：** [Privacy Manifest](../apple-app-store/privacy/privacy-manifest.zh-CN.md) · [Required Reason API](../apple-app-store/privacy/required-reason-api.zh-CN.md) · [App Privacy Details](../apple-app-store/privacy/app-privacy-details.zh-CN.md) · [ATT 跟踪授权](../apple-app-store/privacy/app-tracking-transparency.zh-CN.md) · [账户删除](../apple-app-store/privacy/account-deletion.zh-CN.md)
 - **商业化与安全：** [App 内购买（IAP）](../apple-app-store/payments/in-app-purchase.zh-CN.md) · [自动续期订阅](../apple-app-store/payments/subscriptions.zh-CN.md) · [外部购买路径](../apple-app-store/payments/external-purchase.zh-CN.md) · [儿童与 UGC](../apple-app-store/safety/children-and-ugc.zh-CN.md) · [年龄分级](../apple-app-store/age-ratings/age-ratings.zh-CN.md) · [地区店面条款](../apple-app-store/regional/terms-and-storefronts.zh-CN.md)
-- **高频拒审与申诉：** [2.1/2.5.19 完整性](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.zh-CN.md) · [4.2/4.3 功能与设计垃圾](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.zh-CN.md) · [4.8 登录](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.zh-CN.md)
+- **高频拒审与申诉：** [2.1/2.5.19 完整性](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.zh-CN.md) · [3.1.x 商业化拒审](../apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md) · [4.2/4.3 功能与设计垃圾](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.zh-CN.md) · [4.8 登录](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.zh-CN.md)
 
 ## 3. Google Play 核心导航（共 {google_count} 对专题）
 
@@ -724,6 +743,7 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 
 - **Pre-submission gates:** [Pre-Submission Quick Check](../operations/pre-submission/quick-check.en-US.md) · [Apple Submission Checklist](../apple-app-store/pre-submission/submission-checklist.en-US.md) · [Google Play Publishing Readiness](../google-play/app-publishing-readiness/app-publishing-readiness.en-US.md)
 - **Cross-platform matrices ({shared_count} pairs):** [Shared Controls & Matrices](../shared/README.en-US.md) · [Privacy & Data Protection Baseline](../shared/privacy-data-protection/privacy-baseline.en-US.md)
+- **Five high-risk outbound verticals:** [AI companions](../shared/verticals/ai-companion-and-generative-apps.en-US.md) · [Short-drama subscriptions](../shared/verticals/short-drama-and-content-subscriptions.en-US.md) · [Voice chat/live social](../shared/verticals/voice-chat-live-and-social-tipping.en-US.md) · [Fintech & Web3](../shared/verticals/fintech-lending-and-crypto.en-US.md) · [VPN & health hardware](../shared/verticals/vpn-utility-and-health-hardware.en-US.md)
 - **Incident response, digests & repo scanner:** [Rejection & Appeals Playbook](../operations/rejection-and-appeals/README.en-US.md) · [Policy Deadlines & Previews](../operations/deadlines/README.en-US.md) · [Bi-Weekly Compliance Digests](../operations/digests/README.en-US.md) · [Repo Compliance Preflight Skill](../operations/preflight-skill/preflight-skill.en-US.md) · [Submission & UI Templates](../operations/templates/README.en-US.md)
 
 ## 2. Apple App Store Highlights ({apple_count} topic pairs)
@@ -733,7 +753,7 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 - **Guidelines & workflow:** [App Review Guidelines Summary](../apple-app-store/app-review-guidelines/guidelines-summary.en-US.md) · [Review Readiness](../apple-app-store/app-review-guidelines/review-readiness.en-US.md) · [Review Workflow & Timing](../apple-app-store/review-workflow/review-workflow.en-US.md)
 - **Privacy & permissions:** [Privacy Manifest](../apple-app-store/privacy/privacy-manifest.en-US.md) · [Required Reason API](../apple-app-store/privacy/required-reason-api.en-US.md) · [App Privacy Details](../apple-app-store/privacy/app-privacy-details.en-US.md) · [App Tracking Transparency](../apple-app-store/privacy/app-tracking-transparency.en-US.md) · [Account Deletion](../apple-app-store/privacy/account-deletion.en-US.md)
 - **Monetization & safety:** [In-App Purchase](../apple-app-store/payments/in-app-purchase.en-US.md) · [Auto-Renewable Subscriptions](../apple-app-store/payments/subscriptions.en-US.md) · [External Purchase](../apple-app-store/payments/external-purchase.en-US.md) · [Children & UGC](../apple-app-store/safety/children-and-ugc.en-US.md) · [Age Ratings](../apple-app-store/age-ratings/age-ratings.en-US.md) · [Regional Storefront Terms](../apple-app-store/regional/terms-and-storefronts.en-US.md)
-- **High-frequency rejection & appeals:** [2.1/2.5.19 completeness](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.en-US.md) · [4.2/4.3 functionality and spam](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.en-US.md) · [4.8 login](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.en-US.md)
+- **High-frequency rejection & appeals:** [2.1/2.5.19 completeness](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.en-US.md) · [3.1.x monetization rejections](../apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.en-US.md) · [4.2/4.3 functionality and spam](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.en-US.md) · [4.8 login](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.en-US.md)
 
 ## 3. Google Play Highlights ({google_count} topic pairs)
 

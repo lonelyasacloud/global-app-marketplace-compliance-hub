@@ -24,7 +24,7 @@ For teams shipping on both iOS and Android, this directory provides unified cont
 > [!NOTE]
 > Passing review on one store never automatically satisfies the other. Use these crosswalks to unify engineering and privacy data-flow intake, then verify store-specific rules in each platform topic.
 
-## Cross-Platform Baselines & Matrices (6 pairs)
+## 1. Functional Baselines & Crosswalk Matrices (6 pairs)
 
 | Topic | Authority | Status | Risk | Checked | 中文对照 |
 | --- | --- | --- | --- | --- | --- |
@@ -34,6 +34,16 @@ For teams shipping on both iOS and Android, this directory provides unified cont
 | [Privacy and Data Protection Baseline](privacy-data-protection/privacy-baseline.en-US.md) | `normative` | `current` | `medium` | `2026-12-06` | [简体中文](privacy-data-protection/privacy-baseline.zh-CN.md) |
 | [Apple App Privacy Details ↔ Google Play Data Safety Crosswalk](privacy-data-protection/privacy-labels-vs-data-safety.en-US.md) | `operational` | `current` | `high` | `2026-12-05` | [简体中文](privacy-data-protection/privacy-labels-vs-data-safety.zh-CN.md) |
 | [Third-Party SDK Compliance Governance Matrix](sdk-governance/third-party-sdk-compliance-matrix.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](sdk-governance/third-party-sdk-compliance-matrix.zh-CN.md) |
+
+## 2. High-Risk Outbound Vertical Playbooks (5 pairs)
+
+| Topic | Authority | Status | Risk | Checked | 中文对照 |
+| --- | --- | --- | --- | --- | --- |
+| [AI Companion & Generative Apps: Dual-Store Outbound One-Pager](verticals/ai-companion-and-generative-apps.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](verticals/ai-companion-and-generative-apps.zh-CN.md) |
+| [Fintech Lending, Wallet, and Crypto/NFT Apps: Dual-Store Outbound One-Pager](verticals/fintech-lending-and-crypto.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](verticals/fintech-lending-and-crypto.zh-CN.md) |
+| [Short Drama, Serialized Content & Subscription Apps: Dual-Store Outbound One-Pager](verticals/short-drama-and-content-subscriptions.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](verticals/short-drama-and-content-subscriptions.zh-CN.md) |
+| [Voice Chat, Live Social, and Tipping Apps: Dual-Store Outbound One-Pager](verticals/voice-chat-live-and-social-tipping.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](verticals/voice-chat-live-and-social-tipping.zh-CN.md) |
+| [VPN, Network Utility, and Health Hardware Apps: Dual-Store Outbound One-Pager](verticals/vpn-utility-and-health-hardware.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](verticals/vpn-utility-and-health-hardware.zh-CN.md) |
 
 ## Platform-Specific Deep Dives
 

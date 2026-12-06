@@ -26,9 +26,9 @@ owner: docs-ops
 | 目录模块 | 内容说明 | 专题规模 |
 | --- | --- | ---: |
 | [navigation/](navigation/knowledge-base-map.zh-CN.md) | 双语知识库全景导航地图 | 全景入口 |
-| [apple-app-store/](apple-app-store/README.zh-CN.md) | Apple App Store 6 大合规域专题全集 | 27 对 |
+| [apple-app-store/](apple-app-store/README.zh-CN.md) | Apple App Store 6 大合规域专题全集 | 28 对 |
 | [google-play/](google-play/README.zh-CN.md) | Google Play 7 大业务域专题全集 | 91 对 |
-| [shared/](shared/README.zh-CN.md) | 跨平台共性控制与双端横向对照矩阵 | 6 对 |
+| [shared/](shared/README.zh-CN.md) | 跨平台共性控制与双端横向对照矩阵 | 11 对 |
 | [regions/](regions/README.zh-CN.md) | 中国大陆、欧盟、美国、巴西上架合规地图 | 4 对 |
 | [operations/](operations/README.md) | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [截止日期](operations/deadlines/README.zh-CN.md) · [双周简报](operations/digests/README.zh-CN.md) · [提审预检 Skill](operations/preflight-skill/preflight-skill.zh-CN.md) · [拒审与申诉](operations/rejection-and-appeals/README.zh-CN.md) · [可复制模板库](operations/templates/README.zh-CN.md) | 6 组 |
 | [governance/](governance/README.md) | [来源与编辑政策](governance/source-and-editorial-policy.zh-CN.md) · [覆盖矩阵](governance/content-coverage-and-gap-matrix.zh-CN.md) · [质量门禁](governance/quality-gates-and-automation.zh-CN.md) · [发布就绪](governance/release-readiness.zh-CN.md) | 4 组 |

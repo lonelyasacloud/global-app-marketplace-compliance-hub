@@ -19,7 +19,7 @@ owner: platform-apple
 🌐 **语言 / Language：** [English](README.en-US.md) · 📍 **导航：** [文档目录](../README.zh-CN.md) · [知识库总导航](../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../README.zh-CN.md)
 <!-- kb-nav-end -->
 
-本目录按 **6 大合规领域** 收录 Apple App Review、App Store Connect、隐私清单、内购订阅、儿童/UGC、拒审排障及地区店面条款的全部 **27 对双语专题**。
+本目录按 **6 大合规领域** 收录 Apple App Review、App Store Connect、隐私清单、内购订阅、儿童/UGC、拒审排障及地区店面条款的全部 **28 对双语专题**。
 
 > [!IMPORTANT]
 > 英文官方页面与当前《Apple Developer Program 许可协议》是效力基准；中国大陆上架的 ICP 备案要求与社区个案记录另见 [Apple 中国大陆上架专题](../regions/china/apple-app-store-release.zh-CN.md)。
@@ -78,6 +78,7 @@ owner: platform-apple
 | --- | --- | --- | --- | --- | --- |
 | [Guideline 1.2 与 5.1.2(i)：UGC、AIGC 审核与第三方 AI 数据共享](rejections/guideline-1-2-and-5-1-2-ai-ugc.zh-CN.md) | `operational` | `current` | `high` | `2026-12-06` | [English](rejections/guideline-1-2-and-5-1-2-ai-ugc.en-US.md) |
 | [Guideline 2.1 与 2.5.19：完整性、审核访问与隐藏功能排障](rejections/guideline-2-1-and-2-5-19-completeness.zh-CN.md) | `operational` | `current` | `high` | `2026-12-06` | [English](rejections/guideline-2-1-and-2-5-19-completeness.en-US.md) |
+| [Guideline 3.1.x 商业化、订阅付费墙与外部支付拒审拆解](rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md) | `operational` | `current` | `high` | `2026-12-06` | [English](rejections/guideline-3-1-x-monetization-and-steering.en-US.md) |
 | [Guideline 4.2 与 4.3：最低功能、WebView 套壳与设计垃圾排障](rejections/guideline-4-2-and-4-3-functionality-spam.zh-CN.md) | `operational` | `current` | `high` | `2026-12-06` | [English](rejections/guideline-4-2-and-4-3-functionality-spam.en-US.md) |
 | [Guideline 4.8：第三方登录、Sign in with Apple 与账号删除](rejections/guideline-4-8-sign-in-with-apple.zh-CN.md) | `operational` | `current` | `high` | `2026-12-06` | [English](rejections/guideline-4-8-sign-in-with-apple.en-US.md) |
 

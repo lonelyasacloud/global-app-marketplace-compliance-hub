@@ -38,6 +38,11 @@ A source-backed, bilingual compliance knowledge base for global mobile app relea
 - **Cross-platform matrices:** [Third-party SDK governance](docs/shared/sdk-governance/third-party-sdk-compliance-matrix.en-US.md) and [AIGC/UGC moderation](docs/shared/ai-and-ugc/aigc-and-ugc-moderation-matrix.en-US.md) map Apple Privacy Manifest/ATT controls to Google Play SDK Index/Data Safety controls.
 - **One-line GitHub Action integration:** `uses: lonelyasacloud/global-app-marketplace-compliance-hub/.github/actions/compliance-preflight@main`; see the [Action definition](.github/actions/compliance-preflight/action.yml).
 
+## 🚦High-Risk Verticals & Monetization Rejections
+
+- **Apple `3.1.x` monetization rejection playbook:** [Paywalls, IAP, `3.1.3` qualification, and anti-circumvention boundaries](docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.en-US.md).
+- **Five outbound vertical one-pagers:** [AI companions & generative apps](docs/shared/verticals/ai-companion-and-generative-apps.en-US.md) · [Short drama & content subscriptions](docs/shared/verticals/short-drama-and-content-subscriptions.en-US.md) · [Voice chat, live social & tipping](docs/shared/verticals/voice-chat-live-and-social-tipping.en-US.md) · [Fintech lending & Crypto/NFT](docs/shared/verticals/fintech-lending-and-crypto.en-US.md) · [VPN, network utilities & health hardware](docs/shared/verticals/vpn-utility-and-health-hardware.en-US.md).
+
 ## 🗂️ Repository Directory Guide
 
 - **[docs/apple-app-store/](docs/apple-app-store/README.en-US.md)** — App Review Guidelines summary, Privacy Manifest, Required Reason API, App Privacy Details, ATT, In-App Purchase, auto-renewable subscriptions, external purchase, account deletion, children/UGC, age ratings, regional terms, and submission workflows.

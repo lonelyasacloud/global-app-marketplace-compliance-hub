@@ -33,9 +33,11 @@ owner: operations
 
 | 平台 | 自动扫描的目标文件 | 识别的合规门禁与新规预警 |
 | --- | --- | --- |
-| **iOS / Apple** | `project.pbxproj`、`Info.plist`、`PrivacyInfo.xcprivacy`、`*.entitlements`、`Podfile*`、`Package.resolved` | • `IPHONEOS_DEPLOYMENT_TARGET` 低于现行 `iOS 13` 阻断，或低于 **2027-04 `iOS 15` 新门槛**预警<br>• 缺失 `PrivacyInfo.xcprivacy` 隐私清单预警<br>• 启用 `Sign in with Apple` 时的 App 内删除与服务端令牌吊销红线提醒<br>• `NSUserTrackingUsageDescription` 与 ATT / 隐私标签一致性核查<br>• `ios-vague-usage-description`：空白、占位或过于笼统的 `NS*UsageDescription` 文案，链接到[可复制权限模板](../templates/prominent-disclosure-and-permission-modals.zh-CN.md) |
+| **iOS / Apple** | `project.pbxproj`、`Info.plist`、`PrivacyInfo.xcprivacy`、`*.entitlements`、`Podfile*`、`Package.resolved` | • `IPHONEOS_DEPLOYMENT_TARGET` 低于现行 `iOS 13` 阻断，或低于 **2027-04 `iOS 15` 新门槛**预警<br>• 缺失 `PrivacyInfo.xcprivacy` 隐私清单预警<br>• 启用 `Sign in with Apple` 时的 App 内删除与服务端令牌吊销红线提醒<br>• `NSUserTrackingUsageDescription` 与 ATT / 隐私标签一致性核查<br>• `ios-vague-usage-description`：空白、占位或过于笼统的 `NS*UsageDescription` 文案，链接到[可复制权限模板](../templates/prominent-disclosure-and-permission-modals.zh-CN.md)<br>• `ios-external-payment-sdk`：检测 Pod、Flutter、Node 或跨端配置中的外部支付 SDK，转人工核对 3.1.x 适用例外与数字商品禁区<br>• `ios-vpn-or-healthkit-entitlement`：检测 HealthKit / VPN Network Extension entitlement，转人工核对数据、权限、硬件演示和地区资格 |
 | **Android / Google Play** | `AndroidManifest.xml`、`build.gradle`、`build.gradle.kts`、`libs.versions.toml` | • `targetSdk` 低于手机/平板 `API 36` 提交门槛阻断<br>• 9 类敏感/受限权限（后台位置、短信/通话、`QUERY_ALL_PACKAGES`、照片/视频 Picker、联系人/位置 `2027-01-27` 预览、`VpnService` 组织账号、前台服务、AAID、Health Connect）精准映射<br>• 游戏工程自动提示 **2027-04 折叠屏截图**与 **2027-08 Tier 3 大屏基线**<br>• **2027-02-01 Trader 交易者身份声明**提醒 |
 | **Flutter / React Native / Expo / Unity** | `pubspec.yaml`、`pubspec.lock`、`package.json`、`app.json`、`app.config.*`、`ProjectSettings/ProjectSettings.asset` | • 输出 `detected_platforms` 和框架依赖信号<br>• 检测第三方登录缺少 Apple 登录的 4.8 风险<br>• 检测广告/归因/分析锁文件并链接双端 SDK 矩阵<br>• 检测 OpenAI、Anthropic、Gemini SDK 或 API 域名并链接 AIGC/UGC 矩阵<br>• Unity 读取 iOS target 与 Android target SDK，不替代原生构建验证 |
+
+命中 `ios-external-payment-sdk` 时，扫描器只提供“需要复核”的信号，不把 SDK 本身判定为违规：请按 [Apple 3.1.x 商业化与引流拆解](../../apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md) 判断是否属于实时一对一真人服务、实体/线下服务或已获批地区 entitlement；数字商品、虚拟币和订阅仍须走适用的商店内购。命中 `ios-vpn-or-healthkit-entitlement` 时，请结合 [VPN 与健康硬件一页通](../../shared/verticals/vpn-utility-and-health-hardware.zh-CN.md) 检查组织账号、最小权限、隐私披露、数据用途、硬件演示和地区限制。
 
 ## 2. 方式一：命令行一键本地扫描（无需联网、零依赖）
 

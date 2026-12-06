@@ -42,6 +42,11 @@ A bilingual, source-backed compliance knowledge base for global mobile app relea
 - **Shared matrices / 跨平台矩阵：** [third-party SDK governance](docs/shared/sdk-governance/third-party-sdk-compliance-matrix.zh-CN.md) and [AIGC/UGC moderation](docs/shared/ai-and-ugc/aigc-and-ugc-moderation-matrix.zh-CN.md) align Apple declarations with Google Play SDK/Data Safety controls / 对齐 Apple 申报与 Google Play SDK、Data Safety 控制。
 - **Reusable preflight / 可复用预检：** add the composite Action in one line: `uses: lonelyasacloud/global-app-marketplace-compliance-hub/.github/actions/compliance-preflight@main` (see [Action usage](.github/actions/compliance-preflight/action.yml)).
 
+## 🚦High-Risk Verticals & Monetization / 高风险垂直赛道与商业化拒审
+
+- **Apple `3.1.x`:** [Monetization, paywall, qualification, and anti-circumvention playbook](docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.en-US.md) / [商业化、付费墙与反规避拆解](docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md)。
+- **Five outbound vertical one-pagers / 五大出海垂直赛道：** [AI companions](docs/shared/verticals/ai-companion-and-generative-apps.en-US.md) · [Short drama subscriptions](docs/shared/verticals/short-drama-and-content-subscriptions.en-US.md) · [Voice chat/live social](docs/shared/verticals/voice-chat-live-and-social-tipping.en-US.md) · [Fintech & Crypto/NFT](docs/shared/verticals/fintech-lending-and-crypto.en-US.md) · [VPN & health hardware](docs/shared/verticals/vpn-utility-and-health-hardware.en-US.md) / [中文垂直赛道地图](docs/shared/README.zh-CN.md)。
+
 ## 🗂️ Repository Map / 仓库目录结构
 
 - **[docs/apple-app-store/](docs/apple-app-store/)** — App Review Guidelines, Privacy Manifest, Required Reason API, App Privacy Details, ATT, IAP, subscriptions, external purchase, account deletion, children/UGC, age ratings, regional terms, and review workflows.

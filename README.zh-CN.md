@@ -38,6 +38,11 @@
 - **双端横向矩阵：** [第三方 SDK 治理矩阵](docs/shared/sdk-governance/third-party-sdk-compliance-matrix.zh-CN.md) 与 [AIGC/UGC 审核风控矩阵](docs/shared/ai-and-ugc/aigc-and-ugc-moderation-matrix.zh-CN.md) 对照 Apple Privacy Manifest/ATT 与 Google Play SDK Index/Data Safety。
 - **GitHub Action 一行接入：** `uses: lonelyasacloud/global-app-marketplace-compliance-hub/.github/actions/compliance-preflight@main`；详见 [Action 定义](.github/actions/compliance-preflight/action.yml)。
 
+## 🚦高风险垂直赛道与商业化拒审
+
+- **Apple `3.1.x` 商业化拒审拆解：** [付费墙、IAP、`3.1.3` 资格与反规避边界](docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md)。
+- **五大出海垂直赛道一页通：** [AI 伴侣与生成式应用](docs/shared/verticals/ai-companion-and-generative-apps.zh-CN.md) · [短剧与内容订阅](docs/shared/verticals/short-drama-and-content-subscriptions.zh-CN.md) · [语聊直播与社交打赏](docs/shared/verticals/voice-chat-live-and-social-tipping.zh-CN.md) · [金融借贷与 Crypto/NFT](docs/shared/verticals/fintech-lending-and-crypto.zh-CN.md) · [VPN、网络工具与健康硬件](docs/shared/verticals/vpn-utility-and-health-hardware.zh-CN.md)。
+
 ## 🗂️ 仓库目录导航
 
 - **[docs/apple-app-store/](docs/apple-app-store/README.zh-CN.md)**：覆盖《App 审核指南》摘要、Privacy Manifest、Required Reason API、App 隐私详情、ATT、内购（IAP）、自动续期订阅、外部购买、账号删除、儿童与 UGC、年龄分级、地区店面条款及提审流程。

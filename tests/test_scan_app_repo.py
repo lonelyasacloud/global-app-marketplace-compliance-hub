@@ -154,6 +154,81 @@ class ScanAppRepoTests(unittest.TestCase):
             )
         )
 
+    def test_ios_external_payment_sdk_flags_storefront_payment_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            ios = app / "ios"
+            ios.mkdir()
+            (ios / "Podfile.lock").write_text(
+                "PODS:\n  - StripePaymentSheet (23.0.0)\n",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        matches = [
+            finding
+            for finding in report["findings"]
+            if finding.get("rule_id") == "ios-external-payment-sdk"
+        ]
+        self.assertEqual(len(matches), 1)
+        self.assertEqual(matches[0]["severity"], "CHECK")
+        self.assertEqual(matches[0]["platform"], "apple")
+        self.assertEqual(
+            matches[0]["topic_stem"],
+            "docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering",
+        )
+
+    def test_android_only_external_payment_sdk_does_not_trigger_ios_rule(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            android = app / "android"
+            android.mkdir()
+            (android / "build.gradle").write_text(
+                'implementation("com.stripe:stripe-android:20.0.0")\n',
+                encoding="utf-8",
+            )
+            (android / "AndroidManifest.xml").write_text(
+                "<manifest><application /></manifest>\n",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        self.assertFalse(
+            any(
+                finding.get("rule_id") == "ios-external-payment-sdk"
+                for finding in report["findings"]
+            )
+        )
+
+    def test_ios_vpn_or_healthkit_entitlement_flags_vertical_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            ios = app / "ios"
+            ios.mkdir()
+            (ios / "Demo.entitlements").write_text(
+                "<plist><dict>"
+                "<key>com.apple.developer.healthkit</key><true/>"
+                "<key>com.apple.developer.networking.vpn.api</key><array/>"
+                "</dict></plist>\n",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        matches = [
+            finding
+            for finding in report["findings"]
+            if finding.get("rule_id") == "ios-vpn-or-healthkit-entitlement"
+        ]
+        self.assertEqual(len(matches), 1)
+        self.assertEqual(matches[0]["severity"], "HIGH")
+        self.assertEqual(
+            matches[0]["topic_stem"],
+            "docs/shared/verticals/vpn-utility-and-health-hardware",
+        )
+
     def test_flutter_social_login_without_apple_sign_in_flags_guideline_48(self):
         with tempfile.TemporaryDirectory() as tmp:
             app = Path(tmp)

@@ -24,17 +24,18 @@ owner: docs-ops
 ## 1. 提审实操与跨平台横向对照
 
 - **发版前必查：** [提交前快速检查门禁](../operations/pre-submission/quick-check.zh-CN.md) · [Apple 上架前检查清单](../apple-app-store/pre-submission/submission-checklist.zh-CN.md) · [Google Play 上架准备](../google-play/app-publishing-readiness/app-publishing-readiness.zh-CN.md)
-- **双端横向对照（6 对）：** [跨平台共性控制总入口](../shared/README.zh-CN.md) · [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
+- **双端横向对照（11 对）：** [跨平台共性控制总入口](../shared/README.zh-CN.md) · [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
+- **五大高风险出海垂直赛道：** [AI 伴侣](../shared/verticals/ai-companion-and-generative-apps.zh-CN.md) · [短剧订阅](../shared/verticals/short-drama-and-content-subscriptions.zh-CN.md) · [语聊直播](../shared/verticals/voice-chat-live-and-social-tipping.zh-CN.md) · [金融与 Web3](../shared/verticals/fintech-lending-and-crypto.zh-CN.md) · [VPN 与健康硬件](../shared/verticals/vpn-utility-and-health-hardware.zh-CN.md)
 - **异常处理、简报与研发工具：** [拒审响应与申诉手册](../operations/rejection-and-appeals/README.zh-CN.md) · [政策截止日期与预告管理](../operations/deadlines/README.zh-CN.md) · [双周合规动态简报](../operations/digests/README.zh-CN.md) · [代码仓提审预检 Skill](../operations/preflight-skill/preflight-skill.zh-CN.md) · [提审与弹窗模板库](../operations/templates/README.zh-CN.md)
 
-## 2. Apple App Store 核心导航（共 27 对专题）
+## 2. Apple App Store 核心导航（共 28 对专题）
 
 👉 **[进入 Apple App Store 6 大领域完整地图](../apple-app-store/README.zh-CN.md)**
 
 - **指南与流程：** [App 审核指南摘要](../apple-app-store/app-review-guidelines/guidelines-summary.zh-CN.md) · [审核准备](../apple-app-store/app-review-guidelines/review-readiness.zh-CN.md) · [审核流程与时间](../apple-app-store/review-workflow/review-workflow.zh-CN.md)
 - **隐私与权限：** [Privacy Manifest](../apple-app-store/privacy/privacy-manifest.zh-CN.md) · [Required Reason API](../apple-app-store/privacy/required-reason-api.zh-CN.md) · [App Privacy Details](../apple-app-store/privacy/app-privacy-details.zh-CN.md) · [ATT 跟踪授权](../apple-app-store/privacy/app-tracking-transparency.zh-CN.md) · [账户删除](../apple-app-store/privacy/account-deletion.zh-CN.md)
 - **商业化与安全：** [App 内购买（IAP）](../apple-app-store/payments/in-app-purchase.zh-CN.md) · [自动续期订阅](../apple-app-store/payments/subscriptions.zh-CN.md) · [外部购买路径](../apple-app-store/payments/external-purchase.zh-CN.md) · [儿童与 UGC](../apple-app-store/safety/children-and-ugc.zh-CN.md) · [年龄分级](../apple-app-store/age-ratings/age-ratings.zh-CN.md) · [地区店面条款](../apple-app-store/regional/terms-and-storefronts.zh-CN.md)
-- **高频拒审与申诉：** [2.1/2.5.19 完整性](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.zh-CN.md) · [4.2/4.3 功能与设计垃圾](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.zh-CN.md) · [4.8 登录](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.zh-CN.md)
+- **高频拒审与申诉：** [2.1/2.5.19 完整性](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.zh-CN.md) · [3.1.x 商业化拒审](../apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md) · [4.2/4.3 功能与设计垃圾](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.zh-CN.md) · [4.8 登录](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.zh-CN.md)
 
 ## 3. Google Play 核心导航（共 91 对专题）
 

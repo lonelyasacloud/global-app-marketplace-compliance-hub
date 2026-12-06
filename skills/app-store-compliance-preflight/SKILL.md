@@ -35,6 +35,10 @@ The scanner emits `detected_platforms` and framework signals for Flutter (`pubsp
 
 For iOS `Info.plist` files, rule `ios-vague-usage-description` flags empty, placeholder, or overly generic `NS*UsageDescription` strings and links the finding to the copy-paste permission-modal templates. It parses standard plist XML and falls back to XML/regex extraction for Xcode build-setting variants. The rule supports the same `.compliance-preflight.json` `ignore_rules` and `ignore_topics` controls described below.
 
+The scanner also emits two high-value review signals. `ios-external-payment-sdk` matches checkout SDKs in iOS or cross-platform dependency/configuration files and links to [`Guideline 3.1.x monetization and steering`](../../docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.en-US.md); it is a manual classification signal for eligible 3.1.3(d)/(e) services or enrolled regional entitlements, not an automatic violation. `ios-vpn-or-healthkit-entitlement` matches HealthKit or VPN Network Extension entitlements and links to the [`VPN, utility, and health-hardware guide`](../../docs/shared/verticals/vpn-utility-and-health-hardware.en-US.md) for privacy, least-privilege, hardware-evidence, account, and storefront checks. Both findings support the same repository-local suppression controls, but suppressions must record a reviewed exception.
+
+扫描器还提供两个高价值人工复核信号。`ios-external-payment-sdk` 会在 iOS 或跨端依赖/配置中发现外部收款 SDK，并链接到 [Apple 3.1.x 商业化与引流拆解](../../docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md)；它只提示复核 3.1.3(d)/(e) 服务或已获批地区 entitlement，不自动判定违规。`ios-vpn-or-healthkit-entitlement` 会发现 HealthKit 或 VPN Network Extension entitlement，并链接到 [VPN、工具与健康硬件一页通](../../docs/shared/verticals/vpn-utility-and-health-hardware.zh-CN.md)，用于复核隐私、最小权限、硬件证据、账号和商店资格。两条规则都支持同一套项目级忽略配置，但忽略必须留存已审核的豁免理由。
+
 ### Optional Repository-Local Suppressions / 可选的项目级忽略配置
 
 If a target repository has a documented, reviewed exception, place `.compliance-preflight.json` at its root:
@@ -62,6 +66,8 @@ For each finding emitted by `scan_app_repo.py`, verify the surrounding implement
   - Check that `PrivacyInfo.xcprivacy` exists and covers Required Reason APIs used by first-party code and third-party SDKs.
   - If `com.apple.developer.applesignin` is enabled, verify that an in-app account deletion UI exists AND backend deletion revokes Apple tokens (`appleid.apple.com/auth/revoke`).
   - If tracking/ad SDKs or `ATTrackingManager` are present, verify ATT prompt timing and App Privacy Details alignment.
+  - If `ios-external-payment-sdk` fires, classify every checkout flow as an allowed 3.1.3(d)/(e) service, an enrolled regional exception, or a prohibited digital-goods/coin/subscription path; review visible storefront copy and remove steering.
+  - If `ios-vpn-or-healthkit-entitlement` fires, verify HealthKit zero-ad/data-broker use, minimum requested data, VPN `NEVPNManager` disclosure and scope, medical claims/citations, hardware pairing evidence, and account/storefront eligibility.
 - **Android (`AndroidManifest.xml`, `build.gradle*`, `libs.versions.toml`)**:
   - Verify `targetSdk` / `targetSdkVersion` (`>= 36` for phone/tablet submissions).
   - For each flagged `<uses-permission>` (`ACCESS_BACKGROUND_LOCATION`, `READ_SMS`, `READ_CALL_LOG`, `READ_CONTACTS`, `ACCESS_FINE_LOCATION`, `READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO`, `QUERY_ALL_PACKAGES`, `BIND_VPN_SERVICE`, `FOREGROUND_SERVICE_*`), verify whether a system picker / narrower API can replace the permission, or whether prominent in-app disclosure + Play Console declaration video is prepared.

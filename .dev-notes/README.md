@@ -12,3 +12,7 @@ This directory archives historical architecture designs and implementation plans
 - [2026-12-05 Implementation Plan](plans/2026-12-05-knowledge-base-operations-upgrade.md)
 - [2026-12-06 Tier-1 Rejections, Matrices & Preflight Architecture Design](specs/2026-12-06-tier1-rejections-matrices-and-preflight-design.md)
 - [2026-12-06 Tier-1 Agent Handoff Implementation Plan](plans/2026-12-06-tier1-agent-handoff-plan.md)
+- [2026-12-06 Tier-2 Submission, Appeal & UI Copy Templates Design](specs/2026-12-06-tier2-submission-and-ui-templates-design.md)
+- [2026-12-06 Tier-2 Templates Agent Handoff Plan](plans/2026-12-06-tier2-templates-agent-handoff-plan.md)
+- [2026-12-06 Tier-2 (B+C) High-Risk Verticals & Apple 3.1.x Design](specs/2026-12-06-tier2-bc-verticals-and-3-1-x-design.md)
+- [2026-12-06 Tier-2 (B+C) Agent Handoff Plan](plans/2026-12-06-tier2-bc-agent-handoff-plan.md)

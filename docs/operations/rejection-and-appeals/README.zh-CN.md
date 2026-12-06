@@ -41,7 +41,9 @@ owner: release
 | --- | --- | --- |
 | `2.1` 启动崩溃、空白页、审核账号进不去 | 先做干净安装、Release、非中国 IP 和 IPv6-only 复现 | [2.1/2.5.19 完整性](../../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.zh-CN.md) |
 | `2.5.19`、硬件/IoT 无法演示 | 提供真实视频、设备步骤和无硬件替代路径 | [2.1/2.5.19 完整性](../../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.zh-CN.md) |
-| `3.1.1` 购买、订阅或支付路径 | 确认 IAP 商品、Sandbox、恢复购买与提交对象 | [应用内购买](../../apple-app-store/payments/in-app-purchase.zh-CN.md) |
+| `3.1.1` 购买、订阅或支付路径 | 确认 IAP 商品、Sandbox、恢复购买与提交对象 | [应用内购买](../../apple-app-store/payments/in-app-purchase.zh-CN.md) · [3.1.x 商业化拒审](../../apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md) |
+| `3.1.2` 自动续期订阅付费墙、试用或金额不显著 | 检查实际扣款金额、周期、试用转付费、EULA、隐私政策与恢复购买 | [3.1.x 商业化拒审](../../apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md) · [自动续期订阅](../../apple-app-store/payments/subscriptions.zh-CN.md) |
+| `3.1.3` Reader、跨平台、企业、实时一对一或实体服务资格 | 判断购买者、实时性、交付地点、店面 entitlement 和外部支付边界 | [3.1.x 商业化拒审](../../apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md) · [双端支付与外链矩阵](../../shared/payments-and-links/billing-and-external-links-matrix.zh-CN.md) |
 | `4.2` WebView 套壳、营销页或登录墙 | 证明真实原生用户价值与可预览的核心效用 | [4.2/4.3 功能与设计垃圾](../../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.zh-CN.md) |
 | `4.3(a)/(b)` 白标、多城市克隆、重复模板 | 评估合并公共 App 或 Custom Apps | [4.2/4.3 功能与设计垃圾](../../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.zh-CN.md) |
 | `4.8` Google、Facebook、微信、Line、X 等第三方登录 | 检查主账号认证、五类豁免、按钮层级和 HIG | [4.8 Sign in with Apple](../../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.zh-CN.md) |

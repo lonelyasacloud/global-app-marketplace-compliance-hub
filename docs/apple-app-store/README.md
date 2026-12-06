@@ -2,7 +2,7 @@
 
 🌐 **选择语言版本 / Choose Language:** **[简体中文完整分组地图](README.zh-CN.md)** · **[English Categorized Map](README.en-US.md)** · 🏠 [返回上级 / Docs Root](../README.md)
 
-本目录共收录 **27 对中英双语专题**，涵盖 6 大领域：
+本目录共收录 **28 对中英双语专题**，涵盖 6 大领域：
 
 | 领域 / Domain | 简体中文入口 | English Entry |
 | --- | --- | --- |

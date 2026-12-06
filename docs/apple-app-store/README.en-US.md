@@ -19,7 +19,7 @@ owner: platform-apple
 🌐 **Language:** [简体中文](README.zh-CN.md) · 📍 **Navigate:** [Docs Index](../README.en-US.md) · [Knowledge-Base Map](../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../README.en-US.md)
 <!-- kb-nav-end -->
 
-This directory organizes all **27 paired bilingual Apple topics** across **6 compliance domains** covering App Review Guidelines, privacy manifests, StoreKit/billing, child safety, rejection playbooks, and submission workflows.
+This directory organizes all **28 paired bilingual Apple topics** across **6 compliance domains** covering App Review Guidelines, privacy manifests, StoreKit/billing, child safety, rejection playbooks, and submission workflows.
 
 > [!IMPORTANT]
 > Live English Apple documentation and the current Apple Developer Program License Agreement control. For China mainland ICP filing rules and community-recorded support boundaries, see [Apple China Mainland Distribution](../regions/china/apple-app-store-release.en-US.md).
@@ -78,6 +78,7 @@ This directory organizes all **27 paired bilingual Apple topics** across **6 com
 | --- | --- | --- | --- | --- | --- |
 | [Guideline 1.2 and 5.1.2(i): UGC, AIGC Moderation, and Third-Party AI Sharing](rejections/guideline-1-2-and-5-1-2-ai-ugc.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](rejections/guideline-1-2-and-5-1-2-ai-ugc.zh-CN.md) |
 | [Guideline 2.1 and 2.5.19: Completeness, Reviewer Access, and Hidden Features](rejections/guideline-2-1-and-2-5-19-completeness.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](rejections/guideline-2-1-and-2-5-19-completeness.zh-CN.md) |
+| [Guideline 3.1.x Monetization, Subscription Paywall & Anti-Steering Rejection Playbook](rejections/guideline-3-1-x-monetization-and-steering.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md) |
 | [Guideline 4.2 and 4.3: Minimum Functionality, WebView Shells, and Design Spam](rejections/guideline-4-2-and-4-3-functionality-spam.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](rejections/guideline-4-2-and-4-3-functionality-spam.zh-CN.md) |
 | [Guideline 4.8: Third-Party Login, Sign in with Apple, and Account Deletion](rejections/guideline-4-8-sign-in-with-apple.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](rejections/guideline-4-8-sign-in-with-apple.zh-CN.md) |
 
