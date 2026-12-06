@@ -33,6 +33,8 @@ python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py --repo /p
 
 The scanner emits `detected_platforms` and framework signals for Flutter (`pubspec.yaml`), React Native/Expo (`package.json`, `app.json`, `app.config.*`), and Unity (`ProjectSettings/ProjectSettings.asset`). It inspects `Podfile.lock`, `Package.resolved`, Gradle files, `pubspec.lock`, and Node/package configuration for third-party login, ad/attribution/analytics, and AI/LLM indicators.
 
+For iOS `Info.plist` files, rule `ios-vague-usage-description` flags empty, placeholder, or overly generic `NS*UsageDescription` strings and links the finding to the copy-paste permission-modal templates. It parses standard plist XML and falls back to XML/regex extraction for Xcode build-setting variants. The rule supports the same `.compliance-preflight.json` `ignore_rules` and `ignore_topics` controls described below.
+
 ### Optional Repository-Local Suppressions / 可选的项目级忽略配置
 
 If a target repository has a documented, reviewed exception, place `.compliance-preflight.json` at its root:

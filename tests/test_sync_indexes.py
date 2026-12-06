@@ -54,6 +54,7 @@ class SyncIndexesTests(unittest.TestCase):
             _stub_pair(docs / "operations" / "pre-submission", "quick-check", "op.qc", "operations")
             (docs / "operations" / "deadlines").mkdir(parents=True, exist_ok=True)
             (docs / "operations" / "rejection-and-appeals").mkdir(parents=True, exist_ok=True)
+            (docs / "operations" / "templates").mkdir(parents=True, exist_ok=True)
             (docs / "governance").mkdir(parents=True, exist_ok=True)
             (docs / "navigation").mkdir(parents=True, exist_ok=True)
 
@@ -79,6 +80,7 @@ class SyncIndexesTests(unittest.TestCase):
                 "operations/rejection-and-appeals",
                 "operations/deadlines",
                 "operations/pre-submission",
+                "operations/templates",
                 "governance",
                 "navigation",
                 "regions",
@@ -100,6 +102,47 @@ class SyncIndexesTests(unittest.TestCase):
             self.assertIn("AIGC", shared_map)
             self.assertIn("Action Required", root_map)
             self.assertIn("高频拒审", root_map)
+
+    def test_templates_have_root_navigation_and_compatibility_entry(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            docs = repo / "docs"
+            for name in ["README.zh-CN.md", "README.en-US.md", "README.md"]:
+                (repo / name).write_text("# Home\n", encoding="utf-8")
+            _stub_pair(
+                docs / "operations" / "templates",
+                "template-pack",
+                "operations.templates",
+                "operations",
+            )
+            for section in [
+                "apple-app-store",
+                "google-play",
+                "regions",
+                "shared",
+                "operations/templates",
+                "operations/pre-submission",
+                "operations/deadlines",
+                "operations/rejection-and-appeals",
+                "governance",
+                "navigation",
+            ]:
+                (docs / section).mkdir(parents=True, exist_ok=True)
+
+            sync_indexes.sync_all(docs, repo)
+
+            zh_map = (docs / "navigation" / "knowledge-base-map.zh-CN.md").read_text(encoding="utf-8")
+            docs_zh = (docs / "README.zh-CN.md").read_text(encoding="utf-8")
+            docs_en = (docs / "README.en-US.md").read_text(encoding="utf-8")
+            docs_compat = (docs / "README.md").read_text(encoding="utf-8")
+
+            self.assertIn("../operations/templates/README.zh-CN.md", zh_map)
+            self.assertIn("operations/templates/README.zh-CN.md", docs_zh)
+            self.assertIn("6 组", docs_zh)
+            self.assertIn("operations/templates/README.en-US.md", docs_en)
+            self.assertIn("6 sets", docs_en)
+            self.assertIn("operations/templates/README.zh-CN.md", docs_compat)
+            self.assertTrue((docs / "operations" / "templates" / "README.md").exists())
 
 
 if __name__ == "__main__":

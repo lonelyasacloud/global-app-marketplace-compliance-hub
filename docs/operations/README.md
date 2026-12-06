@@ -10,3 +10,8 @@
 | [提交前快速检查](pre-submission/quick-check.zh-CN.md) | [Pre-submission Quick Check](pre-submission/quick-check.en-US.md) | `operational` | `current` | `2026-12-06` |
 | [App 代码仓提审合规预检 Skill 与静态扫描工具](preflight-skill/preflight-skill.zh-CN.md) | [Mobile Repo Compliance Preflight Skill & Static Scanner](preflight-skill/preflight-skill.en-US.md) | `implementation-note` | `current` | `2026-12-06` |
 | [双端拒审、执行处置与申诉路由](rejection-and-appeals/README.zh-CN.md) | [Cross-Platform Rejection, Enforcement, and Appeals Router](rejection-and-appeals/README.en-US.md) | `operational` | `current` | `2026-12-06` |
+| [提审备注、申诉信与合规弹窗可复制模板库](templates/README.zh-CN.md) | [Copy-Paste Submission, Appeal & In-App Compliance UI Template Library](templates/README.en-US.md) | `editorial` | `current` | `2026-12-06` |
+| [AI 数据共享同意、UGC 与账号删除文案模板](templates/ai-consent-ugc-and-account-deletion-copy.zh-CN.md) | [AI Data-Sharing Consent, UGC & Account Deletion Copy Templates](templates/ai-consent-ugc-and-account-deletion-copy.en-US.md) | `operational` | `current` | `2026-12-06` |
+| [醒目披露与权限弹窗可复制模板](templates/prominent-disclosure-and-permission-modals.zh-CN.md) | [Prominent Disclosure & Permission Modal Copy-Paste Templates](templates/prominent-disclosure-and-permission-modals.en-US.md) | `operational` | `current` | `2026-12-06` |
+| [拒审回复与正式申诉可复制模板](templates/rejection-reply-and-appeal-templates.zh-CN.md) | [Rejection Reply & Formal Appeal Copy-Paste Templates](templates/rejection-reply-and-appeal-templates.en-US.md) | `operational` | `current` | `2026-12-06` |
+| [提审备注与演示视频可复制模板](templates/review-notes-and-demo-pack.zh-CN.md) | [Review Notes & Demo Video Copy-Paste Templates](templates/review-notes-and-demo-pack.en-US.md) | `operational` | `current` | `2026-12-06` |

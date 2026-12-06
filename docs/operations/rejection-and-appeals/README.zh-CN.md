@@ -26,6 +26,8 @@ owner: release
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
+> 📋 **可复制模板：** [拒审回复与申诉模板](../templates/rejection-reply-and-appeal-templates.zh-CN.md) · [提审备注与演示包](../templates/review-notes-and-demo-pack.zh-CN.md)
+
 ## 使用顺序
 
 1. 保留通知的时间、平台、应用/构建版本、店面、轨道和上下文，但把公共记录中的姓名、包名、工单号、账号和凭据脱敏。

@@ -26,6 +26,8 @@ owner: release
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
+> 📋 **Copy-paste submission and UI templates:** [Submission, Appeal & In-App Compliance UI Template Library](../templates/README.en-US.md) covers Review Notes, demo videos, permission disclosures, AI consent, and account deletion copy.
+
 This is a release gate, not an approval guarantee. Record a reason for every not-applicable item.
 
 ## P0: Check first

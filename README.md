@@ -31,6 +31,7 @@ A bilingual, source-backed compliance knowledge base for global mobile app relea
 | **Upcoming changes / 政策生效日与期限** | [政策截止日期与预告](docs/operations/deadlines/README.zh-CN.md) | [Policy Deadlines & Previews](docs/operations/deadlines/README.en-US.md) |
 | **Bi-weekly digest / 双周动态与群通知卡** | [最新双周合规简报（含发群模板）](docs/operations/digests/2026-12-06-biweekly-digest.zh-CN.md) | [Latest Bi-Weekly Digest & Broadcast](docs/operations/digests/2026-12-06-biweekly-digest.en-US.md) |
 | **Scan your app repo / 代码仓提审预检** | [提审合规预检 Skill 与扫描器](docs/operations/preflight-skill/preflight-skill.zh-CN.md) | [Repo Compliance Preflight Skill](docs/operations/preflight-skill/preflight-skill.en-US.md) |
+| **Copy-paste submission & UI templates / 可复制提交与弹窗模板** | [模板库](docs/operations/templates/README.zh-CN.md) | [Template Library](docs/operations/templates/README.en-US.md) |
 
 ---
 

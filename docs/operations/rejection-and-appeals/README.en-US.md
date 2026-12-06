@@ -26,6 +26,8 @@ owner: release
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
+> 📋 **Copy-paste templates:** [Rejection Reply & Appeal Templates](../templates/rejection-reply-and-appeal-templates.en-US.md) · [Review Notes & Demo Pack](../templates/review-notes-and-demo-pack.en-US.md)
+
 ## How to use the router
 
 1. Preserve time, platform, app/build version, storefront, track, and context, while redacting names, package IDs, case IDs, accounts, and credentials in public records.

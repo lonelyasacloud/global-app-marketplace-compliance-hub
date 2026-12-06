@@ -60,6 +60,82 @@ class ScanAppRepoTests(unittest.TestCase):
         self.assertIn("查看中文实操指南", md_zh)
         self.assertIn("Open English Guide", md_en)
 
+    def test_vague_ios_usage_description_flags_permission_copy_template(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            ios = app / "ios"
+            ios.mkdir()
+            (ios / "Info.plist").write_text(
+                """<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>NSCameraUsageDescription</key><string>Need camera</string>
+</dict></plist>
+""",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        matches = [
+            finding
+            for finding in report["findings"]
+            if finding.get("rule_id") == "ios-vague-usage-description"
+        ]
+        self.assertEqual(len(matches), 1)
+        self.assertEqual(matches[0]["severity"], "HIGH")
+        self.assertEqual(
+            matches[0]["topic_stem"],
+            "docs/operations/templates/prominent-disclosure-and-permission-modals",
+        )
+
+    def test_vague_ios_usage_description_respects_ignore_rule(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            (app / "Info.plist").write_text(
+                "<plist><dict><key>NSCameraUsageDescription</key><string>TODO</string></dict></plist>\n",
+                encoding="utf-8",
+            )
+            (app / ".compliance-preflight.json").write_text(
+                json.dumps(
+                    {
+                        "ignore_rules": ["ios-vague-usage-description"],
+                        "exemption_reason": "Legacy localized copy is tracked in the release waiver.",
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        self.assertEqual(report["ignored_finding_count"], 1)
+        self.assertEqual(report["ignored_findings"][0]["rule_id"], "ios-vague-usage-description")
+        self.assertFalse(
+            any(
+                finding.get("rule_id") == "ios-vague-usage-description"
+                for finding in report["findings"]
+            )
+        )
+
+    def test_concrete_ios_usage_description_does_not_flag_vague_rule(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            (app / "Info.plist").write_text(
+                "<plist><dict><key>NSCameraUsageDescription</key>"
+                "<string>Scan QR codes on your smart device to pair it over Bluetooth.</string>"
+                "</dict></plist>\n",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        self.assertFalse(
+            any(
+                finding.get("rule_id") == "ios-vague-usage-description"
+                for finding in report["findings"]
+            )
+        )
+
     def test_flutter_social_login_without_apple_sign_in_flags_guideline_48(self):
         with tempfile.TemporaryDirectory() as tmp:
             app = Path(tmp)

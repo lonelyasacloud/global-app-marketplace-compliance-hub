@@ -27,6 +27,7 @@
 | 排查即将生效的新规与迁移截止日 | [政策截止日期与未来预告](docs/operations/deadlines/README.zh-CN.md) |
 | 查看近期平台更新并一键复制发产研群 | [双周合规动态简报中心](docs/operations/digests/README.zh-CN.md) · [最新一期（2026-12-06）](docs/operations/digests/2026-12-06-biweekly-digest.zh-CN.md) |
 | 用 AI / 脚本直接扫描本地 iOS & Android 代码仓 | [App 代码仓提审合规预检 Skill 与扫描器](docs/operations/preflight-skill/preflight-skill.zh-CN.md) |
+| 直接复制提审、申诉与合规弹窗文案 | [可复制模板库](docs/operations/templates/README.zh-CN.md) |
 
 ---
 

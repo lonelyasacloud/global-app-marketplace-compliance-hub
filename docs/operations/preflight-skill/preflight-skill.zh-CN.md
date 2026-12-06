@@ -33,7 +33,7 @@ owner: operations
 
 | 平台 | 自动扫描的目标文件 | 识别的合规门禁与新规预警 |
 | --- | --- | --- |
-| **iOS / Apple** | `project.pbxproj`、`Info.plist`、`PrivacyInfo.xcprivacy`、`*.entitlements`、`Podfile*`、`Package.resolved` | • `IPHONEOS_DEPLOYMENT_TARGET` 低于现行 `iOS 13` 阻断，或低于 **2027-04 `iOS 15` 新门槛**预警<br>• 缺失 `PrivacyInfo.xcprivacy` 隐私清单预警<br>• 启用 `Sign in with Apple` 时的 App 内删除与服务端令牌吊销红线提醒<br>• `NSUserTrackingUsageDescription` 与 ATT / 隐私标签一致性核查 |
+| **iOS / Apple** | `project.pbxproj`、`Info.plist`、`PrivacyInfo.xcprivacy`、`*.entitlements`、`Podfile*`、`Package.resolved` | • `IPHONEOS_DEPLOYMENT_TARGET` 低于现行 `iOS 13` 阻断，或低于 **2027-04 `iOS 15` 新门槛**预警<br>• 缺失 `PrivacyInfo.xcprivacy` 隐私清单预警<br>• 启用 `Sign in with Apple` 时的 App 内删除与服务端令牌吊销红线提醒<br>• `NSUserTrackingUsageDescription` 与 ATT / 隐私标签一致性核查<br>• `ios-vague-usage-description`：空白、占位或过于笼统的 `NS*UsageDescription` 文案，链接到[可复制权限模板](../templates/prominent-disclosure-and-permission-modals.zh-CN.md) |
 | **Android / Google Play** | `AndroidManifest.xml`、`build.gradle`、`build.gradle.kts`、`libs.versions.toml` | • `targetSdk` 低于手机/平板 `API 36` 提交门槛阻断<br>• 9 类敏感/受限权限（后台位置、短信/通话、`QUERY_ALL_PACKAGES`、照片/视频 Picker、联系人/位置 `2027-01-27` 预览、`VpnService` 组织账号、前台服务、AAID、Health Connect）精准映射<br>• 游戏工程自动提示 **2027-04 折叠屏截图**与 **2027-08 Tier 3 大屏基线**<br>• **2027-02-01 Trader 交易者身份声明**提醒 |
 | **Flutter / React Native / Expo / Unity** | `pubspec.yaml`、`pubspec.lock`、`package.json`、`app.json`、`app.config.*`、`ProjectSettings/ProjectSettings.asset` | • 输出 `detected_platforms` 和框架依赖信号<br>• 检测第三方登录缺少 Apple 登录的 4.8 风险<br>• 检测广告/归因/分析锁文件并链接双端 SDK 矩阵<br>• 检测 OpenAI、Anthropic、Gemini SDK 或 API 域名并链接 AIGC/UGC 矩阵<br>• Unity 读取 iOS target 与 Android target SDK，不替代原生构建验证 |
 

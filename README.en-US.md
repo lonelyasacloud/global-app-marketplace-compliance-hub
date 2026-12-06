@@ -27,6 +27,7 @@ A source-backed, bilingual compliance knowledge base for global mobile app relea
 | Track upcoming effective dates and migration windows | [Policy Deadlines & Previews](docs/operations/deadlines/README.en-US.md) |
 | Share bi-weekly policy updates with product & eng | [Bi-Weekly Compliance Digests](docs/operations/digests/README.en-US.md) · [Latest Issue (2026-12-06)](docs/operations/digests/2026-12-06-biweekly-digest.en-US.md) |
 | Scan a local iOS / Android repo before submission | [Repo Compliance Preflight Skill & Static Scanner](docs/operations/preflight-skill/preflight-skill.en-US.md) |
+| Copy submission, appeal, and compliance UI text | [Copy-Paste Template Library](docs/operations/templates/README.en-US.md) |
 
 ---
 

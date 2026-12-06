@@ -5,9 +5,11 @@ from __future__ import annotations
 
 import argparse
 import json
+import plistlib
 from pathlib import Path
 import re
 from typing import Any, Optional
+from xml.etree import ElementTree
 
 
 REPO_BLOB = "https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/blob/main"
@@ -203,6 +205,15 @@ TEXT_NAMES = {
     "app.config.ts",
     "app.json",
 }
+USAGE_DESCRIPTION_KEY_RE = re.compile(r"^NS[A-Za-z0-9]+UsageDescription$")
+USAGE_PLACEHOLDER_RE = re.compile(
+    r"\b(?:todo|tbd|fixme|placeholder|description\s+here)\b", flags=re.IGNORECASE
+)
+GENERIC_USAGE_RE = re.compile(
+    r"^(?:(?:app|the\s+app)\s+)?(?:need|needs|require|requires|allow|allows|enable|enables|access|accesses|use|uses)\s+[a-z\s]{1,24}$|^for\s+app\s+use$",
+    flags=re.IGNORECASE,
+)
+GENERIC_CJK_USAGE_RE = re.compile(r"^(?:需要|允许访问|获取|使用).{0,6}权限$")
 
 
 def _walk_files(root: Path) -> list[Path]:
@@ -254,6 +265,63 @@ def _known_dependencies(text: str, names: set[str]) -> list[str]:
         if re.search(re.escape(name), text, flags=re.IGNORECASE):
             found.append(name)
     return found
+
+
+def _extract_plist_usage_descriptions(text: str) -> dict[str, str]:
+    """Read NS*UsageDescription strings, tolerating Xcode XML variants."""
+    try:
+        payload = plistlib.loads(text.encode("utf-8"))
+    except (plistlib.InvalidFileException, OSError, ValueError, TypeError):
+        payload = None
+    if isinstance(payload, dict):
+        values = {
+            key: value if isinstance(value, str) else str(value)
+            for key, value in payload.items()
+            if isinstance(key, str) and USAGE_DESCRIPTION_KEY_RE.fullmatch(key)
+        }
+        if values:
+            return values
+
+    try:
+        root = ElementTree.fromstring(text)
+        values: dict[str, str] = {}
+        for dict_element in root.iter("dict"):
+            children = list(dict_element)
+            for index, child in enumerate(children[:-1]):
+                if child.tag != "key" or not USAGE_DESCRIPTION_KEY_RE.fullmatch(child.text or ""):
+                    continue
+                value_element = children[index + 1]
+                values[child.text or ""] = value_element.text or ""
+        if values:
+            return values
+    except ElementTree.ParseError:
+        pass
+
+    values = {}
+    non_empty_pattern = re.compile(
+        r"<key>\s*(NS[A-Za-z0-9]+UsageDescription)\s*</key>\s*"
+        r"<string(?:\s[^>]*)?>(.*?)</string\s*>",
+        flags=re.IGNORECASE | re.DOTALL,
+    )
+    for match in non_empty_pattern.finditer(text):
+        values[match.group(1)] = match.group(2)
+    empty_pattern = re.compile(
+        r"<key>\s*(NS[A-Za-z0-9]+UsageDescription)\s*</key>\s*<string\s*/\s*>",
+        flags=re.IGNORECASE,
+    )
+    for match in empty_pattern.finditer(text):
+        values.setdefault(match.group(1), "")
+    return values
+
+
+def _is_vague_usage_description(value: str) -> bool:
+    normalized = re.sub(r"\s+", " ", value).strip()
+    if not normalized or USAGE_PLACEHOLDER_RE.search(normalized):
+        return True
+    has_cjk = bool(re.search(r"[\u3400-\u9fff]", normalized))
+    if len(normalized) < (6 if has_cjk else 12):
+        return True
+    return bool(GENERIC_USAGE_RE.fullmatch(normalized) or GENERIC_CJK_USAGE_RE.fullmatch(normalized))
 
 
 def _load_ignore_config(app_root: Path) -> dict[str, Any]:
@@ -460,6 +528,25 @@ def scan_repository(app_root: Path) -> dict[str, Any]:
                     "topic_stem": "docs/apple-app-store/privacy/privacy-manifest",
                 }
             )
+
+        for pl in plists:
+            for key, value in _extract_plist_usage_descriptions(text_by_path[pl]).items():
+                if not _is_vague_usage_description(value):
+                    continue
+                shown_value = re.sub(r"\s+", " ", value).strip() or "<empty>"
+                findings.append(
+                    {
+                        "severity": "HIGH",
+                        "platform": "apple",
+                        "evidence": f"`{pl.relative_to(app_root).as_posix()}` (`{key}` = `{shown_value[:160]}`)",
+                        "title_zh": "iOS `Info.plist` 权限用途说明为空或过于模糊",
+                        "title_en": "Vague or Empty iOS `Info.plist` Usage Description",
+                        "detail_zh": "请具体说明用户可见功能、实际数据和用途；不要使用 `Need camera`、`For app use` 或 `TODO` 等通用/占位文案。可复制的中英文示例见权限披露模板。",
+                        "detail_en": "State the user-visible feature, actual data, and purpose; do not use generic or placeholder copy such as `Need camera`, `For app use`, or `TODO`. See the permission-copy templates for bilingual examples.",
+                        "topic_stem": "docs/operations/templates/prominent-disclosure-and-permission-modals",
+                        "rule_id": "ios-vague-usage-description",
+                    }
+                )
 
         for ent in entitlements:
             ent_txt = ent.read_text(encoding="utf-8", errors="ignore")
