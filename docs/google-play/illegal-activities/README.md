@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 非法活动政策](illegal-activities.zh-CN.md) | [Google Play Illegal Activities policy](illegal-activities.en-US.md) | `normative` | `current` | `2026-10-22` |
+| [Google Play 非法活动政策](illegal-activities.zh-CN.md) | [Google Play Illegal Activities policy](illegal-activities.en-US.md) | `normative` | `current` | `2026-12-06` |

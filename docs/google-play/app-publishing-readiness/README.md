@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 上架准备与发布最佳实践](app-publishing-readiness.zh-CN.md) | [Google Play App Publishing Readiness and Best Practices](app-publishing-readiness.en-US.md) | `operational` | `current` | `2026-10-23` |
+| [Google Play 上架准备与发布最佳实践](app-publishing-readiness.zh-CN.md) | [Google Play App Publishing Readiness and Best Practices](app-publishing-readiness.en-US.md) | `operational` | `current` | `2026-12-06` |

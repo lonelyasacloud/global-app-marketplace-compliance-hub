@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 知识产权政策](intellectual-property.zh-CN.md) | [Google Play Intellectual Property Policy](intellectual-property.en-US.md) | `normative` | `current` | `2026-10-22` |
+| [Google Play 知识产权政策](intellectual-property.zh-CN.md) | [Google Play Intellectual Property Policy](intellectual-property.en-US.md) | `normative` | `current` | `2026-12-06` |

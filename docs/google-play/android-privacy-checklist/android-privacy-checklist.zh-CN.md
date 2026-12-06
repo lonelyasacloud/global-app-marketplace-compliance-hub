@@ -4,8 +4,8 @@ platform: google-play
 language: zh-CN
 authority: operational
 status: current
-kb_checked_at: 2026-10-24
-review_due: 2027-01-24
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: android-checklist; referenced 2027-01-27 Play dates stay on their own topics
 regions: [global]
 topics: [android-privacy, permission-minimization, prominent-disclosure, identifiers, security]
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `android-checklist; referenced 2027-01-27 Play dates stay on their own topics` · **官方入口：** [主来源](https://developer.android.com/privacy-and-security/about)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `android-checklist; referenced 2027-01-27 Play dates stay on their own topics` · **官方入口：** [主来源](https://developer.android.com/privacy-and-security/about)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

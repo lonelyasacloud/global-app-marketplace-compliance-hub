@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 第三方 SDK 要求与安全集成](sdk-requirements.zh-CN.md) | [Google Play third-party SDK requirements and safe integration](sdk-requirements.en-US.md) | `normative` | `current` | `2026-10-23` |
+| [Google Play 第三方 SDK 要求与安全集成](sdk-requirements.zh-CN.md) | [Google Play third-party SDK requirements and safe integration](sdk-requirements.en-US.md) | `normative` | `current` | `2026-12-06` |

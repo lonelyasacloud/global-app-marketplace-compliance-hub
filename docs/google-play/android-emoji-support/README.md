@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play Android Emoji 支持政策](android-emoji-support.zh-CN.md) | [Google Play Android Emoji support policy](android-emoji-support.en-US.md) | `normative` | `current` | `2026-10-22` |
+| [Google Play Android Emoji 支持政策](android-emoji-support.zh-CN.md) | [Google Play Android Emoji support policy](android-emoji-support.en-US.md) | `normative` | `current` | `2026-12-06` |

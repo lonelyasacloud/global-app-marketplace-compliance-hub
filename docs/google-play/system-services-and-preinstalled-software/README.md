@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 系统服务与预装软件豁免入口](system-services-and-preinstalled-software.zh-CN.md) | [Google Play System Services and Pre-installed Software Exemption](system-services-and-preinstalled-software.en-US.md) | `operational` | `current` | `2026-10-22` |
+| [Google Play 系统服务与预装软件豁免入口](system-services-and-preinstalled-software.zh-CN.md) | [Google Play System Services and Pre-installed Software Exemption](system-services-and-preinstalled-software.en-US.md) | `operational` | `current` | `2026-12-06` |

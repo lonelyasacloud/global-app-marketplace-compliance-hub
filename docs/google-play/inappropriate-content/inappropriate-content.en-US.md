@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: normative
 status: current
-kb_checked_at: 2026-10-23
-review_due: 2027-01-23
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [global]
 topics: [restricted-content, sexual-content, hate-speech, violence, extremism, sensitive-events, harassment, dangerous-products]
 source_url: https://support.google.com/googleplay/android-developer/answer/9878810?hl=en
@@ -22,7 +22,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9878810?hl=en)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9878810?hl=en)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

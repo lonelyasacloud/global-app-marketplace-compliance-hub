@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: operational
 status: current
-kb_checked_at: 2026-10-23
-review_due: 2027-01-23
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: router only; 2027-01-27 kept separate from other deadlines
 regions: [global]
 topics: [scope-intake, release-checklist, navigation]
@@ -24,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `router only; 2027-01-27 kept separate from other deadlines` · **Official source:** [Primary Source](https://play.google.com/about/developer-content-policy/) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-CN)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `router only; 2027-01-27 kept separate from other deadlines` · **Official source:** [Primary Source](https://play.google.com/about/developer-content-policy/) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-CN)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

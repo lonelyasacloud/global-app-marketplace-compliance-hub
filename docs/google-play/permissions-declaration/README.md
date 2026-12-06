@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Play Console 权限声明与审核](permissions-declaration.zh-CN.md) | [Play Console permissions declaration and review](permissions-declaration.en-US.md) | `operational` | `current` | `2026-10-22` |
+| [Play Console 权限声明与审核](permissions-declaration.zh-CN.md) | [Play Console permissions declaration and review](permissions-declaration.en-US.md) | `operational` | `current` | `2026-12-06` |

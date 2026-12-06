@@ -4,8 +4,8 @@ platform: google-play
 language: zh-CN
 authority: operational
 status: current
-kb_checked_at: 2026-10-23
-review_due: 2027-01-23
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: Android 17 platform preview and feedback path; not a Play permission rule; the 2027-01-27 contacts and location preview stays on the contacts topic
 regions: [global]
 topics: [android-17, location, privacy, beta, issue-tracker, engineering-feedback]
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `Android 17 platform preview and feedback path; not a Play permission rule; the 2027-01-27 contacts and location preview stays on the contacts topic` · **官方入口：** [主来源](https://android-developers.googleblog.com/2026/03/location-privacy.html)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `Android 17 platform preview and feedback path; not a Play permission rule; the 2027-01-27 contacts and location preview stays on the contacts topic` · **官方入口：** [主来源](https://android-developers.googleblog.com/2026/03/location-privacy.html)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 欧洲经济区（EEA）通用访问条件](eea-general-conditions.zh-CN.md) | [Google Play General Conditions of Access in the EEA](eea-general-conditions.en-US.md) | `operational` | `current` | `2026-10-23` |
+| [Google Play 欧洲经济区（EEA）通用访问条件](eea-general-conditions.zh-CN.md) | [Google Play General Conditions of Access in the EEA](eea-general-conditions.en-US.md) | `operational` | `current` | `2026-12-06` |

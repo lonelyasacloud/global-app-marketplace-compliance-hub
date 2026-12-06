@@ -4,8 +4,8 @@ platform: google-play
 language: zh-CN
 authority: normative
 status: current
-kb_checked_at: 2026-10-24
-review_due: 2027-01-24
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: current-policy; 2023-08-31 declaration date is historical
 regions: [global]
 topics: [vpnservice, vpn, permissions, user-data, networking]
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `current-policy; 2023-08-31 declaration date is historical` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/12564964?hl=en)
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `current-policy; 2023-08-31 declaration date is historical` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/12564964?hl=en)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

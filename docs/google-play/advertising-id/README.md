@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 广告 ID（AAID）与设备标识符](advertising-id.zh-CN.md) | [Google Play Advertising ID (AAID) and device identifiers](advertising-id.en-US.md) | `normative` | `current` | `2026-10-23` |
+| [Google Play 广告 ID（AAID）与设备标识符](advertising-id.zh-CN.md) | [Google Play Advertising ID (AAID) and device identifiers](advertising-id.en-US.md) | `normative` | `current` | `2026-12-06` |

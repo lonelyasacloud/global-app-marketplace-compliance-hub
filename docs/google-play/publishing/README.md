@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 测试、审核与发布流程](play-release-workflow.zh-CN.md) | [Google Play Testing, Review, and Release Workflow](play-release-workflow.en-US.md) | `operational` | `current` | `2026-10-22` |
+| [Google Play 测试、审核与发布流程](play-release-workflow.zh-CN.md) | [Google Play Testing, Review, and Release Workflow](play-release-workflow.en-US.md) | `operational` | `current` | `2026-12-06` |

@@ -14,6 +14,7 @@ import re
 import sys
 from typing import Any, Callable, Optional
 from urllib.error import HTTPError, URLError
+from urllib.parse import urljoin, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 
@@ -33,6 +34,7 @@ NOISE_BLOCKS_RE = re.compile(
     r"(?is)<(script|style|noscript|svg|nav|header|footer|aside|form)\b[^>]*>.*?</\1>|<!--.*?-->"
 )
 HTML_TAG_RE = re.compile(r"<[^>]+>")
+ANCHOR_HREF_RE = re.compile(r"""(?is)<a\b[^>]*?\bhref=["']([^"']+)["'][^>]*>(.*?)</a>""")
 DECLARED_DATE_RE = re.compile(
     r"(?i)(?:Updated|Effective(?:\s+as\s+of)?|Last\s+updated|Last\s+modified)\s*:?\s*"
     r"((?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+\d{4}|\d{4}-\d{2}-\d{2})"
@@ -65,6 +67,23 @@ def normalize_html_for_fingerprint(html: str) -> tuple[str, Optional[str]]:
     declared_date = date_match.group(1) if date_match else None
     digest = hashlib.sha256(plain.encode("utf-8")).hexdigest()
     return digest, declared_date
+
+
+def extract_matching_links(html: str, base_url: str, url_pattern: str) -> list[dict[str, str]]:
+    """Extract canonicalized outbound/child URLs matching url_pattern with anchor titles."""
+    compiled = re.compile(url_pattern)
+    discovered: dict[str, str] = {}
+    for raw_href, raw_inner in ANCHOR_HREF_RE.findall(html):
+        resolved = urljoin(base_url, unescape(raw_href.strip()))
+        parts = urlsplit(resolved)
+        # Canonicalize by stripping fragment and locale/tracking query params
+        canonical = urlunsplit((parts.scheme, parts.netloc, parts.path.rstrip("/"), "", ""))
+        if not compiled.search(canonical):
+            continue
+        label = re.sub(r"\s+", " ", unescape(HTML_TAG_RE.sub(" ", raw_inner))).strip()
+        if canonical not in discovered or (not discovered[canonical] and label):
+            discovered[canonical] = label or canonical
+    return [{"url": u, "title": discovered[u]} for u in sorted(discovered)]
 
 
 def parse_rss_announcements(xml_text: str, keywords: list[str], max_items: int = 20) -> list[dict[str, str]]:
@@ -271,6 +290,40 @@ def evaluate_upstream(
                         },
                     }
 
+                if kind == "link_inventory":
+                    pattern = src.get("url_pattern", r"^https?://")
+                    links = extract_matching_links(body, final_url or url, pattern)
+                    seen_urls = set(prior.get("seen_urls", []))
+                    current_urls = [item["url"] for item in links]
+                    if not prior or not seen_urls:
+                        signal = "BASELINE_INITIALIZED"
+                        new_links: list[dict[str, str]] = []
+                    else:
+                        new_links = [item for item in links if item["url"] not in seen_urls]
+                        signal = "NEW_LINK_DISCOVERED" if new_links else "UNCHANGED"
+                    merged_urls = sorted(set(current_urls) | seen_urls)
+                    return {
+                        "id": sid,
+                        "title": src.get("title", sid),
+                        "url": url,
+                        "final_url": final_url,
+                        "http_status": status,
+                        "signal": signal,
+                        "new_links": new_links,
+                        "detail": (
+                            f"{len(new_links)} new article URLs discovered (total {len(current_urls)})"
+                            if new_links
+                            else f"{len(current_urls)} cataloged URLs checked"
+                        ),
+                        "impacted_files": impacted_files,
+                        "next_state": {
+                            "kind": "link_inventory",
+                            "checked_at": checked_at,
+                            "seen_urls": merged_urls,
+                            "consecutive_failures": 0,
+                        },
+                    }
+
                 content_hash, declared_date = normalize_html_for_fingerprint(body)
                 if not prior or not prior.get("content_hash"):
                     signal = "BASELINE_INITIALIZED"
@@ -343,14 +396,19 @@ def evaluate_upstream(
                 source_results.append(item)
 
     actionable_signals = [
-        r for r in source_results if r["signal"] in {"CONTENT_CHANGED", "NEW_ANNOUNCEMENT", "ACCESS_ALERT"}
+        r
+        for r in source_results
+        if r["signal"] in {"CONTENT_CHANGED", "NEW_ANNOUNCEMENT", "NEW_LINK_DISCOVERED", "ACCESS_ALERT"}
     ]
     overdue_topics = [q for q in review_queue if q["due_state"] in {"OVERDUE", "MISSING_DUE_DATE"}]
     action_required = bool(config_errors or actionable_signals or overdue_topics)
 
     digest_payload = json.dumps(
         {
-            "signals": [(r["id"], r["signal"], r.get("content_hash"), r.get("new_announcements")) for r in actionable_signals],
+            "signals": [
+                (r["id"], r["signal"], r.get("content_hash"), r.get("new_announcements"), r.get("new_links"))
+                for r in actionable_signals
+            ],
             "overdue": [q["id"] for q in overdue_topics],
             "config_errors": config_errors,
         },
@@ -420,6 +478,18 @@ def render_report_markdown(report: dict[str, Any]) -> str:
             lines.extend(["## 🟠 New Official Compliance Announcements", ""])
             for feed_title, ann in announcements:
                 lines.append(f"- **[{ann['title']}]({ann['link']})** ({ann.get('pub_date', 'n/a')}) — via *{feed_title}*")
+            lines.append("")
+
+        discovered_links = [
+            (r["title"], lnk)
+            for r in results
+            if r["signal"] == "NEW_LINK_DISCOVERED"
+            for lnk in r.get("new_links", [])
+        ]
+        if discovered_links:
+            lines.extend(["## 🆕 Newly Discovered Help / Guideline URLs", ""])
+            for hub_title, lnk in discovered_links:
+                lines.append(f"- **[{lnk['title']}]({lnk['url']})** (`{lnk['url']}`) — discovered in *{hub_title}*")
             lines.append("")
 
     queue = report.get("review_queue", [])

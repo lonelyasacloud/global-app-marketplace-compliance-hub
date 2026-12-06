@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Android XR 应用质量与政策要求](android-xr-app-quality-and-policies.zh-CN.md) | [Android XR app quality and policy requirements](android-xr-app-quality-and-policies.en-US.md) | `normative` | `current` | `2026-10-22` |
+| [Android XR 应用质量与政策要求](android-xr-app-quality-and-policies.zh-CN.md) | [Android XR app quality and policy requirements](android-xr-app-quality-and-policies.en-US.md) | `normative` | `current` | `2026-12-06` |

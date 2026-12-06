@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: operational
 status: current
-kb_checked_at: 2026-10-24
-review_due: 2027-01-24
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: implementation guidance; the narrow dataSync foreground-service exception stays on the device-abuse and foreground-service topics; no 2027-01-27
 regions: [global]
 topics: [Play Asset Delivery, PAD, asset packs, dataSync, games, Play Core]
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `implementation guidance; the narrow dataSync foreground-service exception stays on the device-abuse and foreground-service topics; no 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/guide/playcore/asset-delivery)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `implementation guidance; the narrow dataSync foreground-service exception stays on the device-abuse and foreground-service topics; no 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/guide/playcore/asset-delivery)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: regulatory
 status: current
-kb_checked_at: 2026-10-22
-review_due: 2027-01-22
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [EU, EEA, UK]
 topics: [child-safety, dsa, transparency-reporting, age-appropriate-design, external-guidance]
 source_url: https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors
@@ -22,7 +22,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `regulatory` (Regulatory / legal source) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Official source:** [Primary Source](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors)
+> **Authority:** `regulatory` (Regulatory / legal source) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

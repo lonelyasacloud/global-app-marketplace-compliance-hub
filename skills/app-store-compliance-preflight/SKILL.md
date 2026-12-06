@@ -1,0 +1,51 @@
+---
+name: app-store-compliance-preflight
+description: Run a read-only pre-submission compliance preflight audit on an iOS (Apple App Store) or Android (Google Play) codebase, mapping build targets, manifests, entitlements, permissions, and SDKs to source-backed bilingual rules and upcoming deadlines.
+---
+
+# App Store & Google Play Compliance Preflight Skill / 双端提审合规预检技能
+
+Use this skill when a user asks to audit an iOS, Android, Flutter, React Native, or Unity/Unreal mobile app repository for **Apple App Store** or **Google Play** review readiness, privacy compliance, permission declarations, or upcoming SDK/OS deadlines.
+
+当用户希望针对 iOS、Android 或跨端移动应用代码仓执行**上架前合规预检、隐私清单核查、敏感权限排查或新规排期评估**时启用本技能。
+
+## Safety & Scope Rules / 安全与边界原则
+
+1. **Read-only & Sanitized / 只读与脱敏**：Only inspect build configurations, manifests, plist/xcprivacy files, entitlements, and dependency lockfiles. Never output API keys, signing certificates, passwords, or private endpoints.
+2. **Operational Guidance, Not Legal Advice / 运营预检而非审批承诺**：Always state clearly that static code findings are pre-submission engineering checks—not legal advice or a guarantee of App Review / Google Play approval—and link both the hub topic and the primary official source.
+3. **Separate Current Rules from Future Gates / 区分现行红线与未来预告**：Clearly separate active blockers (e.g., iOS 13 / Android API 36 today) from upcoming gates (e.g., Google Play Trader Status `2027-02-01`, Apple `iOS 15 + 27 SDK` `2027-04`, Google Play Game Foldables `2027-04` / `2027-08`).
+
+## Workflow / 执行步骤
+
+### Step 1: Run the Deterministic Static Scanner / 运行零依赖静态扫描脚本
+
+Execute the bundled Python 3 stdlib scanner against the target mobile project root:
+
+```bash
+python3 skills/app-store-compliance-preflight/scripts/scan_app_repo.py /path/to/mobile-app-repo --lang both
+```
+
+- Pass `--lang zh-CN` for Simplified Chinese output, `--lang en-US` for English output, or `--lang both` for bilingual output.
+- Pass `--json` if you need structured findings for deeper code inspection.
+
+### Step 2: Inspect Triggered Code Surfaces / 复核命中的代码与配置上下文
+
+For each finding emitted by `scan_app_repo.py`, verify the surrounding implementation in the app codebase:
+
+- **iOS (`*.pbxproj`, `Info.plist`, `PrivacyInfo.xcprivacy`, `*.entitlements`, `Podfile.lock`, `Package.resolved`)**:
+  - Verify `IPHONEOS_DEPLOYMENT_TARGET` across app targets (check both current `13.0` floor and April 2027 `15.0` gate).
+  - Check that `PrivacyInfo.xcprivacy` exists and covers Required Reason APIs used by first-party code and third-party SDKs.
+  - If `com.apple.developer.applesignin` is enabled, verify that an in-app account deletion UI exists AND backend deletion revokes Apple tokens (`appleid.apple.com/auth/revoke`).
+  - If tracking/ad SDKs or `ATTrackingManager` are present, verify ATT prompt timing and App Privacy Details alignment.
+- **Android (`AndroidManifest.xml`, `build.gradle*`, `libs.versions.toml`)**:
+  - Verify `targetSdk` / `targetSdkVersion` (`>= 36` for phone/tablet submissions).
+  - For each flagged `<uses-permission>` (`ACCESS_BACKGROUND_LOCATION`, `READ_SMS`, `READ_CALL_LOG`, `READ_CONTACTS`, `ACCESS_FINE_LOCATION`, `READ_MEDIA_IMAGES`, `READ_MEDIA_VIDEO`, `QUERY_ALL_PACKAGES`, `BIND_VPN_SERVICE`, `FOREGROUND_SERVICE_*`), verify whether a system picker / narrower API can replace the permission, or whether prominent in-app disclosure + Play Console declaration video is prepared.
+  - If account creation exists, verify **both** in-app deletion and an external web deletion URL for Play Console.
+  - Remind the team to verify **Google Play Trader Status Declaration** (`2027-02-01` deadline; personal Trader phone/address public globally `2027-03-01`).
+
+### Step 3: Cross-Reference Hub Topics & Produce Report / 对照知识库输出预检报告
+
+Read the linked `.zh-CN.md` or `.en-US.md` topic files under `docs/` in this repository to enrich your report with exact checklists and official URLs. Present findings grouped by:
+1. 🔴 **Immediate Submission Blockers / 当前提审阻断项**
+2. 🟠 **High-Risk Policy & Upcoming Deadlines / 高风险合规项与近期新规排期**
+3. 🟡 **Console & Metadata Verification Items / 商店后台与隐私申报核对项**

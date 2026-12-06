@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [敏感信息权限与 API](sensitive-permissions.zh-CN.md) | [Permissions and APIs that Access Sensitive Information](sensitive-permissions.en-US.md) | `normative` | `current` | `2026-10-24` |
+| [敏感信息权限与 API](sensitive-permissions.zh-CN.md) | [Permissions and APIs that Access Sensitive Information](sensitive-permissions.en-US.md) | `normative` | `current` | `2026-12-06` |

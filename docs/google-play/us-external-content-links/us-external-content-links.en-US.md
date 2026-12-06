@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: operational
 status: current
-kb_checked_at: 2026-10-22
-review_due: 2027-01-22
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: ECL terms effective 2025-12-09; other qualifying transactions from 2026-10-01; successful-download reporting deadline 2026-12-01 kept separate from 2027-01-27
 regions: [US]
 topics: [us, external-content-links, billing, transaction-reporting, service-fees]
@@ -24,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `ECL terms effective 2025-12-09; other qualifying transactions from 2026-10-01; successful-download reporting deadline 2026-12-01 kept separate from 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16470497?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16470497?hl=zh-CN)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `ECL terms effective 2025-12-09; other qualifying transactions from 2026-10-01; successful-download reporting deadline 2026-12-01 kept separate from 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16470497?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16470497?hl=zh-CN)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

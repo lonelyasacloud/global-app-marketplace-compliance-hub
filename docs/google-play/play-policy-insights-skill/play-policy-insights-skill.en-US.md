@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: implementation-note
 status: current
-kb_checked_at: 2026-10-23
-review_due: 2027-01-23
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: official developer tool updated 2026-07-13; not Play policy text
 regions: [global]
 topics: [play-policy-insights, developer-tool, static-analysis]
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `implementation-note` (Technical implementation note) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `official developer tool updated 2026-07-13; not Play policy text` · **Official source:** [Primary Source](https://github.com/android/skills/tree/main/play/play-policy-insights)
+> **Authority:** `implementation-note` (Technical implementation note) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `official developer tool updated 2026-07-13; not Play policy text` · **Official source:** [Primary Source](https://github.com/android/skills/tree/main/play/play-policy-insights)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

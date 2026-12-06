@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [用户数据政策的外部法律与参考资源](user-data-policy-references.zh-CN.md) | [External law and reference materials for User Data](user-data-policy-references.en-US.md) | `regulatory` | `current` | `2026-10-24` |
+| [用户数据政策的外部法律与参考资源](user-data-policy-references.zh-CN.md) | [External law and reference materials for User Data](user-data-policy-references.en-US.md) | `regulatory` | `current` | `2026-12-06` |

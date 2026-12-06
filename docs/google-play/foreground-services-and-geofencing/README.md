@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [前台服务与地理围栏迁移](foreground-services-and-geofencing.zh-CN.md) | [Foreground services and geofencing migration](foreground-services-and-geofencing.en-US.md) | `normative` | `current` | `2026-10-24` |
+| [前台服务与地理围栏迁移](foreground-services-and-geofencing.zh-CN.md) | [Foreground services and geofencing migration](foreground-services-and-geofencing.en-US.md) | `normative` | `current` | `2026-12-06` |

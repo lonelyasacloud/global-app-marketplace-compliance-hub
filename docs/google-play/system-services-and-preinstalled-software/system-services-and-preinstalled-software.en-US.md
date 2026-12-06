@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: operational
 status: current
-kb_checked_at: 2026-10-22
-review_due: 2027-01-22
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27
 regions: [global]
 topics: [system-services, preinstalled, OEM, carrier, SoC, exemption]
@@ -24,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/12085265?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-CN)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/12085265?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-CN)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

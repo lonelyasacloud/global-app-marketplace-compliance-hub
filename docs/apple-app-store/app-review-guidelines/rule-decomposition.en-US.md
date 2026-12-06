@@ -4,7 +4,7 @@ platform: apple
 language: en-US
 authority: implementation-note
 status: current
-kb_checked_at: 2026-11-09
+kb_checked_at: 2026-12-06
 review_due: 2027-02-09
 regions: [global]
 topics: [review, evidence, safety, performance, business, design, legal]
@@ -22,7 +22,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `implementation-note` (Technical implementation note) · **Status:** `current` · **Checked:** `2026-11-09` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/)
+> **Authority:** `implementation-note` (Technical implementation note) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

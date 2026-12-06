@@ -4,7 +4,7 @@ platform: apple
 language: zh-CN
 authority: implementation-note
 status: current
-kb_checked_at: 2026-11-09
+kb_checked_at: 2026-12-06
 review_due: 2027-02-09
 regions: [global]
 topics: [review, evidence, safety, performance, business, design, legal]
@@ -22,7 +22,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `implementation-note`（工程实现参考） · **状态：** `current` · **核查日：** `2026-11-09` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/app-store/review/guidelines/)
+> **证据等级：** `implementation-note`（工程实现参考） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/app-store/review/guidelines/)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

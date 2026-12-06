@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 冒充身份政策](impersonation.zh-CN.md) | [Google Play Impersonation policy](impersonation.en-US.md) | `normative` | `current` | `2026-10-22` |
+| [Google Play 冒充身份政策](impersonation.zh-CN.md) | [Google Play Impersonation policy](impersonation.en-US.md) | `normative` | `current` | `2026-12-06` |

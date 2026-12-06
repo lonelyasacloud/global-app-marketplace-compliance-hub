@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 开发者分发协议](developer-distribution-agreement.zh-CN.md) | [Google Play Developer Distribution Agreement](developer-distribution-agreement.en-US.md) | `normative` | `current` | `2026-10-24` |
+| [Google Play 开发者分发协议](developer-distribution-agreement.zh-CN.md) | [Google Play Developer Distribution Agreement](developer-distribution-agreement.en-US.md) | `normative` | `current` | `2026-12-06` |

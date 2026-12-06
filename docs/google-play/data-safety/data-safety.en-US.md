@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: operational
 status: partial
-kb_checked_at: 2026-10-24
-review_due: 2027-01-24
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: current-form
 regions: [global]
 topics: [data-safety, privacy, disclosure, sdk, play-console]
@@ -24,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `current-form` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10787469?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/10787469?hl=zh-CN)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `current-form` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10787469?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/10787469?hl=zh-CN)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

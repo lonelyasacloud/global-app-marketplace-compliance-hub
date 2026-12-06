@@ -4,7 +4,7 @@ platform: apple
 language: zh-CN
 authority: operational
 status: partial
-kb_checked_at: 2026-11-27
+kb_checked_at: 2026-12-06
 review_due: 2027-02-27
 regions: [CN]
 topics: [china-mainland, icp-filing, distribution, app-store-connect]
@@ -22,7 +22,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `partial` · **核查日：** `2026-11-27` · **下次复核：** `2027-02-27` · **官方入口：** [主来源](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `partial` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-27` · **官方入口：** [主来源](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

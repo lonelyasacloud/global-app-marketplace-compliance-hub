@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: operational
 status: current
-kb_checked_at: 2026-10-24
-review_due: 2027-01-24
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: official feature required from 2026-05-27, which has passed; announcement 30-day wording kept separate; no 2027-01-27
 regions: [global]
 topics: [account-transfer, developer-account, ownership, identity-verification, play-console]
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `official feature required from 2026-05-27, which has passed; announcement 30-day wording kept separate; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10788890?hl=en)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `official feature required from 2026-05-27, which has passed; announcement 30-day wording kept separate; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10788890?hl=en)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

@@ -28,10 +28,10 @@ owner: platform-apple
 
 | 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
 | --- | --- | --- | --- | --- | --- |
-| [指南正文嵌入链接目录](app-review-guidelines/embedded-links.zh-CN.md) | `operational` | `partial` | `medium` | `2026-11-09` | [English](app-review-guidelines/embedded-links.en-US.md) |
-| [App 审核指南摘要](app-review-guidelines/guidelines-summary.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-09` | [English](app-review-guidelines/guidelines-summary.en-US.md) |
-| [Apple 审核准备](app-review-guidelines/review-readiness.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-26` | [English](app-review-guidelines/review-readiness.en-US.md) |
-| [审核规则拆解模型](app-review-guidelines/rule-decomposition.zh-CN.md) | `implementation-note` | `current` | `medium` | `2026-11-09` | [English](app-review-guidelines/rule-decomposition.en-US.md) |
+| [指南正文嵌入链接目录](app-review-guidelines/embedded-links.zh-CN.md) | `operational` | `partial` | `medium` | `2026-12-06` | [English](app-review-guidelines/embedded-links.en-US.md) |
+| [App 审核指南摘要](app-review-guidelines/guidelines-summary.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](app-review-guidelines/guidelines-summary.en-US.md) |
+| [Apple 审核准备](app-review-guidelines/review-readiness.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](app-review-guidelines/review-readiness.en-US.md) |
+| [审核规则拆解模型](app-review-guidelines/rule-decomposition.zh-CN.md) | `implementation-note` | `current` | `medium` | `2026-12-06` | [English](app-review-guidelines/rule-decomposition.en-US.md) |
 
 ## 2. 隐私披露、权限与账户生命周期
 
@@ -56,7 +56,7 @@ owner: platform-apple
 
 | 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
 | --- | --- | --- | --- | --- | --- |
-| [年龄分级值与内容定义](age-ratings/age-ratings.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-09` | [English](age-ratings/age-ratings.en-US.md) |
+| [年龄分级值与内容定义](age-ratings/age-ratings.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](age-ratings/age-ratings.en-US.md) |
 | [地区条款与店面差异](regional/terms-and-storefronts.zh-CN.md) | `normative` | `partial` | `high` | `2026-12-05` | [English](regional/terms-and-storefronts.en-US.md) |
 | [儿童、Kids Category 与用户生成内容](safety/children-and-ugc.zh-CN.md) | `normative` | `current` | `high` | `2026-12-05` | [English](safety/children-and-ugc.en-US.md) |
 
@@ -70,7 +70,7 @@ owner: platform-apple
 | [Apple Developer News 索引](news/news-rss-index.zh-CN.md) | `operational` | `partial` | `medium` | `2026-12-06` | [English](news/news-rss-index.en-US.md) |
 | [App Store 提交构建的 SDK 与最低目标系统要求（2027 年 4 月新门槛）](pre-submission/sdk-and-os-requirements.zh-CN.md) | `normative` | `future-dated` | `high` | `2026-12-06` | [English](pre-submission/sdk-and-os-requirements.en-US.md) |
 | [上架前检查清单](pre-submission/submission-checklist.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](pre-submission/submission-checklist.en-US.md) |
-| [审核材料、提交对象与时间](review-workflow/review-workflow.zh-CN.md) | `operational` | `current` | `medium` | `2026-11-09` | [English](review-workflow/review-workflow.en-US.md) |
+| [审核材料、提交对象与时间](review-workflow/review-workflow.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](review-workflow/review-workflow.en-US.md) |
 
 ## 官方直达入口
 

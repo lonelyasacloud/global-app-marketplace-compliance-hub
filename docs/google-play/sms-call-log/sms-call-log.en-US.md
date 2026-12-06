@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: normative
 status: current
-kb_checked_at: 2026-10-24
-review_due: 2027-01-24
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: mixed-current-and-2027-01-27
 regions: [global]
 topics: [sms, call-log, permissions, verification, privacy, policy-declaration]
@@ -24,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `mixed-current-and-2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10208820?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/10208820?hl=zh-CN)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `mixed-current-and-2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10208820?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/10208820?hl=zh-CN)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

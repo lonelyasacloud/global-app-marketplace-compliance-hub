@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: regulatory
 status: current
-kb_checked_at: 2026-10-24
-review_due: 2027-01-24
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: reference-compilation; not a Play policy; Privacy Shield is historical
 regions: [global]
 topics: [user-data, prominent-disclosure, cnil, gdpr, dpf, reference]
@@ -24,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `regulatory` (Regulatory / legal source) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `reference-compilation; not a Play policy; Privacy Shield is historical` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans)
+> **Authority:** `regulatory` (Regulatory / legal source) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `reference-compilation; not a Play policy; Privacy Shield is historical` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

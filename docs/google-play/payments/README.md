@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 付款、计费与订阅政策](payments-and-subscriptions.zh-CN.md) | [Google Play payments, billing, and subscriptions policy](payments-and-subscriptions.en-US.md) | `normative` | `current` | `2026-10-24` |
+| [Google Play 付款、计费与订阅政策](payments-and-subscriptions.zh-CN.md) | [Google Play payments, billing, and subscriptions policy](payments-and-subscriptions.en-US.md) | `normative` | `current` | `2026-12-06` |

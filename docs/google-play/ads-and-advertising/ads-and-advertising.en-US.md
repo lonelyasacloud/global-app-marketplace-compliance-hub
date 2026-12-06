@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: normative
 status: current
-kb_checked_at: 2026-10-23
-review_due: 2027-01-23
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: current-policy
 regions: [global]
 topics: [ads, app-promotion, ad-fraud, advertising-id, monetization, better-ads]
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9857753?hl=en)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9857753?hl=en)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

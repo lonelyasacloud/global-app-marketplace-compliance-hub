@@ -30,7 +30,7 @@ owner: privacy
 | --- | --- | --- | --- | --- | --- |
 | [双端账号与关联数据删除对照矩阵（Apple 5.1.1(v) ↔ Google Play）](account-lifecycle/account-deletion-matrix.zh-CN.md) | `operational` | `current` | `high` | `2026-12-05` | [English](account-lifecycle/account-deletion-matrix.en-US.md) |
 | [双端内购、订阅与外部支付链接对照矩阵（Apple IAP ↔ Google Play Billing）](payments-and-links/billing-and-external-links-matrix.zh-CN.md) | `operational` | `current` | `high` | `2026-12-05` | [English](payments-and-links/billing-and-external-links-matrix.en-US.md) |
-| [隐私与数据保护基线](privacy-data-protection/privacy-baseline.zh-CN.md) | `normative` | `current` | `medium` | `2026-11-26` | [English](privacy-data-protection/privacy-baseline.en-US.md) |
+| [隐私与数据保护基线](privacy-data-protection/privacy-baseline.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-06` | [English](privacy-data-protection/privacy-baseline.en-US.md) |
 | [Apple App 隐私详情 ↔ Google Play Data Safety 横向对照矩阵](privacy-data-protection/privacy-labels-vs-data-safety.zh-CN.md) | `operational` | `current` | `high` | `2026-12-05` | [English](privacy-data-protection/privacy-labels-vs-data-safety.en-US.md) |
 
 ## 双端对应单平台深度专题速查

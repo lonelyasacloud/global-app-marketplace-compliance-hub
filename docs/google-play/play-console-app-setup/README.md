@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play Console 创建应用与上架准备](play-console-app-setup.zh-CN.md) | [Create and set up an app in Google Play Console](play-console-app-setup.en-US.md) | `operational` | `current` | `2026-10-24` |
+| [Google Play Console 创建应用与上架准备](play-console-app-setup.zh-CN.md) | [Create and set up an app in Google Play Console](play-console-app-setup.en-US.md) | `operational` | `current` | `2026-12-06` |

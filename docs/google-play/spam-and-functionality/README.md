@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 垃圾信息、功能性与用户体验政策](spam-and-functionality.zh-CN.md) | [Google Play Spam, Functionality, and User Experience Policies](spam-and-functionality.en-US.md) | `normative` | `current` | `2026-10-22` |
+| [Google Play 垃圾信息、功能性与用户体验政策](spam-and-functionality.zh-CN.md) | [Google Play Spam, Functionality, and User Experience Policies](spam-and-functionality.en-US.md) | `normative` | `current` | `2026-12-06` |

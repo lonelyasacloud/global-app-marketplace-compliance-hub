@@ -4,8 +4,8 @@ platform: google-play
 language: zh-CN
 authority: operational
 status: current
-kb_checked_at: 2026-10-23
-review_due: 2027-01-23
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview
 regions: [global]
 topics: [apps-experience, level-up, voluntary-program, rate-card, app-quality, form-factors]
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview` · **官方入口：** [主来源](https://developer.android.com/distribute/aep/aep-req-phishing-resistant-auth)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview` · **官方入口：** [主来源](https://developer.android.com/distribute/aep/aep-req-phishing-resistant-auth)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

@@ -4,5 +4,5 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play Data Safety 基线](data-safety-baseline.zh-CN.md) | [Google Play Data Safety Baseline](data-safety-baseline.en-US.md) | `normative` | `current` | `2026-11-26` |
-| [Google Play 数据安全表单](data-safety.zh-CN.md) | [Google Play Data safety form](data-safety.en-US.md) | `operational` | `partial` | `2026-10-24` |
+| [Google Play Data Safety 基线](data-safety-baseline.zh-CN.md) | [Google Play Data Safety Baseline](data-safety-baseline.en-US.md) | `normative` | `current` | `2026-12-06` |
+| [Google Play 数据安全表单](data-safety.zh-CN.md) | [Google Play Data safety form](data-safety.en-US.md) | `operational` | `partial` | `2026-12-06` |

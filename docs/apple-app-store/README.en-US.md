@@ -28,10 +28,10 @@ This directory organizes all **23 paired bilingual Apple topics** across **5 com
 
 | Topic | Authority | Status | Risk | Checked | 中文对照 |
 | --- | --- | --- | --- | --- | --- |
-| [Embedded Links Index](app-review-guidelines/embedded-links.en-US.md) | `operational` | `partial` | `medium` | `2026-11-09` | [简体中文](app-review-guidelines/embedded-links.zh-CN.md) |
-| [App Review Guidelines Summary](app-review-guidelines/guidelines-summary.en-US.md) | `operational` | `current` | `medium` | `2026-11-09` | [简体中文](app-review-guidelines/guidelines-summary.zh-CN.md) |
-| [Apple Review Readiness](app-review-guidelines/review-readiness.en-US.md) | `operational` | `current` | `medium` | `2026-11-26` | [简体中文](app-review-guidelines/review-readiness.zh-CN.md) |
-| [App Review Rule Decomposition Model](app-review-guidelines/rule-decomposition.en-US.md) | `implementation-note` | `current` | `medium` | `2026-11-09` | [简体中文](app-review-guidelines/rule-decomposition.zh-CN.md) |
+| [Embedded Links Index](app-review-guidelines/embedded-links.en-US.md) | `operational` | `partial` | `medium` | `2026-12-06` | [简体中文](app-review-guidelines/embedded-links.zh-CN.md) |
+| [App Review Guidelines Summary](app-review-guidelines/guidelines-summary.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](app-review-guidelines/guidelines-summary.zh-CN.md) |
+| [Apple Review Readiness](app-review-guidelines/review-readiness.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](app-review-guidelines/review-readiness.zh-CN.md) |
+| [App Review Rule Decomposition Model](app-review-guidelines/rule-decomposition.en-US.md) | `implementation-note` | `current` | `medium` | `2026-12-06` | [简体中文](app-review-guidelines/rule-decomposition.zh-CN.md) |
 
 ## 2. Privacy, Permissions & Account Lifecycle
 
@@ -56,7 +56,7 @@ This directory organizes all **23 paired bilingual Apple topics** across **5 com
 
 | Topic | Authority | Status | Risk | Checked | 中文对照 |
 | --- | --- | --- | --- | --- | --- |
-| [Age Rating Values and Definitions](age-ratings/age-ratings.en-US.md) | `operational` | `current` | `medium` | `2026-11-09` | [简体中文](age-ratings/age-ratings.zh-CN.md) |
+| [Age Rating Values and Definitions](age-ratings/age-ratings.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](age-ratings/age-ratings.zh-CN.md) |
 | [Regional Terms and Storefront Differences](regional/terms-and-storefronts.en-US.md) | `normative` | `partial` | `high` | `2026-12-05` | [简体中文](regional/terms-and-storefronts.zh-CN.md) |
 | [Children, Kids Category, and User-Generated Content](safety/children-and-ugc.en-US.md) | `normative` | `current` | `high` | `2026-12-05` | [简体中文](safety/children-and-ugc.zh-CN.md) |
 
@@ -70,7 +70,7 @@ This directory organizes all **23 paired bilingual Apple topics** across **5 com
 | [Apple Developer News Index](news/news-rss-index.en-US.md) | `operational` | `partial` | `medium` | `2026-12-06` | [简体中文](news/news-rss-index.zh-CN.md) |
 | [App Store Submission SDK & Minimum OS Target Requirements (April 2027 Update)](pre-submission/sdk-and-os-requirements.en-US.md) | `normative` | `future-dated` | `high` | `2026-12-06` | [简体中文](pre-submission/sdk-and-os-requirements.zh-CN.md) |
 | [Pre-submission Checklist](pre-submission/submission-checklist.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](pre-submission/submission-checklist.zh-CN.md) |
-| [Review Materials, Submission Objects, and Timing](review-workflow/review-workflow.en-US.md) | `operational` | `current` | `medium` | `2026-11-09` | [简体中文](review-workflow/review-workflow.zh-CN.md) |
+| [Review Materials, Submission Objects, and Timing](review-workflow/review-workflow.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](review-workflow/review-workflow.zh-CN.md) |
 
 ## Official Portals
 

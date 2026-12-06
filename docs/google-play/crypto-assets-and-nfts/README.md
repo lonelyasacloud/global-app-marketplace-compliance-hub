@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [加密资产交易所、软件钱包与 NFT](crypto-assets-and-nfts.zh-CN.md) | [Crypto Exchanges, Software Wallets, and NFTs](crypto-assets-and-nfts.en-US.md) | `normative` | `current` | `2026-10-22` |
+| [加密资产交易所、软件钱包与 NFT](crypto-assets-and-nfts.zh-CN.md) | [Crypto Exchanges, Software Wallets, and NFTs](crypto-assets-and-nfts.en-US.md) | `normative` | `current` | `2026-12-06` |

@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [应用账号与关联数据删除](account-deletion.zh-CN.md) | [App account and associated data deletion](account-deletion.en-US.md) | `normative` | `current` | `2026-10-24` |
+| [应用账号与关联数据删除](account-deletion.zh-CN.md) | [App account and associated data deletion](account-deletion.en-US.md) | `normative` | `current` | `2026-12-06` |

@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play Integrity API：数据边界、反滥用与实施实践](play-integrity-api.zh-CN.md) | [Google Play Integrity API: data boundaries, anti-abuse, and implementation practices](play-integrity-api.en-US.md) | `operational` | `current` | `2026-10-23` |
+| [Google Play Integrity API：数据边界、反滥用与实施实践](play-integrity-api.zh-CN.md) | [Google Play Integrity API: data boundaries, anti-abuse, and implementation practices](play-integrity-api.en-US.md) | `operational` | `current` | `2026-12-06` |

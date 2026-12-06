@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 自定义受众与 Grouping API](custom-audiences-and-grouping-api.zh-CN.md) | [Google Play Custom Audiences and Grouping API](custom-audiences-and-grouping-api.en-US.md) | `operational` | `current` | `2026-10-23` |
+| [Google Play 自定义受众与 Grouping API](custom-audiences-and-grouping-api.zh-CN.md) | [Google Play Custom Audiences and Grouping API](custom-audiences-and-grouping-api.en-US.md) | `operational` | `current` | `2026-12-06` |

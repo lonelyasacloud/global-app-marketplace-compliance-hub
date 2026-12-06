@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: normative
 status: current
-kb_checked_at: 2026-10-22
-review_due: 2027-01-22
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27
 regions: [global]
 topics: [android-xr, app-quality, privacy, camera, microphone, wearable-devices]
@@ -24,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/docs/quality-guidelines/android-xr) · [Simplified Chinese](https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/docs/quality-guidelines/android-xr) · [Simplified Chinese](https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

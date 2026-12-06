@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: normative
 status: current
-kb_checked_at: 2026-10-24
-review_due: 2027-01-24
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [global]
 topics: [target-api, target-sdk, android-migration, release-deadline]
 source_url: https://support.google.com/googleplay/android-developer/answer/11926878?hl=en
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
@@ -61,7 +61,7 @@ New users whose device OS is at or below the app's target API may still see an o
 
 ## Extensions, eligibility, and leaving distribution
 
-- An impacted, noncompliant app can request continued broad distribution through **November 1, 2026**. Google says only apps that are not compliant receive a Play Console warning/notification; the form is linked from the relevant warning or issue details on the Policy status page. It is not a public form available to every developer.
+- An impacted, noncompliant app could previously request continued broad distribution through **November 1, 2026** (**as of the 2026-12-06 live check, that extension endpoint has passed**). Google says only apps that are not compliant receive a Play Console warning/notification; the form is linked from the relevant warning or issue details on the Policy status page. It is not a public form available to every developer.
 - Public Help pages cannot confirm whether a particular account or package received the form, qualifies, or was approved. Check the app's Play Console notification and Policy status page.
 - Existing users are not affected by the restriction: Google says they can still discover, reinstall, and use the app on Android versions it supports.
 - If the app should no longer be offered to new users, it can be unpublished in Console. Existing users can continue to use it and receive updates; new users will not find or download it on Google Play. The Console workflow and account status require sign-in.

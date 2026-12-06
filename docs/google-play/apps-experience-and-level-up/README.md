@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Apps Experience 与 revamped Level Up 自愿计划](apps-experience-and-level-up.zh-CN.md) | [Apps Experience and revamped Level Up voluntary programs](apps-experience-and-level-up.en-US.md) | `operational` | `current` | `2026-10-23` |
+| [Apps Experience 与 revamped Level Up 自愿计划](apps-experience-and-level-up.zh-CN.md) | [Apps Experience and revamped Level Up voluntary programs](apps-experience-and-level-up.en-US.md) | `operational` | `current` | `2026-12-06` |

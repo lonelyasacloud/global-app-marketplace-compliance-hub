@@ -4,8 +4,8 @@ platform: google-play
 language: zh-CN
 authority: operational
 status: current
-kb_checked_at: 2026-10-24
-review_due: 2027-01-24
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: current Play versionCode ceiling 2100000000; AAB dates August 2021 and June 2023 are historical format requirements; no 2027-01-27
 regions: [global]
 topics: [version-code, app-bundle, apk, device-compatibility, publishing]
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `current Play versionCode ceiling 2100000000; AAB dates August 2021 and June 2023 are historical format requirements; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/17367361?hl=en)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `current Play versionCode ceiling 2100000000; AAB dates August 2021 and June 2023 are historical format requirements; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/17367361?hl=en)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

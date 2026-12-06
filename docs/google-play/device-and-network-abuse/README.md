@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [设备与网络滥用、前台服务与安全环境](device-and-network-abuse.zh-CN.md) | [Device and Network Abuse, foreground services, and secure environments](device-and-network-abuse.en-US.md) | `normative` | `current` | `2026-10-24` |
+| [设备与网络滥用、前台服务与安全环境](device-and-network-abuse.zh-CN.md) | [Device and Network Abuse, foreground services, and secure environments](device-and-network-abuse.en-US.md) | `normative` | `current` | `2026-12-06` |

@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 不当内容政策](inappropriate-content.zh-CN.md) | [Google Play Inappropriate Content policy](inappropriate-content.en-US.md) | `normative` | `current` | `2026-10-23` |
+| [Google Play 不当内容政策](inappropriate-content.zh-CN.md) | [Google Play Inappropriate Content policy](inappropriate-content.en-US.md) | `normative` | `current` | `2026-12-06` |

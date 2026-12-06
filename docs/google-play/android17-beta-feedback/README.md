@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Android 17 位置隐私与测试反馈链](android17-beta-feedback.zh-CN.md) | [Android 17 location privacy and beta feedback path](android17-beta-feedback.en-US.md) | `operational` | `current` | `2026-10-23` |
+| [Android 17 位置隐私与测试反馈链](android17-beta-feedback.zh-CN.md) | [Android 17 location privacy and beta feedback path](android17-beta-feedback.en-US.md) | `operational` | `current` | `2026-12-06` |

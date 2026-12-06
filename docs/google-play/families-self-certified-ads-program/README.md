@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play Families 自认证广告 SDK 计划](families-self-certified-ads-program.zh-CN.md) | [Google Play Families Self-Certified Ads SDK Program](families-self-certified-ads-program.en-US.md) | `operational` | `current` | `2026-10-24` |
+| [Google Play Families 自认证广告 SDK 计划](families-self-certified-ads-program.zh-CN.md) | [Google Play Families Self-Certified Ads SDK Program](families-self-certified-ads-program.en-US.md) | `operational` | `current` | `2026-12-06` |

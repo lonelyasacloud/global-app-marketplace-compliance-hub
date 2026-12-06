@@ -4,7 +4,7 @@ platform: google-play
 language: zh-CN
 authority: normative
 status: current
-kb_checked_at: 2026-11-26
+kb_checked_at: 2026-12-06
 review_due: 2027-02-26
 regions: [global]
 topics: [data-safety, privacy, sdk, disclosure]
@@ -22,7 +22,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-11-26` · **下次复核：** `2027-02-26` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/10144311)
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-26` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/10144311)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 广告与推广](ads-and-advertising.zh-CN.md) | [Google Play Ads and Promotion](ads-and-advertising.en-US.md) | `normative` | `current` | `2026-10-23` |
+| [Google Play 广告与推广](ads-and-advertising.zh-CN.md) | [Google Play Ads and Promotion](ads-and-advertising.en-US.md) | `normative` | `current` | `2026-12-06` |

@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [健康应用、健康数据与 Health Connect](health-apps-and-health-connect.zh-CN.md) | [Health apps, health data, and Health Connect](health-apps-and-health-connect.en-US.md) | `normative` | `current` | `2026-10-24` |
+| [健康应用、健康数据与 Health Connect](health-apps-and-health-connect.zh-CN.md) | [Health apps, health data, and Health Connect](health-apps-and-health-connect.en-US.md) | `normative` | `current` | `2026-12-06` |

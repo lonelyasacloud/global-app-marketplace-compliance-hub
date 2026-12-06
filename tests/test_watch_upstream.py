@@ -138,6 +138,72 @@ owner: platform-apple
         self.assertEqual(by_id["google.rate-limited"]["signal"], "ACCESS_TRANSIENT")
         self.assertTrue(report["action_required"])
 
+    def test_link_inventory_discovers_brand_new_help_answer_ids(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            docs = Path(tmp) / "docs"
+            docs.mkdir()
+            (docs / "hub.zh-CN.md").write_text(
+                """---
+id: google-play.hub
+platform: google-play
+language: zh-CN
+authority: operational
+status: current
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
+regions: [global]
+topics: [policy]
+source_url: https://support.google.com/googleplay/android-developer/topic/3450769?hl=en
+coverage_status: detailed-summary
+risk: high
+owner: platform-google
+---
+# 目录
+""",
+                encoding="utf-8",
+            )
+            topic_index = watch.index_local_topics(docs)
+            config = {
+                "sources": [
+                    {
+                        "id": "gp.account-hub",
+                        "kind": "link_inventory",
+                        "title": "Account Hub",
+                        "url": "https://support.google.com/googleplay/android-developer/topic/3450769?hl=en",
+                        "url_pattern": r"^https://support\.google\.com/googleplay/android-developer/answer/\d+",
+                        "impacted_topic_ids": ["google-play.hub"],
+                    }
+                ]
+            }
+            baseline = {
+                "entries": {
+                    "gp.account-hub": {
+                        "seen_urls": ["https://support.google.com/googleplay/android-developer/answer/10788890"]
+                    }
+                }
+            }
+            html = """
+            <a href="/googleplay/android-developer/answer/10788890?hl=en">Play Console Requirements</a>
+            <a href="https://support.google.com/googleplay/android-developer/answer/17594752?hl=en#top">Trader status declaration</a>
+            """
+            report, _ = watch.evaluate_upstream(
+                config,
+                baseline,
+                topic_index,
+                today=date(2026, 12, 6),
+                fetcher=lambda u: (200, u, html),
+                workers=1,
+            )
+
+        res = report["source_results"][0]
+        self.assertEqual(res["signal"], "NEW_LINK_DISCOVERED")
+        self.assertEqual(len(res["new_links"]), 1)
+        self.assertEqual(
+            res["new_links"][0]["url"],
+            "https://support.google.com/googleplay/android-developer/answer/17594752",
+        )
+        self.assertTrue(report["action_required"])
+
     def test_repo_watch_config_links_only_valid_local_topic_ids(self):
         repo_root = Path(__file__).resolve().parents[1]
         import json

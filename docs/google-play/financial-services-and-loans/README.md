@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [金融服务声明、个人贷款与工资预支](financial-services-and-loans.zh-CN.md) | [Financial features declaration, personal loans, and earned wage access](financial-services-and-loans.en-US.md) | `normative` | `current` | `2026-10-23` |
+| [金融服务声明、个人贷款与工资预支](financial-services-and-loans.zh-CN.md) | [Financial features declaration, personal loans, and earned wage access](financial-services-and-loans.en-US.md) | `normative` | `current` | `2026-12-06` |

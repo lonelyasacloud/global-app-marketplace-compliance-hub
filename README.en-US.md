@@ -25,6 +25,8 @@ A source-backed, bilingual compliance knowledge base for global mobile app relea
 | Check regional rules (China mainland, EU, US, Brazil) | [Regional Compliance Maps](docs/regions/README.en-US.md) |
 | Respond to an app rejection, warning, or enforcement | [Rejection & Appeals Playbook](docs/operations/rejection-and-appeals/README.en-US.md) |
 | Track upcoming effective dates and migration windows | [Policy Deadlines & Previews](docs/operations/deadlines/README.en-US.md) |
+| Share bi-weekly policy updates with product & eng | [Bi-Weekly Compliance Digests](docs/operations/digests/README.en-US.md) · [Latest Issue (2026-12-06)](docs/operations/digests/2026-12-06-biweekly-digest.en-US.md) |
+| Scan a local iOS / Android repo before submission | [Repo Compliance Preflight Skill & Static Scanner](docs/operations/preflight-skill/preflight-skill.en-US.md) |
 
 ---
 
@@ -37,7 +39,8 @@ A source-backed, bilingual compliance knowledge base for global mobile app relea
 - **[docs/operations/](docs/operations/)** — Pre-submission release gate, policy deadline governance, and rejection/appeal response workflows.
 - **[docs/governance/](docs/governance/)** — [Source & Editorial Policy](docs/governance/source-and-editorial-policy.en-US.md), [Coverage & Gap Matrix](docs/governance/content-coverage-and-gap-matrix.en-US.md), [Quality Gates & Automation](docs/governance/quality-gates-and-automation.en-US.md), and [Release Readiness](docs/governance/release-readiness.en-US.md).
 - **[data/](data/)** — Human-readable [Source Registry](data/sources/source-registry.md), upstream policy watch definitions (`data/watch/`), and baseline snapshot inventories.
-- **[scripts/](scripts/)** — Zero-dependency Python 3.12 tools for metadata validation, local link & anchor verification, GitHub UX normalization, index generation, coverage reporting, and upstream policy change detection.
+- **[scripts/](scripts/README.md)** — Zero-dependency Python 3.12 tools for metadata validation, local link & anchor verification, GitHub UX normalization, index generation, digest drafting, coverage reporting, and upstream policy change detection.
+- **[skills/](skills/README.md)** — Plug-and-play AI Agent Skill ([app-store-compliance-preflight](skills/app-store-compliance-preflight/README.md)) and read-only static iOS/Android project scanner.
 
 ---
 

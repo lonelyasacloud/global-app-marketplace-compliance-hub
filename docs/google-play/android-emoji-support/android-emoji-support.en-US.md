@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: normative
 status: current
-kb_checked_at: 2026-10-22
-review_due: 2027-01-22
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27
 regions: [global]
 topics: [emoji, unicode, android, accessibility, compatibility]
@@ -24,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/11190644?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-CN)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/11190644?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-CN)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [SMS 与通话记录权限](sms-call-log.zh-CN.md) | [SMS and Call Log permissions](sms-call-log.en-US.md) | `normative` | `current` | `2026-10-24` |
+| [SMS 与通话记录权限](sms-call-log.zh-CN.md) | [SMS and Call Log permissions](sms-call-log.en-US.md) | `normative` | `current` | `2026-12-06` |

@@ -4,7 +4,7 @@ platform: apple
 language: en-US
 authority: operational
 status: partial
-kb_checked_at: 2026-11-27
+kb_checked_at: 2026-12-06
 review_due: 2027-02-27
 regions: [CN]
 topics: [china-mainland, icp-filing, distribution, app-store-connect]
@@ -22,7 +22,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-11-27` · **Review due:** `2027-02-27` · **Official source:** [Primary Source](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-12-06` · **Review due:** `2027-02-27` · **Official source:** [Primary Source](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

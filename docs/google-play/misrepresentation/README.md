@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 虚假陈述（Misrepresentation）政策](misrepresentation.zh-CN.md) | [Google Play Misrepresentation policy](misrepresentation.en-US.md) | `normative` | `current` | `2026-10-22` |
+| [Google Play 虚假陈述（Misrepresentation）政策](misrepresentation.zh-CN.md) | [Google Play Misrepresentation policy](misrepresentation.en-US.md) | `normative` | `current` | `2026-12-06` |

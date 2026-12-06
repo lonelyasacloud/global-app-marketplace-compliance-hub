@@ -29,6 +29,8 @@ A bilingual, source-backed compliance knowledge base for global mobile app relea
 | **Regional compliance / 重点国家与地区上架** | [地区合规地图（中/欧/美/巴）](docs/regions/README.zh-CN.md) | [Regional Compliance Maps](docs/regions/README.en-US.md) |
 | **Rejected or restricted / 拒审整改与申诉** | [拒审响应与申诉手册](docs/operations/rejection-and-appeals/README.zh-CN.md) | [Rejection & Appeals Playbook](docs/operations/rejection-and-appeals/README.en-US.md) |
 | **Upcoming changes / 政策生效日与期限** | [政策截止日期与预告](docs/operations/deadlines/README.zh-CN.md) | [Policy Deadlines & Previews](docs/operations/deadlines/README.en-US.md) |
+| **Bi-weekly digest / 双周动态与群通知卡** | [最新双周合规简报（含发群模板）](docs/operations/digests/2026-12-06-biweekly-digest.zh-CN.md) | [Latest Bi-Weekly Digest & Broadcast](docs/operations/digests/2026-12-06-biweekly-digest.en-US.md) |
+| **Scan your app repo / 代码仓提审预检** | [提审合规预检 Skill 与扫描器](docs/operations/preflight-skill/preflight-skill.zh-CN.md) | [Repo Compliance Preflight Skill](docs/operations/preflight-skill/preflight-skill.en-US.md) |
 
 ---
 
@@ -41,7 +43,8 @@ A bilingual, source-backed compliance knowledge base for global mobile app relea
 - **[docs/operations/](docs/operations/)** — Pre-submission release gate, policy deadline rules, and rejection/appeal evidence playbooks.
 - **[docs/governance/](docs/governance/)** — Editorial & source policy, coverage/gap matrix, quality gates, and release readiness checklist.
 - **[data/](data/)** — Source registry ([source-registry.md](data/sources/source-registry.md)), upstream policy watch configuration (`data/watch/`), and historical snapshot inventories.
-- **[scripts/](scripts/)** — Zero-dependency Python 3.12 tools for bilingual validation, GitHub link/anchor verification, UX normalization, index syncing, coverage reporting, and upstream policy monitoring.
+- **[scripts/](scripts/)** — Zero-dependency Python 3.12 tools for bilingual validation, GitHub link/anchor verification, UX normalization, index syncing, digest drafting, coverage reporting, and upstream policy monitoring.
+- **[skills/](skills/README.md)** — Ready-to-use AI Agent Skill ([app-store-compliance-preflight](skills/app-store-compliance-preflight/README.md)) and read-only static iOS/Android project scanner.
 
 ---
 

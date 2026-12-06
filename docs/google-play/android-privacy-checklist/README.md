@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Android 隐私清单、权限最小化与数据保护](android-privacy-checklist.zh-CN.md) | [Android Privacy Checklist, Permission Minimization, and Data Protection](android-privacy-checklist.en-US.md) | `operational` | `current` | `2026-10-24` |
+| [Android 隐私清单、权限最小化与数据保护](android-privacy-checklist.zh-CN.md) | [Android Privacy Checklist, Permission Minimization, and Data Protection](android-privacy-checklist.en-US.md) | `operational` | `current` | `2026-12-06` |

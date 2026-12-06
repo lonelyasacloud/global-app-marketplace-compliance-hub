@@ -30,5 +30,5 @@ owner: docs-ops
 | [google-play/](google-play/README.zh-CN.md) | Google Play 7 大业务域专题全集 | 89 对 |
 | [shared/](shared/README.zh-CN.md) | 跨平台共性控制与双端横向对照矩阵 | 4 对 |
 | [regions/](regions/README.zh-CN.md) | 中国大陆、欧盟、美国、巴西上架合规地图 | 4 对 |
-| [operations/](operations/README.md) | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [截止日期](operations/deadlines/README.zh-CN.md) · [拒审与申诉](operations/rejection-and-appeals/README.zh-CN.md) | 3 组 |
+| [operations/](operations/README.md) | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [截止日期](operations/deadlines/README.zh-CN.md) · [双周简报](operations/digests/README.zh-CN.md) · [提审预检 Skill](operations/preflight-skill/preflight-skill.zh-CN.md) · [拒审与申诉](operations/rejection-and-appeals/README.zh-CN.md) | 5 组 |
 | [governance/](governance/README.md) | [来源与编辑政策](governance/source-and-editorial-policy.zh-CN.md) · [覆盖矩阵](governance/content-coverage-and-gap-matrix.zh-CN.md) · [质量门禁](governance/quality-gates-and-automation.zh-CN.md) · [发布就绪](governance/release-readiness.zh-CN.md) | 4 组 |

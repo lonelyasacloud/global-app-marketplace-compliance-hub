@@ -4,8 +4,8 @@ platform: google-play
 language: zh-CN
 authority: operational
 status: current
-kb_checked_at: 2026-10-23
-review_due: 2027-01-23
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27
 regions: [global]
 topics: [country-requirements, distribution, age-signals, licensing, regional-compliance]
@@ -24,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-CN)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-CN)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

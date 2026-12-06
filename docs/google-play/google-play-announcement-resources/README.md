@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 政策公告子链接清单与分析](google-play-announcement-resources.zh-CN.md) | [Google Play Policy Announcement Child-Link Inventory and Analysis](google-play-announcement-resources.en-US.md) | `operational` | `current` | `2026-10-24` |
+| [Google Play 政策公告子链接清单与分析](google-play-announcement-resources.zh-CN.md) | [Google Play Policy Announcement Child-Link Inventory and Analysis](google-play-announcement-resources.en-US.md) | `operational` | `current` | `2026-12-06` |

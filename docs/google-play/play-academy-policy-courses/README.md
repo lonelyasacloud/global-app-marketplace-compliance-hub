@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play Academy 政策课程与学习资源](play-academy-policy-courses.zh-CN.md) | [Google Play Academy Policy Courses and Learning Resources](play-academy-policy-courses.en-US.md) | `operational` | `current` | `2026-10-24` |
+| [Google Play Academy 政策课程与学习资源](play-academy-policy-courses.zh-CN.md) | [Google Play Academy Policy Courses and Learning Resources](play-academy-policy-courses.en-US.md) | `operational` | `current` | `2026-12-06` |

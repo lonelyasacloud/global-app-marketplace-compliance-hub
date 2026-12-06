@@ -657,7 +657,7 @@ owner: docs-ops
 
 - **发版前必查：** [提交前快速检查门禁](../operations/pre-submission/quick-check.zh-CN.md) · [Apple 上架前检查清单](../apple-app-store/pre-submission/submission-checklist.zh-CN.md) · [Google Play 上架准备](../google-play/app-publishing-readiness/app-publishing-readiness.zh-CN.md)
 - **双端横向对照（{shared_count} 对）：** [跨平台共性控制总入口](../shared/README.zh-CN.md) · [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
-- **异常处理与时间线：** [拒审响应与申诉手册](../operations/rejection-and-appeals/README.zh-CN.md) · [政策截止日期与预告管理](../operations/deadlines/README.zh-CN.md)
+- **异常处理、简报与研发工具：** [拒审响应与申诉手册](../operations/rejection-and-appeals/README.zh-CN.md) · [政策截止日期与预告管理](../operations/deadlines/README.zh-CN.md) · [双周合规动态简报](../operations/digests/README.zh-CN.md) · [代码仓提审预检 Skill](../operations/preflight-skill/preflight-skill.zh-CN.md)
 
 ## 2. Apple App Store 核心导航（共 {apple_count} 对专题）
 
@@ -712,7 +712,7 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 
 - **Pre-submission gates:** [Pre-Submission Quick Check](../operations/pre-submission/quick-check.en-US.md) · [Apple Submission Checklist](../apple-app-store/pre-submission/submission-checklist.en-US.md) · [Google Play Publishing Readiness](../google-play/app-publishing-readiness/app-publishing-readiness.en-US.md)
 - **Cross-platform matrices ({shared_count} pairs):** [Shared Controls & Matrices](../shared/README.en-US.md) · [Privacy & Data Protection Baseline](../shared/privacy-data-protection/privacy-baseline.en-US.md)
-- **Incident response & timelines:** [Rejection & Appeals Playbook](../operations/rejection-and-appeals/README.en-US.md) · [Policy Deadlines & Previews](../operations/deadlines/README.en-US.md)
+- **Incident response, digests & repo scanner:** [Rejection & Appeals Playbook](../operations/rejection-and-appeals/README.en-US.md) · [Policy Deadlines & Previews](../operations/deadlines/README.en-US.md) · [Bi-Weekly Compliance Digests](../operations/digests/README.en-US.md) · [Repo Compliance Preflight Skill](../operations/preflight-skill/preflight-skill.en-US.md)
 
 ## 2. Apple App Store Highlights ({apple_count} topic pairs)
 
@@ -774,7 +774,7 @@ owner: docs-ops
 | [google-play/](google-play/README.zh-CN.md) | Google Play 7 大业务域专题全集 | {google_count} 对 |
 | [shared/](shared/README.zh-CN.md) | 跨平台共性控制与双端横向对照矩阵 | {shared_count} 对 |
 | [regions/](regions/README.zh-CN.md) | 中国大陆、欧盟、美国、巴西上架合规地图 | {reg_count} 对 |
-| [operations/](operations/README.md) | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [截止日期](operations/deadlines/README.zh-CN.md) · [拒审与申诉](operations/rejection-and-appeals/README.zh-CN.md) | 3 组 |
+| [operations/](operations/README.md) | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [截止日期](operations/deadlines/README.zh-CN.md) · [双周简报](operations/digests/README.zh-CN.md) · [提审预检 Skill](operations/preflight-skill/preflight-skill.zh-CN.md) · [拒审与申诉](operations/rejection-and-appeals/README.zh-CN.md) | 5 组 |
 | [governance/](governance/README.md) | [来源与编辑政策](governance/source-and-editorial-policy.zh-CN.md) · [覆盖矩阵](governance/content-coverage-and-gap-matrix.zh-CN.md) · [质量门禁](governance/quality-gates-and-automation.zh-CN.md) · [发布就绪](governance/release-readiness.zh-CN.md) | 4 组 |
 """
 
@@ -806,7 +806,7 @@ Welcome to the compliance knowledge-base documentation root. Every topic is main
 | [google-play/](google-play/README.en-US.md) | Google Play 7-domain topic inventory | {google_count} pairs |
 | [shared/](shared/README.en-US.md) | Cross-platform baselines & side-by-side matrices | {shared_count} pairs |
 | [regions/](regions/README.en-US.md) | China mainland, EU, US, and Brazil release maps | {reg_count} pairs |
-| [operations/](operations/README.md) | [Quick Check](operations/pre-submission/quick-check.en-US.md) · [Deadlines](operations/deadlines/README.en-US.md) · [Rejection & Appeals](operations/rejection-and-appeals/README.en-US.md) | 3 sets |
+| [operations/](operations/README.md) | [Quick Check](operations/pre-submission/quick-check.en-US.md) · [Deadlines](operations/deadlines/README.en-US.md) · [Digests](operations/digests/README.en-US.md) · [Preflight Skill](operations/preflight-skill/preflight-skill.en-US.md) · [Rejection & Appeals](operations/rejection-and-appeals/README.en-US.md) | 5 sets |
 | [governance/](governance/README.md) | [Editorial Policy](governance/source-and-editorial-policy.en-US.md) · [Coverage Matrix](governance/content-coverage-and-gap-matrix.en-US.md) · [Quality Gates](governance/quality-gates-and-automation.en-US.md) · [Release Readiness](governance/release-readiness.en-US.md) | 4 sets |
 """
 

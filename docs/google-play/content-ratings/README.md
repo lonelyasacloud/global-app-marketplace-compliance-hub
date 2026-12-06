@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 内容分级、目标受众与广告适配](content-ratings.zh-CN.md) | [Google Play Content Ratings, Target Audience, and Ad Suitability](content-ratings.en-US.md) | `operational` | `current` | `2026-10-23` |
+| [Google Play 内容分级、目标受众与广告适配](content-ratings.zh-CN.md) | [Google Play Content Ratings, Target Audience, and Ad Suitability](content-ratings.en-US.md) | `operational` | `current` | `2026-12-06` |

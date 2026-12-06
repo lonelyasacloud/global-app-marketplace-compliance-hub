@@ -4,8 +4,8 @@ platform: google-play
 language: zh-CN
 authority: normative
 status: current
-kb_checked_at: 2026-10-24
-review_due: 2027-01-24
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 regions: [global]
 topics: [target-api, target-sdk, android-migration, release-deadline]
 source_url: https://support.google.com/googleplay/android-developer/answer/11926878?hl=en
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN)
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
@@ -61,7 +61,7 @@ owner: platform-google
 
 ## 延期、资格和退出分发
 
-- 受影响且不符合规则的应用可以申请将广泛分发延至 **2026-11-01**。Google 说明，只有不符合政策的应用会收到 Play Console 警告/通知；表单入口位于相应警告或 Policy status 问题详情中。它不是所有开发者都可通用提交的公开表单。
+- 受影响且不符合规则的应用此前可申请将广泛分发延至 **2026-11-01**（**截至 2026-12-06 复核，该延期终点已过**）。Google 说明，只有不符合政策的应用会收到 Play Console 警告/通知；表单入口位于相应警告或 Policy status 问题详情中。它不是所有开发者都可通用提交的公开表单。
 - 公开帮助页不能确认某个开发者账号或包名是否收到表单、是否符合资格或延期是否已获批；应在对应 Play Console 通知和 Policy status 页面核实。
 - 被限制的旧应用不会影响已安装用户；Google 说明这些用户仍可发现、重新安装，并在应用支持的 Android 版本上使用。
 - 若不再向新用户提供应用，可在 Console 取消发布。取消发布后，现有用户仍可使用应用并接收应用更新；新用户不会在 Google Play 找到并下载它。具体操作和账号状态需登录 Console。

@@ -4,8 +4,8 @@ platform: google-play
 language: zh-CN
 authority: normative
 status: current
-kb_checked_at: 2026-10-22
-review_due: 2027-01-22
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27
 regions: [global]
 topics: [android-xr, app-quality, privacy, camera, microphone, wearable-devices]
@@ -24,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **生效日：** `Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27` · **官方入口：** [主来源](https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn) · [英文原文](https://developer.android.com/docs/quality-guidelines/android-xr)
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27` · **官方入口：** [主来源](https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn) · [英文原文](https://developer.android.com/docs/quality-guidelines/android-xr)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

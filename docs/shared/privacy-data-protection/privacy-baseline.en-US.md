@@ -4,7 +4,7 @@ platform: shared
 language: en-US
 authority: normative
 status: current
-kb_checked_at: 2026-11-26
+kb_checked_at: 2026-12-06
 review_due: 2027-02-26
 regions: [global]
 topics: [privacy, sdk, consent, deletion]
@@ -22,7 +22,7 @@ owner: privacy
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-11-26` · **Review due:** `2027-02-26` · **Official source:** [Primary Source](https://developer.apple.com/app-store/app-privacy-details/)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-26` · **Official source:** [Primary Source](https://developer.apple.com/app-store/app-privacy-details/)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

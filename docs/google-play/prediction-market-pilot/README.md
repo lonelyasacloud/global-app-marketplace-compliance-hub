@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 预测市场真钱功能试点](prediction-market-pilot.zh-CN.md) | [Google Play Prediction Market Real-Money Pilot](prediction-market-pilot.en-US.md) | `operational` | `current` | `2026-10-22` |
+| [Google Play 预测市场真钱功能试点](prediction-market-pilot.zh-CN.md) | [Google Play Prediction Market Real-Money Pilot](prediction-market-pilot.en-US.md) | `operational` | `current` | `2026-12-06` |

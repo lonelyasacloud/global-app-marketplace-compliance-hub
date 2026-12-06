@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: operational
 status: current
-kb_checked_at: 2026-10-23
-review_due: 2027-01-23
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27
 regions: [global]
 topics: [country-requirements, distribution, age-signals, licensing, regional-compliance]
@@ -24,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-CN)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-CN)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

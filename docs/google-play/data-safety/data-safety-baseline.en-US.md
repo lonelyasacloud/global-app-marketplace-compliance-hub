@@ -4,7 +4,7 @@ platform: google-play
 language: en-US
 authority: normative
 status: current
-kb_checked_at: 2026-11-26
+kb_checked_at: 2026-12-06
 review_due: 2027-02-26
 regions: [global]
 topics: [data-safety, privacy, sdk, disclosure]
@@ -22,7 +22,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-11-26` · **Review due:** `2027-02-26` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10144311)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-26` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10144311)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

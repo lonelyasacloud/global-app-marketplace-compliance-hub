@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 真钱赌博、游戏与竞赛](real-money-gambling.zh-CN.md) | [Google Play Real-Money Gambling, Games, and Contests](real-money-gambling.en-US.md) | `normative` | `current` | `2026-10-23` |
+| [Google Play 真钱赌博、游戏与竞赛](real-money-gambling.zh-CN.md) | [Google Play Real-Money Gambling, Games, and Contests](real-money-gambling.en-US.md) | `normative` | `current` | `2026-12-06` |

@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [间谍软件、数据外传与监控类应用](spyware-and-data-exfiltration.zh-CN.md) | [Spyware, Data Exfiltration, and Monitoring Apps](spyware-and-data-exfiltration.en-US.md) | `normative` | `current` | `2026-10-22` |
+| [间谍软件、数据外传与监控类应用](spyware-and-data-exfiltration.zh-CN.md) | [Spyware, Data Exfiltration, and Monitoring Apps](spyware-and-data-exfiltration.en-US.md) | `normative` | `current` | `2026-12-06` |

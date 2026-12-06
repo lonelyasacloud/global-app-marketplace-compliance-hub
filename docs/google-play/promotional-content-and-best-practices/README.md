@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play Promotional Content 与活动素材最佳实践](promotional-content-and-best-practices.zh-CN.md) | [Google Play Promotional Content and Event Asset Best Practices](promotional-content-and-best-practices.en-US.md) | `operational` | `current` | `2026-10-23` |
+| [Google Play Promotional Content 与活动素材最佳实践](promotional-content-and-best-practices.zh-CN.md) | [Google Play Promotional Content and Event Asset Best Practices](promotional-content-and-best-practices.en-US.md) | `operational` | `current` | `2026-12-06` |

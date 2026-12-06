@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [儿童安全地区举报渠道目录](child-safety-regional-reporting.zh-CN.md) | [Child safety regional reporting directory](child-safety-regional-reporting.en-US.md) | `operational` | `current` | `2026-10-24` |
+| [儿童安全地区举报渠道目录](child-safety-regional-reporting.zh-CN.md) | [Child safety regional reporting directory](child-safety-regional-reporting.en-US.md) | `operational` | `current` | `2026-12-06` |

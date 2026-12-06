@@ -30,7 +30,7 @@ For teams shipping on both iOS and Android, this directory provides unified cont
 | --- | --- | --- | --- | --- | --- |
 | [Dual-Store Account & Data Deletion Matrix (Apple 5.1.1(v) ↔ Google Play)](account-lifecycle/account-deletion-matrix.en-US.md) | `operational` | `current` | `high` | `2026-12-05` | [简体中文](account-lifecycle/account-deletion-matrix.zh-CN.md) |
 | [Dual-Store Billing, Subscriptions & External Links Matrix (Apple IAP ↔ Google Play Billing)](payments-and-links/billing-and-external-links-matrix.en-US.md) | `operational` | `current` | `high` | `2026-12-05` | [简体中文](payments-and-links/billing-and-external-links-matrix.zh-CN.md) |
-| [Privacy and Data Protection Baseline](privacy-data-protection/privacy-baseline.en-US.md) | `normative` | `current` | `medium` | `2026-11-26` | [简体中文](privacy-data-protection/privacy-baseline.zh-CN.md) |
+| [Privacy and Data Protection Baseline](privacy-data-protection/privacy-baseline.en-US.md) | `normative` | `current` | `medium` | `2026-12-06` | [简体中文](privacy-data-protection/privacy-baseline.zh-CN.md) |
 | [Apple App Privacy Details ↔ Google Play Data Safety Crosswalk](privacy-data-protection/privacy-labels-vs-data-safety.en-US.md) | `operational` | `current` | `high` | `2026-12-05` | [简体中文](privacy-data-protection/privacy-labels-vs-data-safety.zh-CN.md) |
 
 ## Platform-Specific Deep Dives

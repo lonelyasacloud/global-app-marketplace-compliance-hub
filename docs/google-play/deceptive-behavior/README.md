@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 欺骗性行为政策](deceptive-behavior.zh-CN.md) | [Google Play Deceptive Behavior Policy](deceptive-behavior.en-US.md) | `normative` | `current` | `2026-10-22` |
+| [Google Play 欺骗性行为政策](deceptive-behavior.zh-CN.md) | [Google Play Deceptive Behavior Policy](deceptive-behavior.en-US.md) | `normative` | `current` | `2026-12-06` |

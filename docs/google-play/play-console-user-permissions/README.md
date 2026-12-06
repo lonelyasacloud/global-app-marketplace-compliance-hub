@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Play Console 用户、权限与访问审计](play-console-user-permissions.zh-CN.md) | [Play Console Users, Permissions, and Access Auditing](play-console-user-permissions.en-US.md) | `operational` | `current` | `2026-10-22` |
+| [Play Console 用户、权限与访问审计](play-console-user-permissions.zh-CN.md) | [Play Console Users, Permissions, and Access Auditing](play-console-user-permissions.en-US.md) | `operational` | `current` | `2026-12-06` |

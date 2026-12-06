@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Android 开发者验证与应用包注册](android-developer-verification.zh-CN.md) | [Android developer verification and package registration](android-developer-verification.en-US.md) | `operational` | `current` | `2026-10-24` |
+| [Android 开发者验证与应用包注册](android-developer-verification.zh-CN.md) | [Android developer verification and package registration](android-developer-verification.en-US.md) | `operational` | `current` | `2026-12-06` |

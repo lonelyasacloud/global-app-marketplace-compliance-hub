@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [用户数据（User Data）](user-data.zh-CN.md) | [User Data](user-data.en-US.md) | `normative` | `current` | `2026-10-24` |
+| [用户数据（User Data）](user-data.zh-CN.md) | [User Data](user-data.en-US.md) | `normative` | `current` | `2026-12-06` |

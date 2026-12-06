@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Play Console 要求](play-console-requirements.zh-CN.md) | [Play Console Requirements](play-console-requirements.en-US.md) | `operational` | `current` | `2026-10-24` |
+| [Play Console 要求](play-console-requirements.zh-CN.md) | [Play Console Requirements](play-console-requirements.en-US.md) | `operational` | `current` | `2026-12-06` |

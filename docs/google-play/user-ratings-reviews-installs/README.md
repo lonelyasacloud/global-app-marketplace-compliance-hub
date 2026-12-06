@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 评分、评价与安装量政策](user-ratings-reviews-installs.zh-CN.md) | [Google Play Ratings, Reviews, and Installs Policy](user-ratings-reviews-installs.en-US.md) | `normative` | `current` | `2026-10-22` |
+| [Google Play 评分、评价与安装量政策](user-ratings-reviews-installs.zh-CN.md) | [Google Play Ratings, Reviews, and Installs Policy](user-ratings-reviews-installs.en-US.md) | `normative` | `current` | `2026-12-06` |

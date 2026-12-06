@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 开发者政策中心](google-play-developer-policy-center.zh-CN.md) | [Google Play Developer Policy Center](google-play-developer-policy-center.en-US.md) | `operational` | `current` | `2026-10-23` |
+| [Google Play 开发者政策中心](google-play-developer-policy-center.zh-CN.md) | [Google Play Developer Policy Center](google-play-developer-policy-center.en-US.md) | `operational` | `current` | `2026-12-06` |

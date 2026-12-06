@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [联系人与前台位置权限：最小范围和替代方案](contacts-location-permissions.zh-CN.md) | [Contacts and foreground location: minimum scope and alternatives](contacts-location-permissions.en-US.md) | `normative` | `current` | `2026-10-24` |
+| [联系人与前台位置权限：最小范围和替代方案](contacts-location-permissions.zh-CN.md) | [Contacts and foreground location: minimum scope and alternatives](contacts-location-permissions.en-US.md) | `normative` | `current` | `2026-12-06` |

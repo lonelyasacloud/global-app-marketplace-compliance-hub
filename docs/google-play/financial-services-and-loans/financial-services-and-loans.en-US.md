@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: normative
 status: current
-kb_checked_at: 2026-10-23
-review_due: 2027-01-23
+kb_checked_at: 2026-12-06
+review_due: 2027-03-06
 effective_date: current policy; Thailand existing-app date 2026-03-04 has passed; no 2027-01-27 on this page
 regions: [global]
 topics: [financial-services, personal-loans, earned-wage-access, financial-features-declaration, sensitive-permissions]
@@ -24,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `current policy; Thailand existing-app date 2026-03-04 has passed; no 2027-01-27 on this page` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9876821?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9876821?hl=zh-CN)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `current policy; Thailand existing-app date 2026-03-04 has passed; no 2027-01-27 on this page` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9876821?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9876821?hl=zh-CN)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

@@ -25,6 +25,8 @@
 | 评估中国大陆、欧盟、美国、巴西上架要求 | [重点国家与地区合规地图](docs/regions/README.zh-CN.md) |
 | 收到拒审、下架、警告或需要申诉 | [拒审响应与申诉实操指南](docs/operations/rejection-and-appeals/README.zh-CN.md) |
 | 排查即将生效的新规与迁移截止日 | [政策截止日期与未来预告](docs/operations/deadlines/README.zh-CN.md) |
+| 查看近期平台更新并一键复制发产研群 | [双周合规动态简报中心](docs/operations/digests/README.zh-CN.md) · [最新一期（2026-12-06）](docs/operations/digests/2026-12-06-biweekly-digest.zh-CN.md) |
+| 用 AI / 脚本直接扫描本地 iOS & Android 代码仓 | [App 代码仓提审合规预检 Skill 与扫描器](docs/operations/preflight-skill/preflight-skill.zh-CN.md) |
 
 ---
 
@@ -37,7 +39,8 @@
 - **[docs/operations/](docs/operations/)**：提审前门禁检查、截止日期管理规则、拒审证据包与申诉路径。
 - **[docs/governance/](docs/governance/)**：[来源与编辑政策](docs/governance/source-and-editorial-policy.zh-CN.md)、[内容覆盖与缺口矩阵](docs/governance/content-coverage-and-gap-matrix.zh-CN.md)、[质量门禁与自动化](docs/governance/quality-gates-and-automation.zh-CN.md)、[发布就绪检查](docs/governance/release-readiness.zh-CN.md)。
 - **[data/](data/)**：[来源台账](data/sources/source-registry.md)、上游政策监控配置（`data/watch/`）及快照审计清单。
-- **[scripts/](scripts/)**：零第三方依赖的 Python 3.12 质量校验、全库链接/锚点检查、GitHub 阅读体验标准化、覆盖率报表与上游政策变更监控工具。
+- **[scripts/](scripts/README.md)**：零第三方依赖的 Python 3.12 质量校验、全库链接/锚点检查、GitHub 阅读体验标准化、简报草稿生成、覆盖率报表与上游政策变更监控工具。
+- **[skills/](skills/README.md)**：开箱即用的双端代码仓提审合规预检技能（[app-store-compliance-preflight](skills/app-store-compliance-preflight/README.md)）与静态配置扫描器。
 
 ---
 

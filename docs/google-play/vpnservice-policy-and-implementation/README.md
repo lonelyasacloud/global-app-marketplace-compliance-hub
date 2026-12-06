@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play VpnService 政策与 Android VPN 实现](vpnservice-policy-and-implementation.zh-CN.md) | [Google Play VpnService Policy and Android VPN Implementation](vpnservice-policy-and-implementation.en-US.md) | `normative` | `current` | `2026-10-24` |
+| [Google Play VpnService 政策与 Android VPN 实现](vpnservice-policy-and-implementation.zh-CN.md) | [Google Play VpnService Policy and Android VPN Implementation](vpnservice-policy-and-implementation.en-US.md) | `normative` | `current` | `2026-12-06` |
