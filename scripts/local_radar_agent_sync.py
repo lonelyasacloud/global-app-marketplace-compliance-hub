@@ -169,6 +169,13 @@ gh pr create --base main --head {branch} --title "fix: sync policy radar alert {
 
 def launchd_plist(repo_root: Path) -> bytes:
     script_path = Path(__file__).resolve()
+    path_entries = []
+    for entry in (
+        os.environ.get("PATH", ""),
+        "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin",
+    ):
+        path_entries.extend(part for part in entry.split(":") if part)
+    launchd_path = ":".join(dict.fromkeys(path_entries))
     plist = {
         "Label": "com.lonelycloud.compliance-radar-sync",
         "ProgramArguments": [
@@ -179,9 +186,13 @@ def launchd_plist(repo_root: Path) -> bytes:
         ],
         "WorkingDirectory": str(repo_root.resolve()),
         "RunAtLoad": False,
+        "EnvironmentVariables": {
+            "PATH": launchd_path,
+            "COMPLIANCE_AGENT_CMD": os.environ.get("COMPLIANCE_AGENT_CMD", ""),
+        },
         "StartCalendarInterval": [
-            {"Weekday": 2, "Hour": 10, "Minute": 45},
-            {"Weekday": 5, "Hour": 10, "Minute": 45},
+            {"Weekday": 1, "Hour": 10, "Minute": 45},
+            {"Weekday": 4, "Hour": 10, "Minute": 45},
         ],
         "StandardOutPath": "/tmp/com.lonelycloud.compliance-radar-sync.out.log",
         "StandardErrorPath": "/tmp/com.lonelycloud.compliance-radar-sync.err.log",

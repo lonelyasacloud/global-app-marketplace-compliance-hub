@@ -81,6 +81,37 @@ owner: platform-apple
                 date(2026, 12, 6),
             )
 
+    def test_skips_unpaired_topics_instead_of_cross_locale_link(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            docs = Path(tmp) / "docs"
+            docs.mkdir()
+            (docs / "orphan.zh-CN.md").write_text(
+                """---
+id: apple.orphan
+platform: apple
+language: zh-CN
+authority: normative
+status: current
+kb_checked_at: 2026-12-07
+review_due: 2027-03-07
+regions: [global]
+topics: [sdk]
+source_url: https://developer.apple.com/app-store/submitting/
+coverage_status: detailed-summary
+risk: medium
+owner: platform-apple
+---
+
+# 未配对专题
+""",
+                encoding="utf-8",
+            )
+
+            self.assertEqual(
+                digest.collect_digest_entries(docs, since=date(2026, 12, 1)),
+                [],
+            )
+
     def test_write_docs_is_paired_idempotent_and_validation_compatible(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

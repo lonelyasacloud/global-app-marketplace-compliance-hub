@@ -80,12 +80,23 @@ jobs:
         run: |
           BRANCH="chore/biweekly-digest-$(date -u +%F)"
           git fetch origin main
+          if git fetch origin "refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"; then
+            REMOTE_BRANCH_EXISTS=true
+            REMOTE_BRANCH_SHA=$(git rev-parse "refs/remotes/origin/$BRANCH")
+          else
+            REMOTE_BRANCH_EXISTS=false
+            REMOTE_BRANCH_SHA=""
+          fi
           git checkout -B "$BRANCH" origin/main
           git add docs/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: publish bi-weekly compliance digest"
-          git push --force-with-lease origin "$BRANCH"
+          if [ "$REMOTE_BRANCH_EXISTS" = "true" ]; then
+            git push --force-with-lease="refs/heads/$BRANCH:$REMOTE_BRANCH_SHA" origin "$BRANCH"
+          else
+            git push origin "$BRANCH"
+          fi
           echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
 
       - name: Create or update digest pull request

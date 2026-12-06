@@ -57,9 +57,11 @@ def collect_digest_entries(
             continue
         checked = kb_core.parse_iso_date(str(fm.get("kb_checked_at", "")))
         en_path = zh_path.with_name(zh_path.name[:-9] + ".en-US.md")
-        en_title = _extract_h1(en_path.read_text(encoding="utf-8")) if en_path.exists() else topic_id
+        if not en_path.exists():
+            continue
+        en_title = _extract_h1(en_path.read_text(encoding="utf-8"))
         zh_rel = f"docs/{zh_path.relative_to(docs_root).as_posix()}"
-        en_rel = f"docs/{en_path.relative_to(docs_root).as_posix()}" if en_path.exists() else zh_rel
+        en_rel = f"docs/{en_path.relative_to(docs_root).as_posix()}"
         status = str(fm.get("status", ""))
         effective_date = str(fm.get("effective_date", ""))
         checked_is_recent = checked is not None and checked >= since
@@ -231,7 +233,8 @@ def _digest_front_matter(generated_on: date, lang: str) -> dict[str, Any]:
     }
 
 
-def _default_digest_index(lang: str) -> str:
+def _default_digest_index(lang: str, generated_on: Optional[date] = None) -> str:
+    generated_on = generated_on or date.today()
     if lang == "zh-CN":
         title = "# 双周合规动态简报与产研通知中心"
         headers = "| 期次日期 | 覆盖窗口与核心事项 | 中文简报 | English Digest |\n| --- | --- | --- | --- |"
@@ -246,8 +249,8 @@ def _default_digest_index(lang: str) -> str:
         "language": lang,
         "authority": "editorial",
         "status": "current",
-        "kb_checked_at": date.today().isoformat(),
-        "review_due": (date.today() + timedelta(days=90)).isoformat(),
+        "kb_checked_at": generated_on.isoformat(),
+        "review_due": (generated_on + timedelta(days=90)).isoformat(),
         "regions": ["global"],
         "topics": ["digests", "changelog", "announcements", "release", "operations"],
         "coverage_status": "editorial-index",
@@ -263,7 +266,7 @@ def _update_digest_index(
     if index_path.exists():
         text = index_path.read_text(encoding="utf-8")
     else:
-        text = _default_digest_index(lang)
+        text = _default_digest_index(lang, generated_on)
     date_text = generated_on.isoformat()
     if lang == "zh-CN":
         row = (

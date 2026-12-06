@@ -93,8 +93,11 @@ class LocalRadarAgentSyncTests(unittest.TestCase):
         plist = plistlib.loads(xml.encode("utf-8"))
         self.assertEqual(plist["Label"], "com.lonelycloud.compliance-radar-sync")
         self.assertEqual(len(plist["StartCalendarInterval"]), 2)
-        self.assertTrue(any(item["Weekday"] == 2 for item in plist["StartCalendarInterval"]))
-        self.assertTrue(any(item["Weekday"] == 5 for item in plist["StartCalendarInterval"]))
+        self.assertTrue(any(item["Weekday"] == 1 for item in plist["StartCalendarInterval"]))
+        self.assertTrue(any(item["Weekday"] == 4 for item in plist["StartCalendarInterval"]))
+        self.assertIn("EnvironmentVariables", plist)
+        self.assertIn("PATH", plist["EnvironmentVariables"])
+        self.assertIn("COMPLIANCE_AGENT_CMD", plist["EnvironmentVariables"])
 
 
 if __name__ == "__main__":
