@@ -19,6 +19,9 @@ owner: release
 🌐 **语言 / Language：** [English](README.en-US.md) · 📍 **导航：** [文档目录](../../README.zh-CN.md) · [知识库总导航](../../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../../README.zh-CN.md)
 <!-- kb-nav-end -->
 
+> [!IMPORTANT]
+> 下方所有可复制模板都放在 fenced code block 中，GitHub 页面会提供一键 **Copy**。提交前必须将每个 `<...>` 槽位替换为来自当前构建、可复核且真实的应用事实。伪造账号、权限、数据流或合规声明会违反开发者协议，并可能引发新的处置。
+
 ## 按场景快速选择模板包
 
 | 你的场景 | 中文模板包 | English |

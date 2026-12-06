@@ -9,6 +9,7 @@ import plistlib
 from pathlib import Path
 import re
 from typing import Any, Optional
+from xml.parsers.expat import ExpatError
 from xml.etree import ElementTree
 
 
@@ -271,7 +272,7 @@ def _extract_plist_usage_descriptions(text: str) -> dict[str, str]:
     """Read NS*UsageDescription strings, tolerating Xcode XML variants."""
     try:
         payload = plistlib.loads(text.encode("utf-8"))
-    except (plistlib.InvalidFileException, OSError, ValueError, TypeError):
+    except (plistlib.InvalidFileException, ExpatError, OSError, ValueError, TypeError):
         payload = None
     if isinstance(payload, dict):
         values = {

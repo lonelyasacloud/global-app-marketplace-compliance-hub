@@ -86,6 +86,18 @@ We do not access <explicitly excluded scope>. You can choose Continue to grant a
 Buttons: Continue / Not now
 ```
 
+**简体中文 UI 文案：**
+
+```text
+标题：访问 <联系人 / 照片和视频 / 麦克风> 用于 <功能名称>
+
+为了完成 <具体功能>，<App Name> 需要访问 <具体数据类型>。当你执行 <用户主动动作> 时，应用会读取 <具体字段或文件类型>，并将其发送给 <Named Third Party> 以完成 <具体目的>。
+
+我们不会访问 <明确不访问的范围>。你可以选择“继续”授权，或选择“暂不允许”继续使用不需要该权限的功能。
+
+按钮：继续 / 暂不允许
+```
+
 If the feature only needs one photo or one contact, prefer a system Picker instead of broad read access.
 
 ## Template 3: AccessibilityService API
@@ -100,6 +112,20 @@ Personal-data boundary: <App Name> does not send <explicit personal-data scope> 
 Choose an action:
 - Continue: Open the system Accessibility settings.
 - Not now: Keep the feature off and do not read screen elements.
+```
+
+**简体中文 UI 文案：**
+
+```text
+标题：辅助功能服务用于 <核心辅助功能>
+
+启用后，<App Name> 会读取 <具体屏幕元素或操作，例如按钮标签和焦点变化>，以执行 <核心辅助或自动化目的>。服务只在你主动开启 <功能名称> 时运行，并在你关闭后停止。
+
+个人数据边界：<App Name> 不会将 <明确的个人数据范围> 离开设备；如果确实需要上传，请列出字段、接收方 <Named Third Party>、用途和保留期限 <RETENTION_DAYS>。
+
+请选择：
+- 继续：打开系统辅助功能设置。
+- 暂不允许：保持功能关闭，不读取屏幕元素。
 ```
 
 Do not summarize screen reading as “improves your experience”; say what is read, why it is read, and whether it leaves the device.
@@ -118,6 +144,22 @@ Traffic handling:
 - Retention: <RETENTION_DAYS> days, or state “not retained”.
 
 System VPN authorization starts only after you tap Connect; tapping Not now does not start the tunnel.
+```
+
+**简体中文 UI 文案：**
+
+```text
+标题：VPN 连接用于 <核心 VPN 功能>
+
+<App Name> 会通过 <本地或远程> VPN 隧道将 <明确的流量范围，例如用户选择的工作应用流量> 路由到 <Tunnel Endpoint>。连接使用 <Encryption Method> 加密，用于 <核心 VPN 目的>。
+
+流量处理：
+- 会路由：<具体域名、应用或网络范围>
+- 不会路由：<排除范围>
+- 服务方：<Named VPN Provider>
+- 保留：<RETENTION_DAYS> 天，或说明“不保留”。
+
+只有你点击“连接”后才会发起系统 VPN 授权；点击“暂不连接”不会启动隧道。
 ```
 
 ## iOS `Info.plist` permission copy

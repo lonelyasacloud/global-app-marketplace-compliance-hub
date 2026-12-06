@@ -89,6 +89,24 @@ class ScanAppRepoTests(unittest.TestCase):
             "docs/operations/templates/prominent-disclosure-and-permission-modals",
         )
 
+    def test_malformed_ios_plist_uses_fallback_for_vague_description(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            (app / "Info.plist").write_text(
+                "<plist><dict><key>NSCameraUsageDescription</key>"
+                "<string>Need camera</string></dict></plist><truncated>",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        self.assertTrue(
+            any(
+                finding.get("rule_id") == "ios-vague-usage-description"
+                for finding in report["findings"]
+            )
+        )
+
     def test_vague_ios_usage_description_respects_ignore_rule(self):
         with tempfile.TemporaryDirectory() as tmp:
             app = Path(tmp)

@@ -86,6 +86,18 @@ Choose an action:
 按钮：继续 / 暂不允许
 ```
 
+**English UI copy:**
+
+```text
+Title: <Contacts / Photos and videos / Microphone> for <Feature Name>
+
+To complete <specific feature>, <App Name> needs access to <specific data type>. When you take <user-initiated action>, the app reads <specific fields or file type> and sends it to <Named Third Party> for <specific purpose>.
+
+We do not access <explicitly excluded scope>. You can choose Continue to grant access or Not now to keep using features that do not require it.
+
+Buttons: Continue / Not now
+```
+
 如果实际只需选取一张照片或一个联系人，应优先迁移到系统 Picker，不要用广泛读取权限替代窄范围 API。
 
 ## 模板 3：AccessibilityService API
@@ -100,6 +112,20 @@ Choose an action:
 请选择：
 - 继续：打开系统辅助功能设置。
 - 暂不允许：保持功能关闭，不读取屏幕元素。
+```
+
+**English UI copy:**
+
+```text
+Title: Accessibility service for <Core Assistive Feature>
+
+When enabled, <App Name> reads <specific screen elements or actions, such as button labels and focus changes> to perform <core assistive or automation purpose>. It runs only after you turn on <Feature Name> and stops when you turn it off.
+
+Personal-data boundary: <App Name> does not send <explicit personal-data scope> off the device. If upload is required, name the fields, recipient <Named Third Party>, purpose, and retention period <RETENTION_DAYS>.
+
+Choose an action:
+- Continue: Open the system Accessibility settings.
+- Not now: Keep the feature off and do not read screen elements.
 ```
 
 不要用“提升体验”概括屏幕读取范围；必须说明读什么、为什么读以及是否离开设备。
@@ -118,6 +144,22 @@ Choose an action:
 - 保留：<RETENTION_DAYS> 天，或说明“不保留”。
 
 只有你点击“连接”后才会发起系统 VPN 授权；点击“暂不连接”不会启动隧道。
+```
+
+**English UI copy:**
+
+```text
+Title: VPN connection for <Core VPN Function>
+
+<App Name> routes <explicit traffic scope, such as selected work-app traffic> through a <local or remote> VPN tunnel to <Tunnel Endpoint>. The connection uses <Encryption Method> for <core VPN purpose>.
+
+Traffic handling:
+- Routed: <specific domains, apps, or network range>
+- Not routed: <excluded scope>
+- Service provider: <Named VPN Provider>
+- Retention: <RETENTION_DAYS> days, or state “not retained”.
+
+System VPN authorization starts only after you tap Connect; tapping Not now does not start the tunnel.
 ```
 
 ## iOS `Info.plist` 权限文案

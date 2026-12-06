@@ -134,7 +134,7 @@ Buttons: Manage Subscriptions / Continue Deletion / Cancel
 
 页面应公开可访问，不要求先安装应用；显示应用名、开发者名、身份验证方式、完整删除和部分删除选项，以及删除/保留期限。
 
-```markdown
+```text
 # <App Name> — Account and Data Deletion
 
 Developer: <Developer or Organization Name>

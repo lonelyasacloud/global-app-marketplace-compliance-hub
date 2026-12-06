@@ -19,6 +19,9 @@ owner: release
 🌐 **Language:** [简体中文](README.zh-CN.md) · 📍 **Navigate:** [Docs Index](../../README.en-US.md) · [Knowledge-Base Map](../../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../../README.en-US.md)
 <!-- kb-nav-end -->
 
+> [!IMPORTANT]
+> Every copy-pasteable template below is inside a fenced code block so GitHub exposes its one-click **Copy** action. Replace every `<...>` slot with truthful, reviewable facts from the shipped build before submitting. Fabricated credentials, permissions, data flows, or declarations violate developer agreements and can create a new enforcement issue.
+
 ## Route by Scenario
 
 | Scenario | English template pack | 简体中文 |

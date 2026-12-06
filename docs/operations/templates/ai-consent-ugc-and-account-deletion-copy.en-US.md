@@ -134,7 +134,7 @@ Buttons: Manage Subscriptions / Continue Deletion / Cancel
 
 The public page must be reachable without installing the app. Show the app name, developer name, verification method, full and partial deletion options, and deletion/retention periods.
 
-```markdown
+```text
 # <App Name> — Account and Data Deletion
 
 Developer: <Developer or Organization Name>
