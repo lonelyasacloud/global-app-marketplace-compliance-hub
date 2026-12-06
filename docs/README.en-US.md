@@ -29,6 +29,6 @@ Welcome to the compliance knowledge-base documentation root. Every topic is main
 | [apple-app-store/](apple-app-store/README.en-US.md) | Apple App Store 6-domain topic inventory | 28 pairs |
 | [google-play/](google-play/README.en-US.md) | Google Play 7-domain topic inventory | 91 pairs |
 | [shared/](shared/README.en-US.md) | Cross-platform baselines & side-by-side matrices | 11 pairs |
-| [regions/](regions/README.en-US.md) | China mainland, EU, US, and Brazil release maps | 4 pairs |
+| [regions/](regions/README.en-US.md) | China, EU, US (including state age APIs), Japan, South Korea, UK, Southeast Asia, and Brazil release maps | 9 pairs |
 | [operations/](operations/README.md) | [Quick Check](operations/pre-submission/quick-check.en-US.md) · [Deadlines](operations/deadlines/README.en-US.md) · [Digests](operations/digests/README.en-US.md) · [Preflight Skill](operations/preflight-skill/preflight-skill.en-US.md) · [Rejection & Appeals](operations/rejection-and-appeals/README.en-US.md) · [Templates](operations/templates/README.en-US.md) | 6 sets |
 | [governance/](governance/README.md) | [Editorial Policy](governance/source-and-editorial-policy.en-US.md) · [Coverage Matrix](governance/content-coverage-and-gap-matrix.en-US.md) · [Quality Gates](governance/quality-gates-and-automation.en-US.md) · [Release Readiness](governance/release-readiness.en-US.md) | 4 sets |

@@ -213,6 +213,69 @@ owner: platform-google
         errors = watch.validate_watch_config(config, topic_index)
         self.assertEqual(errors, [])
 
+    def test_repo_watch_config_covers_new_market_and_age_signal_sources(self):
+        repo_root = Path(__file__).resolve().parents[1]
+        import json
+
+        config = json.loads((repo_root / "data" / "watch" / "sources.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(config["sources"]), 35)
+        self.assertTrue(
+            {
+                "japan",
+                "korea",
+                "age",
+                "declaredagerange",
+                "age signals",
+                "uk",
+                "indonesia",
+                "vietnam",
+            }.issubset(set(config["rss_keywords"]))
+        )
+
+        sources = {source["id"]: source for source in config["sources"]}
+        expected = {
+            "apple.declared-age-range": {
+                "url": "https://developer.apple.com/documentation/declaredagerange",
+                "platform": "apple",
+                "impacted_topic_ids": {
+                    "regions.us.state-age-assurance-and-apis",
+                    "apple.age-ratings.questionnaire",
+                },
+            },
+            "apple.kr-external-purchase": {
+                "url": "https://developer.apple.com/support/storekit-external-entitlement-kr/",
+                "platform": "apple",
+                "impacted_topic_ids": {
+                    "regions.kr.app-marketplace-release",
+                    "apple.payments.external-purchase",
+                },
+            },
+            "android.play-age-signals": {
+                "url": "https://developer.android.com/google/play/age-signals/overview",
+                "platform": "google-play",
+                "impacted_topic_ids": {
+                    "regions.us.state-age-assurance-and-apis",
+                    "google-play.age-restricted-child-safety",
+                },
+            },
+            "google-play.user-choice-billing": {
+                "url": "https://support.google.com/googleplay/android-developer/answer/13821247?hl=en",
+                "platform": "google-play",
+                "impacted_topic_ids": {
+                    "regions.jp.app-marketplace-release",
+                    "regions.kr.app-marketplace-release",
+                    "shared.payments.billing-matrix",
+                },
+            },
+        }
+        for source_id, contract in expected.items():
+            self.assertIn(source_id, sources)
+            source = sources[source_id]
+            self.assertEqual(source["kind"], "html_fingerprint")
+            self.assertEqual(source["url"], contract["url"])
+            self.assertEqual(source["platform"], contract["platform"])
+            self.assertEqual(set(source["impacted_topic_ids"]), contract["impacted_topic_ids"])
+
 
 if __name__ == "__main__":
     unittest.main()

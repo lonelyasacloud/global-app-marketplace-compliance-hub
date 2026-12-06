@@ -154,6 +154,74 @@ class ScanAppRepoTests(unittest.TestCase):
             )
         )
 
+    def test_age_signals_governance_detects_apple_and_android_tokens(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            ios = app / "ios"
+            ios.mkdir()
+            (ios / "Demo.entitlements").write_text(
+                "<plist><key>com.apple.developer.declared-age-range</key><true/>"
+                "<string>DeclaredAgeRange</string></plist>\n",
+                encoding="utf-8",
+            )
+            android = app / "android"
+            android.mkdir()
+            (android / "build.gradle").write_text(
+                'implementation("com.google.android.play:age-signals:0.0.1")\n'
+                "val manager = AgeSignalsManager.create(context)\n",
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        matches = [
+            finding
+            for finding in report["findings"]
+            if finding.get("rule_id") == "age-signals-api-governance"
+        ]
+        self.assertEqual(len(matches), 1)
+        self.assertEqual(matches[0]["severity"], "CHECK")
+        self.assertEqual(matches[0]["platform"], "shared")
+        self.assertEqual(
+            matches[0]["topic_stem"],
+            "docs/regions/us/state-age-assurance-and-apis",
+        )
+        self.assertIn("declared-age-range", matches[0]["evidence"])
+        self.assertIn("age-signals", matches[0]["evidence"])
+        self.assertIn("ads", matches[0]["detail_en"])
+        self.assertIn("Play Integrity", matches[0]["detail_en"])
+
+    def test_age_signals_governance_respects_ignore_rule(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            app = Path(tmp)
+            (app / "AgeSignals.swift").write_text(
+                "let service = AgeRangeService()\n",
+                encoding="utf-8",
+            )
+            (app / ".compliance-preflight.json").write_text(
+                json.dumps(
+                    {
+                        "ignore_rules": ["age-signals-api-governance"],
+                        "exemption_reason": "Age signals are isolated behind the reviewed platform adapter.",
+                    }
+                ),
+                encoding="utf-8",
+            )
+
+            report = scanner.scan_repository(app)
+
+        self.assertEqual(report["ignored_finding_count"], 1)
+        self.assertEqual(
+            report["ignored_findings"][0]["rule_id"],
+            "age-signals-api-governance",
+        )
+        self.assertFalse(
+            any(
+                finding.get("rule_id") == "age-signals-api-governance"
+                for finding in report["findings"]
+            )
+        )
+
     def test_ios_external_payment_sdk_flags_storefront_payment_review(self):
         with tempfile.TemporaryDirectory() as tmp:
             app = Path(tmp)

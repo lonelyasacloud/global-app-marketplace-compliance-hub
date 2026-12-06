@@ -46,13 +46,17 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 - **Billing, release & appeals:** [Payments, Billing & Subscriptions](../google-play/payments/payments-and-subscriptions.en-US.md) · [Target API Level](../google-play/target-api/target-api-level.en-US.md) · [Testing, Review & Release Workflow](../google-play/publishing/play-release-workflow.en-US.md) · [Enforcement & Appeals](../google-play/enforcement-and-appeals/enforcement-and-appeals.en-US.md)
 - **Action Required & rejection triage:** [Email Triage](../google-play/action-required-email-triage/action-required-email-triage.en-US.md) · [Common Rejection Playbooks](../google-play/common-rejection-playbooks/common-rejection-playbooks.en-US.md)
 
-## 4. Regional Compliance Maps (4 topic pairs)
+## 4. Regional Compliance Maps (9 topic pairs)
 
 👉 **[Open Regional Compliance Map](../regions/README.en-US.md)**
 
 - [Apple China Mainland Distribution: ICP Filing & Community Case Boundary](../regions/china/apple-app-store-release.en-US.md)
 - [European Union (EU / EEA) App Marketplace Release Map](../regions/eu/app-marketplace-release.en-US.md)
-- [United States App Marketplace Release Map](../regions/us/app-marketplace-release.en-US.md)
+- [United States App Marketplace Release Map](../regions/us/app-marketplace-release.en-US.md) · [US State Age Assurance & Age Signal APIs](../regions/us/state-age-assurance-and-apis.en-US.md)
+- [Japan App Marketplace Release Map](../regions/japan/app-marketplace-release.en-US.md)
+- [South Korea App Marketplace Release Map](../regions/south-korea/app-marketplace-release.en-US.md)
+- [UK App Marketplace Release Map](../regions/uk/app-marketplace-release.en-US.md)
+- [Southeast Asia App Marketplace Release Map (Indonesia / Vietnam / Singapore)](../regions/southeast-asia/app-marketplace-release.en-US.md)
 - [Brazil App Marketplace Release Map](../regions/brazil/app-marketplace-release.en-US.md)
 
 ## 5. Governance & Editorial Standards

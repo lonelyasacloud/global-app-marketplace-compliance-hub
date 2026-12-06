@@ -26,7 +26,7 @@ A bilingual, source-backed compliance knowledge base for global mobile app relea
 | **Cross-platform comparison / 双端横向对照** | [跨平台共性控制与对照矩阵](docs/shared/README.zh-CN.md) | [Shared Controls & Matrices](docs/shared/README.en-US.md) |
 | **Apple App Store rules / Apple 专题全集** | [Apple 平台分组地图](docs/apple-app-store/README.zh-CN.md) | [Apple App Store Map](docs/apple-app-store/README.en-US.md) |
 | **Google Play rules / Google Play 专题全集** | [Google Play 7 大领域地图](docs/google-play/README.zh-CN.md) | [Google Play Categorized Map](docs/google-play/README.en-US.md) |
-| **Regional compliance / 重点国家与地区上架** | [地区合规地图（中/欧/美/巴）](docs/regions/README.zh-CN.md) | [Regional Compliance Maps](docs/regions/README.en-US.md) |
+| **Regional compliance / 重点国家与地区上架** | [9 对全球地区与年龄保障地图](docs/regions/README.zh-CN.md) | [9-pair Global Regional & Age-Assurance Maps](docs/regions/README.en-US.md) |
 | **Rejected or restricted / 拒审整改与申诉** | [拒审响应与申诉手册](docs/operations/rejection-and-appeals/README.zh-CN.md) | [Rejection & Appeals Playbook](docs/operations/rejection-and-appeals/README.en-US.md) |
 | **Upcoming changes / 政策生效日与期限** | [政策截止日期与预告](docs/operations/deadlines/README.zh-CN.md) | [Policy Deadlines & Previews](docs/operations/deadlines/README.en-US.md) |
 | **Bi-weekly digest / 双周动态与群通知卡** | [最新双周合规简报（含发群模板）](docs/operations/digests/2026-12-06-biweekly-digest.zh-CN.md) | [Latest Bi-Weekly Digest & Broadcast](docs/operations/digests/2026-12-06-biweekly-digest.en-US.md) |
@@ -47,12 +47,24 @@ A bilingual, source-backed compliance knowledge base for global mobile app relea
 - **Apple `3.1.x`:** [Monetization, paywall, qualification, and anti-circumvention playbook](docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.en-US.md) / [商业化、付费墙与反规避拆解](docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md)。
 - **Five outbound vertical one-pagers / 五大出海垂直赛道：** [AI companions](docs/shared/verticals/ai-companion-and-generative-apps.en-US.md) · [Short drama subscriptions](docs/shared/verticals/short-drama-and-content-subscriptions.en-US.md) · [Voice chat/live social](docs/shared/verticals/voice-chat-live-and-social-tipping.en-US.md) · [Fintech & Crypto/NFT](docs/shared/verticals/fintech-lending-and-crypto.en-US.md) · [VPN & health hardware](docs/shared/verticals/vpn-utility-and-health-hardware.en-US.md) / [中文垂直赛道地图](docs/shared/README.zh-CN.md)。
 
+## 🌏 Global Regional & Age-Assurance Maps / 全球地区与年龄保障地图（9 对）
+
+- **China / 中国大陆:** [中文](docs/regions/china/apple-app-store-release.zh-CN.md) · [English](docs/regions/china/apple-app-store-release.en-US.md)
+- **EU / 欧盟:** [中文](docs/regions/eu/app-marketplace-release.zh-CN.md) · [English](docs/regions/eu/app-marketplace-release.en-US.md)
+- **US storefront / 美国店面:** [中文](docs/regions/us/app-marketplace-release.zh-CN.md) · [English](docs/regions/us/app-marketplace-release.en-US.md)
+- **US state age assurance / 美国州级年龄保障 API:** [中文](docs/regions/us/state-age-assurance-and-apis.zh-CN.md) · [English](docs/regions/us/state-age-assurance-and-apis.en-US.md)
+- **Japan / 日本:** [中文](docs/regions/japan/app-marketplace-release.zh-CN.md) · [English](docs/regions/japan/app-marketplace-release.en-US.md)
+- **South Korea / 韩国:** [中文](docs/regions/south-korea/app-marketplace-release.zh-CN.md) · [English](docs/regions/south-korea/app-marketplace-release.en-US.md)
+- **UK / 英国:** [中文](docs/regions/uk/app-marketplace-release.zh-CN.md) · [English](docs/regions/uk/app-marketplace-release.en-US.md)
+- **Southeast Asia / 东南亚:** [中文](docs/regions/southeast-asia/app-marketplace-release.zh-CN.md) · [English](docs/regions/southeast-asia/app-marketplace-release.en-US.md)
+- **Brazil / 巴西:** [中文](docs/regions/brazil/app-marketplace-release.zh-CN.md) · [English](docs/regions/brazil/app-marketplace-release.en-US.md)
+
 ## 🗂️ Repository Map / 仓库目录结构
 
 - **[docs/apple-app-store/](docs/apple-app-store/)** — App Review Guidelines, Privacy Manifest, Required Reason API, App Privacy Details, ATT, IAP, subscriptions, external purchase, account deletion, children/UGC, age ratings, regional terms, and review workflows.
 - **[docs/google-play/](docs/google-play/)** — Developer Distribution Agreement, Consolidated Policy, User Data, Data Safety, sensitive permissions, Play Billing, EEA/US external links, child safety, Play Console operations, appeals, and historical policy archives.
 - **[docs/shared/](docs/shared/)** — Cross-platform privacy baseline, Privacy Details ↔ Data Safety crosswalk, dual-store account deletion matrix, and billing/external-link comparison.
-- **[docs/regions/](docs/regions/)** — Jurisdictional release maps for China mainland (ICP & community case boundaries), European Union (DMA/EEA), United States, and Brazil.
+- **[docs/regions/](docs/regions/)** — 9 paired regional maps for China mainland, EU, US (including state age APIs), Japan, South Korea, UK, Southeast Asia, and Brazil / 覆盖中国大陆、欧盟、美国（含州级年龄 API）、日本、韩国、英国、东南亚与巴西。
 - **[docs/operations/](docs/operations/)** — Pre-submission release gate, policy deadline rules, and rejection/appeal evidence playbooks.
 - **[docs/governance/](docs/governance/)** — Editorial & source policy, coverage/gap matrix, quality gates, and release readiness checklist.
 - **[data/](data/)** — Source registry ([source-registry.md](data/sources/source-registry.md)), upstream policy watch configuration (`data/watch/`), and historical snapshot inventories.

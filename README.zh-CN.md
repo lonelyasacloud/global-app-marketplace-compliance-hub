@@ -22,7 +22,7 @@
 | 同时发 iOS 与 Android，对比差异 | [跨平台共性控制与双端对照矩阵](docs/shared/README.zh-CN.md) |
 | 查询 Apple App Store 审核与合规规则 | [Apple App Store 分组专题地图](docs/apple-app-store/README.zh-CN.md) |
 | 查询 Google Play 政策、权限与表单 | [Google Play 7 大业务域专题地图](docs/google-play/README.zh-CN.md) |
-| 评估中国大陆、欧盟、美国、巴西上架要求 | [重点国家与地区合规地图](docs/regions/README.zh-CN.md) |
+| 评估中国大陆、欧盟、美国、巴西及新市场上架要求 | [9 对全球地区与年龄保障地图](docs/regions/README.zh-CN.md) |
 | 收到拒审、下架、警告或需要申诉 | [拒审响应与申诉实操指南](docs/operations/rejection-and-appeals/README.zh-CN.md) |
 | 排查即将生效的新规与迁移截止日 | [政策截止日期与未来预告](docs/operations/deadlines/README.zh-CN.md) |
 | 查看近期平台更新并一键复制发产研群 | [双周合规动态简报中心](docs/operations/digests/README.zh-CN.md) · [最新一期（2026-12-06）](docs/operations/digests/2026-12-06-biweekly-digest.zh-CN.md) |
@@ -43,12 +43,18 @@
 - **Apple `3.1.x` 商业化拒审拆解：** [付费墙、IAP、`3.1.3` 资格与反规避边界](docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md)。
 - **五大出海垂直赛道一页通：** [AI 伴侣与生成式应用](docs/shared/verticals/ai-companion-and-generative-apps.zh-CN.md) · [短剧与内容订阅](docs/shared/verticals/short-drama-and-content-subscriptions.zh-CN.md) · [语聊直播与社交打赏](docs/shared/verticals/voice-chat-live-and-social-tipping.zh-CN.md) · [金融借贷与 Crypto/NFT](docs/shared/verticals/fintech-lending-and-crypto.zh-CN.md) · [VPN、网络工具与健康硬件](docs/shared/verticals/vpn-utility-and-health-hardware.zh-CN.md)。
 
+## 🌏 全球地区与年龄保障地图（9 对双语专题）
+
+- [中国大陆](docs/regions/china/apple-app-store-release.zh-CN.md) · [欧盟 / EEA](docs/regions/eu/app-marketplace-release.zh-CN.md) · [美国店面](docs/regions/us/app-marketplace-release.zh-CN.md) · [美国州级年龄验证与 Age Signal API](docs/regions/us/state-age-assurance-and-apis.zh-CN.md)
+- [日本](docs/regions/japan/app-marketplace-release.zh-CN.md) · [韩国](docs/regions/south-korea/app-marketplace-release.zh-CN.md) · [英国](docs/regions/uk/app-marketplace-release.zh-CN.md) · [东南亚（印尼 / 越南 / 新加坡）](docs/regions/southeast-asia/app-marketplace-release.zh-CN.md) · [巴西](docs/regions/brazil/app-marketplace-release.zh-CN.md)
+- 年龄保障专题对照 Apple `DeclaredAgeRange` 与 Google Play `Age Signals`，并将州级法定日期、诉讼/禁令状态、平台接口与隐私边界分开记录；它是工程与发版入口，不是法律意见。
+
 ## 🗂️ 仓库目录导航
 
 - **[docs/apple-app-store/](docs/apple-app-store/README.zh-CN.md)**：覆盖《App 审核指南》摘要、Privacy Manifest、Required Reason API、App 隐私详情、ATT、内购（IAP）、自动续期订阅、外部购买、账号删除、儿童与 UGC、年龄分级、地区店面条款及提审流程。
 - **[docs/google-play/](docs/google-play/README.zh-CN.md)**：按 7 大业务域收录开发者分发协议、合并版政策、用户数据（User Data）、Data Safety、敏感权限、Play 结算与外部链接、未成年人保护、Play Console 账号与提审、违规申诉及历史政策档案。
 - **[docs/shared/](docs/shared/README.zh-CN.md)**：跨平台隐私基线，以及双端隐私申报映射、双端账号删除对比、双端支付与外链合规对比矩阵。
-- **[docs/regions/](docs/regions/README.zh-CN.md)**：中国大陆（ICP 备案官方规则与无备案个案记录隔离）、欧盟（DMA/EEA）、美国、巴西发布合规地图。
+- **[docs/regions/](docs/regions/README.zh-CN.md)**：9 对地区专题覆盖中国大陆、欧盟、美国（含州级年龄 API）、日本、韩国、英国、东南亚（印尼 / 越南 / 新加坡）与巴西。
 - **[docs/operations/](docs/operations/)**：提审前门禁检查、截止日期管理规则、拒审证据包与申诉路径。
 - **[docs/governance/](docs/governance/)**：[来源与编辑政策](docs/governance/source-and-editorial-policy.zh-CN.md)、[内容覆盖与缺口矩阵](docs/governance/content-coverage-and-gap-matrix.zh-CN.md)、[质量门禁与自动化](docs/governance/quality-gates-and-automation.zh-CN.md)、[发布就绪检查](docs/governance/release-readiness.zh-CN.md)。
 - **[data/](data/)**：[来源台账](data/sources/source-registry.md)、上游政策监控配置（`data/watch/`）及快照审计清单。

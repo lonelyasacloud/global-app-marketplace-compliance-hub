@@ -28,7 +28,15 @@
     "large screen",
     "target api",
     "trader",
-    "policy"
+    "policy",
+    "japan",
+    "korea",
+    "age",
+    "declaredagerange",
+    "age signals",
+    "uk",
+    "indonesia",
+    "vietnam"
   ],
   "sources": [
     {
@@ -40,7 +48,12 @@
       "impacted_topic_ids": [
         "apple.news.rss-index",
         "apple.app-review.guidelines-summary",
-        "apple.payments.tax-and-price-updates"
+        "apple.payments.tax-and-price-updates",
+        "regions.jp.app-marketplace-release",
+        "regions.kr.app-marketplace-release",
+        "regions.uk.app-marketplace-release",
+        "regions.sea.app-marketplace-release",
+        "regions.us.state-age-assurance-and-apis"
       ]
     },
     {
@@ -86,7 +99,12 @@
       "impacted_topic_ids": [
         "apple.app-review.guidelines-summary",
         "apple.app-review.review-readiness",
-        "apple.pre-submission.checklist"
+        "apple.pre-submission.checklist",
+        "regions.jp.app-marketplace-release",
+        "regions.kr.app-marketplace-release",
+        "regions.uk.app-marketplace-release",
+        "regions.sea.app-marketplace-release",
+        "regions.us.state-age-assurance-and-apis"
       ]
     },
     {
@@ -185,7 +203,12 @@
       "impacted_topic_ids": [
         "google-play.games-foldables-large-screens",
         "google-play.policy-operations",
-        "navigation.operations-deadlines"
+        "navigation.operations-deadlines",
+        "regions.jp.app-marketplace-release",
+        "regions.kr.app-marketplace-release",
+        "regions.uk.app-marketplace-release",
+        "regions.sea.app-marketplace-release",
+        "regions.us.state-age-assurance-and-apis"
       ]
     },
     {
@@ -209,7 +232,12 @@
       "impacted_topic_ids": [
         "google-play.trader-status-declaration",
         "google-play.play-console-requirements",
-        "navigation.operations-deadlines"
+        "navigation.operations-deadlines",
+        "regions.jp.app-marketplace-release",
+        "regions.kr.app-marketplace-release",
+        "regions.uk.app-marketplace-release",
+        "regions.sea.app-marketplace-release",
+        "regions.us.state-age-assurance-and-apis"
       ]
     },
     {
@@ -221,7 +249,12 @@
       "impacted_topic_ids": [
         "google-play.policy-announcements",
         "google-play.policy-operations",
-        "navigation.operations-deadlines"
+        "navigation.operations-deadlines",
+        "regions.jp.app-marketplace-release",
+        "regions.kr.app-marketplace-release",
+        "regions.uk.app-marketplace-release",
+        "regions.sea.app-marketplace-release",
+        "regions.us.state-age-assurance-and-apis"
       ]
     },
     {
@@ -321,6 +354,51 @@
       "impacted_topic_ids": [
         "google-play.eea-general-conditions",
         "regions.eu.app-marketplace-release"
+      ]
+    },
+    {
+      "id": "apple.declared-age-range",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple DeclaredAgeRange Documentation",
+      "url": "https://developer.apple.com/documentation/declaredagerange",
+      "impacted_topic_ids": [
+        "regions.us.state-age-assurance-and-apis",
+        "apple.age-ratings.questionnaire"
+      ]
+    },
+    {
+      "id": "apple.kr-external-purchase",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple South Korea External Purchase Entitlement",
+      "url": "https://developer.apple.com/support/storekit-external-entitlement-kr/",
+      "impacted_topic_ids": [
+        "regions.kr.app-marketplace-release",
+        "apple.payments.external-purchase"
+      ]
+    },
+    {
+      "id": "android.play-age-signals",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Age Signals API",
+      "url": "https://developer.android.com/google/play/age-signals/overview",
+      "impacted_topic_ids": [
+        "regions.us.state-age-assurance-and-apis",
+        "google-play.age-restricted-child-safety"
+      ]
+    },
+    {
+      "id": "google-play.user-choice-billing",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play User Choice Billing",
+      "url": "https://support.google.com/googleplay/android-developer/answer/13821247?hl=en",
+      "impacted_topic_ids": [
+        "regions.jp.app-marketplace-release",
+        "regions.kr.app-marketplace-release",
+        "shared.payments.billing-matrix"
       ]
     },
     {

@@ -34,6 +34,7 @@ owner: release
 | --- | --- | --- | --- | --- |
 | **2026-12-03**（刚生效） | Apple | 博茨瓦纳、哥伦比亚、埃及、卢旺达、土耳其未设为基准店面的一次性 App/IAP 自动均衡价格更新（自动续期订阅与手动定价不变） | 已过生效日，需在 Pricing and Availability 复盘线上实际价格 | [税务、SaaS 属性与价格更新](../../apple-app-store/payments/tax-and-price-updates.zh-CN.md) |
 | **2027-01-01** | Apple | 新增 `SaaS` 税务属性及相关 4 个税务类别（Software / Training / Dating / Boosting）在美国**加利福尼亚州**开始征收销售和使用税 | 正式公告（`4o5ie73a`），建议元旦前核对税务类别 | [税务、SaaS 属性与价格更新](../../apple-app-store/payments/tax-and-price-updates.zh-CN.md) |
+| **2027-01-01** | 美国监管 / 双端平台 | 加州 **AB 1043（Digital Age Assurance Act）**进入法定生效节点；涉及年龄保障与平台 Age Signal API 的产品应分别核对法条、诉讼/禁令状态和 Apple/Google 当前开发者要求 | `regulatory`：法规节点与平台实施口径可能不同，发布前须复核实时来源 | [美国州级年龄验证与 Age Signal API](../../regions/us/state-age-assurance-and-apis.zh-CN.md) |
 | **2027-01-12** | Apple | 所有 App 须在 App Store Connect 年龄分级问卷补填“共享位置”与“约会与恋爱关系”新描述符 | 正式公告（`yxkh08us`） | [年龄分级值与定义](../../apple-app-store/age-ratings/age-ratings.zh-CN.md) |
 | **2027-01-27** | Google Play | 联系人与精确位置最小范围预览、SMS/通话记录电话验证及地理围栏前台服务变更生效 | 正式政策预览 | [联系人与前台位置](../../google-play/contacts-location-permissions/contacts-location-permissions.zh-CN.md) · [前台服务与地理围栏](../../google-play/foreground-services-and-geofencing/foreground-services-and-geofencing.zh-CN.md) |
 | **2027-02-01** | Google Play | **全球所有活跃开发者账号必须完成 Trader / Non-trader 身份声明**（不在 EEA/UK 分发可报 Non-trader；逾期将阻断更新甚至全球下架） | Play Console 正式帮助页（`answer/17594752`） | [交易者身份声明（Trader Status）](../../google-play/trader-status-declaration/trader-status-declaration.zh-CN.md) |

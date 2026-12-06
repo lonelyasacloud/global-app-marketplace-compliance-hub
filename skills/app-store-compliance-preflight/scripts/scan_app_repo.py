@@ -165,6 +165,14 @@ AI_LLM_PATTERNS = (
     "@anthropic-ai/sdk",
 )
 
+AGE_SIGNAL_API_PATTERNS = (
+    "com.apple.developer.declared-age-range",
+    "DeclaredAgeRange",
+    "AgeRangeService",
+    "com.google.android.play:age-signals",
+    "AgeSignalsManager",
+)
+
 EXTERNAL_PAYMENT_SDK_PATTERNS = (
     "Stripe",
     "StripePaymentSheet",
@@ -826,6 +834,25 @@ def scan_repository(app_root: Path) -> dict[str, Any]:
         for path, text in text_by_path.items()
         if path.suffix.lower() not in {".md", ".rst", ".txt"} and path != ignore_config_path
     }
+    age_signal_matches = _match_inventory(ai_scan_texts, AGE_SIGNAL_API_PATTERNS, app_root)
+    if age_signal_matches:
+        evidence = ", ".join(
+            f"`{item['path']}` ({item['signal']})"
+            for item in age_signal_matches[:8]
+        )
+        findings.append(
+            {
+                "severity": "CHECK",
+                "platform": "shared",
+                "evidence": evidence,
+                "title_zh": "检测到 Apple/Google 年龄信号 API：执行年龄治理与隐私门禁",
+                "title_en": "Apple/Google Age-Signal API Detected: Run Governance & Privacy Gate",
+                "detail_zh": "平台返回的年龄范围只能用于必要的年龄门禁：严禁用于广告、营销、画像或分析；最小化并避免不必要地保留原始年龄验证材料。Android 还须与 Play Integrity API 配对，处理家长批准撤回，并在未成年人数据或安全实践发生重大变化时在 Play Console 声明 Significant Change。",
+                "detail_en": "Use platform age ranges only for the necessary age gate: never repurpose them for advertising (ads), marketing, profiling, or analytics, and minimize or avoid unnecessary retention of raw age-verification artifacts. On Android, pair Age Signals with the Play Integrity API, handle parental approval revocations, and declare Significant Changes in Play Console when minor-data or safety practices materially change.",
+                "topic_stem": "docs/regions/us/state-age-assurance-and-apis",
+                "rule_id": "age-signals-api-governance",
+            }
+        )
     ai_matches = _match_inventory(ai_scan_texts, AI_LLM_PATTERNS, app_root)
     if ai_matches:
         evidence = ", ".join(

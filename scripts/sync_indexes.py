@@ -484,7 +484,7 @@ authority: editorial
 status: current
 kb_checked_at: {CHECKED_DATE}
 review_due: {REVIEW_DUE}
-regions: [EU, US, CN, BR, global]
+regions: [EU, US, CN, BR, JP, KR, UK, SEA, global]
 topics: [regions, storefront, legal, payments, distribution]
 coverage_status: entry-map
 risk: high
@@ -501,7 +501,8 @@ owner: regional
 
 ## 平台侧关联地区规则
 
-- **Apple 店面与欧盟条款：** [Apple 地区条款与店面差异](../apple-app-store/regional/terms-and-storefronts.zh-CN.md) · [Apple 外部购买](../apple-app-store/payments/external-purchase.zh-CN.md)
+- **Apple 店面与地区购买计划：** [地区条款与店面差异](../apple-app-store/regional/terms-and-storefronts.zh-CN.md) · [日本应用商店发布地图](japan/app-marketplace-release.zh-CN.md) · [韩国应用商店发布地图](south-korea/app-marketplace-release.zh-CN.md) · [外部购买](../apple-app-store/payments/external-purchase.zh-CN.md)
+- **Apple 年龄与内容分级：** [年龄分级与问卷](../apple-app-store/age-ratings/age-ratings.zh-CN.md) · [DeclaredAgeRange 年龄信号与美国州级 API](us/state-age-assurance-and-apis.zh-CN.md)
 - **Google Play 地区计划：** [EEA 通用访问条件](../google-play/eea-general-conditions/eea-general-conditions.zh-CN.md) · [美国外部内容链接（ECL）](../google-play/us-external-content-links/us-external-content-links.zh-CN.md) · [特定国家/地区分发要求](../google-play/country-specific-distribution/country-specific-distribution.zh-CN.md)
 """
 
@@ -513,7 +514,7 @@ authority: editorial
 status: current
 kb_checked_at: {CHECKED_DATE}
 review_due: {REVIEW_DUE}
-regions: [EU, US, CN, BR, global]
+regions: [EU, US, CN, BR, JP, KR, UK, SEA, global]
 topics: [regions, storefront, legal, payments, distribution]
 coverage_status: entry-map
 risk: high
@@ -530,8 +531,9 @@ This directory maps jurisdiction-specific regulatory frameworks, storefront term
 
 ## Related Platform Regional Rules
 
-- **Apple Storefronts & EU Terms:** [Apple Regional Terms & Storefronts](../apple-app-store/regional/terms-and-storefronts.en-US.md) · [Apple External Purchase](../apple-app-store/payments/external-purchase.en-US.md)
-- **Google Play Regional Programs:** [EEA General Conditions](../google-play/eea-general-conditions/eea-general-conditions.en-US.md) · [US External Content Links (ECL)](../google-play/us-external-content-links/us-external-content-links.en-US.md) · [Country & Region Distribution](../google-play/country-specific-distribution/country-specific-distribution.en-US.md)
+- **Apple Storefronts & regional purchase programs:** [Regional Terms & Storefronts](../apple-app-store/regional/terms-and-storefronts.en-US.md) · [Japan App Marketplace Release Map](japan/app-marketplace-release.en-US.md) · [South Korea App Marketplace Release Map](south-korea/app-marketplace-release.en-US.md) · [External Purchase](../apple-app-store/payments/external-purchase.en-US.md)
+- **Apple age and content ratings:** [Age Ratings & Questionnaire](../apple-app-store/age-ratings/age-ratings.en-US.md) · [DeclaredAgeRange & US State Age Signal APIs](us/state-age-assurance-and-apis.en-US.md)
+- **Google Play regional programs:** [EEA General Conditions](../google-play/eea-general-conditions/eea-general-conditions.en-US.md) · [US External Content Links (ECL)](../google-play/us-external-content-links/us-external-content-links.en-US.md) · [Country & Region Distribution](../google-play/country-specific-distribution/country-specific-distribution.en-US.md)
 """
 
     reg_compat = f"""# Regions / 重点国家与地区合规地图
@@ -714,7 +716,11 @@ owner: docs-ops
 
 - [中国大陆 Apple 上架：ICP 备案与社区个案边界](../regions/china/apple-app-store-release.zh-CN.md)
 - [欧盟（EU / EEA）应用商店发布地图](../regions/eu/app-marketplace-release.zh-CN.md)
-- [美国应用商店发布地图](../regions/us/app-marketplace-release.zh-CN.md)
+- [美国应用商店发布地图](../regions/us/app-marketplace-release.zh-CN.md) · [美国州级年龄验证与 Age Signal API](../regions/us/state-age-assurance-and-apis.zh-CN.md)
+- [日本应用商店发布地图](../regions/japan/app-marketplace-release.zh-CN.md)
+- [韩国应用商店发布地图](../regions/south-korea/app-marketplace-release.zh-CN.md)
+- [英国应用商店发布地图](../regions/uk/app-marketplace-release.zh-CN.md)
+- [东南亚应用商店发布地图（印尼 / 越南 / 新加坡）](../regions/southeast-asia/app-marketplace-release.zh-CN.md)
 - [巴西应用商店发布地图](../regions/brazil/app-marketplace-release.zh-CN.md)
 
 ## 5. 知识库治理与质量规范
@@ -772,7 +778,11 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 
 - [Apple China Mainland Distribution: ICP Filing & Community Case Boundary](../regions/china/apple-app-store-release.en-US.md)
 - [European Union (EU / EEA) App Marketplace Release Map](../regions/eu/app-marketplace-release.en-US.md)
-- [United States App Marketplace Release Map](../regions/us/app-marketplace-release.en-US.md)
+- [United States App Marketplace Release Map](../regions/us/app-marketplace-release.en-US.md) · [US State Age Assurance & Age Signal APIs](../regions/us/state-age-assurance-and-apis.en-US.md)
+- [Japan App Marketplace Release Map](../regions/japan/app-marketplace-release.en-US.md)
+- [South Korea App Marketplace Release Map](../regions/south-korea/app-marketplace-release.en-US.md)
+- [UK App Marketplace Release Map](../regions/uk/app-marketplace-release.en-US.md)
+- [Southeast Asia App Marketplace Release Map (Indonesia / Vietnam / Singapore)](../regions/southeast-asia/app-marketplace-release.en-US.md)
 - [Brazil App Marketplace Release Map](../regions/brazil/app-marketplace-release.en-US.md)
 
 ## 5. Governance & Editorial Standards
@@ -809,7 +819,7 @@ owner: docs-ops
 | [apple-app-store/](apple-app-store/README.zh-CN.md) | Apple App Store 6 大合规域专题全集 | {apple_count} 对 |
 | [google-play/](google-play/README.zh-CN.md) | Google Play 7 大业务域专题全集 | {google_count} 对 |
 | [shared/](shared/README.zh-CN.md) | 跨平台共性控制与双端横向对照矩阵 | {shared_count} 对 |
-| [regions/](regions/README.zh-CN.md) | 中国大陆、欧盟、美国、巴西上架合规地图 | {reg_count} 对 |
+| [regions/](regions/README.zh-CN.md) | 中国大陆、欧盟、美国（含州级年龄 API）、日本、韩国、英国、东南亚与巴西上架合规地图 | {reg_count} 对 |
 | [operations/](operations/README.md) | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [截止日期](operations/deadlines/README.zh-CN.md) · [双周简报](operations/digests/README.zh-CN.md) · [提审预检 Skill](operations/preflight-skill/preflight-skill.zh-CN.md) · [拒审与申诉](operations/rejection-and-appeals/README.zh-CN.md) · [可复制模板库](operations/templates/README.zh-CN.md) | 6 组 |
 | [governance/](governance/README.md) | [来源与编辑政策](governance/source-and-editorial-policy.zh-CN.md) · [覆盖矩阵](governance/content-coverage-and-gap-matrix.zh-CN.md) · [质量门禁](governance/quality-gates-and-automation.zh-CN.md) · [发布就绪](governance/release-readiness.zh-CN.md) | 4 组 |
 """
@@ -841,7 +851,7 @@ Welcome to the compliance knowledge-base documentation root. Every topic is main
 | [apple-app-store/](apple-app-store/README.en-US.md) | Apple App Store 6-domain topic inventory | {apple_count} pairs |
 | [google-play/](google-play/README.en-US.md) | Google Play 7-domain topic inventory | {google_count} pairs |
 | [shared/](shared/README.en-US.md) | Cross-platform baselines & side-by-side matrices | {shared_count} pairs |
-| [regions/](regions/README.en-US.md) | China mainland, EU, US, and Brazil release maps | {reg_count} pairs |
+| [regions/](regions/README.en-US.md) | China, EU, US (including state age APIs), Japan, South Korea, UK, Southeast Asia, and Brazil release maps | {reg_count} pairs |
 | [operations/](operations/README.md) | [Quick Check](operations/pre-submission/quick-check.en-US.md) · [Deadlines](operations/deadlines/README.en-US.md) · [Digests](operations/digests/README.en-US.md) · [Preflight Skill](operations/preflight-skill/preflight-skill.en-US.md) · [Rejection & Appeals](operations/rejection-and-appeals/README.en-US.md) · [Templates](operations/templates/README.en-US.md) | 6 sets |
 | [governance/](governance/README.md) | [Editorial Policy](governance/source-and-editorial-policy.en-US.md) · [Coverage Matrix](governance/content-coverage-and-gap-matrix.en-US.md) · [Quality Gates](governance/quality-gates-and-automation.en-US.md) · [Release Readiness](governance/release-readiness.en-US.md) | 4 sets |
 """

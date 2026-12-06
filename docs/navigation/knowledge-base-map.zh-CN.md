@@ -46,13 +46,17 @@ owner: docs-ops
 - **商业化、发布与申诉：** [付款、计费与订阅](../google-play/payments/payments-and-subscriptions.zh-CN.md) · [目标 API 级别](../google-play/target-api/target-api-level.zh-CN.md) · [测试、审核与发布流程](../google-play/publishing/play-release-workflow.zh-CN.md) · [执行处置与申诉](../google-play/enforcement-and-appeals/enforcement-and-appeals.zh-CN.md)
 - **Action Required 与拒审排障：** [邮件分流](../google-play/action-required-email-triage/action-required-email-triage.zh-CN.md) · [高频拒审排障](../google-play/common-rejection-playbooks/common-rejection-playbooks.zh-CN.md)
 
-## 4. 重点国家与地区合规（共 4 对专题）
+## 4. 重点国家与地区合规（共 9 对专题）
 
 👉 **[进入地区合规总地图](../regions/README.zh-CN.md)**
 
 - [中国大陆 Apple 上架：ICP 备案与社区个案边界](../regions/china/apple-app-store-release.zh-CN.md)
 - [欧盟（EU / EEA）应用商店发布地图](../regions/eu/app-marketplace-release.zh-CN.md)
-- [美国应用商店发布地图](../regions/us/app-marketplace-release.zh-CN.md)
+- [美国应用商店发布地图](../regions/us/app-marketplace-release.zh-CN.md) · [美国州级年龄验证与 Age Signal API](../regions/us/state-age-assurance-and-apis.zh-CN.md)
+- [日本应用商店发布地图](../regions/japan/app-marketplace-release.zh-CN.md)
+- [韩国应用商店发布地图](../regions/south-korea/app-marketplace-release.zh-CN.md)
+- [英国应用商店发布地图](../regions/uk/app-marketplace-release.zh-CN.md)
+- [东南亚应用商店发布地图（印尼 / 越南 / 新加坡）](../regions/southeast-asia/app-marketplace-release.zh-CN.md)
 - [巴西应用商店发布地图](../regions/brazil/app-marketplace-release.zh-CN.md)
 
 ## 5. 知识库治理与质量规范

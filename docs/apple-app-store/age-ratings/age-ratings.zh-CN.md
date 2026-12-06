@@ -1,5 +1,5 @@
 ---
-id: apple.age-ratings.values-and-definitions
+id: apple.age-ratings.questionnaire
 platform: apple
 language: zh-CN
 authority: operational

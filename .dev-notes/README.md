@@ -16,3 +16,5 @@ This directory archives historical architecture designs and implementation plans
 - [2026-12-06 Tier-2 Templates Agent Handoff Plan](plans/2026-12-06-tier2-templates-agent-handoff-plan.md)
 - [2026-12-06 Tier-2 (B+C) High-Risk Verticals & Apple 3.1.x Design](specs/2026-12-06-tier2-bc-verticals-and-3-1-x-design.md)
 - [2026-12-06 Tier-2 (B+C) Agent Handoff Plan](plans/2026-12-06-tier2-bc-agent-handoff-plan.md)
+- [2026-12-06 Tier-2 (A — Finale) Global Growth Markets & Age-Signal APIs Design](specs/2026-12-06-tier2-a-new-markets-and-age-signals-design.md)
+- [2026-12-06 Tier-2 (A — Finale) Agent Handoff Plan](plans/2026-12-06-tier2-a-agent-handoff-plan.md)

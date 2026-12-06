@@ -22,7 +22,7 @@ A source-backed, bilingual compliance knowledge base for global mobile app relea
 | Compare iOS & Android obligations side by side | [Shared Controls & Cross-Platform Matrices](docs/shared/README.en-US.md) |
 | Look up Apple App Store review & privacy rules | [Apple App Store Categorized Map](docs/apple-app-store/README.en-US.md) |
 | Look up Google Play policies, permissions & Console rules | [Google Play 7-Domain Categorized Map](docs/google-play/README.en-US.md) |
-| Check regional rules (China mainland, EU, US, Brazil) | [Regional Compliance Maps](docs/regions/README.en-US.md) |
+| Check regional rules (China, EU, US, Brazil, and new growth markets) | [9-pair Global Regional & Age-Assurance Maps](docs/regions/README.en-US.md) |
 | Respond to an app rejection, warning, or enforcement | [Rejection & Appeals Playbook](docs/operations/rejection-and-appeals/README.en-US.md) |
 | Track upcoming effective dates and migration windows | [Policy Deadlines & Previews](docs/operations/deadlines/README.en-US.md) |
 | Share bi-weekly policy updates with product & eng | [Bi-Weekly Compliance Digests](docs/operations/digests/README.en-US.md) · [Latest Issue (2026-12-06)](docs/operations/digests/2026-12-06-biweekly-digest.en-US.md) |
@@ -43,12 +43,18 @@ A source-backed, bilingual compliance knowledge base for global mobile app relea
 - **Apple `3.1.x` monetization rejection playbook:** [Paywalls, IAP, `3.1.3` qualification, and anti-circumvention boundaries](docs/apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.en-US.md).
 - **Five outbound vertical one-pagers:** [AI companions & generative apps](docs/shared/verticals/ai-companion-and-generative-apps.en-US.md) · [Short drama & content subscriptions](docs/shared/verticals/short-drama-and-content-subscriptions.en-US.md) · [Voice chat, live social & tipping](docs/shared/verticals/voice-chat-live-and-social-tipping.en-US.md) · [Fintech lending & Crypto/NFT](docs/shared/verticals/fintech-lending-and-crypto.en-US.md) · [VPN, network utilities & health hardware](docs/shared/verticals/vpn-utility-and-health-hardware.en-US.md).
 
+## 🌏 Global Regional & Age-Assurance Maps (9 Bilingual Pairs)
+
+- [China mainland](docs/regions/china/apple-app-store-release.en-US.md) · [European Union / EEA](docs/regions/eu/app-marketplace-release.en-US.md) · [US storefront](docs/regions/us/app-marketplace-release.en-US.md) · [US State Age Assurance & Age Signal APIs](docs/regions/us/state-age-assurance-and-apis.en-US.md)
+- [Japan](docs/regions/japan/app-marketplace-release.en-US.md) · [South Korea](docs/regions/south-korea/app-marketplace-release.en-US.md) · [United Kingdom](docs/regions/uk/app-marketplace-release.en-US.md) · [Southeast Asia (Indonesia / Vietnam / Singapore)](docs/regions/southeast-asia/app-marketplace-release.en-US.md) · [Brazil](docs/regions/brazil/app-marketplace-release.en-US.md)
+- The age-assurance map separates Apple `DeclaredAgeRange` and Google Play `Age Signals` implementation, statutory dates, litigation/injunction posture, platform API obligations, and privacy boundaries. It is an engineering and release-planning entry point, not legal advice.
+
 ## 🗂️ Repository Directory Guide
 
 - **[docs/apple-app-store/](docs/apple-app-store/README.en-US.md)** — App Review Guidelines summary, Privacy Manifest, Required Reason API, App Privacy Details, ATT, In-App Purchase, auto-renewable subscriptions, external purchase, account deletion, children/UGC, age ratings, regional terms, and submission workflows.
 - **[docs/google-play/](docs/google-play/README.en-US.md)** — Organized into 7 domains covering the Developer Distribution Agreement, Consolidated Policy, User Data, Data Safety, sensitive permissions, Play Billing & external links, child safety & Families, Play Console & publishing, appeals, and historical policy archives.
 - **[docs/shared/](docs/shared/README.en-US.md)** — Cross-platform privacy baseline plus side-by-side crosswalks for Privacy Details ↔ Data Safety, dual-store account deletion, and billing/external-purchase rules.
-- **[docs/regions/](docs/regions/README.en-US.md)** — Jurisdictional release maps for China mainland (keeping official ICP rules separate from community-recorded case paths), the European Union, the United States, and Brazil.
+- **[docs/regions/](docs/regions/README.en-US.md)** — 9 paired regional topics covering China mainland, the EU, the US (including state age APIs), Japan, South Korea, the UK, Southeast Asia (Indonesia / Vietnam / Singapore), and Brazil.
 - **[docs/operations/](docs/operations/)** — Pre-submission release gate, policy deadline governance, and rejection/appeal response workflows.
 - **[docs/governance/](docs/governance/)** — [Source & Editorial Policy](docs/governance/source-and-editorial-policy.en-US.md), [Coverage & Gap Matrix](docs/governance/content-coverage-and-gap-matrix.en-US.md), [Quality Gates & Automation](docs/governance/quality-gates-and-automation.en-US.md), and [Release Readiness](docs/governance/release-readiness.en-US.md).
 - **[data/](data/)** — Human-readable [Source Registry](data/sources/source-registry.md), upstream policy watch definitions (`data/watch/`), and baseline snapshot inventories.

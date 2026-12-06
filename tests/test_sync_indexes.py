@@ -199,6 +199,77 @@ class SyncIndexesTests(unittest.TestCase):
             self.assertIn("Cross-platform matrices (1 pairs)", root_map_en)
             self.assertIn("High-risk outbound vertical playbooks (1 pairs)", root_map_en)
 
+    def test_regions_map_lists_nine_markets_and_age_assurance(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            docs = repo / "docs"
+            for name in ["README.zh-CN.md", "README.en-US.md", "README.md"]:
+                (repo / name).write_text("# Home\n", encoding="utf-8")
+
+            regional_pairs = [
+                ("eu", "eu-release", "reg.eu"),
+                ("us", "app-marketplace-release", "reg.us"),
+                ("us", "state-age-assurance-and-apis", "reg.us.age"),
+                ("china", "app-marketplace-release", "reg.cn"),
+                ("brazil", "app-marketplace-release", "reg.br"),
+                ("japan", "app-marketplace-release", "reg.jp"),
+                ("south-korea", "app-marketplace-release", "reg.kr"),
+                ("uk", "app-marketplace-release", "reg.uk"),
+                ("southeast-asia", "app-marketplace-release", "reg.sea"),
+            ]
+            for folder, name, topic_id in regional_pairs:
+                _stub_pair(docs / "regions" / folder, name, topic_id, "regional")
+            for section in [
+                "apple-app-store",
+                "google-play",
+                "shared",
+                "operations/deadlines",
+                "operations/rejection-and-appeals",
+                "operations/pre-submission",
+                "operations/templates",
+                "governance",
+                "navigation",
+            ]:
+                (docs / section).mkdir(parents=True, exist_ok=True)
+
+            stats = sync_indexes.sync_all(docs, repo)
+
+            self.assertEqual(stats["regional_pairs"], 9)
+            region_map = (docs / "regions" / "README.zh-CN.md").read_text(encoding="utf-8")
+            self.assertIn("regions: [EU, US, CN, BR, JP, KR, UK, SEA, global]", region_map)
+            self.assertIn("app-marketplace-release.zh-CN.md", region_map)
+            self.assertIn("state-age-assurance-and-apis.zh-CN.md", region_map)
+            self.assertIn("DeclaredAgeRange", region_map)
+
+            root_map = (docs / "navigation" / "knowledge-base-map.zh-CN.md").read_text(
+                encoding="utf-8"
+            )
+            for expected in [
+                "日本应用商店发布地图",
+                "韩国应用商店发布地图",
+                "英国应用商店发布地图",
+                "东南亚应用商店发布地图",
+                "美国州级年龄验证与 Age Signal API",
+            ]:
+                self.assertIn(expected, root_map)
+
+            root_map_en = (docs / "navigation" / "knowledge-base-map.en-US.md").read_text(
+                encoding="utf-8"
+            )
+            for expected in [
+                "Japan App Marketplace Release Map",
+                "South Korea App Marketplace Release Map",
+                "UK App Marketplace Release Map",
+                "Southeast Asia App Marketplace Release Map",
+                "US State Age Assurance & Age Signal APIs",
+            ]:
+                self.assertIn(expected, root_map_en)
+
+            docs_zh = (docs / "README.zh-CN.md").read_text(encoding="utf-8")
+            docs_en = (docs / "README.en-US.md").read_text(encoding="utf-8")
+            self.assertIn("中国大陆、欧盟、美国（含州级年龄 API）、日本、韩国、英国、东南亚与巴西", docs_zh)
+            self.assertIn("China, EU, US (including state age APIs), Japan, South Korea, UK, Southeast Asia, and Brazil", docs_en)
+
 
 if __name__ == "__main__":
     unittest.main()

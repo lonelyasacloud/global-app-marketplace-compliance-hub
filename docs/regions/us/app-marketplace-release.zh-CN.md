@@ -37,6 +37,7 @@ owner: regional
 
 - **Google Play：** Google 面向美国用户的政策更新说明外部可用性/价格沟通、外部内容链接、替代计费、美国第三方应用商店、报告和服务费。外部内容链接计划只针对美国及其属地用户；当前公告显示报告和付款节点为 2027-02-01。
 - **Apple：** 当前 App Review Guidelines 对美国店面的部分按钮、外链、行动号召和购买方式有单独处理。具体规则取决于商品、entitlement、App 类别和当前协议。
+- **年龄保障与 API：** [美国州级年龄验证与 Apple DeclaredAgeRange / Google Play Age Signals 对照](state-age-assurance-and-apis.zh-CN.md)集中记录州级法定日期、诉讼/禁令状态与双端工程边界。
 
 ## 发布决策记录
 

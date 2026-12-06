@@ -44,6 +44,7 @@ Record likely child/adolescent access, age-sensitive features, age assurance, pa
 - Apple: review age-rating values, Kids Category, privacy, UGC, and regional App Store metadata/availability.
 - Google Play: review Families/child-safety, User Data, content ratings, age-restricted content, and country distribution requirements.
 - Regulatory: review ANPD guidance and the official text of Law 15.211/2025; do not rely on a news summary alone.
+- Age-assurance crosswalk: use the [US State Age Assurance & Apple DeclaredAgeRange / Google Play Age Signals map](../us/state-age-assurance-and-apis.en-US.md) as a cross-platform engineering reference for Brazil’s ECA Digital work; do not treat US state law as a Brazilian legal conclusion.
 
 ## High-risk checks
 

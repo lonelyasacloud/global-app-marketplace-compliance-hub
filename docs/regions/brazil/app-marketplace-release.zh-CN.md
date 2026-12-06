@@ -45,6 +45,7 @@ owner: regional
 - Apple：复核年龄分级值、Kids Category、隐私、UGC 和地区 App Store 元数据/可用性。
 - Google Play：复核 Families/儿童安全、用户数据、内容分级、年龄限制内容和国家分发要求。
 - 监管：阅读 ANPD 指南和 15.211/2025 号法律正式文本，不能只依赖新闻摘要。
+- 年龄保障对照：[美国州级年龄验证与 Apple DeclaredAgeRange / Google Play Age Signals](../us/state-age-assurance-and-apis.zh-CN.md)可作为巴西 ECA Digital 与双端 Age Signal 工程交叉核对入口；不能将美国州法直接当作巴西法律结论。
 
 ## 高风险检查
 
