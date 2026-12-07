@@ -4,8 +4,8 @@ platform: shared
 language: en-US
 authority: editorial
 status: current
-kb_checked_at: 2026-12-05
-review_due: 2027-01-05
+kb_checked_at: 2026-12-07
+review_due: 2027-03-07
 regions: [global]
 topics: [coverage, gaps, risk, ownership]
 coverage_status: governance-doc
@@ -28,13 +28,14 @@ Every reader-facing compliance topic, cross-platform matrix, regional map, and g
 
 ## Covered Core Domains
 
-- **Apple App Store core & high-risk capabilities:** App Review Guidelines summary, Privacy Manifest, Required Reason API, App Privacy Details, ATT, In-App Purchase, auto-renewable subscriptions, external purchase, account deletion, children/UGC, age ratings, regional terms, submission checklist, and review workflow.
-- **Google Play 7-domain inventory:** Developer Distribution Agreement, Consolidated Policy, User Data, Data Safety, sensitive permissions family, Play Billing & external links, child safety & Families, Play Console & release workflows, appeals, and policy archives.
-- **Cross-platform comparison matrices (`docs/shared/`):** Privacy baseline, App Privacy Details ↔ Data Safety crosswalk, dual-store account deletion comparison, and dual-store billing/external-purchase comparison.
-- **Regional release maps (`docs/regions/`):** China mainland (separating official Apple ICP rules from community case paths), European Union (DMA/EEA), United States, and Brazil.
+- **Apple App Store six-domain coverage and rejection playbooks:** Review and release quality, privacy/ATT, monetization and subscriptions, children/age/UGC, regional storefronts, and operations; with completed `2.1/2.5.19`, `3.1.x`, `4.2/4.3`, `4.8`, and `1.2/5.1.2(i)` rejection deep dives.
+- **Google Play seven-domain coverage and rejection triage:** Developer Distribution Agreement, Consolidated Policy, User Data/Data Safety, sensitive permissions, billing/external links, account and release operations, and regional/child safety; including the five-path `Action Required` email triage and common rejection playbooks.
+- **Cross-platform matrices and verticals (`docs/shared/`):** Six paired horizontal comparison matrices covering privacy, account deletion, billing/external links, third-party SDKs, AIGC/UGC and related governance, plus five high-risk outbound vertical one-pagers.
+- **Global market and age-signal maps (`docs/regions/`):** Nine paired topics covering mainland China, the EU, the United States, Brazil, Japan, South Korea, the UK, Southeast Asia, and U.S. state age assurance with the dual-store Age Signal API comparison.
+- **Operations and delivery assets (`docs/operations/`):** A copy-ready template library, repository preflight skill, biweekly digest/Webhook loop, and local zero-idle-token Radar gate.
 
 ## Ongoing Expansion Priorities
 
-1. **Rolling live refresh of snapshot topics:** Refresh older snapshot-dated pages as prioritized by `review_due` queues and `watch_upstream.py` change signals.
-2. **Focused Apple rejection playbooks:** Add standalone deep dives for Guideline 4.2 (minimum functionality), 4.8 (login services / Sign in with Apple), and generative AI moderation.
-3. **Additional regional storefronts:** Expand beyond CN/EU/US/BR into UK Age Appropriate Design, Japan, South Korea, and Southeast Asia as needed.
+1. **Snapshot freshness:** Roll snapshot topics through their `review_due` dates and refresh evidence-backed summaries on a continuous queue.
+2. **Emerging-market expansion:** Add Middle East, India, and additional Latin American markets as product and regulatory needs arise.
+3. **Scanner evolution:** Continue iterating preflight rules, exemptions, and evidence boundaries as new platform requirements land.

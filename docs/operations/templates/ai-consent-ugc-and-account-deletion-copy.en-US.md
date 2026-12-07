@@ -166,7 +166,7 @@ Submit request: <PUBLIC_DELETION_REQUEST_URL>
 Support: <PUBLIC_SUPPORT_EMAIL>
 ```
 
-## ❌ Instant-Rejection Anti-Patterns / 高频踩坑反例
+## ❌ Instant-Rejection Anti-Patterns
 
 ```text
 WRONG: "We may share your data with AI partners" in a Privacy Policy, with no provider, fields, purpose, or consent button.

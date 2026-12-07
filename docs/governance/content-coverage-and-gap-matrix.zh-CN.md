@@ -4,8 +4,8 @@ platform: shared
 language: zh-CN
 authority: editorial
 status: current
-kb_checked_at: 2026-12-05
-review_due: 2027-01-05
+kb_checked_at: 2026-12-07
+review_due: 2027-03-07
 regions: [global]
 topics: [coverage, gaps, risk, ownership]
 coverage_status: governance-doc
@@ -28,13 +28,14 @@ owner: docs-ops
 
 ## 已完成的核心覆盖
 
-- **Apple App Store 核心与高风险专题**：覆盖审核指南总纲、Privacy Manifest、Required Reason API、App Privacy Details、ATT、内购（IAP）、自动续期订阅、外部购买、账户删除、儿童与 UGC、年龄分级、地区条款、提审清单与审核流程。
-- **Google Play 7 大业务域专题**：覆盖开发者分发协议、合并版政策、User Data、Data Safety、敏感权限家族、Play 结算与外部链接、儿童安全与 Families、Play Console 账号与发布、申诉及历史政策档案。
-- **跨平台横向对照矩阵（`docs/shared/`）**：覆盖跨平台隐私基线、App Privacy Details ↔ Data Safety 映射、双端账户删除差异对照、双端内购与外链合规对照。
-- **重点地区上架地图（`docs/regions/`）**：覆盖中国大陆（Apple ICP 要求与社区个案边界）、欧盟（DMA/EEA）、美国与巴西入口地图。
+- **Apple App Store 6 大域与高频拒审拆解**：覆盖审核指南、隐私与 ATT、商业化与订阅、儿童/年龄与 UGC、地区与店面、发布质量与运营；已完成 `2.1/2.5.19`、`3.1.x`、`4.2/4.3`、`4.8`、`1.2/5.1.2(i)` 拒审剧本。
+- **Google Play 7 大业务域与拒审排障**：覆盖开发者分发协议、合并版政策、User Data/Data Safety、敏感权限、结算与外部链接、账号与发布、地区与儿童安全；已补齐 `Action Required` 五链路邮件分流与常见拒审剧本。
+- **跨平台横向对照矩阵与垂直赛道（`docs/shared/`）**：已完成 6 对横向矩阵（隐私、账号删除、计费外链、第三方 SDK、AIGC/UGC 等）与 5 大高风险出海垂直赛道一页通。
+- **全球重点市场与年龄信号地图（`docs/regions/`）**：已完成 9 对地区专题，覆盖中国大陆、欧盟、美国、巴西、日本、韩国、英国、东南亚，以及美国州级年龄保障与双端 Age Signal API 对照。
+- **运营与交付资产（`docs/operations/`）**：已完成可复制模板库、代码仓预检 Skill、双周简报与 Webhook、本地 Radar 零空跑门控等自动化闭环。
 
 ## 后续持续演进重点
 
 1. **快照专题滚动刷新**：按 `review_due` 队列与 `watch_upstream.py` 监控信号，分批将早期快照专题刷新至最新线上核验状态。
-2. **Apple 高频拒审细分增补**：按业务需求继续拆细 Guideline 4.2（最低功能）、4.8（第三方登录/Sign in with Apple）与生成式 AI 专项审核案例。
-3. **新兴出海市场扩展**：在现有中/欧/美/巴基础上，按需扩展英国（AADC 儿童设计规范）、日韩及东南亚重点市场地图。
+2. **新兴市场按需扩展**：在现有全球地图基础上，按业务与监管变化扩展中东、印度及拉美其他国家专题。
+3. **预检规则持续迭代**：跟随 Apple、Google Play 与地区新规持续补充扫描器规则、豁免配置和证据边界。

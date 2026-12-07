@@ -186,7 +186,7 @@ Narration script / 旁白脚本
 00:75–00:90 — I stop the session. The video is an unedited or lightly edited review recording, with English captions, and the review link is <UNLISTED_DEMO_VIDEO_URL>.
 ```
 
-## ❌ Instant-Rejection Anti-Patterns / 高频踩坑反例
+## ❌ Instant-Rejection Anti-Patterns
 
 ```text
 WRONG: "Please review the app normally; all features are easy to find."

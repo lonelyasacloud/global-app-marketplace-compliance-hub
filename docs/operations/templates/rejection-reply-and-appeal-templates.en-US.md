@@ -159,7 +159,7 @@ We reviewed <related apps, users, permissions, and payment profile> and found <t
 Please review the attached evidence and restore <app or account scope> if the policy record confirms compliance. We will respond through the official Console or appeal channel and can provide additional logs without exposing user data.
 ```
 
-## ❌ Instant-Rejection Anti-Patterns / 高频踩坑反例
+## ❌ Instant-Rejection Anti-Patterns
 
 ```text
 WRONG: "The reviewer is wrong and must approve this immediately."

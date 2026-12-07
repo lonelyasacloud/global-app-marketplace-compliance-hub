@@ -206,7 +206,7 @@ These are concrete examples to adapt to the real feature. In XML, `&lt;...&gt;` 
 <string>允许跟踪以衡量&lt;App Name&gt;在其他公司应用中的推广效果；拒绝不会影响核心功能。</string>
 ```
 
-## ❌ Instant-Rejection Anti-Patterns / 高频踩坑反例
+## ❌ Instant-Rejection Anti-Patterns
 
 ```text
 WRONG: "App needs camera"

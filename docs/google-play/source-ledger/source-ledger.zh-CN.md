@@ -30,7 +30,7 @@ owner: platform-google
 
 ## 本页记录什么
 
-本页是只读对照 `/Users/xuzhujie/Documents/MyProjects/GooglePlay/knowledge` 与 `docs/google-play` 的仓库级摘要，记录证据边界和迁移决策；不复制参考 vault、生成 HTML、CSV 审计文件、ZIP 快照、Obsidian 状态或私密材料。
+本页是只读对照本地只读参考知识库快照与 `docs/google-play` 的仓库级摘要，记录证据边界和迁移决策；不复制参考 vault、生成 HTML、CSV 审计文件、ZIP 快照、Obsidian 状态或私密材料。
 
 对照于 2026-12-05 完成。当前 Google 专题集合有 85 对双语主题；参考目录有 85 对主题，另有来源台账和政策索引辅助文件。
 

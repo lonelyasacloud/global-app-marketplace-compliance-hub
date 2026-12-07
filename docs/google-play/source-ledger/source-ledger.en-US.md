@@ -29,7 +29,7 @@ owner: platform-google
 
 ## What this page records
 
-This is a repository-level comparison between the read-only reference directory `/Users/xuzhujie/Documents/MyProjects/GooglePlay/knowledge` and `docs/google-play`. It records evidence boundaries and migration decisions; it does not copy the reference vault, generated HTML, CSV audits, ZIP snapshots, Obsidian state, or private materials.
+This is a repository-level comparison between the local read-only reference knowledge snapshot and `docs/google-play`. It records evidence boundaries and migration decisions; it does not copy the reference vault, generated HTML, CSV audits, ZIP snapshots, Obsidian state, or private materials.
 
 The comparison was completed on 2026-12-05. The current Google topic set has 85 bilingual topic pairs. The reference directory has 85 topic pairs plus auxiliary source-ledger and policy-index files.
 
