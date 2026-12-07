@@ -125,7 +125,7 @@ Play 禁止不符合 allowlisting 资格的应用绕过系统电源管理；Andr
 | [AccessibilityService policy](https://support.google.com/googleplay/android-developer/answer/10964491?hl=en) | 与 `FLAG_SECURE` 例外相关；已有独立全文审计。无障碍工具仍不得把受保护内容传输、保存或缓存到设备外。 |
 | [Android security features](https://source.android.com/docs/security/features) | Android 安全架构背景资料；已打开，属于技术背景而非独立 Play 审批/豁免。 |
 | [On-device Android container apps and `REQUIRE_SECURE_ENV`](https://support.google.com/googleplay/android-developer/answer/13609005?hl=en) | Play FAQ 已完整打开：定义容器、标志用途、企业工作资料排除项、无技术强制拦截及容器运营方必须检查并尊重标志。FAQ 的 32 项帮助侧栏不属于本政策正文闭包。 |
-| [Play Console FGS 声明短链](https://goo.gle/play-permission-decl-form) → [权限声明帮助 answer/9214102](https://support.google.com/googleplay/android-developer/answer/9214102?hl=en) | 现行合并政策把 FGS 申报作为 Android 14+ 开发者的 Console 步骤；该短链指向通用权限声明帮助，实际 FGS 表单字段与资格仍须按对应应用的 Console 流程核验。详见前台服务专题（[前台服务与地理围栏迁移](../foreground-services-and-geofencing/foreground-services-and-geofencing.zh-CN.md)）。 | 短链返回 Internal Error，但错误响应暴露了规范目标；`answer/9214102` 已单独打开。账号内真实表单未读取，未推断字段。 |
+| [Play Console FGS 声明短链](https://goo.gle/play-permission-decl-form) → [权限声明帮助 answer/9214102](https://support.google.com/googleplay/android-developer/answer/9214102?hl=en) | 现行合并政策把 FGS 申报作为 Android 14+ 开发者的 Console 步骤；该短链指向通用权限声明帮助，实际 FGS 表单字段与资格仍须按对应应用的 Console 流程核验。详见前台服务专题（[前台服务与地理围栏迁移](../foreground-services-and-geofencing/foreground-services-and-geofencing.zh-CN.md)）。；核验状态：短链返回 Internal Error，但错误响应暴露了规范目标；`answer/9214102` 已单独打开。账号内真实表单未读取，未推断字段。 |
 
 ## 相关政策导航（页面底部侧栏）
 

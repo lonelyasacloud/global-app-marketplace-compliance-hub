@@ -34,6 +34,82 @@ LANGUAGE_SUFFIXES = kb_core.LANGUAGE_SUFFIXES
 
 REPO_SELF_PREFIX = "https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub"
 MARKDOWN_LINK_RE = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
+GFM_SEPARATOR_CELL_RE = re.compile(r"^:?-{3,}:?$")
+
+
+def _split_gfm_table_cells(line: str) -> list[str]:
+    """Split a GFM table row while ignoring literal pipes in code or escapes."""
+    cells: list[str] = []
+    start = 0
+    code_ticks = 0
+    index = 0
+    while index < len(line):
+        char = line[index]
+        if char == "`":
+            end = index
+            while end < len(line) and line[end] == "`":
+                end += 1
+            run_length = end - index
+            if code_ticks == 0:
+                code_ticks = run_length
+            elif run_length == code_ticks:
+                code_ticks = 0
+            index = end
+            continue
+        if char == "|" and code_ticks == 0:
+            backslashes = 0
+            escape_index = index - 1
+            while escape_index >= 0 and line[escape_index] == "\\":
+                backslashes += 1
+                escape_index -= 1
+            if backslashes % 2 == 0:
+                cells.append(line[start:index])
+                start = index + 1
+        index += 1
+    cells.append(line[start:])
+    if cells and not cells[0].strip():
+        cells.pop(0)
+    if cells and not cells[-1].strip():
+        cells.pop()
+    return cells
+
+
+def _is_gfm_separator_row(line: str) -> bool:
+    cells = _split_gfm_table_cells(line)
+    return len(cells) >= 2 and all(GFM_SEPARATOR_CELL_RE.fullmatch(cell.strip()) for cell in cells)
+
+
+def _validate_gfm_tables(path: Path, text: str) -> list[str]:
+    """Check GFM table separator/data rows against each table header width."""
+    _, body = kb_core.split_front_matter(text)
+    clean_body = kb_core.strip_fenced_code(body)
+    lines = clean_body.splitlines()
+    errors: list[str] = []
+    index = 0
+    while index + 1 < len(lines):
+        header_cells = _split_gfm_table_cells(lines[index])
+        separator = lines[index + 1]
+        if len(header_cells) < 2 or not _is_gfm_separator_row(separator):
+            index += 1
+            continue
+        expected = len(header_cells)
+        separator_count = len(_split_gfm_table_cells(separator))
+        if separator_count != expected:
+            errors.append(
+                f"{path}: GFM table separator row at body line {index + 2} has "
+                f"{separator_count} columns; expected {expected}"
+            )
+        row_index = index + 2
+        while row_index < len(lines) and lines[row_index].strip() and "|" in lines[row_index]:
+            actual = len(_split_gfm_table_cells(lines[row_index]))
+            if actual != expected:
+                errors.append(
+                    f"{path}: GFM table data row at body line {row_index + 1} has "
+                    f"{actual} columns; expected {expected}"
+                )
+            row_index += 1
+        index = row_index
+    return errors
 
 
 def parse_front_matter(text: str) -> dict[str, str]:
@@ -49,6 +125,7 @@ def validate_page(
 ) -> tuple[list[str], dict[str, Any]]:
     errors: list[str] = []
     text = path.read_text(encoding="utf-8")
+    errors.extend(_validate_gfm_tables(path, text))
     structured = kb_core.parse_front_matter_structured(text)
     metadata = kb_core.parse_front_matter_scalars(text)
 

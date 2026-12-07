@@ -140,6 +140,43 @@ class ValidateKnowledgeBaseTests(unittest.TestCase):
         self.assertTrue(any("missing in-page language switch link" in err for err in errors))
         self.assertTrue(any("orphan localized page" in err for err in errors))
 
+    def test_gfm_table_column_mismatch_is_reported_for_data_and_separator_rows(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            body = """
+| Name | Evidence |
+| --- | --- | --- |
+| alpha | first | extra |
+"""
+            (root / "topic.en-US.md").write_text(page("en-US", extra_body=body), encoding="utf-8")
+            (root / "topic.zh-CN.md").write_text(page("zh-CN", extra_body=body), encoding="utf-8")
+
+            errors = validate_kb.validate_docs(root)
+
+        self.assertTrue(any("GFM table" in error and "separator" in error for error in errors))
+        self.assertTrue(any("GFM table" in error and "data" in error for error in errors))
+
+    def test_gfm_table_column_check_ignores_fences_inline_code_and_escaped_pipes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            body = r"""
+| Name | Evidence |
+| --- | --- |
+| alpha | Inline `a|b` and escaped a\|b |
+
+```markdown
+| ignored | fenced |
+| --- | --- | --- |
+| ignored | row | extra |
+```
+"""
+            (root / "topic.en-US.md").write_text(page("en-US", extra_body=body), encoding="utf-8")
+            (root / "topic.zh-CN.md").write_text(page("zh-CN", extra_body=body), encoding="utf-8")
+
+            errors = validate_kb.validate_docs(root)
+
+        self.assertFalse(any("GFM table" in error for error in errors))
+
 
 if __name__ == "__main__":
     unittest.main()

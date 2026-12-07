@@ -110,9 +110,9 @@ ID 14–20 是“Read more”、分类标签或相关文章卡片，不是上述
 | --- | --- |
 | ID 14 [Recommendations 标签](https://www.cnil.fr/fr/tag/Recommendations) | 打开为 CNIL 单条结果目录；目录下其他建议未纳入。 |
 | ID 15 [法文 Mobile applications 标签](https://www.cnil.fr/fr/tag/Mobile%2Bapplications)、ID 17 [Consultation 标签](https://www.cnil.fr/en/tag/Consultation)、ID 19 [英文 Mobile applications 标签](https://www.cnil.fr/en/tag/Mobile%2Bapplications) | 站内分类页均 HTTP 503；没有按标题推断内容。 |
-| ID 16 [Session replay 相关文章](https://www.cnil.fr/en/session-replay-cnil-launches-public-consultation-its-draft-recommendation) → [2026 英文咨询草案](https://www.cnil.fr/sites/default/files/2026-02/recommendation_draft_session_replay.pdf) | 12 页译本涵盖参与方、告知/同意、权利、最小化、留存和安全；咨询于 2026-04-22 截止。是另一项监管草案，不是 Play 政策。 | 文章/PDF 全文已读；引文/后代未穷尽。 |
-| ID 18 [FantomApp 社交媒体隐私工具文章](https://www.cnil.fr/en/fantomapp-cnils-application-to-protect-oneself-on-social-media) | 相关卡片介绍青少年隐私教育工具。 | HTTP 503；只见有限官方索引摘要，不计作全文已读。 |
-| ID 20 [FantomApp 项目页](https://www.cnil.fr/en/fantomapp) | 青少年隐私教育应用；FAQ 称 IP、配置和设备类型为安全目的保留 6 个月。 | 全文已读；产品站/商店链接未追。 |
+| ID 16 [Session replay 相关文章](https://www.cnil.fr/en/session-replay-cnil-launches-public-consultation-its-draft-recommendation) → [2026 英文咨询草案](https://www.cnil.fr/sites/default/files/2026-02/recommendation_draft_session_replay.pdf) | 12 页译本涵盖参与方、告知/同意、权利、最小化、留存和安全；咨询于 2026-04-22 截止。是另一项监管草案，不是 Play 政策；核验状态：文章/PDF 全文已读；引文/后代未穷尽。 |
+| ID 18 [FantomApp 社交媒体隐私工具文章](https://www.cnil.fr/en/fantomapp-cnils-application-to-protect-oneself-on-social-media) | 相关卡片介绍青少年隐私教育工具；核验状态：HTTP 503；只见有限官方索引摘要，不计作全文已读。 |
+| ID 20 [FantomApp 项目页](https://www.cnil.fr/en/fantomapp) | 青少年隐私教育应用；FAQ 称 IP、配置和设备类型为安全目的保留 6 个月；核验状态：全文已读；产品站/商店链接未追。 |
 
 ### 最佳实践：让 SDK 与敏感权限复核可验证
 
