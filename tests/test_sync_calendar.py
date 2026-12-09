@@ -94,6 +94,17 @@ class SyncCalendarTests(unittest.TestCase):
         self.assertNotIn("Shared &amp; Regulatory", html)
         self.assertIn("const isToday = !adjacent && date === today;", html)
 
+    def test_html_month_selector_excludes_window_cards_without_months(self):
+        repo_root = Path(__file__).resolve().parents[1]
+        payload = json.loads((repo_root / "data/calendar/events.json").read_text(encoding="utf-8"))
+
+        html = sync_calendar.render_html(payload, repo_root / "docs")
+
+        self.assertIn(
+            "const MONTHS = [...new Set(DATA.events.filter((event) => event.month).map((event) => event.month))].sort();",
+            html,
+        )
+
     def test_month_precision_rejects_a_non_null_date(self):
         payload = {
             "schema_version": 1,

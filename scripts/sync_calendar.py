@@ -729,7 +729,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       "use strict";
       const DATA = JSON.parse(document.getElementById("calendar-data").textContent);
       const TZ = DATA.timezone;
-      const MONTHS = [...new Set(DATA.events.map((event) => event.month))].sort();
+      const MONTHS = [...new Set(DATA.events.filter((event) => event.month).map((event) => event.month))].sort();
       const ACTIVE_MONTHS = [...new Set(DATA.events.filter((event) => event.status === "upcoming" && event.month).map((event) => event.month))].sort();
       const PLATFORM_LABELS = {
         "apple": { zh: "Apple", en: "Apple" },
