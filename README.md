@@ -22,7 +22,7 @@ A bilingual, source-backed compliance knowledge base for global mobile app relea
 | Scenario / 你的场景 | 简体中文入口 | English Entry |
 | --- | --- | --- |
 | **First-time overview / 首次浏览全景** | [双语知识库总导航](docs/navigation/knowledge-base-map.zh-CN.md) | [Knowledge-Base Map](docs/navigation/knowledge-base-map.en-US.md) |
-| **🗓️ Store Compliance Calendar / 商店合规日历** | [商店合规日历与关键节点倒计时](docs/operations/deadlines/README.zh-CN.md) | [Store Compliance Calendar & Countdowns](docs/operations/deadlines/README.en-US.md) |
+| **🗓️ Store Compliance Calendar / 商店合规日历** | [商店合规日历与关键节点倒计时](docs/operations/deadlines/README.zh-CN.md) · [在线交互式月历](https://lonelyasacloud.github.io/global-app-marketplace-compliance-hub/) | [Store Compliance Calendar & Countdowns](docs/operations/deadlines/README.en-US.md) · [Interactive Monthly Calendar](https://lonelyasacloud.github.io/global-app-marketplace-compliance-hub/) |
 | **🧭 Field Playbooks / 实战手册（署名样章）** | [实战手册方法论样章](docs/operations/field-playbooks/README.zh-CN.md) | [Field Playbooks (Methodology Samples)](docs/operations/field-playbooks/README.en-US.md) |
 | **Preparing a release / 准备提交审核** | [提交前快速检查门禁](docs/operations/pre-submission/quick-check.zh-CN.md) | [Pre-Submission Quick Check](docs/operations/pre-submission/quick-check.en-US.md) |
 | **Cross-platform comparison / 双端横向对照** | [跨平台共性控制与对照矩阵](docs/shared/README.zh-CN.md) | [Shared Controls & Matrices](docs/shared/README.en-US.md) |
@@ -40,7 +40,7 @@ A bilingual, source-backed compliance knowledge base for global mobile app relea
 
 ## ✨ Tier-1 Release Readiness / 第一梯队提审能力
 
-- **🗓️ Calendar ↔ 🧭 Field playbooks / 日历 ↔ 实战手册：** use the [Store Compliance Calendar](docs/operations/deadlines/README.en-US.md) for *when*, then use the [Field Playbooks](docs/operations/field-playbooks/README.en-US.md) for *how to triage and close with evidence* / 用[商店合规日历](docs/operations/deadlines/README.zh-CN.md)查节点，再用[实战手册](docs/operations/field-playbooks/README.zh-CN.md)完成分流与证据闭环。
+- **🗓️ Calendar ↔ 🧭 Field playbooks / 日历 ↔ 实战手册：** use the [Store Compliance Calendar](docs/operations/deadlines/README.en-US.md) for *when*, then use the [Field Playbooks](docs/operations/field-playbooks/README.en-US.md) for *how to triage and close with evidence*; the [Interactive Monthly Calendar](https://lonelyasacloud.github.io/global-app-marketplace-compliance-hub/) adds month navigation, filters, and live countdowns / 用[商店合规日历](docs/operations/deadlines/README.zh-CN.md)查节点，再用[实战手册](docs/operations/field-playbooks/README.zh-CN.md)完成分流与证据闭环；[在线交互式月历](https://lonelyasacloud.github.io/global-app-marketplace-compliance-hub/)补充月份跳转、多维筛选与实时倒计时。
 - **Apple App Store / Apple App Store：** [高频拒审拆解](docs/apple-app-store/rejections/README.md) covers integrity and hardware demos, WebView/template apps, Sign in with Apple, and UGC/privacy consent paths / 覆盖完整性与硬件演示、WebView/模板应用、Apple 登录及 UGC/隐私同意路径。
 - **Google Play / Google Play：** [Action Required 邮件分流](docs/google-play/action-required-email-triage/action-required-email-triage.zh-CN.md) and [common rejection playbooks](docs/google-play/common-rejection-playbooks/common-rejection-playbooks.zh-CN.md) separate five notification tracks, phishing verification, and recurring remediation traps / 区分五类通知链路、钓鱼验真与高频排障陷阱。
 - **Shared matrices / 跨平台矩阵：** [third-party SDK governance](docs/shared/sdk-governance/third-party-sdk-compliance-matrix.zh-CN.md) and [AIGC/UGC moderation](docs/shared/ai-and-ugc/aigc-and-ugc-moderation-matrix.zh-CN.md) align Apple declarations with Google Play SDK/Data Safety controls / 对齐 Apple 申报与 Google Play SDK、Data Safety 控制。

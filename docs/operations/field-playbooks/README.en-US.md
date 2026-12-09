@@ -27,7 +27,7 @@ Policy topics, the Store Compliance Calendar, and Field Playbooks answer differe
 | Entry point | Main question | When to use it |
 | --- | --- | --- |
 | [Policy topics](../../README.en-US.md) | What does the store require? | Confirm rules, scope, and official wording |
-| [Store Compliance Calendar](../deadlines/README.en-US.md) | When is the work due, and how much time remains? | Schedule exact dates and month-only windows |
+| [Store Compliance Calendar](../deadlines/README.en-US.md) · [Interactive Monthly Calendar](https://lonelyasacloud.github.io/global-app-marketplace-compliance-hub/) | When is the work due, and how much time remains? | Schedule exact dates and month-only windows with filters |
 | **Field Playbooks** | How do we decide applicability, who signs off, and what evidence closes the item? | Turn a policy into a reviewable release decision |
 
 ## Five public methodology samples

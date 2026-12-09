@@ -26,6 +26,8 @@ owner: release
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
+> 🗓️ [在线交互式合规月历（支持月历网格、多维筛选与实时倒计时）](https://lonelyasacloud.github.io/global-app-marketplace-compliance-hub/)
+
 ## 1. 精确日期倒计时（`precision: day`，基准日：`2026-12-09` 北京时间 UTC+8）
 
 仅对明确公布具体日期且尚未过去的节点计算倒计时；月份窗口不会被填入虚构日期。

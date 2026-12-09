@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bilingual store compliance calendar with exact dates, month windows, filters, and Asia/Shanghai countdowns.">
+  <title>商店合规日历 · Store Compliance Calendar</title>
+  <style>
+    :root {
+      --paper: #f8f7f2;
+      --paper-deep: #efede3;
+      --ink: #183d38;
+      --ink-soft: #4f6962;
+      --line: #b7c6bc;
+      --line-strong: #77958a;
+      --accent: #cc761e;
+      --accent-soft: #fae7cb;
+      --green-soft: #dfebe5;
+      --rose-soft: #f5dedb;
+      --shadow: 0 8px 24px rgba(24, 61, 56, .08);
+      --radius: 12px;
+      --serif: Georgia, "Songti SC", "Noto Serif CJK SC", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: var(--sans);
+      line-height: 1.55;
+    }
+    a { color: var(--ink); text-decoration-thickness: .08em; text-underline-offset: .18em; }
+    a:hover { color: var(--accent); }
+    button, select { font: inherit; color: inherit; }
+    button, select, a { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+    .site-header, main, .urgent-ribbon { width: min(1440px, calc(100% - 32px)); margin-inline: auto; }
+    .site-header {
+      display: flex; align-items: end; justify-content: space-between; gap: 24px;
+      padding: 28px 0 18px; border-bottom: 1px solid var(--line);
+    }
+    .brand { min-width: 0; }
+    .brand a { color: var(--ink); text-decoration: none; }
+    .brand h1 { margin: 0; font: 700 clamp(1.65rem, 3vw, 2.55rem)/1.05 var(--serif); letter-spacing: -.035em; }
+    .brand p { margin: 7px 0 0; color: var(--ink-soft); font: 500 .92rem/1.35 var(--serif); }
+    .site-nav { display: flex; align-items: center; justify-content: end; flex-wrap: wrap; gap: 8px 18px; font-size: .82rem; }
+    .site-nav a, .lang-toggle { padding: 6px 0; }
+    .lang-toggle { border: 0; border-bottom: 2px solid var(--ink); background: transparent; cursor: pointer; font-weight: 700; }
+
+    .urgent-ribbon {
+      display: flex; align-items: stretch; gap: 12px; overflow-x: auto;
+      margin-top: 16px; padding: 10px 12px; border: 1px solid var(--line-strong); border-radius: var(--radius);
+      background: var(--green-soft); box-shadow: var(--shadow);
+    }
+    .ribbon-label { display: grid; align-content: center; min-width: 152px; padding-right: 12px; border-right: 1px solid var(--line); font: 700 .83rem/1.3 var(--serif); }
+    .countdown-chip { min-width: 190px; padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: 9px; background: var(--paper); text-align: left; cursor: pointer; }
+    .countdown-chip strong { display: block; color: var(--accent); font: 700 1rem/1.2 var(--serif); }
+    .countdown-chip span { display: block; margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .76rem; }
+    .ribbon-empty { align-self: center; color: var(--ink-soft); font-size: .84rem; }
+
+    main { padding: 18px 0 56px; }
+    .controls { display: grid; grid-template-columns: auto minmax(170px, 1.1fr) repeat(3, minmax(150px, 1fr)) auto; align-items: end; gap: 10px; margin-bottom: 16px; }
+    .control-label { display: grid; gap: 5px; color: var(--ink-soft); font-size: .72rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+    select, .nav-button, .reset-button, .quick-month { min-height: 40px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--paper); cursor: pointer; }
+    select { width: 100%; padding: 0 10px; }
+    .nav-button, .reset-button { padding: 0 13px; }
+    .nav-button { font-size: 1.25rem; }
+    .reset-button { color: var(--accent); border-color: var(--accent); font-weight: 700; }
+    .quick-months { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 18px; }
+    .quick-month { padding: 6px 11px; min-height: 34px; font-size: .78rem; }
+    .quick-month[aria-current="true"] { color: var(--paper); background: var(--ink); border-color: var(--ink); }
+
+    .calendar-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+    .calendar-shell, .pending-panel, .section-band, .directory, .star-isles { border: 1px solid var(--line-strong); border-radius: var(--radius); background: rgba(255,255,255,.28); box-shadow: var(--shadow); }
+    .calendar-shell { overflow: hidden; }
+    .calendar-heading, .panel-heading, .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 14px 16px; }
+    .calendar-heading h2, .panel-heading h2, .section-heading h2, .directory h2 { margin: 0; font: 700 1.12rem/1.25 var(--serif); }
+    .calendar-heading small, .panel-heading small { color: var(--ink-soft); font-size: .78rem; }
+    .weekday-row, .calendar-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+    .weekday { padding: 8px 6px; border-top: 1px solid var(--line); border-right: 1px solid var(--line); background: var(--paper-deep); text-align: center; font: 700 .78rem/1.2 var(--serif); }
+    .weekday:last-child { border-right: 0; }
+    .day-cell { min-height: 106px; padding: 8px; border-top: 1px solid var(--line); border-right: 1px solid var(--line); background: rgba(248,247,242,.48); }
+    .day-cell:nth-child(7n) { border-right: 0; }
+    .day-cell.adjacent { color: #8fa099; background: rgba(239,237,227,.45); }
+    .day-cell.today { background: var(--accent-soft); box-shadow: inset 0 0 0 2px var(--accent); }
+    .day-number { display: block; margin-bottom: 5px; font: 700 .82rem/1 var(--serif); }
+    .today-note { color: var(--accent); font-size: .66rem; }
+    .calendar-event { display: block; margin-top: 6px; padding: 5px 6px; border-left: 3px solid var(--accent); border-radius: 4px; background: rgba(255,255,255,.7); font-size: .72rem; line-height: 1.25; text-decoration: none; }
+    .calendar-event strong { display: block; font-family: var(--serif); }
+    .calendar-event small { display: block; margin-top: 3px; color: var(--ink-soft); }
+    .pending-panel { overflow: hidden; }
+    .pending-list { padding: 0 16px 14px; }
+    .pending-empty, .empty-state { padding: 12px 0; color: var(--ink-soft); font-size: .86rem; }
+    .pending-card { margin-top: 10px; }
+
+    .section-band { margin-top: 18px; padding-bottom: 16px; }
+    .event-card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding: 0 16px; }
+    .event-card { scroll-margin-top: 18px; padding: 14px; border: 1px solid var(--line); border-radius: 10px; background: rgba(255,255,255,.52); }
+    .event-card.is-target { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft), var(--shadow); }
+    .card-top { display: flex; align-items: start; justify-content: space-between; gap: 8px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 5px; }
+    .badge { display: inline-block; padding: 3px 7px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: .67rem; line-height: 1.1; font-weight: 800; }
+    .badge.apple { background: #e5edf0; }
+    .badge.google-play { background: #e1eee5; }
+    .badge.shared { background: #eee9df; }
+    .badge.tier { background: var(--accent-soft); border-color: #df9f59; }
+    .card-title { margin: 11px 0 7px; font: 700 1.05rem/1.25 var(--serif); }
+    .card-date { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; color: var(--ink-soft); font-size: .8rem; font-weight: 700; }
+    .live-badge { color: var(--accent); }
+    .card-field { margin: 10px 0 0; font-size: .82rem; }
+    .card-field strong { display: block; margin-bottom: 2px; color: var(--ink-soft); font-size: .68rem; letter-spacing: .04em; text-transform: uppercase; }
+    .card-links { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 13px; padding-top: 10px; border-top: 1px solid var(--line); font-size: .75rem; font-weight: 700; }
+    .card-links a::after { content: " ↗"; color: var(--accent); }
+    .source-links { display: grid; gap: 3px; margin-top: 4px; font-size: .76rem; font-weight: 600; }
+    .source-links a::after { content: " ↗"; color: var(--accent); }
+
+    .matching { margin-top: 18px; }
+    .matching details { border: 1px solid var(--line-strong); border-radius: var(--radius); background: rgba(255,255,255,.3); }
+    .matching summary, .star-isles summary { padding: 13px 16px; cursor: pointer; font: 700 1rem/1.25 var(--serif); }
+    .timeline-list { padding: 0 16px 16px; }
+    .timeline-row { display: grid; grid-template-columns: 86px 1fr auto; gap: 10px; align-items: center; padding: 9px 0; border-top: 1px solid var(--line); font-size: .82rem; }
+    .timeline-row button { border: 0; background: transparent; color: var(--ink); cursor: pointer; text-align: left; font: inherit; }
+    .timeline-row button:hover { color: var(--accent); }
+    .timeline-date { color: var(--ink-soft); font-family: var(--serif); font-weight: 700; }
+
+    .directory { margin-top: 18px; padding: 16px; }
+    .directory h2 { margin-bottom: 12px; }
+    .playbook-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 9px; }
+    .playbook-item { padding: 11px; border: 1px solid var(--line); border-radius: 9px; background: rgba(255,255,255,.46); }
+    .playbook-item h3 { margin: 0; font: 700 .92rem/1.25 var(--serif); }
+    .playbook-item p { min-height: 72px; margin: 8px 0; color: var(--ink-soft); font-size: .75rem; line-height: 1.45; }
+    .playbook-links { display: flex; flex-wrap: wrap; gap: 5px 10px; font-size: .72rem; font-weight: 800; }
+    .star-isles { margin-top: 12px; }
+    .star-content { padding: 0 16px 16px; color: var(--ink-soft); font-size: .84rem; }
+    .star-content strong { color: var(--ink); }
+    .star-content ul { margin: 8px 0 0; padding-left: 20px; }
+    .footer-note { margin: 16px 0 0; color: var(--ink-soft); font-size: .75rem; }
+
+    @media (max-width: 1050px) {
+      .controls { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .controls .month-control { grid-column: span 3; }
+      .event-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .playbook-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 780px) {
+      .site-header, main, .urgent-ribbon { width: min(100% - 20px, 680px); }
+      .site-header { align-items: start; flex-direction: column; gap: 12px; padding-top: 18px; }
+      .site-nav { justify-content: start; }
+      .urgent-ribbon { margin-top: 10px; }
+      .calendar-layout { grid-template-columns: 1fr; }
+      .day-cell { min-height: 86px; padding: 5px; }
+      .calendar-event { padding: 4px; font-size: .66rem; }
+      .event-card-grid { grid-template-columns: 1fr; }
+      .playbook-list { grid-template-columns: 1fr; }
+      .playbook-item p { min-height: 0; }
+      .timeline-row { grid-template-columns: 74px 1fr; }
+      .timeline-row .timeline-count { grid-column: 2; }
+    }
+    @media print {
+      body { background: #fff; color: #000; }
+      .site-nav, .urgent-ribbon, .controls, .quick-months, .no-print, .footer-note { display: none !important; }
+      .site-header, main, .calendar-layout { width: 100%; }
+      .site-header { padding: 0 0 10px; }
+      .calendar-layout { grid-template-columns: 2fr 1fr; }
+      .calendar-shell, .pending-panel, .section-band, .directory, .star-isles { box-shadow: none; break-inside: avoid; }
+      .event-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      details { display: block; }
+      details > summary { list-style: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <a id="brand-link" href="https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub" target="_blank" rel="noreferrer">
+        <h1>Global App Marketplace Compliance Hub</h1>
+        <p id="brand-subtitle">全球应用商店合规日历　|　Store compliance calendar</p>
+      </a>
+    </div>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a id="markdown-calendar-link" href="#">日历文档 / Markdown Calendar</a>
+      <a id="field-playbooks-link" href="#">实战手册 / Field Playbooks</a>
+      <button id="language-toggle" class="lang-toggle" type="button">English</button>
+    </nav>
+  </header>
+
+  <section id="urgent-ribbon" class="urgent-ribbon" aria-label="Urgent countdowns" aria-live="polite"></section>
+
+  <main>
+    <section class="controls" aria-label="Calendar controls">
+      <button id="previous-month" class="nav-button month-control" type="button" aria-label="Previous month">←</button>
+      <label class="control-label month-control">月份 / Month<select id="month-select"></select></label>
+      <button id="next-month" class="nav-button month-control" type="button" aria-label="Next month">→</button>
+      <label class="control-label">平台 / Platform<select id="platform-filter"><option value="all">全部 / All</option><option value="apple">Apple</option><option value="google-play">Google Play</option><option value="shared">共性与监管 / Shared & Regulatory</option></select></label>
+      <label class="control-label">类型 / Category<select id="category-filter"><option value="all">全部 / All</option><option value="technical-sdk">技术 / SDK</option><option value="questionnaire-declaration">问卷 / 声明</option><option value="screenshots-assets">截图 / 资产</option><option value="tax-billing">税务 / 计费</option><option value="regulatory">法规监管 / Regulatory</option></select></label>
+      <label class="control-label">时间精度 / Precision<select id="precision-filter"><option value="all">全部 / All</option><option value="day">已定具体日 / Confirmed Date</option><option value="month">仅公布月份 / Month Window</option></select></label>
+      <button id="reset-filters" class="reset-button" type="button">清除筛选 / Reset</button>
+    </section>
+    <div id="quick-months" class="quick-months" aria-label="Active month quick jumps"></div>
+
+    <section class="calendar-layout">
+      <section class="calendar-shell" aria-labelledby="month-heading">
+        <div class="calendar-heading"><h2 id="month-heading">月份</h2><small id="month-status" aria-live="polite"></small></div>
+        <div id="weekday-row" class="weekday-row" role="row"></div>
+        <div id="calendar-grid" class="calendar-grid" role="grid" aria-labelledby="month-heading"></div>
+      </section>
+      <aside class="pending-panel" aria-labelledby="pending-heading">
+        <div class="panel-heading"><h2 id="pending-heading">本月已公告 · 日期待定<br><span>Announced This Month · Exact Date TBD</span></h2></div>
+        <div id="pending-list" class="pending-list"></div>
+      </aside>
+    </section>
+
+    <section class="section-band" aria-labelledby="confirmed-heading">
+      <div class="section-heading"><h2 id="confirmed-heading">本月已定具体日节点 / Confirmed-Date Milestones</h2><small id="confirmed-status"></small></div>
+      <div id="confirmed-cards" class="event-card-grid"></div>
+    </section>
+
+    <section class="matching" aria-label="All matching milestones">
+      <details id="matching-details">
+        <summary>跨月全量匹配清单 / All Matching Milestones Across Months</summary>
+        <div id="all-matching" class="timeline-list"></div>
+      </details>
+    </section>
+
+    <footer class="directory" aria-labelledby="directory-heading">
+      <h2 id="directory-heading">实战手册目录 / Field Playbooks Directory</h2>
+      <div id="playbook-list" class="playbook-list"></div>
+      <details id="star-isles" class="star-isles">
+        <summary>星屿图鉴 / Star Isles · fictional preview</summary>
+        <div class="star-content">
+          <strong>星屿图鉴 / Star Isles</strong> 是一个纯虚构的合规演练对象：团队用它演示如何把平台政策、产品事实、负责人和最小证据串成可复核的发布决定。
+          <span> / A fictional practice app for showing how policy, product facts, owners, and minimum evidence become a reviewable release decision.</span>
+          <ul>
+            <li>适用性分流 / Applicability triage</li>
+            <li>政策专题与实战手册对照 / Policy-topic and playbook cross-check</li>
+            <li>关单证据包 / Minimum close-out evidence bundle</li>
+          </ul>
+        </div>
+      </details>
+      <p class="footer-note">数据快照 / Snapshot: <span id="snapshot-date"></span> · 时区 / Timezone: Asia/Shanghai · generated from <code>data/calendar/events.json</code></p>
+    </footer>
+  </main>
+
+  <script id="calendar-data" type="application/json">{"schema_version":1,"snapshot_date":"2026-12-09","timezone":"Asia/Shanghai","repo_blob_base":"https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/blob/main","repo_home":"https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub","events":[{"event_id":"apple-2027-01-01-ca-saas-tax","platform":"apple","precision":"day","date":"2027-01-01","month":"2027-01","category":"tax-billing","source_tier":"public-official","status":"upcoming","regions":["US-CA"],"title_zh":"Apple 加州 SaaS 与四类软件税务属性开始适用","title_en":"Apple California SaaS and Four Software Tax Categories Take Effect","applies_to_zh":"在美国加利福尼亚州销售的 App 与 App 内购买项目，尤其是 SaaS、软件、培训、约会和提升服务类别","applies_to_en":"Apps and in-app purchases sold in California, especially SaaS, software, training, dating, and boosting categories","action_zh":"在 App Store Connect 核对税务属性、商品类别与加州销售税配置，保留价格和税务复核记录。","action_en":"Review tax attributes, product categories, and California sales-tax settings in App Store Connect and retain the pricing/tax review record.","channel_note_zh":"Apple Developer News（4o5ie73a）","channel_note_en":"Apple Developer News (4o5ie73a)","official_sources":[{"label_zh":"Apple 官方公告","label_en":"Apple Developer News","url":"https://developer.apple.com/news/?id=4o5ie73a"}],"kb_topic_stem":"docs/apple-app-store/payments/tax-and-price-updates","checked_at":"2026-12-09","history":[]},{"event_id":"us-2027-01-01-ca-ab1043-age-signals","platform":"shared","precision":"day","date":"2027-01-01","month":"2027-01","category":"regulatory","source_tier":"regulatory-statute","status":"upcoming","regions":["US-CA"],"title_zh":"加州 AB 1043 数字年龄保障法定生效节点","title_en":"California AB 1043 Digital Age Assurance Act Operative Date","applies_to_zh":"面向加州用户、处理年龄保障或使用平台 Age Signal API 的应用与服务","applies_to_en":"Apps and services serving California users that handle age assurance or use platform Age Signal APIs","action_zh":"将法定节点与 Apple、Google 的当前实施口径分开核验；记录诉讼、禁令、年龄信号 API 和产品数据流的判断。","action_en":"Verify the statutory date separately from current Apple and Google implementation guidance; record litigation, injunction, Age Signal API, and product-data-flow decisions.","channel_note_zh":"法规节点与平台 Age Signal 官方资料","channel_note_en":"Statutory milestone and official platform Age Signal material","official_sources":[{"label_zh":"Google Play Age Signals 官方概览","label_en":"Google Play Age Signals overview","url":"https://developer.android.com/google/play/age-signals/overview"}],"kb_topic_stem":"docs/regions/us/state-age-assurance-and-apis","checked_at":"2026-12-09","history":[]},{"event_id":"apple-2027-01-12-age-rating-questionnaire","platform":"apple","precision":"day","date":"2027-01-12","month":"2027-01","category":"questionnaire-declaration","source_tier":"public-official","status":"upcoming","regions":["global","BR"],"title_zh":"Apple 年龄分级新问卷补填截止（共享位置、约会与恋爱关系）","title_en":"Apple Age-Rating Questionnaire Update Deadline (Shared Location and Dating & Relationships)","applies_to_zh":"App Store 全部在架与待更新 App，尤其是社交、位置共享、约会和浪漫 AI 伴侣产品","applies_to_en":"All existing and newly updated App Store apps, especially social, location-sharing, dating, and romantic AI companion products","action_zh":"在 App Store Connect 完成新增年龄问卷项；按产品真实功能判断共享位置与约会关系，涉及约会与恋爱关系时核对 18+ 下限及巴西 A16/A18 影响。","action_en":"Complete the new age-rating questions in App Store Connect; assess Shared Location and Dating & Relationships from actual product behavior, including the 18+ floor and Brazil A16/A18 impact where applicable.","channel_note_zh":"Apple Developer News（yxkh08us）","channel_note_en":"Apple Developer News (yxkh08us)","official_sources":[{"label_zh":"Apple 官方公告","label_en":"Apple Developer News","url":"https://developer.apple.com/news/?id=yxkh08us"}],"kb_topic_stem":"docs/apple-app-store/age-ratings/age-ratings","playbook_stem":"docs/operations/field-playbooks/apple-age-rating-2027-playbook","checked_at":"2026-12-09","history":[]},{"event_id":"gp-2027-01-27-permissions-min-scope","platform":"google-play","precision":"day","date":"2027-01-27","month":"2027-01","category":"technical-sdk","source_tier":"public-official","status":"upcoming","regions":["global"],"title_zh":"Google Play 联系人、位置、短信与地理围栏前台服务要求生效","title_en":"Google Play Contacts, Location, SMS, and Geofencing Foreground-Service Requirements Take Effect","applies_to_zh":"申请联系人、精确位置、短信/通话记录权限，或使用地理围栏前台服务的应用","applies_to_en":"Apps requesting Contacts, precise Location, SMS/Call Log permissions, or using geofencing foreground services","action_zh":"按最小权限范围复核权限声明、电话验证和前台服务类型；把产品功能、运行时权限和 Play Console 申报逐项对齐。","action_en":"Recheck minimum-scope permission declarations, phone verification, and foreground-service types; align product behavior, runtime permissions, and Play Console declarations item by item.","channel_note_zh":"Google Play Developer 官方公告","channel_note_en":"Google Play Developer official announcement","official_sources":[{"label_zh":"Google Play 官方公告","label_en":"Google Play official announcement","url":"https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en"}],"kb_topic_stem":"docs/google-play/contacts-location-permissions/contacts-location-permissions","checked_at":"2026-12-09","history":[]},{"event_id":"apple-2027-01-31-cn-app-compliance-verification","platform":"apple","precision":"day","date":"2027-01-31","month":"2027-01","category":"questionnaire-declaration","source_tier":"public-official","status":"upcoming","regions":["CN"],"title_zh":"Apple 中国大陆现有 App 合规信息完成并验证截止","title_en":"Apple China Mainland Existing-App Compliance Information Verification Deadline","applies_to_zh":"在中国大陆 App Store 上架的现有 App；新 App 自 2026-11-16 起已按新流程即时适用","applies_to_en":"Existing apps available on the China mainland App Store; new apps are subject to the new flow immediately from 2026-11-16","action_zh":"在 App Store Connect 的 App Compliance 区域完成 AIGC 服务声明与安全评估声明，并在下一版本提交前确认状态已通过验证。","action_en":"Complete the AIGC Services Declaration and Security Assessment Declaration in App Store Connect App Compliance, then confirm verification before the next version submission.","channel_note_zh":"Apple App Store Connect 官方帮助页","channel_note_en":"Apple App Store Connect official Help page","official_sources":[{"label_zh":"查看中国大陆合规信息","label_en":"View China mainland compliance information","url":"https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/"}],"kb_topic_stem":"docs/regions/china/apple-app-store-release","playbook_stem":"docs/operations/field-playbooks/apple-cn-aigc-compliance-playbook","checked_at":"2026-12-09","history":[]},{"event_id":"gp-2027-02-01-trader-declaration-deadline","platform":"google-play","precision":"day","date":"2027-02-01","month":"2027-02","category":"questionnaire-declaration","source_tier":"public-official","status":"upcoming","regions":["global"],"title_zh":"Google Play Trader / Non-trader 身份声明截止","title_en":"Google Play Trader / Non-trader Status Declaration Deadline","applies_to_zh":"所有活跃 Google Play 开发者账号","applies_to_en":"All active Google Play developer accounts","action_zh":"在 Play Console 完成 Trader 或 Non-trader 身份声明，并保存账号状态与适用地区的复核记录。","action_en":"Complete the Trader or Non-trader declaration in Play Console and retain the account-status and region-scope review record.","channel_note_zh":"Google Play Developer 官方帮助页（answer/17594752）","channel_note_en":"Google Play Developer official Help (answer/17594752)","official_sources":[{"label_zh":"Trader 身份声明","label_en":"Trader status declaration","url":"https://support.google.com/googleplay/android-developer/answer/17594752?hl=en"}],"kb_topic_stem":"docs/google-play/trader-status-declaration/trader-status-declaration","checked_at":"2026-12-09","history":[]},{"event_id":"gp-2027-03-01-trader-public-contact-display","platform":"google-play","precision":"day","date":"2027-03-01","month":"2027-03","category":"questionnaire-declaration","source_tier":"public-official","status":"upcoming","regions":["global"],"title_zh":"Google Play Trader 公开联系信息展示节点","title_en":"Google Play Trader Public Contact-Information Display Milestone","applies_to_zh":"已声明为 Trader 且在 Google Play 分发的开发者账号","applies_to_en":"Developer accounts declared as Trader and distributing on Google Play","action_zh":"核对公开电话号码、地址、D-U-N-S 和服务条款链接的准确性与可持续访问性。","action_en":"Verify that the public phone number, address, D-U-N-S details, and Terms of Service link are accurate and continuously reachable.","channel_note_zh":"Google Play Developer 官方帮助页（answer/17594752）","channel_note_en":"Google Play Developer official Help (answer/17594752)","official_sources":[{"label_zh":"Trader 身份声明","label_en":"Trader status declaration","url":"https://support.google.com/googleplay/android-developer/answer/17594752?hl=en"}],"kb_topic_stem":"docs/google-play/trader-status-declaration/trader-status-declaration","checked_at":"2026-12-09","history":[]},{"event_id":"apple-2027-04-sdk-27","platform":"apple","precision":"month","date":null,"month":"2027-04","category":"technical-sdk","source_tier":"public-official","status":"upcoming","regions":["global"],"title_zh":"Apple iOS/iPadOS 27 SDK+（及其他平台 27 SDK+）提交要求","title_en":"Apple iOS/iPadOS 27 SDK+ (and Other Platform 27 SDK+) Submission Requirement","applies_to_zh":"向 App Store Connect 提交 iOS、iPadOS、tvOS、visionOS 或 watchOS 构建的团队","applies_to_en":"Teams submitting iOS, iPadOS, tvOS, visionOS, or watchOS builds to App Store Connect","action_zh":"将构建流水线、Xcode 版本、最低系统目标和截图资产纳入 2027 年 4 月窗口的发布排期；具体日尚未公开。","action_en":"Put the build pipeline, Xcode version, minimum OS target, and screenshot assets into the April 2027 release window; no exact day is published.","channel_note_zh":"Apple App Store 提交页（官方月份，具体日待定）","channel_note_en":"Apple App Store Submitting page (official month, exact day TBD)","official_sources":[{"label_zh":"提交 App Store","label_en":"Submitting to the App Store","url":"https://developer.apple.com/app-store/submitting/"}],"kb_topic_stem":"docs/apple-app-store/pre-submission/sdk-and-os-requirements","checked_at":"2026-12-09","history":[]},{"event_id":"apple-2027-04-min-ios-15","platform":"apple","precision":"month","date":null,"month":"2027-04","category":"technical-sdk","source_tier":"public-official","status":"upcoming","regions":["global"],"title_zh":"Apple 最低部署目标提升至 iOS 15+","title_en":"Apple Minimum Deployment Target Moves to iOS 15+","applies_to_zh":"计划在 2027 年 4 月起提交更新的 iOS/iPadOS App","applies_to_en":"iOS/iPadOS apps planning submissions from April 2027 onward","action_zh":"分别核验工程最低部署目标、第三方 SDK、设备覆盖与回归矩阵；不要把月份节点写成具体日期。","action_en":"Verify the engineering deployment target, third-party SDKs, device coverage, and regression matrix separately; do not convert the month window into a day.","channel_note_zh":"Apple App Store 提交页（官方月份，具体日待定）","channel_note_en":"Apple App Store Submitting page (official month, exact day TBD)","official_sources":[{"label_zh":"提交 App Store","label_en":"Submitting to the App Store","url":"https://developer.apple.com/app-store/submitting/"}],"kb_topic_stem":"docs/apple-app-store/pre-submission/sdk-and-os-requirements","checked_at":"2026-12-09","history":[]},{"event_id":"apple-2027-04-iphone-duo-screenshots","platform":"apple","precision":"month","date":null,"month":"2027-04","category":"screenshots-assets","source_tier":"public-official","status":"upcoming","regions":["global"],"title_zh":"Apple iPhone Duo 截图要求（2027 年 4 月提交）","title_en":"Apple iPhone Duo Screenshots for April 2027 Submissions","applies_to_zh":"2027 年 4 月起向 App Store Connect 提交的 App 与游戏；截图规格页当前明确 iOS 27.1 SDK 或更高版本触发要求","applies_to_en":"Apps and games submitted to App Store Connect from April 2027; the current screenshot-specification page explicitly identifies iOS 27.1 SDK or later","action_zh":"按 2026-10-05 公告准备所有 2027 年 4 月提交的 App/游戏；为外屏 1398×2034 与内屏 2007×2853 准备并实测成对截图。iOS 27.0 的实际 Console 校验尚未独立证实，不得当作豁免；官方只公布月份，不能生成具体日倒计时。","action_en":"Prepare every app/game submission from April 2027 under the October 5, 2026 announcement, and test paired screenshots at 1398×2034 for the outer display and 2007×2853 for the inner display. iOS 27.0 Console behavior is not independently verified and must not be treated as an exemption; the official window is month-only.","channel_note_zh":"Apple 2026-10-05 开发者公告 + App Store Connect 官方截图规格（月份已公告，具体日待定）","channel_note_en":"Apple October 5, 2026 Developer News + official App Store Connect screenshot specifications (month announced, exact day TBD)","official_sources":[{"label_zh":"截图规格","label_en":"Screenshot specifications","url":"https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications"},{"label_zh":"准备并提交 iPhone Duo 应用","label_en":"Prepare and submit your apps for iPhone Duo","url":"https://developer.apple.com/news/?id=kkphp5qo"}],"kb_topic_stem":"docs/apple-app-store/pre-submission/sdk-and-os-requirements","checked_at":"2026-12-09","history":[]},{"event_id":"gp-2027-04-general-app-foldable-tier3","platform":"google-play","precision":"month","date":null,"month":"2027-04","category":"technical-sdk","source_tier":"official-blog-preview","status":"upcoming","regions":["global"],"title_zh":"Google Play 普通应用折叠屏自适应质量 Tier 3","title_en":"Google Play General-App Foldable Adaptive Quality Tier 3","applies_to_zh":"普通 Android 应用的新应用与更新提交，尤其是分发到折叠屏设备的应用","applies_to_en":"New and updated General Android Apps, especially apps distributed to foldable devices","action_zh":"按普通应用质量轨道做折叠/展开、连续性、可调整大小和大屏体验验证；这是官方博客预告，具体日待定且尚未进入正式截止日期总表。","action_en":"Validate fold/unfold continuity, resizability, and large-screen experience on the General Apps track; this is an official blog preview with no exact day and is not yet in the formal deadlines table.","channel_note_zh":"Android Developers Blog 预告（尚未进入正式截止日期总表）","channel_note_en":"Android Developers Blog preview (not yet in the formal deadlines table)","official_sources":[{"label_zh":"Google Play 自适应质量标准","label_en":"Google Play adaptive quality standards","url":"https://developer.android.com/blog/posts/google-play-adaptive-quality-standards"}],"kb_topic_stem":"docs/google-play/games-foldables-and-large-screens/games-foldables-and-large-screens","playbook_stem":"docs/operations/field-playbooks/google-play-adaptive-foldables-api37-playbook","checked_at":"2026-12-09","history":[]},{"event_id":"gp-2027-04-general-app-foldable-screenshots","platform":"google-play","precision":"month","date":null,"month":"2027-04","category":"screenshots-assets","source_tier":"official-blog-preview","status":"upcoming","regions":["global"],"title_zh":"Google Play 普通应用提交 2 张标准手机 + 3 张折叠屏截图","title_en":"Google Play General-App Submission: 2 Standard-Phone + 3 Foldable Screenshots","applies_to_zh":"普通 Android 应用的新应用与更新的商店详情资产","applies_to_en":"Store-listing assets for new and updated General Android Apps","action_zh":"建立至少 2 张标准手机与 3 张折叠屏截图的资产清单，并验证截图展示的是同一核心体验；月份已公告但具体日待定。","action_en":"Create an asset checklist with at least 2 standard-phone and 3 foldable screenshots, verifying that the set represents the same core experience; the month is announced but the exact day is TBD.","channel_note_zh":"Android Developers Blog 预告（尚未进入正式截止日期总表）","channel_note_en":"Android Developers Blog preview (not yet in the formal deadlines table)","official_sources":[{"label_zh":"Google Play 自适应质量标准","label_en":"Google Play adaptive quality standards","url":"https://developer.android.com/blog/posts/google-play-adaptive-quality-standards"}],"kb_topic_stem":"docs/google-play/games-foldables-and-large-screens/games-foldables-and-large-screens","playbook_stem":"docs/operations/field-playbooks/google-play-adaptive-foldables-api37-playbook","checked_at":"2026-12-09","history":[]},{"event_id":"gp-2027-04-game-foldable-screenshots","platform":"google-play","precision":"month","date":null,"month":"2027-04","category":"screenshots-assets","source_tier":"official-blog-preview","status":"upcoming","regions":["global"],"title_zh":"Google Play 游戏需提交 1 张手机 + 至少 3 张折叠屏截图","title_en":"Google Play Games: 1 Phone + At Least 3 Foldable Screenshots","applies_to_zh":"新游戏或更新游戏商店详情、且需要展示主要方向体验的游戏团队","applies_to_en":"Games teams publishing a new game or updating a listing and needing to show the primary-orientation experience","action_zh":"按主要方向准备 1 张手机与至少 3 张折叠屏截图，并把截图资产复核纳入游戏商店详情发布门禁。","action_en":"Prepare 1 phone and at least 3 foldable screenshots in the primary orientation and make asset review part of the game-listing release gate.","channel_note_zh":"Android Developers Blog 预告（尚未进入正式截止日期总表）","channel_note_en":"Android Developers Blog preview (not yet in the formal deadlines table)","official_sources":[{"label_zh":"大屏与折叠屏游戏质量","label_en":"Game quality for large screens and foldables","url":"https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play"}],"kb_topic_stem":"docs/google-play/games-foldables-and-large-screens/games-foldables-and-large-screens","playbook_stem":"docs/operations/field-playbooks/google-play-adaptive-foldables-api37-playbook","checked_at":"2026-12-09","history":[]},{"event_id":"gp-2027-08-target-api-37","platform":"google-play","precision":"month","date":null,"month":"2027-08","category":"technical-sdk","source_tier":"official-blog-preview","status":"upcoming","regions":["global"],"title_zh":"Google Play 普通应用 Target API 37（Android 17）","title_en":"Google Play General-App Target API 37 (Android 17)","applies_to_zh":"普通 Android 应用的新应用与更新提交，尤其是受 Android 17 可调整大小与方向限制影响的应用","applies_to_en":"New and updated General Android Apps, especially apps affected by Android 17 resizability and orientation restrictions","action_zh":"把 targetSdk、方向策略、折叠/展开连续性和大屏回归纳入工程与发布评审；官方只公布 2027 年 8 月窗口。","action_en":"Include targetSdk, orientation strategy, fold/unfold continuity, and large-screen regression in engineering and release review; the official window is August 2027 with no exact day.","channel_note_zh":"Android Developers Blog 预告（尚未进入正式截止日期总表）","channel_note_en":"Android Developers Blog preview (not yet in the formal deadlines table)","official_sources":[{"label_zh":"Google Play 自适应质量标准","label_en":"Google Play adaptive quality standards","url":"https://developer.android.com/blog/posts/google-play-adaptive-quality-standards"}],"kb_topic_stem":"docs/google-play/target-api/target-api-level","playbook_stem":"docs/operations/field-playbooks/google-play-adaptive-foldables-api37-playbook","checked_at":"2026-12-09","history":[]},{"event_id":"gp-2027-08-game-foldable-tier3","platform":"google-play","precision":"month","date":null,"month":"2027-08","category":"technical-sdk","source_tier":"official-blog-preview","status":"upcoming","regions":["global"],"title_zh":"Google Play 游戏大屏与折叠屏 Tier 3（Ready）基线","title_en":"Google Play Games Large-Screen and Foldable Tier 3 (Ready) Baseline","applies_to_zh":"新游戏与更新游戏，尤其是需要达到大屏和折叠屏 Ready 质量基线的团队","applies_to_en":"New and updated games, especially teams targeting the Ready quality baseline for large screens and foldables","action_zh":"分离游戏质量等级、商店截图和技术兼容性证据，提前安排 Tier 3 预检；该节点只公布月份。","action_en":"Separate game-quality tier, store-screenshot, and technical-compatibility evidence, and schedule a Tier 3 precheck early; only the month is published.","channel_note_zh":"Android Developers Blog 预告（尚未进入正式截止日期总表）","channel_note_en":"Android Developers Blog preview (not yet in the formal deadlines table)","official_sources":[{"label_zh":"大屏与折叠屏游戏质量","label_en":"Game quality for large screens and foldables","url":"https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play"}],"kb_topic_stem":"docs/google-play/games-foldables-and-large-screens/games-foldables-and-large-screens","playbook_stem":"docs/operations/field-playbooks/google-play-adaptive-foldables-api37-playbook","checked_at":"2026-12-09","history":[]},{"event_id":"apple-2026-12-03-price-equalization","platform":"apple","precision":"day","date":"2026-12-03","month":"2026-12","category":"tax-billing","source_tier":"public-official","status":"recently-passed","regions":["global"],"title_zh":"Apple 五个店面的一次性 App 与 IAP 价格自动均衡复盘","title_en":"Apple Five-Storefront One-Time App and IAP Price Equalization Review","applies_to_zh":"在博茨瓦纳、哥伦比亚、埃及、卢旺达或土耳其等店面销售一次性 App 或 IAP 的团队","applies_to_en":"Teams selling one-time apps or IAP in storefronts such as Botswana, Colombia, Egypt, Rwanda, or Türkiye","action_zh":"复核 Pricing and Availability 中的实际价格、基准店面和例外设置；自动续期订阅与手动定价不纳入本卡。","action_en":"Review actual prices, base storefront, and exception settings in Pricing and Availability; auto-renewable subscriptions and manual pricing are outside this card.","channel_note_zh":"Apple Developer News（已生效节点）","channel_note_en":"Apple Developer News (recently effective checkpoint)","official_sources":[{"label_zh":"Apple 官方公告","label_en":"Apple Developer News","url":"https://developer.apple.com/news/?id=4o5ie73a"}],"kb_topic_stem":"docs/apple-app-store/payments/tax-and-price-updates","checked_at":"2026-12-09","history":[]}],"field_playbooks":[{"title_zh":"Apple 年龄分级新问卷","title_en":"Apple age-rating questionnaire","summary_zh":"把官方年龄分级事实拆成适用性判断、负责人和最小关单证据。","summary_en":"Translate the official age-rating update into scope, ownership, and minimum close-out proof.","stem":"docs/operations/field-playbooks/apple-age-rating-2027-playbook"},{"title_zh":"Apple 中国大陆 AIGC 与合规声明","title_en":"Apple China mainland AIGC and compliance declarations","summary_zh":"围绕中国大陆 App Compliance 申报建立事实、分流与验证证据链。","summary_en":"Build a fact, triage, and verification evidence chain for China mainland App Compliance declarations.","stem":"docs/operations/field-playbooks/apple-cn-aigc-compliance-playbook"},{"title_zh":"Apple 订阅留存消息","title_en":"Apple subscription retention messaging","summary_zh":"将订阅取消流程中的留存消息拆成产品、服务端和回退路径检查。","summary_en":"Review subscription retention messaging across product, server, and fallback paths.","stem":"docs/operations/field-playbooks/apple-retention-messaging-playbook"},{"title_zh":"Apple 动态功能与审核一致性 A/B","title_en":"Apple dynamic-feature and review-parity A/B governance","summary_zh":"用审核时版本与实际用户体验的证据对照，治理远程配置与实验差异。","summary_en":"Govern remote configuration and experiment drift with evidence comparing review-time and live experiences.","stem":"docs/operations/field-playbooks/apple-oct-2026-ab-governance-playbook"},{"title_zh":"Google Play 自适应质量与 API 37","title_en":"Google Play adaptive quality and API 37","summary_zh":"把普通应用与游戏折叠屏、截图、Tier 3 和 API 37 轨道拆开验证。","summary_en":"Separate General Apps and Games tracks for foldables, screenshots, Tier 3, and API 37 verification.","stem":"docs/operations/field-playbooks/google-play-adaptive-foldables-api37-playbook"}]}</script>
+  <script>
+    (() => {
+      "use strict";
+      const DATA = JSON.parse(document.getElementById("calendar-data").textContent);
+      const TZ = DATA.timezone;
+      const MONTHS = [...new Set(DATA.events.map((event) => event.month))].sort();
+      const ACTIVE_MONTHS = [...new Set(DATA.events.filter((event) => event.status === "upcoming").map((event) => event.month))].sort();
+      const PLATFORM_LABELS = {
+        "apple": { zh: "Apple", en: "Apple" },
+        "google-play": { zh: "Google Play", en: "Google Play" },
+        "shared": { zh: "共性 / 美国监管", en: "Shared / US regulatory" }
+      };
+      const CATEGORY_LABELS = {
+        "tax-billing": { zh: "税务 / 计费", en: "Tax & billing" },
+        "regulatory": { zh: "法规监管", en: "Regulatory" },
+        "questionnaire-declaration": { zh: "问卷 / 声明", en: "Questionnaire / declaration" },
+        "technical-sdk": { zh: "技术 / SDK", en: "Technical / SDK" },
+        "screenshots-assets": { zh: "截图 / 资产", en: "Screenshots / assets" }
+      };
+      const TIER_LABELS = {
+        "public-official": { zh: "公开官源", en: "Public official" },
+        "official-blog-preview": { zh: "官方博客预告", en: "Official blog preview" },
+        "regulatory-statute": { zh: "法规节点", en: "Regulatory milestone" }
+      };
+
+      function safeStorage() {
+        try { return window.localStorage; } catch (_error) { return null; }
+      }
+      function initialLanguage() {
+        const queryLanguage = new URLSearchParams(window.location.search).get("lang");
+        if (queryLanguage === "en") return "en-US";
+        const storage = safeStorage();
+        try { return storage && storage.getItem("calendar-language") === "en-US" ? "en-US" : "zh-CN"; } catch (_error) { return "zh-CN"; }
+      }
+      function shanghaiDate() {
+        return new Intl.DateTimeFormat("sv-SE", { timeZone: TZ }).format(new Date());
+      }
+      function daysUntil(target) {
+        const start = Date.parse(`${shanghaiDate()}T00:00:00Z`);
+        const end = Date.parse(`${target}T00:00:00Z`);
+        return Math.round((end - start) / 86400000);
+      }
+      function escapeHTML(value) {
+        return String(value ?? "").replace(/[&<>"']/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[character]));
+      }
+      function langKey() { return state.lang === "en-US" ? "en" : "zh"; }
+      function textFor(event, key) { return event[`${key}_${state.lang === "en-US" ? "en" : "zh"}`]; }
+      function labelFor(mapping, value) { return mapping[value] ? mapping[value][langKey()] : value; }
+      function monthLabel(month) {
+        const [year, monthNumber] = month.split("-").map(Number);
+        const name = new Intl.DateTimeFormat(state.lang, { month: "long", year: "numeric", timeZone: TZ }).format(new Date(Date.UTC(year, monthNumber - 1, 1)));
+        return state.lang === "en-US" ? name : `${year}年${monthNumber}月`;
+      }
+      function dateLabel(event) {
+        if (event.precision === "month") return `${event.month} · ${state.lang === "en-US" ? "exact day TBD" : "具体日期待定"}`;
+        return event.date;
+      }
+      function countdownLabel(event) {
+        if (event.precision !== "day") return "";
+        const days = daysUntil(event.date);
+        if (days > 0) return state.lang === "en-US" ? `${days}d left` : `还有 ${days} 天`;
+        if (days === 0) return state.lang === "en-US" ? "Today" : "今天";
+        return state.lang === "en-US" ? "Effective" : "已生效";
+      }
+      function eventMatches(event) {
+        return (state.platform === "all" || event.platform === state.platform)
+          && (state.category === "all" || event.category === state.category)
+          && (state.precision === "all" || event.precision === state.precision);
+      }
+      function visibleEvents() { return DATA.events.filter(eventMatches); }
+      function eventTitle(event) { return state.lang === "en-US" ? event.title_en : event.title_zh; }
+      function sourceLabel(source) { return state.lang === "en-US" ? (source.label_en || source.url) : (source.label_zh || source.url); }
+      function policyHref(stem) { return `${DATA.repo_blob_base}/${stem}.${state.lang}.md`; }
+      function playbookHref(stem) { return policyHref(stem); }
+      function initialMonth() {
+        const hash = decodeURIComponent(window.location.hash.replace(/^#/, ""));
+        const hashEvent = DATA.events.find((event) => event.event_id === hash);
+        if (hashEvent) return hashEvent.month;
+        if (MONTHS.includes(hash)) return hash;
+        const today = shanghaiDate();
+        const earliest = DATA.events.filter((event) => event.status === "upcoming" && (event.precision === "month" || event.date >= today)).sort((a, b) => `${a.month}-${a.date || ""}`.localeCompare(`${b.month}-${b.date || ""}`))[0];
+        return earliest ? earliest.month : MONTHS[0];
+      }
+      const state = { lang: initialLanguage(), month: initialMonth(), platform: "all", category: "all", precision: "all" };
+
+      function officialLinks(event) {
+        return event.official_sources.map((source) => `<a href="${escapeHTML(source.url)}" target="_blank" rel="noreferrer">${escapeHTML(sourceLabel(source))}</a>`).join("");
+      }
+      function eventCard(event, compact = false) {
+        const precisionLabel = event.precision === "day" ? (state.lang === "en-US" ? "Confirmed date" : "已定具体日") : (state.lang === "en-US" ? "Month window" : "仅公布月份");
+        const live = event.precision === "day" ? `<span class="live-badge" data-live-event="${escapeHTML(event.event_id)}">${escapeHTML(countdownLabel(event))}</span>` : "";
+        return `<article id="${escapeHTML(event.event_id)}" class="event-card ${compact ? "pending-card" : ""}" data-event-id="${escapeHTML(event.event_id)}">
+          <div class="card-top"><div class="badges"><span class="badge ${escapeHTML(event.platform)}">${escapeHTML(labelFor(PLATFORM_LABELS, event.platform))}</span><span class="badge">${escapeHTML(labelFor(CATEGORY_LABELS, event.category))}</span><span class="badge">${escapeHTML(precisionLabel)}</span></div><span class="badge tier">${escapeHTML(labelFor(TIER_LABELS, event.source_tier))}</span></div>
+          <h3 class="card-title">${escapeHTML(eventTitle(event))}</h3>
+          <div class="card-date"><span>${escapeHTML(dateLabel(event))}</span>${live}</div>
+          <p class="card-field"><strong>${state.lang === "en-US" ? "Applies to" : "适用对象"}</strong>${escapeHTML(textFor(event, "applies_to"))}</p>
+          <p class="card-field"><strong>${state.lang === "en-US" ? "Required action" : "核心动作"}</strong>${escapeHTML(textFor(event, "action"))}</p>
+          <p class="card-field"><strong>${state.lang === "en-US" ? "Checked date" : "最近核验"}</strong>${escapeHTML(event.checked_at)}</p>
+          <div class="source-links"><strong>${state.lang === "en-US" ? "Official sources" : "官方来源"}</strong>${officialLinks(event)}</div>
+          <div class="card-links"><a href="${escapeHTML(policyHref(event.kb_topic_stem))}" target="_blank" rel="noreferrer">${state.lang === "en-US" ? "Hub Policy Topic" : "政策专题"}</a>${event.playbook_stem ? `<a href="${escapeHTML(playbookHref(event.playbook_stem))}" target="_blank" rel="noreferrer">${state.lang === "en-US" ? "Field Playbook Sample" : "实战手册样章"}</a>` : ""}</div>
+        </article>`;
+      }
+      function renderRibbon() {
+        const targets = DATA.events.filter((event) => event.precision === "day" && event.date >= shanghaiDate()).sort((a, b) => a.date.localeCompare(b.date));
+        const label = state.lang === "en-US" ? "Next key deadlines" : "下一项关键截止";
+        const chips = targets.map((event) => `<button class="countdown-chip" type="button" data-jump-event="${escapeHTML(event.event_id)}"><strong>${escapeHTML(countdownLabel(event))}</strong><span>${escapeHTML(event.date)} · ${escapeHTML(eventTitle(event))}</span></button>`).join("");
+        document.getElementById("urgent-ribbon").innerHTML = `<div class="ribbon-label">${label}<br><small>Asia/Shanghai · ${escapeHTML(shanghaiDate())}</small></div>${chips || `<div class="ribbon-empty">${state.lang === "en-US" ? "No future exact-date milestone in the current dataset." : "当前数据集中暂无未来的具体日期节点。"}</div>`}`;
+        document.querySelectorAll("#urgent-ribbon [data-jump-event]").forEach((button) => button.addEventListener("click", () => jumpToEvent(button.dataset.jumpEvent)));
+      }
+      function renderMonthControls() {
+        const select = document.getElementById("month-select");
+        select.innerHTML = MONTHS.map((month) => `<option value="${month}">${escapeHTML(monthLabel(month))}</option>`).join("");
+        select.value = state.month;
+        document.getElementById("month-heading").textContent = `${monthLabel(state.month)} / ${state.month}`;
+        document.getElementById("month-status").textContent = state.lang === "en-US" ? `${visibleEvents().filter((event) => event.month === state.month).length} matching cards` : `${visibleEvents().filter((event) => event.month === state.month).length} 张匹配卡`;
+        document.getElementById("confirmed-status").textContent = `${visibleEvents().filter((event) => event.month === state.month && event.precision === "day").length}`;
+        const quickMonths = ACTIVE_MONTHS.map((month) => {
+          const count = visibleEvents().filter((event) => event.month === month).length;
+          return `<button class="quick-month" type="button" data-month="${month}" aria-current="${month === state.month ? "true" : "false"}">${escapeHTML(month)} (${count})</button>`;
+        }).join("");
+        document.getElementById("quick-months").innerHTML = quickMonths || `<span class="ribbon-empty">${state.lang === "en-US" ? "No active months" : "暂无活跃月份"}</span>`;
+        document.querySelectorAll("[data-month]").forEach((button) => button.addEventListener("click", () => setMonth(button.dataset.month)));
+      }
+      function renderGrid() {
+        const [year, monthNumber] = state.month.split("-").map(Number);
+        const first = new Date(Date.UTC(year, monthNumber - 1, 1));
+        const firstMondayIndex = (first.getUTCDay() + 6) % 7;
+        const daysInMonth = new Date(Date.UTC(year, monthNumber, 0)).getUTCDate();
+        const previousDays = new Date(Date.UTC(year, monthNumber - 1, 0)).getUTCDate();
+        const weekdayNames = state.lang === "en-US" ? ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] : ["一", "二", "三", "四", "五", "六", "日"];
+        document.getElementById("weekday-row").innerHTML = weekdayNames.map((day) => `<div class="weekday" role="columnheader">${day}</div>`).join("");
+        const dayEvents = visibleEvents().filter((event) => event.month === state.month && event.precision === "day");
+        const today = shanghaiDate();
+        const cells = [];
+        for (let index = 0; index < 42; index += 1) {
+          const offset = index - firstMondayIndex + 1;
+          let day = offset;
+          let cellMonth = state.month;
+          let adjacent = false;
+          if (offset < 1) { day = previousDays + offset; adjacent = true; const previous = new Date(Date.UTC(year, monthNumber - 2, 1)); cellMonth = `${previous.getUTCFullYear()}-${String(previous.getUTCMonth() + 1).padStart(2, "0")}`; }
+          if (offset > daysInMonth) { day = offset - daysInMonth; adjacent = true; const next = new Date(Date.UTC(year, monthNumber, 1)); cellMonth = `${next.getUTCFullYear()}-${String(next.getUTCMonth() + 1).padStart(2, "0")}`; }
+          const date = `${cellMonth}-${String(day).padStart(2, "0")}`;
+          const matching = adjacent ? [] : dayEvents.filter((event) => event.date === date);
+          const todayClass = date === today ? " today" : "";
+          const eventMarkup = matching.map((event) => `<a class="calendar-event" href="#${escapeHTML(event.event_id)}" data-jump-event="${escapeHTML(event.event_id)}"><strong>${escapeHTML(eventTitle(event))}</strong><small>${escapeHTML(countdownLabel(event))}</small></a>`).join("");
+          cells.push(`<div class="day-cell${adjacent ? " adjacent" : ""}${todayClass}" role="gridcell" aria-label="${escapeHTML(date)}"><span class="day-number">${day}${date === today ? `<span class="today-note"> · ${state.lang === "en-US" ? "Today" : "今天"}</span>` : ""}</span>${eventMarkup}</div>`);
+        }
+        document.getElementById("calendar-grid").innerHTML = cells.join("");
+        document.querySelectorAll("#calendar-grid [data-jump-event]").forEach((button) => button.addEventListener("click", (event) => { event.preventDefault(); jumpToEvent(button.dataset.jumpEvent); }));
+      }
+      function renderPending() {
+        const pending = visibleEvents().filter((event) => event.month === state.month && event.precision === "month");
+        document.getElementById("pending-list").innerHTML = pending.length ? pending.map((event) => eventCard(event, true)).join("") : `<p class="pending-empty">${state.lang === "en-US" ? "No month-only milestone matches the current filters." : "当前筛选没有仅公布月份的节点。"}</p>`;
+      }
+      function renderConfirmed() {
+        const confirmed = visibleEvents().filter((event) => event.month === state.month && event.precision === "day");
+        document.getElementById("confirmed-cards").innerHTML = confirmed.length ? confirmed.map((event) => eventCard(event)).join("") : `<p class="empty-state">${state.lang === "en-US" ? "No confirmed-date milestone matches this month and filter." : "本月与当前筛选没有已定具体日节点。"}</p>`;
+      }
+      function renderMatching() {
+        const matching = visibleEvents().sort((a, b) => `${a.month}-${a.date || ""}`.localeCompare(`${b.month}-${b.date || ""}`));
+        document.getElementById("all-matching").innerHTML = matching.length ? matching.map((event) => `<div class="timeline-row"><span class="timeline-date">${escapeHTML(event.date || event.month)}</span><button type="button" data-jump-event="${escapeHTML(event.event_id)}">${escapeHTML(eventTitle(event))}</button><span class="timeline-count badge">${escapeHTML(labelFor(PLATFORM_LABELS, event.platform))} · ${escapeHTML(event.precision === "day" ? (state.lang === "en-US" ? "date" : "具体日") : (state.lang === "en-US" ? "month" : "月份"))}</span></div>`).join("") : `<p class="empty-state">${state.lang === "en-US" ? "No milestones match the current filters." : "当前筛选没有匹配节点。"}</p>`;
+        document.querySelectorAll("#all-matching [data-jump-event]").forEach((button) => button.addEventListener("click", () => jumpToEvent(button.dataset.jumpEvent)));
+      }
+      function renderDirectory() {
+        const title = state.lang === "en-US" ? "Field Playbooks Directory" : "实战手册目录 / Field Playbooks Directory";
+        document.getElementById("directory-heading").textContent = title;
+        document.getElementById("playbook-list").innerHTML = DATA.field_playbooks.map((playbook) => `<article class="playbook-item"><h3>${escapeHTML(state.lang === "en-US" ? playbook.title_en : playbook.title_zh)}</h3><p>${escapeHTML(state.lang === "en-US" ? playbook.summary_en : playbook.summary_zh)}</p><div class="playbook-links"><a href="${escapeHTML(`${DATA.repo_blob_base}/${playbook.stem}.zh-CN.md`)}" target="_blank" rel="noreferrer">中文</a><a href="${escapeHTML(`${DATA.repo_blob_base}/${playbook.stem}.en-US.md`)}" target="_blank" rel="noreferrer">English</a></div></article>`).join("");
+      }
+      function setMonth(month) {
+        if (!MONTHS.includes(month)) return;
+        state.month = month;
+        render();
+      }
+      function jumpToEvent(eventId) {
+        const event = DATA.events.find((item) => item.event_id === eventId);
+        if (!event) return;
+        state.month = event.month;
+        render();
+        window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}#${encodeURIComponent(eventId)}`);
+        window.setTimeout(() => {
+          const target = document.getElementById(eventId);
+          if (!target) return;
+          target.scrollIntoView({ behavior: "smooth", block: "center" });
+          target.classList.add("is-target");
+          window.setTimeout(() => target.classList.remove("is-target"), 2200);
+        }, 0);
+      }
+      function render() {
+        document.documentElement.lang = state.lang;
+        document.getElementById("snapshot-date").textContent = DATA.snapshot_date;
+        document.getElementById("markdown-calendar-link").href = `${DATA.repo_blob_base}/docs/operations/deadlines/README.${state.lang}.md`;
+        document.getElementById("markdown-calendar-link").textContent = state.lang === "en-US" ? "Markdown Calendar" : "日历文档 / Markdown Calendar";
+        document.getElementById("field-playbooks-link").href = `${DATA.repo_blob_base}/docs/operations/field-playbooks/README.${state.lang}.md`;
+        document.getElementById("field-playbooks-link").textContent = state.lang === "en-US" ? "Field Playbooks" : "实战手册 / Field Playbooks";
+        document.getElementById("language-toggle").textContent = state.lang === "en-US" ? "简体中文" : "English";
+        document.getElementById("brand-subtitle").textContent = state.lang === "en-US" ? "Store compliance calendar · official sources, operational action" : "全球应用商店合规日历　|　公开官源与执行动作";
+        document.getElementById("previous-month").disabled = MONTHS.indexOf(state.month) <= 0;
+        document.getElementById("next-month").disabled = MONTHS.indexOf(state.month) >= MONTHS.length - 1;
+        renderRibbon();
+        renderMonthControls();
+        renderGrid();
+        renderPending();
+        renderConfirmed();
+        renderMatching();
+        renderDirectory();
+      }
+
+      document.getElementById("month-select").addEventListener("change", (event) => setMonth(event.target.value));
+      document.getElementById("previous-month").addEventListener("click", () => setMonth(MONTHS[Math.max(0, MONTHS.indexOf(state.month) - 1)]));
+      document.getElementById("next-month").addEventListener("click", () => setMonth(MONTHS[Math.min(MONTHS.length - 1, MONTHS.indexOf(state.month) + 1)]));
+      document.getElementById("platform-filter").addEventListener("change", (event) => { state.platform = event.target.value; render(); });
+      document.getElementById("category-filter").addEventListener("change", (event) => { state.category = event.target.value; render(); });
+      document.getElementById("precision-filter").addEventListener("change", (event) => { state.precision = event.target.value; render(); });
+      document.getElementById("reset-filters").addEventListener("click", () => { state.platform = "all"; state.category = "all"; state.precision = "all"; document.getElementById("platform-filter").value = "all"; document.getElementById("category-filter").value = "all"; document.getElementById("precision-filter").value = "all"; render(); });
+      document.getElementById("language-toggle").addEventListener("click", () => {
+        state.lang = state.lang === "en-US" ? "zh-CN" : "en-US";
+        const storage = safeStorage();
+        try { if (storage) storage.setItem("calendar-language", state.lang); } catch (_error) { /* localStorage can be unavailable in file:// mode */ }
+        const url = new URL(window.location.href);
+        if (state.lang === "en-US") url.searchParams.set("lang", "en"); else url.searchParams.delete("lang");
+        window.history.replaceState(null, "", `${url.pathname}${url.search}${window.location.hash}`);
+        render();
+      });
+      window.addEventListener("hashchange", () => {
+        const hash = decodeURIComponent(window.location.hash.replace(/^#/, ""));
+        const event = DATA.events.find((item) => item.event_id === hash);
+        if (event) jumpToEvent(event.event_id);
+        else if (MONTHS.includes(hash)) setMonth(hash);
+      });
+      window.setInterval(render, 60000);
+      render();
+    })();
+  </script>
+</body>
+</html>

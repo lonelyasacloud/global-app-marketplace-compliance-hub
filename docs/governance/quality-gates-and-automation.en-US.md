@@ -41,12 +41,13 @@ python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 `.github/workflows/source-health.yml` runs `scripts/watch_upstream.py` on a schedule and via manual dispatch:
 
 1. **Feed & normalized fingerprint tracking:** Compares live responses against `data/watch/sources.json` and `data/watch/baseline.json` across Apple Developer News RSS, Apple App Review Guidelines update dates and section hashes, Google Play Policy Announcements, Policy Deadlines, and Consolidated Policy sections.
-2. **Five-way signal classification:** Separates `CONTENT_CHANGED`, `NEW_ANNOUNCEMENT`, `NEW_LINK_DISCOVERED` (a new official link found in a monitored directory), `REVIEW_DUE`, and transient `ACCESS_ISSUE` (HTTP 429/timeouts are never treated as policy changes). The radar currently covers 35 official sources.
+2. **Five-way signal classification:** Separates `CONTENT_CHANGED`, `NEW_ANNOUNCEMENT`, `NEW_LINK_DISCOVERED` (a new official link found in a monitored directory), `REVIEW_DUE`, and transient `ACCESS_ISSUE` (HTTP 429/timeouts are never treated as policy changes). The radar currently covers 38 official sources.
 3. **Deduplicated GitHub Issue triage:** Publishes a visual Job Summary and opens/updates a single deduplicated maintenance Issue listing impacted `blob/main/...` files for human review, including newly discovered official links.
 
 ## 3. Daily Operations Automation Loop
 
 - **Biweekly digest PRs:** `.github/workflows/biweekly-digest.yml` periodically generates bilingual digests, refreshes indexes, and opens or updates a pull request.
+- **Online interactive store compliance calendar:** [Open the GitHub Pages calendar](https://lonelyasacloud.github.io/global-app-marketplace-compliance-hub/); `.github/workflows/deploy-calendar-pages.yml` verifies and deploys only `calendar/index.html` and `data/calendar/events.json`.
 - **Multi-platform notifications:** `scripts/notify_webhook.py` adapts to Feishu, WeCom, DingTalk, Slack, Discord, and generic HTTPS Webhooks; it exits quietly when no secret is configured.
 - **Local zero-idle-token gate:** `scripts/local_radar_agent_sync.py` writes no prompt and invokes no Agent when there is no alert; an actionable `[Policy Radar]` issue generates a controlled prompt and can invoke a local Agent CLI.
 - **Reusable preflight Action:** `.github/actions/compliance-preflight` exposes the same repository compliance preflight rules for reuse in other projects.

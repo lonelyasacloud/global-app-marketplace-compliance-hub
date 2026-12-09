@@ -69,7 +69,7 @@ jobs:
       - name: Detect documentation changes
         id: changes
         run: |
-          if [ -n "$(git status --porcelain docs/ data/calendar/)" ]; then
+          if [ -n "$(git status --porcelain docs/ calendar/ data/calendar/)" ]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -89,7 +89,7 @@ jobs:
             REMOTE_BRANCH_SHA=""
           fi
           git checkout -B "$BRANCH" origin/main
-          git add docs/ data/calendar/events.json
+          git add docs/ calendar/ data/calendar/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: publish bi-weekly compliance digest"

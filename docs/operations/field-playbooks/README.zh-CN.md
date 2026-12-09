@@ -27,7 +27,7 @@ owner: release
 | 入口 | 主要回答的问题 | 适合什么时候打开 |
 | --- | --- | --- |
 | [政策专题](../../README.zh-CN.md) | 商店要求什么（What） | 确认规则、适用范围和官方原文 |
-| [商店合规日历](../deadlines/README.zh-CN.md) | 什么时候做、还剩多久（When） | 排期、倒计时和月份窗口 |
+| [商店合规日历](../deadlines/README.zh-CN.md) · [在线交互式月历](https://lonelyasacloud.github.io/global-app-marketplace-compliance-hub/) | 什么时候做、还剩多久（When） | 排期、倒计时、月份窗口与多维筛选 |
 | **实战手册** | 如何判断、谁来拍板、用什么证据关单（How / Who / Evidence） | 把政策变成一次可复核的发布决策 |
 
 ## 五篇公开方法论样章

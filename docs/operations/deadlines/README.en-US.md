@@ -26,6 +26,8 @@ owner: release
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
+> 🗓️ [Interactive Monthly Calendar View (grid, multi-dimensional filters, and live countdowns)](https://lonelyasacloud.github.io/global-app-marketplace-compliance-hub/)
+
 ## 1. Confirmed Date Countdowns (`precision: day`, Baseline: `2026-12-09` Asia/Shanghai)
 
 Only published exact dates that have not passed receive a countdown; month windows are never assigned synthetic days.

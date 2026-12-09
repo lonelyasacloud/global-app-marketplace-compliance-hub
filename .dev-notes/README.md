@@ -22,3 +22,5 @@ This directory archives historical architecture designs and implementation plans
 - [2026-12-07 Ops Automation Agent Handoff Plan](plans/2026-12-07-ops-automation-agent-handoff-plan.md)
 - [2026-12-09 Phase-1 Store Compliance Calendar & Field Playbooks (Clean-Room Samples) Design](specs/2026-12-09-phase1-store-calendar-and-field-playbooks-design.md)
 - [2026-12-09 Phase-1 Calendar & Field Playbooks Agent Handoff Plan](plans/2026-12-09-phase1-calendar-and-field-playbooks-handoff-plan.md)
+- [2026-12-09 Phase-2 Interactive GitHub Pages Store Compliance Calendar Design](specs/2026-12-09-phase2-github-pages-calendar-design.md)
+- [2026-12-09 Phase-2 GitHub Pages Calendar Agent Handoff Plan](plans/2026-12-09-phase2-github-pages-calendar-handoff-plan.md)

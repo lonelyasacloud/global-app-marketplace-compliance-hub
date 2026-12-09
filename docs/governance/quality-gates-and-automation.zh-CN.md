@@ -47,6 +47,7 @@ python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 ## 3. 日常运维自动化闭环
 
 - **双周简报 PR**：`.github/workflows/biweekly-digest.yml` 定期生成双语简报、更新目录并自动创建或更新 PR。
+- **在线交互式商店合规月历**：[打开 GitHub Pages 月历](https://lonelyasacloud.github.io/global-app-marketplace-compliance-hub/)；`.github/workflows/deploy-calendar-pages.yml` 只校验并部署 `calendar/index.html` 与 `data/calendar/events.json`。
 - **多平台通知**：`scripts/notify_webhook.py` 自适应飞书、企业微信、钉钉、Slack、Discord 与通用 HTTPS Webhook；未配置密钥时静默退出。
 - **本地零空跑门控**：`scripts/local_radar_agent_sync.py` 无告警时不生成提示词、不调用 Agent；有 `[Policy Radar]` 告警时才生成受控任务提示词并可调用本地 Agent CLI。
 - **可复用预检 Action**：`.github/actions/compliance-preflight` 可在其他仓库复用同一套代码仓合规预检规则。
