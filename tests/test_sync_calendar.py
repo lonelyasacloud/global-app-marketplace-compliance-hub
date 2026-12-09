@@ -15,6 +15,85 @@ SPEC.loader.exec_module(sync_calendar)
 
 
 class SyncCalendarTests(unittest.TestCase):
+    @staticmethod
+    def _window_payload():
+        return {
+            "schema_version": 1,
+            "snapshot_date": "2026-12-09",
+            "timezone": "Asia/Shanghai",
+            "events": [
+                {
+                    "event_id": "window-card",
+                    "platform": "google-play",
+                    "precision": "window",
+                    "date": None,
+                    "month": None,
+                    "window_label_zh": "2027 年初",
+                    "window_label_en": "Early 2027",
+                    "category": "technical-sdk",
+                    "source_tier": "public-official",
+                    "status": "upcoming",
+                    "regions": ["global"],
+                    "title_zh": "窗口节点",
+                    "title_en": "Window milestone",
+                    "applies_to_zh": "适用对象",
+                    "applies_to_en": "Scope",
+                    "action_zh": "执行动作",
+                    "action_en": "Required action",
+                    "channel_note_zh": "官方来源",
+                    "channel_note_en": "Official source",
+                    "official_sources": [{"label_zh": "官方", "label_en": "Official", "url": "https://developer.android.com/blog"}],
+                    "kb_topic_stem": "docs/google-play/target-api/target-api-level",
+                    "checked_at": "2026-12-09",
+                    "history": [],
+                }
+            ],
+        }
+
+    def test_window_precision_accepts_only_null_dates_and_window_labels(self):
+        payload = self._window_payload()
+
+        sync_calendar.validate_events(payload)
+
+        payload["events"][0]["date"] = "2027-01-01"
+        with self.assertRaises(ValueError):
+            sync_calendar.validate_events(payload)
+
+        payload = self._window_payload()
+        payload["events"][0]["window_label_en"] = ""
+        with self.assertRaises(ValueError):
+            sync_calendar.validate_events(payload)
+
+    def test_render_calendar_exposes_window_watchlist_without_fake_date(self):
+        repo_root = Path(__file__).resolve().parents[1]
+
+        rendered = sync_calendar.render_calendar(self._window_payload(), repo_root / "docs", "en-US")
+
+        self.assertIn("Seasonal, TBD & Trigger-Based Watchlist", rendered)
+        self.assertIn("Early 2027", rendered)
+        self.assertNotIn("2027-01-01", rendered)
+
+    def test_validate_events_rejects_non_store_platforms(self):
+        repo_root = Path(__file__).resolve().parents[1]
+        payload = json.loads((repo_root / "data/calendar/events.json").read_text(encoding="utf-8"))
+        payload["events"] = [deepcopy(payload["events"][0])]
+        payload["events"][0]["platform"] = "shared"
+
+        with self.assertRaises(ValueError):
+            sync_calendar.validate_events(payload)
+
+    def test_html_exposes_window_filter_watchlist_and_adjacent_today_guard(self):
+        repo_root = Path(__file__).resolve().parents[1]
+        payload = json.loads((repo_root / "data/calendar/events.json").read_text(encoding="utf-8"))
+        payload["events"] = [event for event in payload["events"] if event["platform"] in {"apple", "google-play"}]
+
+        html = sync_calendar.render_html(payload, repo_root / "docs")
+
+        self.assertIn('<option value="window">', html)
+        self.assertIn("Seasonal, TBD &amp; Trigger-Based Watchlist", html)
+        self.assertNotIn("Shared &amp; Regulatory", html)
+        self.assertIn("const isToday = !adjacent && date === today;", html)
+
     def test_month_precision_rejects_a_non_null_date(self):
         payload = {
             "schema_version": 1,
@@ -69,12 +148,13 @@ class SyncCalendarTests(unittest.TestCase):
             },
         ]
 
-        upcoming, month_only, recently_passed = sync_calendar.partition_events(
+        upcoming, month_only, windows, recently_passed = sync_calendar.partition_events(
             events, "2026-12-09"
         )
 
         self.assertEqual([event["event_id"] for event in upcoming], ["future"])
         self.assertEqual(month_only, [])
+        self.assertEqual(windows, [])
         self.assertEqual([event["event_id"] for event in recently_passed], ["past"])
 
     def test_real_calendar_has_no_missing_document_stems(self):
@@ -85,6 +165,22 @@ class SyncCalendarTests(unittest.TestCase):
             missing = sync_calendar.find_missing_stems(payload["events"], repo_root / "docs")
 
         self.assertEqual(missing, [])
+
+    def test_real_calendar_has_44_pure_store_events_by_precision(self):
+        repo_root = Path(__file__).resolve().parents[1]
+        payload = json.loads((repo_root / "data/calendar/events.json").read_text(encoding="utf-8"))
+        events = payload["events"]
+
+        self.assertEqual(len(events), 44)
+        self.assertEqual({event["platform"] for event in events}, {"apple", "google-play"})
+        self.assertEqual(sum(event["precision"] == "day" for event in events), 24)
+        self.assertEqual(sum(event["precision"] == "month" for event in events), 16)
+        self.assertEqual(sum(event["precision"] == "window" for event in events), 4)
+        day_events = [event for event in events if event["precision"] == "day"]
+        self.assertEqual(sum(event["status"] == "recently-passed" for event in day_events), 1)
+        self.assertEqual(sum(event["status"] == "upcoming" for event in day_events), 23)
+        self.assertTrue(all(event["kb_topic_stem"] for event in events))
+        self.assertTrue(all(event["date"] is None and event["month"] is None for event in events if event["precision"] == "window"))
 
     def test_html_embeds_all_events_playbooks_and_has_no_external_cdn(self):
         repo_root = Path(__file__).resolve().parents[1]
@@ -105,7 +201,7 @@ class SyncCalendarTests(unittest.TestCase):
         )
         self.assertIsNotNone(embedded)
         embedded_payload = json.loads(embedded.group(1))
-        self.assertEqual(len(embedded_payload["events"]), 16)
+        self.assertEqual(len(embedded_payload["events"]), 44)
         self.assertEqual(len(embedded_payload["field_playbooks"]), 5)
         self.assertNotRegex(html, r'<script\b[^>]+src=["\']https?://')
         self.assertNotRegex(html, r'<link\b[^>]+href=["\']https?://')

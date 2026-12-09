@@ -31,6 +31,8 @@ OUTPUT_NAMES = {
     "en-US": "README.en-US.md",
 }
 DAY_STATUSES = {"upcoming", "recently-passed"}
+ALLOWED_PLATFORMS = {"apple", "google-play"}
+PRECISIONS = {"day", "month", "window"}
 
 FIELD_PLAYBOOKS = [
     {
@@ -115,14 +117,26 @@ def validate_events(payload: dict[str, Any]) -> None:
         seen.add(event_id)
 
         precision = event.get("precision")
-        if precision not in {"day", "month"}:
-            raise ValueError(f"{event_id}: precision must be day or month")
-        event_month = _month(event.get("month"), f"{event_id}.month")
+        if precision not in PRECISIONS:
+            raise ValueError(f"{event_id}: precision must be day, month, or window")
+        platform = event.get("platform")
+        if platform not in ALLOWED_PLATFORMS:
+            raise ValueError(f"{event_id}: platform must be apple or google-play")
+        if event.get("category") == "regulatory" or event.get("source_tier") == "regulatory-statute":
+            raise ValueError(f"{event_id}: regulatory/statutory cards are not allowed in the store calendar")
         event_date = event.get("date")
+        if precision == "window":
+            if event_date is not None or event.get("month") is not None:
+                raise ValueError(f"{event_id}: window precision requires date: null and month: null")
+            for field in ("window_label_zh", "window_label_en"):
+                if not isinstance(event.get(field), str) or not event[field].strip():
+                    raise ValueError(f"{event_id}: window precision requires a non-empty {field}")
+        else:
+            event_month = _month(event.get("month"), f"{event_id}.month")
         if precision == "month":
             if event_date is not None:
                 raise ValueError(f"{event_id}: month precision requires date: null")
-        else:
+        elif precision == "day":
             parsed_date = _iso_date(event_date, f"{event_id}.date")
             if parsed_date.strftime("%Y-%m") != event_month:
                 raise ValueError(f"{event_id}: date does not match month")
@@ -152,13 +166,17 @@ def days_until(snapshot_date: str, target_date: str) -> int:
 
 def partition_events(
     events: Iterable[dict[str, Any]], snapshot_date: str
-) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
-    """Return (upcoming day cards, month-only cards, recently passed cards)."""
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
+    """Return (upcoming day, month-only, window, recently-passed cards)."""
     baseline = _iso_date(snapshot_date, "snapshot_date")
     upcoming: list[dict[str, Any]] = []
     month_only: list[dict[str, Any]] = []
+    windows: list[dict[str, Any]] = []
     recently_passed: list[dict[str, Any]] = []
     for event in events:
+        if event["precision"] == "window":
+            windows.append(event)
+            continue
         if event["precision"] == "month":
             month_only.append(event)
             continue
@@ -169,8 +187,9 @@ def partition_events(
             upcoming.append(event)
     upcoming.sort(key=lambda item: (item["date"], item["event_id"]))
     month_only.sort(key=lambda item: (item["month"], item["event_id"]))
+    windows.sort(key=lambda item: (item["window_label_en"], item["event_id"]))
     recently_passed.sort(key=lambda item: (item["date"], item["event_id"]))
-    return upcoming, month_only, recently_passed
+    return upcoming, month_only, windows, recently_passed
 
 
 def find_missing_stems(events: Iterable[dict[str, Any]], docs_root: Path) -> list[str]:
@@ -234,22 +253,20 @@ def _work_item(event: dict[str, Any], language: str) -> str:
 
 def _platform_label(platform: str, language: str) -> str:
     if language == "en-US":
-        return {"apple": "Apple", "google-play": "Google Play", "shared": "Shared / US regulatory"}.get(platform, platform)
-    return {"apple": "Apple", "google-play": "Google Play", "shared": "共性 / 美国监管"}.get(platform, platform)
+        return {"apple": "Apple", "google-play": "Google Play"}.get(platform, platform)
+    return {"apple": "Apple", "google-play": "Google Play"}.get(platform, platform)
 
 
 def _category_label(category: str, language: str) -> str:
     if language == "en-US":
         return {
             "tax-billing": "Tax & billing",
-            "regulatory": "Regulatory",
             "questionnaire-declaration": "Questionnaire / declaration",
             "technical-sdk": "Technical / SDK",
             "screenshots-assets": "Screenshots / assets",
         }.get(category, category)
     return {
         "tax-billing": "税务 / 计费",
-        "regulatory": "法规监管",
         "questionnaire-declaration": "问卷 / 声明",
         "technical-sdk": "技术 / SDK",
         "screenshots-assets": "截图 / 资产",
@@ -363,6 +380,43 @@ def _render_month_table(events: list[dict[str, Any]], docs_root: Path, language:
             "| "
             + " | ".join(
                 [
+                    _platform_label(event["platform"], language),
+                    _category_label(event["category"], language),
+                    f"**{_escape_cell(title)}**",
+                    scope_action,
+                    source_checked,
+                    _topic_links(event, docs_root, language),
+                ]
+            )
+            + " |"
+        )
+    return lines
+
+
+def _render_window_table(events: list[dict[str, Any]], docs_root: Path, language: str) -> list[str]:
+    if language == "zh-CN":
+        lines = [
+            "| 待定窗口 / 触发条件 | 平台 | 分类 | 独立观察事项 | 适用对象与动作 | 官源与核验日 | 政策专题与实战手册 |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+        ]
+    else:
+        lines = [
+            "| Seasonal / trigger window | Platform | Category | Independent watchlist card | Scope & action | Official source & checked | Policy topic & field playbook |",
+            "| --- | --- | --- | --- | --- | --- | --- |",
+        ]
+    for event in events:
+        label = event["window_label_zh" if language == "zh-CN" else "window_label_en"]
+        title = event["title_zh" if language == "zh-CN" else "title_en"]
+        applies = event["applies_to_zh" if language == "zh-CN" else "applies_to_en"]
+        action = event["action_zh" if language == "zh-CN" else "action_en"]
+        action_label = "动作：" if language == "zh-CN" else "Action:"
+        scope_action = f"{_escape_cell(applies)}<br>**{action_label}** {_escape_cell(action)}"
+        source_checked = f"{_source_link(event, language)}<br>`{event['checked_at']}`"
+        lines.append(
+            "| "
+            + " | ".join(
+                [
+                    f"**{_escape_cell(label)}**",
                     _platform_label(event["platform"], language),
                     _category_label(event["category"], language),
                     f"**{_escape_cell(title)}**",
@@ -526,7 +580,6 @@ HTML_TEMPLATE = r'''<!doctype html>
     .badge { display: inline-block; padding: 3px 7px; border: 1px solid var(--line-strong); border-radius: 999px; font-size: .67rem; line-height: 1.1; font-weight: 800; }
     .badge.apple { background: #e5edf0; }
     .badge.google-play { background: #e1eee5; }
-    .badge.shared { background: #eee9df; }
     .badge.tier { background: var(--accent-soft); border-color: #df9f59; }
     .card-title { margin: 11px 0 7px; font: 700 1.05rem/1.25 var(--serif); }
     .card-date { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; color: var(--ink-soft); font-size: .8rem; font-weight: 700; }
@@ -615,9 +668,9 @@ HTML_TEMPLATE = r'''<!doctype html>
       <button id="previous-month" class="nav-button month-control" type="button" aria-label="Previous month">←</button>
       <label class="control-label month-control">月份 / Month<select id="month-select"></select></label>
       <button id="next-month" class="nav-button month-control" type="button" aria-label="Next month">→</button>
-      <label class="control-label">平台 / Platform<select id="platform-filter"><option value="all">全部 / All</option><option value="apple">Apple</option><option value="google-play">Google Play</option><option value="shared">共性与监管 / Shared & Regulatory</option></select></label>
-      <label class="control-label">类型 / Category<select id="category-filter"><option value="all">全部 / All</option><option value="technical-sdk">技术 / SDK</option><option value="questionnaire-declaration">问卷 / 声明</option><option value="screenshots-assets">截图 / 资产</option><option value="tax-billing">税务 / 计费</option><option value="regulatory">法规监管 / Regulatory</option></select></label>
-      <label class="control-label">时间精度 / Precision<select id="precision-filter"><option value="all">全部 / All</option><option value="day">已定具体日 / Confirmed Date</option><option value="month">仅公布月份 / Month Window</option></select></label>
+      <label class="control-label">平台 / Platform<select id="platform-filter"><option value="all">全部 / All</option><option value="apple">Apple</option><option value="google-play">Google Play</option></select></label>
+      <label class="control-label">类型 / Category<select id="category-filter"><option value="all">全部 / All</option><option value="technical-sdk">技术 / SDK</option><option value="questionnaire-declaration">问卷 / 声明</option><option value="screenshots-assets">截图 / 资产</option><option value="tax-billing">税务 / 计费</option></select></label>
+      <label class="control-label">时间精度 / Precision<select id="precision-filter"><option value="all">全部 / All</option><option value="day">已定具体日 / Confirmed Date</option><option value="month">仅公布月份 / Month Window</option><option value="window">待定与触发观察 / Seasonal &amp; Trigger Watchlist</option></select></label>
       <button id="reset-filters" class="reset-button" type="button">清除筛选 / Reset</button>
     </section>
     <div id="quick-months" class="quick-months" aria-label="Active month quick jumps"></div>
@@ -637,6 +690,11 @@ HTML_TEMPLATE = r'''<!doctype html>
     <section class="section-band" aria-labelledby="confirmed-heading">
       <div class="section-heading"><h2 id="confirmed-heading">本月已定具体日节点 / Confirmed-Date Milestones</h2><small id="confirmed-status"></small></div>
       <div id="confirmed-cards" class="event-card-grid"></div>
+    </section>
+
+    <section class="section-band" aria-labelledby="window-heading">
+      <div class="section-heading"><h2 id="window-heading">待定窗口与触发型观察清单 / Seasonal, TBD &amp; Trigger-Based Watchlist</h2><small id="window-status"></small></div>
+      <div id="window-watchlist" class="event-card-grid"></div>
     </section>
 
     <section class="matching" aria-label="All matching milestones">
@@ -672,23 +730,20 @@ HTML_TEMPLATE = r'''<!doctype html>
       const DATA = JSON.parse(document.getElementById("calendar-data").textContent);
       const TZ = DATA.timezone;
       const MONTHS = [...new Set(DATA.events.map((event) => event.month))].sort();
-      const ACTIVE_MONTHS = [...new Set(DATA.events.filter((event) => event.status === "upcoming").map((event) => event.month))].sort();
+      const ACTIVE_MONTHS = [...new Set(DATA.events.filter((event) => event.status === "upcoming" && event.month).map((event) => event.month))].sort();
       const PLATFORM_LABELS = {
         "apple": { zh: "Apple", en: "Apple" },
-        "google-play": { zh: "Google Play", en: "Google Play" },
-        "shared": { zh: "共性 / 美国监管", en: "Shared / US regulatory" }
+        "google-play": { zh: "Google Play", en: "Google Play" }
       };
       const CATEGORY_LABELS = {
         "tax-billing": { zh: "税务 / 计费", en: "Tax & billing" },
-        "regulatory": { zh: "法规监管", en: "Regulatory" },
         "questionnaire-declaration": { zh: "问卷 / 声明", en: "Questionnaire / declaration" },
         "technical-sdk": { zh: "技术 / SDK", en: "Technical / SDK" },
         "screenshots-assets": { zh: "截图 / 资产", en: "Screenshots / assets" }
       };
       const TIER_LABELS = {
         "public-official": { zh: "公开官源", en: "Public official" },
-        "official-blog-preview": { zh: "官方博客预告", en: "Official blog preview" },
-        "regulatory-statute": { zh: "法规节点", en: "Regulatory milestone" }
+        "official-blog-preview": { zh: "官方博客预告", en: "Official blog preview" }
       };
 
       function safeStorage() {
@@ -721,6 +776,7 @@ HTML_TEMPLATE = r'''<!doctype html>
       }
       function dateLabel(event) {
         if (event.precision === "month") return `${event.month} · ${state.lang === "en-US" ? "exact day TBD" : "具体日期待定"}`;
+        if (event.precision === "window") return event[state.lang === "en-US" ? "window_label_en" : "window_label_zh"];
         return event.date;
       }
       function countdownLabel(event) {
@@ -743,10 +799,10 @@ HTML_TEMPLATE = r'''<!doctype html>
       function initialMonth() {
         const hash = decodeURIComponent(window.location.hash.replace(/^#/, ""));
         const hashEvent = DATA.events.find((event) => event.event_id === hash);
-        if (hashEvent) return hashEvent.month;
+        if (hashEvent && hashEvent.month) return hashEvent.month;
         if (MONTHS.includes(hash)) return hash;
         const today = shanghaiDate();
-        const earliest = DATA.events.filter((event) => event.status === "upcoming" && (event.precision === "month" || event.date >= today)).sort((a, b) => `${a.month}-${a.date || ""}`.localeCompare(`${b.month}-${b.date || ""}`))[0];
+        const earliest = DATA.events.filter((event) => event.status === "upcoming" && event.month && (event.precision === "month" || event.date >= today)).sort((a, b) => `${a.month}-${a.date || ""}`.localeCompare(`${b.month}-${b.date || ""}`))[0];
         return earliest ? earliest.month : MONTHS[0];
       }
       const state = { lang: initialLanguage(), month: initialMonth(), platform: "all", category: "all", precision: "all" };
@@ -755,7 +811,11 @@ HTML_TEMPLATE = r'''<!doctype html>
         return event.official_sources.map((source) => `<a href="${escapeHTML(source.url)}" target="_blank" rel="noreferrer">${escapeHTML(sourceLabel(source))}</a>`).join("");
       }
       function eventCard(event, compact = false) {
-        const precisionLabel = event.precision === "day" ? (state.lang === "en-US" ? "Confirmed date" : "已定具体日") : (state.lang === "en-US" ? "Month window" : "仅公布月份");
+        const precisionLabel = event.precision === "day"
+          ? (state.lang === "en-US" ? "Confirmed date" : "已定具体日")
+          : event.precision === "month"
+            ? (state.lang === "en-US" ? "Month window" : "仅公布月份")
+            : (state.lang === "en-US" ? "Seasonal / trigger watchlist" : "待定 / 触发观察");
         const live = event.precision === "day" ? `<span class="live-badge" data-live-event="${escapeHTML(event.event_id)}">${escapeHTML(countdownLabel(event))}</span>` : "";
         return `<article id="${escapeHTML(event.event_id)}" class="event-card ${compact ? "pending-card" : ""}" data-event-id="${escapeHTML(event.event_id)}">
           <div class="card-top"><div class="badges"><span class="badge ${escapeHTML(event.platform)}">${escapeHTML(labelFor(PLATFORM_LABELS, event.platform))}</span><span class="badge">${escapeHTML(labelFor(CATEGORY_LABELS, event.category))}</span><span class="badge">${escapeHTML(precisionLabel)}</span></div><span class="badge tier">${escapeHTML(labelFor(TIER_LABELS, event.source_tier))}</span></div>
@@ -809,9 +869,10 @@ HTML_TEMPLATE = r'''<!doctype html>
           if (offset > daysInMonth) { day = offset - daysInMonth; adjacent = true; const next = new Date(Date.UTC(year, monthNumber, 1)); cellMonth = `${next.getUTCFullYear()}-${String(next.getUTCMonth() + 1).padStart(2, "0")}`; }
           const date = `${cellMonth}-${String(day).padStart(2, "0")}`;
           const matching = adjacent ? [] : dayEvents.filter((event) => event.date === date);
-          const todayClass = date === today ? " today" : "";
+          const isToday = !adjacent && date === today;
+          const todayClass = isToday ? " today" : "";
           const eventMarkup = matching.map((event) => `<a class="calendar-event" href="#${escapeHTML(event.event_id)}" data-jump-event="${escapeHTML(event.event_id)}"><strong>${escapeHTML(eventTitle(event))}</strong><small>${escapeHTML(countdownLabel(event))}</small></a>`).join("");
-          cells.push(`<div class="day-cell${adjacent ? " adjacent" : ""}${todayClass}" role="gridcell" aria-label="${escapeHTML(date)}"><span class="day-number">${day}${date === today ? `<span class="today-note"> · ${state.lang === "en-US" ? "Today" : "今天"}</span>` : ""}</span>${eventMarkup}</div>`);
+          cells.push(`<div class="day-cell${adjacent ? " adjacent" : ""}${todayClass}" role="gridcell" aria-label="${escapeHTML(date)}"><span class="day-number">${day}${isToday ? `<span class="today-note"> · ${state.lang === "en-US" ? "Today" : "今天"}</span>` : ""}</span>${eventMarkup}</div>`);
         }
         document.getElementById("calendar-grid").innerHTML = cells.join("");
         document.querySelectorAll("#calendar-grid [data-jump-event]").forEach((button) => button.addEventListener("click", (event) => { event.preventDefault(); jumpToEvent(button.dataset.jumpEvent); }));
@@ -824,9 +885,16 @@ HTML_TEMPLATE = r'''<!doctype html>
         const confirmed = visibleEvents().filter((event) => event.month === state.month && event.precision === "day");
         document.getElementById("confirmed-cards").innerHTML = confirmed.length ? confirmed.map((event) => eventCard(event)).join("") : `<p class="empty-state">${state.lang === "en-US" ? "No confirmed-date milestone matches this month and filter." : "本月与当前筛选没有已定具体日节点。"}</p>`;
       }
+      function renderWindowWatchlist() {
+        const windows = visibleEvents().filter((event) => event.precision === "window");
+        document.getElementById("window-status").textContent = `${windows.length}`;
+        document.getElementById("window-watchlist").innerHTML = windows.length ? windows.map((event) => eventCard(event)).join("") : `<p class="empty-state">${state.lang === "en-US" ? "No seasonal, TBD, or trigger-based watchlist card matches the current filters." : "当前筛选没有匹配的待定窗口或触发型观察节点。"}</p>`;
+      }
       function renderMatching() {
-        const matching = visibleEvents().sort((a, b) => `${a.month}-${a.date || ""}`.localeCompare(`${b.month}-${b.date || ""}`));
-        document.getElementById("all-matching").innerHTML = matching.length ? matching.map((event) => `<div class="timeline-row"><span class="timeline-date">${escapeHTML(event.date || event.month)}</span><button type="button" data-jump-event="${escapeHTML(event.event_id)}">${escapeHTML(eventTitle(event))}</button><span class="timeline-count badge">${escapeHTML(labelFor(PLATFORM_LABELS, event.platform))} · ${escapeHTML(event.precision === "day" ? (state.lang === "en-US" ? "date" : "具体日") : (state.lang === "en-US" ? "month" : "月份"))}</span></div>`).join("") : `<p class="empty-state">${state.lang === "en-US" ? "No milestones match the current filters." : "当前筛选没有匹配节点。"}</p>`;
+        const matching = visibleEvents().sort((a, b) => `${a.month || "9999-99"}-${a.date || a.window_label_en || ""}`.localeCompare(`${b.month || "9999-99"}-${b.date || b.window_label_en || ""}`));
+        const timelineLabel = (event) => event.precision === "window" ? (state.lang === "en-US" ? event.window_label_en : event.window_label_zh) : (event.date || event.month);
+        const precisionLabel = (event) => event.precision === "day" ? (state.lang === "en-US" ? "date" : "具体日") : event.precision === "month" ? (state.lang === "en-US" ? "month" : "月份") : (state.lang === "en-US" ? "window" : "窗口");
+        document.getElementById("all-matching").innerHTML = matching.length ? matching.map((event) => `<div class="timeline-row"><span class="timeline-date">${escapeHTML(timelineLabel(event))}</span><button type="button" data-jump-event="${escapeHTML(event.event_id)}">${escapeHTML(eventTitle(event))}</button><span class="timeline-count badge">${escapeHTML(labelFor(PLATFORM_LABELS, event.platform))} · ${escapeHTML(precisionLabel(event))}</span></div>`).join("") : `<p class="empty-state">${state.lang === "en-US" ? "No milestones match the current filters." : "当前筛选没有匹配节点。"}</p>`;
         document.querySelectorAll("#all-matching [data-jump-event]").forEach((button) => button.addEventListener("click", () => jumpToEvent(button.dataset.jumpEvent)));
       }
       function renderDirectory() {
@@ -850,7 +918,7 @@ HTML_TEMPLATE = r'''<!doctype html>
           document.getElementById("category-filter").value = "all";
           document.getElementById("precision-filter").value = "all";
         }
-        state.month = event.month;
+        if (event.month) state.month = event.month;
         render();
         window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}#${encodeURIComponent(eventId)}`);
         window.setTimeout(() => {
@@ -877,6 +945,7 @@ HTML_TEMPLATE = r'''<!doctype html>
         renderGrid();
         renderPending();
         renderConfirmed();
+        renderWindowWatchlist();
         renderMatching();
         renderDirectory();
       }
@@ -940,7 +1009,7 @@ def render_calendar(payload: dict[str, Any], docs_root: Path, language: str) -> 
     """Render one locale deterministically, then pass it through GitHub UX normalization."""
     validate_events(payload)
     snapshot = payload["snapshot_date"]
-    upcoming, month_only, recently_passed = partition_events(payload["events"], snapshot)
+    upcoming, month_only, windows, recently_passed = partition_events(payload["events"], snapshot)
     lines = [_front_matter(language), ""]
     if language == "zh-CN":
         lines += [
@@ -982,7 +1051,24 @@ def render_calendar(payload: dict[str, Any], docs_root: Path, language: str) -> 
 
     if language == "zh-CN":
         lines += [
-            "## 3. 近期已生效节点复盘",
+            "## 3. 待定窗口与触发型观察清单（`precision: window`，不占月历格、不设倒计时）",
+            "",
+            "以下事项只有季节窗口、待公布时间或外部通知/交易触发条件；它们不填入任何月份或日期，也不生成倒计时。",
+            "",
+        ]
+    else:
+        lines += [
+            "## 3. Seasonal, TBD & Trigger-Based Watchlist (`precision: window`, no month cell or countdown)",
+            "",
+            "These cards have only a seasonal window, an unpublished timing, or an external notice/transaction trigger; they never receive a synthetic month, day, or countdown.",
+            "",
+        ]
+    lines += _render_window_table(windows, docs_root, language)
+    lines += ["", ""]
+
+    if language == "zh-CN":
+        lines += [
+            "## 4. 近期已生效节点复盘",
             "",
             "以下节点不再计入 upcoming 倒计时；若日精度卡的日期早于新的 `snapshot_date`，渲染器会自动将其移动到本节。",
             "",
@@ -992,7 +1078,7 @@ def render_calendar(payload: dict[str, Any], docs_root: Path, language: str) -> 
         ]
     else:
         lines += [
-            "## 3. Recently Effective Checkpoints",
+            "## 4. Recently Effective Checkpoints",
             "",
             "These checkpoints are not counted as upcoming; any day-precision card earlier than a new `snapshot_date` moves here automatically.",
             "",
@@ -1005,20 +1091,20 @@ def render_calendar(payload: dict[str, Any], docs_root: Path, language: str) -> 
 
     if language == "zh-CN":
         lines += [
-            "## 4. 日历治理红线与官方总表直达",
+            "## 5. 日历治理红线与官方总表直达",
             "",
             "- `month` → `day` 必须原地升级：保留唯一 `event_id`，填入官方日期，并在 `history` 追加变更；严禁复制卡片或生成假倒计时。",
-            "- `public-official` 表示公开官方页面已经写明日期或月份；`official-blog-preview` 表示官方博客预告，仍需与正式截止日期总表分开；`regulatory-statute` 表示法规法定节点。",
+            "- `public-official` 表示公开官方页面已经写明日期或月份；`official-blog-preview` 表示官方博客预告，仍需与正式截止日期总表分开；`window` 表示季节、待定或触发型观察节点。",
             "- Google Play：[官方截止日期总表](https://support.google.com/googleplay/android-developer/table/12921780?hl=en) · [Android Developers Blog](https://developer.android.com/blog)",
             "- Apple：[提交 App Store](https://developer.apple.com/app-store/submitting/) · [Upcoming Requirements](https://developer.apple.com/support/upcoming-requirements/) · [Developer News](https://developer.apple.com/news/)",
             "",
         ]
     else:
         lines += [
-            "## 4. Calendar Governance Rules & Official Portals",
+            "## 5. Calendar Governance Rules & Official Portals",
             "",
             "- Promote `month` → `day` in place: keep the unique `event_id`, populate the official date, and append to `history`; never duplicate a card or create a fake countdown.",
-            "- `public-official` means a public official page states the date or month; `official-blog-preview` means an official blog preview that remains separate from the formal deadline table; `regulatory-statute` marks a statutory milestone.",
+            "- `public-official` means a public official page states the date or month; `official-blog-preview` means an official blog preview that remains separate from the formal deadline table; `window` marks a seasonal, TBD, or trigger-based watchlist card.",
             "- Google Play: [Official deadlines table](https://support.google.com/googleplay/android-developer/table/12921780?hl=en) · [Android Developers Blog](https://developer.android.com/blog)",
             "- Apple: [Submitting](https://developer.apple.com/app-store/submitting/) · [Upcoming Requirements](https://developer.apple.com/support/upcoming-requirements/) · [Developer News](https://developer.apple.com/news/)",
             "",
@@ -1057,8 +1143,8 @@ def run(
         _iso_date(as_of, "--as-of")
         payload["snapshot_date"] = as_of
     validate_events(payload)
-    if len(payload["events"]) != 16:
-        raise ValueError(f"expected exactly 16 calendar events, found {len(payload['events'])}")
+    if len(payload["events"]) != 44:
+        raise ValueError(f"expected exactly 44 calendar events, found {len(payload['events'])}")
     missing = find_missing_stems(payload["events"], docs_root)
     if missing:
         raise ValueError("missing bilingual document stems:\n" + "\n".join(missing))

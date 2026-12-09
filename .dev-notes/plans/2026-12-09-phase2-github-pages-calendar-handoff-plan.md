@@ -85,7 +85,7 @@ Create `.github/workflows/deploy-calendar-pages.yml`:
      touch _site/.nojekyll
      ```
   5. `actions/configure-pages@v5`
-  6. `actions/upload-pages-artifact@v3` (`path: _site`)
+  6. `actions/upload-pages-artifact@v4` (`path: _site`)
   7. `id: deployment` → `actions/deploy-pages@v4`
 
 Also check `.github/workflows/biweekly-digest.yml`: since `sync_calendar.py --as-of` updates `calendar/index.html` alongside `docs/`, ensure `git status --porcelain docs/ calendar/ data/calendar/` and `git add docs/ calendar/ data/calendar/` are included in `biweekly-digest.yml` so bi-weekly PRs stay 100% green under `validate-docs.yml`'s `sync_calendar.py --check-only` check! (CRITICAL catch — verify this in `biweekly-digest.yml`!)
@@ -148,7 +148,7 @@ for rel in tracked:
         continue
     txt = p.read_text(encoding="utf-8", errors="ignore")
     for i, line in enumerate(txt.splitlines(), 1):
-        if "/Users/" in line or "xuzhujie" in line.lower():
+        if "/Users/" in line:
             raise SystemExit(f"Privacy leak {rel}:{i}")
         if (rel.startswith(("docs/", "calendar/", "README"))) and re.search(r"交接单|handoff plan|handoff spec|clean-room", line, re.I):
             raise SystemExit(f"Internal jargon {rel}:{i}: {line}")

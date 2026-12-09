@@ -24,3 +24,4 @@ This directory archives historical architecture designs and implementation plans
 - [2026-12-09 Phase-1 Calendar & Field Playbooks Agent Handoff Plan](plans/2026-12-09-phase1-calendar-and-field-playbooks-handoff-plan.md)
 - [2026-12-09 Phase-2 Interactive GitHub Pages Store Compliance Calendar Design](specs/2026-12-09-phase2-github-pages-calendar-design.md)
 - [2026-12-09 Phase-2 GitHub Pages Calendar Agent Handoff Plan](plans/2026-12-09-phase2-github-pages-calendar-handoff-plan.md)
+- [2026-12-10 Phase-2.1 Fix Pages @v4 & Expand to 44 Pure Store Events Plan](plans/2026-12-10-phase2-1-pages-v4-and-44-store-events-plan.md)
