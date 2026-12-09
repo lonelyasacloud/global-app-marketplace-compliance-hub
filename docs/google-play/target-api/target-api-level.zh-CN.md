@@ -4,11 +4,12 @@ platform: google-play
 language: zh-CN
 authority: normative
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-09
+review_due: 2027-03-09
 regions: [global]
 topics: [target-api, target-sdk, android-migration, release-deadline]
 source_url: https://support.google.com/googleplay/android-developer/answer/11926878?hl=en
+source_url_en: https://developer.android.com/blog/posts/google-play-adaptive-quality-standards
 source_url_zh: https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN
 coverage_status: detailed-summary
 risk: medium
@@ -23,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN)
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-09` · **下次复核：** `2027-03-09` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en) · [英文原文](https://developer.android.com/blog/posts/google-play-adaptive-quality-standards) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
@@ -89,6 +90,12 @@ owner: platform-google
 - **相关参考与脚本边界：** [NDK 预编译库指南](https://developer.android.com/ndk/guides/prebuilts)说明预编译库需按 ABI 选择；[zipalign 工具文档](https://developer.android.com/tools/zipalign)说明 `-P 16` 以及 APK 签名顺序。Android 文档链接的 `check_elf_alignment.sh` 在 Code Search 页面无法直接读取，但已从 [AOSP Gitiles 当前分支](https://android.googlesource.com/platform/system/extras/+/refs/heads/main/tools/check_elf_alignment.sh)打开源码。源码当前实现用 `head -1` 只取每个 ELF 的第一个 `LOAD` 对齐值，因此脚本显示 `ALIGNED` 不足以证明其余 `LOAD` 段均符合要求；请按 Android 指南逐项检查 `objdump -p` 输出。脚本内提示的 Build Tools `35.0.0-rc3` 安装命令可能过时，当前 Android 指南要求 Build Tools 35.0.0 或更高版本。源码页面可能更新，使用时以当前 Android 指南为准。
 
 对自定义内存分配器（不是 Android 标准 `scudo` 分配器）还需按运行时页大小调整释放阈值、优先填满已有页、将内存池按页大小对齐，并及时归还大型缓存页；具体做法见上述 Android 官方 16 KB 指南。普通 Java/Kotlin 应用无需照搬这些原生内存优化步骤，但仍可在 16 KB 环境回归测试。
+
+## 2027-08 官方博客预告：Target API 37（Android 17）
+
+[Android Developers 官方博客的普通应用自适应质量标准](https://developer.android.com/blog/posts/google-play-adaptive-quality-standards)公布：自 **2027 年 8 月**起，新应用与更新须 target **API 37（Android 17）**。该页是官方博客预告，当前仍应与正式 [Google Play 政策截止日期总表](https://support.google.com/googleplay/android-developer/table/12921780?hl=en)分开管理，且只公布月份，不应生成具体日期倒计时。
+
+工程排期应同时验证 Android 17 在大屏上的方向与可调整大小限制，及折叠/展开过程中的状态连续性。普通应用的 2027 年 4 月自适应质量 Tier 3 与 `2 + 3` 折叠屏截图是另一张日历卡，不能用 API 37 已达成替代素材或体验验收。
 
 ## Android 16 行为变化清单（官方页面更新于 2026-10-16）
 

@@ -4,8 +4,8 @@ platform: shared
 language: en-US
 authority: editorial
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-09
+review_due: 2027-03-09
 regions: [global]
 topics: [navigation, apple, google-play, operations, regions]
 coverage_status: editorial-index
@@ -23,10 +23,11 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 
 ## 1. Release Operations & Cross-Platform Matrices
 
+- **🗓️ Store Compliance Calendar ↔ 🧭 Field Playbooks (Methodology Samples):** [Store Compliance Calendar & Countdowns](../operations/deadlines/README.en-US.md) · [Field Playbooks (Methodology Samples)](../operations/field-playbooks/README.en-US.md)
 - **Pre-submission gates:** [Pre-Submission Quick Check](../operations/pre-submission/quick-check.en-US.md) · [Apple Submission Checklist](../apple-app-store/pre-submission/submission-checklist.en-US.md) · [Google Play Publishing Readiness](../google-play/app-publishing-readiness/app-publishing-readiness.en-US.md)
 - **Cross-platform matrices (6 pairs):** [Shared Controls & Matrices](../shared/README.en-US.md) · [Privacy & Data Protection Baseline](../shared/privacy-data-protection/privacy-baseline.en-US.md)
 - **High-risk outbound vertical playbooks (5 pairs):** [AI companions](../shared/verticals/ai-companion-and-generative-apps.en-US.md) · [Short-drama subscriptions](../shared/verticals/short-drama-and-content-subscriptions.en-US.md) · [Voice chat/live social](../shared/verticals/voice-chat-live-and-social-tipping.en-US.md) · [Fintech & Web3](../shared/verticals/fintech-lending-and-crypto.en-US.md) · [VPN & health hardware](../shared/verticals/vpn-utility-and-health-hardware.en-US.md)
-- **Incident response, digests & repo scanner:** [Rejection & Appeals Playbook](../operations/rejection-and-appeals/README.en-US.md) · [Policy Deadlines & Previews](../operations/deadlines/README.en-US.md) · [Bi-Weekly Compliance Digests](../operations/digests/README.en-US.md) · [Repo Compliance Preflight Skill](../operations/preflight-skill/preflight-skill.en-US.md) · [Submission & UI Templates](../operations/templates/README.en-US.md) · [Automated Radar, Digest PRs & Webhooks](../operations/automation/automation-and-webhooks.en-US.md)
+- **Incident response, digests & repo scanner:** [Rejection & Appeals Playbook](../operations/rejection-and-appeals/README.en-US.md) · [Store Compliance Calendar](../operations/deadlines/README.en-US.md) · [Bi-Weekly Compliance Digests](../operations/digests/README.en-US.md) · [Repo Compliance Preflight Skill](../operations/preflight-skill/preflight-skill.en-US.md) · [Submission & UI Templates](../operations/templates/README.en-US.md) · [Automated Radar, Digest PRs & Webhooks](../operations/automation/automation-and-webhooks.en-US.md)
 
 ## 2. Apple App Store Highlights (28 topic pairs)
 

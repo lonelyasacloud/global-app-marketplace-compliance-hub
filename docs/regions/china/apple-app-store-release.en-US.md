@@ -4,11 +4,11 @@ platform: apple
 language: en-US
 authority: operational
 status: partial
-kb_checked_at: 2026-12-06
-review_due: 2027-02-27
+kb_checked_at: 2026-12-09
+review_due: 2027-03-09
 regions: [CN]
 topics: [china-mainland, icp-filing, distribution, app-store-connect]
-source_url: https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/
+source_url: https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/
 coverage_status: partial-summary
 risk: medium
 owner: platform-apple
@@ -22,9 +22,12 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-12-06` · **Review due:** `2027-02-27` · **Official source:** [Primary Source](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-12-09` · **Review due:** `2027-03-09` · **Official source:** [Primary Source](https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
+
+> [!TIP]
+> **Field route:** use the [China Mainland AIGC Compliance Field Playbook sample](../../operations/field-playbooks/apple-cn-aigc-compliance-playbook.en-US.md) to split declaration, authorization, and security-assessment evidence, then track the January 31, 2027 verification milestone in the [Store Compliance Calendar](../../operations/deadlines/README.en-US.md).
 
 > Scope: the China mainland storefront on the Apple App Store. This page separates Apple’s published requirements from a community-recorded experience. The community path is not an Apple-published exemption policy and is not a release guarantee.
 
@@ -33,6 +36,16 @@ owner: platform-apple
 - Start by determining whether the app must provide an ICP Filing Number and any other China mainland permits or supporting documents under Apple’s published requirements.
 - If the app has no self-operated network service and uses Apple IAP only for payment, contacting Apple for case-specific handling can be tracked as a community-recorded support path. It does not replace a formal ICP filing and does not guarantee approval.
 - If the app has its own servers, accounts, third-party analytics, advertising, or other network capabilities, assess formal filing and applicable permits. Do not treat a single case record as a general shortcut.
+
+## 1.1 China Mainland AIGC and Security Assessment Declarations (January 31, 2027)
+
+Apple’s [View China mainland compliance information](https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/) Help page places the flow in the App Store Connect **App Compliance** sidebar. Every app available in China mainland must declare whether it offers regulated features; the flow applies immediately to new apps from **November 16, 2026**, while existing apps must complete and pass verification by **January 31, 2027** to remain available in the China mainland storefront.
+
+- **AI-generated or synthetic content:** declare whether the service is offered and, when the answer is yes, provide approved LLM or algorithm filing details. If the feature uses another company’s technology, provide an authorization or usage agreement that identifies the authorized party and the registered model or algorithm information.
+- **Security Assessment:** if the app distributes AI-generated or synthetic content in China mainland or enables end-to-end encrypted instant messaging (EIM), prepare the proof-of-passed-review screenshot and the completed assessment report.
+- **Evidence boundary:** a saved declaration may remain `Pending Verification`; an app whose declaration fails verification can be released in other selected regions but remains unavailable in China mainland. Also recheck [App and compliance information](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/) and [App Store Connect release notes](https://developer.apple.com/help/app-store-connect/release-notes/) for navigation changes.
+
+Use the [China mainland AIGC compliance field-playbook sample](../../operations/field-playbooks/apple-cn-aigc-compliance-playbook.en-US.md) for the triage method, and track the January 31, 2027 milestone in the [Store Compliance Calendar](../../operations/deadlines/README.en-US.md).
 
 ## 1. Apple’s published requirements (normative source)
 

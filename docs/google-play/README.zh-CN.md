@@ -4,8 +4,8 @@ platform: google-play
 language: zh-CN
 authority: editorial
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-09
+review_due: 2027-03-09
 regions: [global]
 topics: [google-play, policy, data-safety, payments, release]
 coverage_status: entry-map
@@ -64,7 +64,7 @@ owner: platform-google
 | [Google Play Integrity API：数据边界、反滥用与实施实践](play-integrity-api/play-integrity-api.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](play-integrity-api/play-integrity-api.en-US.md) |
 | [敏感信息权限与 API](sensitive-permissions/sensitive-permissions.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-06` | [English](sensitive-permissions/sensitive-permissions.en-US.md) |
 | [SMS 与通话记录权限](sms-call-log/sms-call-log.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-06` | [English](sms-call-log/sms-call-log.en-US.md) |
-| [Google Play 目标 API 级别要求与 Android 迁移](target-api/target-api-level.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-06` | [English](target-api/target-api-level.en-US.md) |
+| [Google Play 目标 API 级别要求与 Android 迁移](target-api/target-api-level.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-09` | [English](target-api/target-api-level.en-US.md) |
 | [Google Play VpnService 政策与 Android VPN 实现](vpnservice-policy-and-implementation/vpnservice-policy-and-implementation.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-06` | [English](vpnservice-policy-and-implementation/vpnservice-policy-and-implementation.en-US.md) |
 
 ## 4. 支付计费、订阅与地区外部链接计划（4 篇）
@@ -130,7 +130,7 @@ owner: platform-google
 | [Google Play 高频拒审排障剧本](common-rejection-playbooks/common-rejection-playbooks.zh-CN.md) | `operational` | `current` | `high` | `2026-12-06` | [English](common-rejection-playbooks/common-rejection-playbooks.en-US.md) |
 | [Google Play 自定义受众与 Grouping API](custom-audiences-and-grouping-api/custom-audiences-and-grouping-api.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](custom-audiences-and-grouping-api/custom-audiences-and-grouping-api.en-US.md) |
 | [Google Play 执行处置、申诉与 EEA 调解](enforcement-and-appeals/enforcement-and-appeals.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](enforcement-and-appeals/enforcement-and-appeals.en-US.md) |
-| [Google Play 游戏大屏与折叠屏上架质量新规预告（2027 年 4 月 / 8 月）](games-foldables-and-large-screens/games-foldables-and-large-screens.zh-CN.md) | `operational` | `future-dated` | `high` | `2026-12-06` | [English](games-foldables-and-large-screens/games-foldables-and-large-screens.en-US.md) |
+| [Google Play 普通应用与游戏的大屏/折叠屏质量新规预告（2027 年 4 月 / 8 月）](games-foldables-and-large-screens/games-foldables-and-large-screens.zh-CN.md) | `operational` | `future-dated` | `high` | `2026-12-09` | [English](games-foldables-and-large-screens/games-foldables-and-large-screens.en-US.md) |
 | [Google Play 政策公告子链接清单与分析](google-play-announcement-resources/google-play-announcement-resources.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](google-play-announcement-resources/google-play-announcement-resources.en-US.md) |
 | [Google Play 政策公告汇编](google-play-policy-announcements/google-play-policy-announcements.zh-CN.md) | `historical` | `current` | `medium` | `2026-10-24` | [English](google-play-policy-announcements/google-play-policy-announcements.en-US.md) |
 | [Google Play 政策档案与历史版本索引](google-play-policy-archive/google-play-policy-archive.zh-CN.md) | `historical` | `current` | `medium` | `2026-10-22` | [English](google-play-policy-archive/google-play-policy-archive.en-US.md) |

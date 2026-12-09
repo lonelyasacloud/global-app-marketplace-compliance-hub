@@ -4,11 +4,11 @@ platform: apple
 language: zh-CN
 authority: operational
 status: partial
-kb_checked_at: 2026-12-06
-review_due: 2027-02-27
+kb_checked_at: 2026-12-09
+review_due: 2027-03-09
 regions: [CN]
 topics: [china-mainland, icp-filing, distribution, app-store-connect]
-source_url: https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/
+source_url: https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/
 coverage_status: partial-summary
 risk: medium
 owner: platform-apple
@@ -22,9 +22,12 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `partial` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-27` · **官方入口：** [主来源](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `partial` · **核查日：** `2026-12-09` · **下次复核：** `2027-03-09` · **官方入口：** [主来源](https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
+
+> [!TIP]
+> **实战分流：** 用[中国大陆 AIGC 合规实战手册样章](../../operations/field-playbooks/apple-cn-aigc-compliance-playbook.zh-CN.md)拆分声明、授权与安全评估证据，再在[商店合规日历](../../operations/deadlines/README.zh-CN.md)跟踪 2027-01-31 验证节点。
 
 > 本页只覆盖 Apple App Store 中国大陆店面。它把 Apple 官方要求和一篇社区经验记录分开维护；社区经验不是 Apple 官方豁免政策，也不是上架保证。
 
@@ -33,6 +36,16 @@ owner: platform-apple
 - 先按 Apple 官方要求判断 App 是否需要提交 ICP 备案号及其他中国大陆许可或证明材料。
 - 如果 App 没有自有网络服务、仅在支付时调用 Apple IAP，可以把“联系 Apple 申请个案处理”作为一个社区记录的支持路径；它不能替代正式 ICP 备案，也不能保证获批。
 - 如果 App 有自建服务器、账号体系、第三方统计、广告或其他联网能力，应按正式备案和适用许可要求评估，不要把个案记录当成普遍捷径。
+
+## 1.1 中国大陆 AIGC 与安全评估声明（2027-01-31 节点）
+
+Apple 的[查看中国大陆合规信息](https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/)帮助页将入口放在 App Store Connect 的 **App Compliance** 侧栏：所有在中国大陆提供服务的 App 都要声明是否提供受规制功能；新 App 自 **2026-11-16** 起即时适用，现有 App 须在 **2027-01-31** 前完成并通过验证，才能继续在中国大陆店面提供。
+
+- **AIGC / 合成内容**：选择是否提供相关服务；若选择“是”，准备获批的 LLM 或算法备案信息。使用第三方技术时，还要提交技术所有者出具、明确授权主体与备案信息的授权或使用协议。
+- **安全评估**：若在中国大陆分发 AI 生成/合成内容，或提供端到端加密即时通信（EIM）等需要安全评估的功能，准备通过证明截图和完整评估报告。
+- **证据边界**：声明提交后可能处于 `Pending Verification`；未通过验证的 App 可以在其他选定地区发布，但暂时不能在中国大陆店面提供。请同时复核 [App 与合规信息](https://developer.apple.com/help/app-store-connect/reference/app-information/app-and-compliance-information/) 与 [App Store Connect 发布说明](https://developer.apple.com/help/app-store-connect/release-notes/)中的入口变化。
+
+执行判断可参考[中国大陆 AIGC 合规实战手册样章](../../operations/field-playbooks/apple-cn-aigc-compliance-playbook.zh-CN.md)，并在[商店合规日历](../../operations/deadlines/README.zh-CN.md)追踪 2027-01-31 节点。
 
 ## 1. Apple 官方要求（规范性来源）
 

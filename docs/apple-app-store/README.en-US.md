@@ -4,8 +4,8 @@ platform: apple
 language: en-US
 authority: editorial
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-09
+review_due: 2027-03-09
 regions: [global]
 topics: [apple, app-review, privacy, payments, regional]
 coverage_status: entry-map
@@ -68,7 +68,7 @@ This directory organizes all **28 paired bilingual Apple topics** across **6 com
 | [Developer Program License Agreement Summary](developer-program/license-agreement.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](developer-program/license-agreement.zh-CN.md) |
 | [News Body Links and Target-Page Analysis](news/news-link-targets.en-US.md) | `operational` | `partial` | `medium` | `2026-11-09` | [简体中文](news/news-link-targets.zh-CN.md) |
 | [Apple Developer News Index](news/news-rss-index.en-US.md) | `operational` | `partial` | `medium` | `2026-12-06` | [简体中文](news/news-rss-index.zh-CN.md) |
-| [App Store Submission SDK & Minimum OS Target Requirements (April 2027 Update)](pre-submission/sdk-and-os-requirements.en-US.md) | `normative` | `future-dated` | `high` | `2026-12-06` | [简体中文](pre-submission/sdk-and-os-requirements.zh-CN.md) |
+| [App Store Submission SDK & Minimum OS Target Requirements (April 2027 Update)](pre-submission/sdk-and-os-requirements.en-US.md) | `normative` | `future-dated` | `high` | `2026-12-09` | [简体中文](pre-submission/sdk-and-os-requirements.zh-CN.md) |
 | [Pre-submission Checklist](pre-submission/submission-checklist.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](pre-submission/submission-checklist.zh-CN.md) |
 | [Review Materials, Submission Objects, and Timing](review-workflow/review-workflow.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](review-workflow/review-workflow.zh-CN.md) |
 

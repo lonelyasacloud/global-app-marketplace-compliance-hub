@@ -10,6 +10,7 @@
 | [validate_kb.py](validate_kb.py) | 校验中英双语成对、全局稳定 ID、受控枚举、日期顺序、页首双语切换及零孤儿专题 | `python3 scripts/validate_kb.py` |
 | [check_links.py](check_links.py) | 离线检查全库 Markdown 相对链接、GFM 标题 `#anchor` 与同语言互链一致性 | `python3 scripts/check_links.py --root .` |
 | [normalize_github_ux.py](normalize_github_ux.py) | 幂等注入页首双语/地图导航条、标准化提示卡并收拢底部 `<details>` 审计折叠块 | `python3 scripts/normalize_github_ux.py` |
+| [sync_calendar.py](sync_calendar.py) | 从结构化事件卡生成商店合规日历、精确日期倒计时与按月预告分组，并校验专题/实战手册链接 | `python3 scripts/sync_calendar.py --check-only` |
 | [sync_indexes.py](sync_indexes.py) | 自动同步 Apple 6 大领域、Google Play 7 大业务域专题地图及全目录 `README.md` 引导卡 | `python3 scripts/sync_indexes.py` |
 | [build_coverage_report.py](build_coverage_report.py) | 生成平台/风险/状态分布与 30 天待复核队列报告（JSON + Markdown） | `python3 scripts/build_coverage_report.py` |
 | [watch_upstream.py](watch_upstream.py) | 监控 Apple/Google 官方 RSS、目录新增链接（`link_inventory`）、核心规范去噪指纹及到期复核队列 | `python3 scripts/watch_upstream.py --offline-only` |

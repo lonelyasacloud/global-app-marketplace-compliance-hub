@@ -17,8 +17,8 @@ import normalize_github_ux  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
-CHECKED_DATE = "2026-12-06"
-REVIEW_DUE = "2027-03-06"
+CHECKED_DATE = "2026-12-09"
+REVIEW_DUE = "2027-03-09"
 
 APPLE_GROUPS = [
     (
@@ -701,10 +701,11 @@ owner: docs-ops
 
 ## 1. 提审实操与跨平台横向对照
 
+- **🗓️ 商店合规日历 ↔ 🧭 实战手册（署名样章）：** [商店合规日历与关键节点倒计时](../operations/deadlines/README.zh-CN.md) · [实战手册（方法论署名样章）](../operations/field-playbooks/README.zh-CN.md)
 - **发版前必查：** [提交前快速检查门禁](../operations/pre-submission/quick-check.zh-CN.md) · [Apple 上架前检查清单](../apple-app-store/pre-submission/submission-checklist.zh-CN.md) · [Google Play 上架准备](../google-play/app-publishing-readiness/app-publishing-readiness.zh-CN.md)
 - **双端横向对照矩阵（{shared_matrix_count} 对）：** [跨平台共性控制总入口](../shared/README.zh-CN.md) · [隐私与数据保护基线](../shared/privacy-data-protection/privacy-baseline.zh-CN.md)
 - **高风险出海垂直赛道（{vertical_count} 对）：** [AI 伴侣](../shared/verticals/ai-companion-and-generative-apps.zh-CN.md) · [短剧订阅](../shared/verticals/short-drama-and-content-subscriptions.zh-CN.md) · [语聊直播](../shared/verticals/voice-chat-live-and-social-tipping.zh-CN.md) · [金融与 Web3](../shared/verticals/fintech-lending-and-crypto.zh-CN.md) · [VPN 与健康硬件](../shared/verticals/vpn-utility-and-health-hardware.zh-CN.md)
-- **异常处理、简报与研发工具：** [拒审响应与申诉手册](../operations/rejection-and-appeals/README.zh-CN.md) · [政策截止日期与预告管理](../operations/deadlines/README.zh-CN.md) · [双周合规动态简报](../operations/digests/README.zh-CN.md) · [代码仓提审预检 Skill](../operations/preflight-skill/preflight-skill.zh-CN.md) · [提审与弹窗模板库](../operations/templates/README.zh-CN.md) · [自动化巡检与群推送](../operations/automation/automation-and-webhooks.zh-CN.md)
+- **异常处理、简报与研发工具：** [拒审响应与申诉手册](../operations/rejection-and-appeals/README.zh-CN.md) · [商店合规日历](../operations/deadlines/README.zh-CN.md) · [双周合规动态简报](../operations/digests/README.zh-CN.md) · [代码仓提审预检 Skill](../operations/preflight-skill/preflight-skill.zh-CN.md) · [提审与弹窗模板库](../operations/templates/README.zh-CN.md) · [自动化巡检与群推送](../operations/automation/automation-and-webhooks.zh-CN.md)
 
 ## 2. Apple App Store 核心导航（共 {apple_count} 对专题）
 
@@ -763,10 +764,11 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 
 ## 1. Release Operations & Cross-Platform Matrices
 
+- **🗓️ Store Compliance Calendar ↔ 🧭 Field Playbooks (Methodology Samples):** [Store Compliance Calendar & Countdowns](../operations/deadlines/README.en-US.md) · [Field Playbooks (Methodology Samples)](../operations/field-playbooks/README.en-US.md)
 - **Pre-submission gates:** [Pre-Submission Quick Check](../operations/pre-submission/quick-check.en-US.md) · [Apple Submission Checklist](../apple-app-store/pre-submission/submission-checklist.en-US.md) · [Google Play Publishing Readiness](../google-play/app-publishing-readiness/app-publishing-readiness.en-US.md)
 - **Cross-platform matrices ({shared_matrix_count} pairs):** [Shared Controls & Matrices](../shared/README.en-US.md) · [Privacy & Data Protection Baseline](../shared/privacy-data-protection/privacy-baseline.en-US.md)
 - **High-risk outbound vertical playbooks ({vertical_count} pairs):** [AI companions](../shared/verticals/ai-companion-and-generative-apps.en-US.md) · [Short-drama subscriptions](../shared/verticals/short-drama-and-content-subscriptions.en-US.md) · [Voice chat/live social](../shared/verticals/voice-chat-live-and-social-tipping.en-US.md) · [Fintech & Web3](../shared/verticals/fintech-lending-and-crypto.en-US.md) · [VPN & health hardware](../shared/verticals/vpn-utility-and-health-hardware.en-US.md)
-- **Incident response, digests & repo scanner:** [Rejection & Appeals Playbook](../operations/rejection-and-appeals/README.en-US.md) · [Policy Deadlines & Previews](../operations/deadlines/README.en-US.md) · [Bi-Weekly Compliance Digests](../operations/digests/README.en-US.md) · [Repo Compliance Preflight Skill](../operations/preflight-skill/preflight-skill.en-US.md) · [Submission & UI Templates](../operations/templates/README.en-US.md) · [Automated Radar, Digest PRs & Webhooks](../operations/automation/automation-and-webhooks.en-US.md)
+- **Incident response, digests & repo scanner:** [Rejection & Appeals Playbook](../operations/rejection-and-appeals/README.en-US.md) · [Store Compliance Calendar](../operations/deadlines/README.en-US.md) · [Bi-Weekly Compliance Digests](../operations/digests/README.en-US.md) · [Repo Compliance Preflight Skill](../operations/preflight-skill/preflight-skill.en-US.md) · [Submission & UI Templates](../operations/templates/README.en-US.md) · [Automated Radar, Digest PRs & Webhooks](../operations/automation/automation-and-webhooks.en-US.md)
 
 ## 2. Apple App Store Highlights ({apple_count} topic pairs)
 
@@ -834,7 +836,7 @@ owner: docs-ops
 | [google-play/](google-play/README.zh-CN.md) | Google Play 7 大业务域专题全集 | {google_count} 对 |
 | [shared/](shared/README.zh-CN.md) | 跨平台共性控制与双端横向对照矩阵 | {shared_count} 对 |
 | [regions/](regions/README.zh-CN.md) | 中国大陆、欧盟、美国（含州级年龄 API）、日本、韩国、英国、东南亚与巴西上架合规地图 | {reg_count} 对 |
-| [operations/](operations/README.md) | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [截止日期](operations/deadlines/README.zh-CN.md) · [双周简报](operations/digests/README.zh-CN.md) · [提审预检 Skill](operations/preflight-skill/preflight-skill.zh-CN.md) · [拒审与申诉](operations/rejection-and-appeals/README.zh-CN.md) · [可复制模板库](operations/templates/README.zh-CN.md) · [自动化巡检与群推送](operations/automation/automation-and-webhooks.zh-CN.md) | 7 组 |
+| [operations/](operations/README.md) | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [商店合规日历](operations/deadlines/README.zh-CN.md) · [实战手册](operations/field-playbooks/README.zh-CN.md) · [双周简报](operations/digests/README.zh-CN.md) · [提审预检 Skill](operations/preflight-skill/preflight-skill.zh-CN.md) · [拒审与申诉](operations/rejection-and-appeals/README.zh-CN.md) · [可复制模板库](operations/templates/README.zh-CN.md) · [自动化巡检与群推送](operations/automation/automation-and-webhooks.zh-CN.md) | 8 组 |
 | [governance/](governance/README.md) | [来源与编辑政策](governance/source-and-editorial-policy.zh-CN.md) · [覆盖矩阵](governance/content-coverage-and-gap-matrix.zh-CN.md) · [质量门禁](governance/quality-gates-and-automation.zh-CN.md) · [发布就绪](governance/release-readiness.zh-CN.md) | 4 组 |
 """
 
@@ -866,7 +868,7 @@ Welcome to the compliance knowledge-base documentation root. Every topic is main
 | [google-play/](google-play/README.en-US.md) | Google Play 7-domain topic inventory | {google_count} pairs |
 | [shared/](shared/README.en-US.md) | Cross-platform baselines & side-by-side matrices | {shared_count} pairs |
 | [regions/](regions/README.en-US.md) | China, EU, US (including state age APIs), Japan, South Korea, UK, Southeast Asia, and Brazil release maps | {reg_count} pairs |
-| [operations/](operations/README.md) | [Quick Check](operations/pre-submission/quick-check.en-US.md) · [Deadlines](operations/deadlines/README.en-US.md) · [Digests](operations/digests/README.en-US.md) · [Preflight Skill](operations/preflight-skill/preflight-skill.en-US.md) · [Rejection & Appeals](operations/rejection-and-appeals/README.en-US.md) · [Templates](operations/templates/README.en-US.md) · [Automated Radar, Digest PRs & Webhooks](operations/automation/automation-and-webhooks.en-US.md) | 7 sets |
+| [operations/](operations/README.md) | [Quick Check](operations/pre-submission/quick-check.en-US.md) · [Store Compliance Calendar](operations/deadlines/README.en-US.md) · [Field Playbooks](operations/field-playbooks/README.en-US.md) · [Digests](operations/digests/README.en-US.md) · [Preflight Skill](operations/preflight-skill/preflight-skill.en-US.md) · [Rejection & Appeals](operations/rejection-and-appeals/README.en-US.md) · [Templates](operations/templates/README.en-US.md) · [Automated Radar, Digest PRs & Webhooks](operations/automation/automation-and-webhooks.en-US.md) | 8 sets |
 | [governance/](governance/README.md) | [Editorial Policy](governance/source-and-editorial-policy.en-US.md) · [Coverage Matrix](governance/content-coverage-and-gap-matrix.en-US.md) · [Quality Gates](governance/quality-gates-and-automation.en-US.md) · [Release Readiness](governance/release-readiness.en-US.md) | 4 sets |
 """
 
@@ -881,7 +883,7 @@ Welcome to the compliance knowledge-base documentation root. Every topic is main
 | Google Play ({google_count} pairs) | [Google Play 7 大领域地图](google-play/README.zh-CN.md) | [Google Play 7-Domain Map](google-play/README.en-US.md) |
 | 跨平台对照 / Shared ({shared_count} pairs) | [共性控制与双端矩阵](shared/README.zh-CN.md) | [Shared Controls & Matrices](shared/README.en-US.md) |
 | 重点地区 / Regions ({reg_count} pairs) | [地区合规地图](regions/README.zh-CN.md) | [Regional Compliance Maps](regions/README.en-US.md) |
-| 发布运营 / Operations | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [拒审申诉](operations/rejection-and-appeals/README.zh-CN.md) · [可复制模板库](operations/templates/README.zh-CN.md) · [自动化巡检与群推送](operations/automation/automation-and-webhooks.zh-CN.md) | [Quick Check](operations/pre-submission/quick-check.en-US.md) · [Appeals](operations/rejection-and-appeals/README.en-US.md) · [Templates](operations/templates/README.en-US.md) · [Automated Radar, Digest PRs & Webhooks](operations/automation/automation-and-webhooks.en-US.md) |
+| 发布运营 / Operations | [提交前检查](operations/pre-submission/quick-check.zh-CN.md) · [商店合规日历](operations/deadlines/README.zh-CN.md) · [实战手册](operations/field-playbooks/README.zh-CN.md) · [拒审申诉](operations/rejection-and-appeals/README.zh-CN.md) · [可复制模板库](operations/templates/README.zh-CN.md) · [自动化巡检与群推送](operations/automation/automation-and-webhooks.zh-CN.md) | [Quick Check](operations/pre-submission/quick-check.en-US.md) · [Store Compliance Calendar](operations/deadlines/README.en-US.md) · [Field Playbooks](operations/field-playbooks/README.en-US.md) · [Appeals](operations/rejection-and-appeals/README.en-US.md) · [Templates](operations/templates/README.en-US.md) · [Automated Radar, Digest PRs & Webhooks](operations/automation/automation-and-webhooks.en-US.md) |
 | 治理规范 / Governance | [治理文档目录](governance/README.md) | [Governance Directory](governance/README.md) |
 """
 
@@ -901,11 +903,14 @@ def _sync_subdirectory_readmes(docs_root: Path) -> int:
     }
     # Also update simple compatibility README.md for selected operations sections.
     for op_sub, title_zh, title_en in [
-        ("operations/deadlines", "政策截止日期与预告管理", "Policy Deadlines & Previews"),
+        ("operations/deadlines", "商店合规日历与关键节点倒计时", "Store Compliance Calendar & Countdowns"),
+        ("operations/field-playbooks", "实战手册（方法论署名样章）", "Field Playbooks (Methodology Samples)"),
         ("operations/rejection-and-appeals", "拒审响应与申诉手册", "Rejection & Appeals Playbook"),
         ("operations/templates", "提审备注、申诉与合规弹窗模板库", "Submission, Appeal & UI Copy Templates"),
     ]:
         op_dir = (docs_root / op_sub).resolve()
+        if not op_dir.is_dir():
+            continue
         curated_dirs.add(op_dir)
         card = (
             f"# {title_zh} / {title_en}\n\n"

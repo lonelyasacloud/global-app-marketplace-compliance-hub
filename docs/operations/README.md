@@ -5,9 +5,15 @@
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
 | [自动化巡检、双周简报 PR 与群推送闭环](automation/automation-and-webhooks.zh-CN.md) | [Automated Radar, Digest PRs & Webhooks](automation/automation-and-webhooks.en-US.md) | `operational` | `current` | `2026-12-07` |
-| [政策截止日期与近期里程碑总表](deadlines/README.zh-CN.md) | [Policy Deadlines & Upcoming Compliance Timeline](deadlines/README.en-US.md) | `operational` | `current` | `2026-12-06` |
+| [商店合规日历与关键节点倒计时](deadlines/README.zh-CN.md) | [Store Compliance Calendar & Milestone Countdowns](deadlines/README.en-US.md) | `operational` | `current` | `2026-12-09` |
 | [双周合规动态简报（2026-12-06 期：11 月下旬～12 月初四大双端新规）](digests/2026-12-06-biweekly-digest.zh-CN.md) | [Bi-Weekly Compliance Digest (2026-12-06: Four Key Apple & Google Play Updates)](digests/2026-12-06-biweekly-digest.en-US.md) | `operational` | `current` | `2026-12-06` |
 | [双周合规动态简报与产研通知中心](digests/README.zh-CN.md) | [Bi-Weekly Compliance Digests & Team Broadcast Hub](digests/README.en-US.md) | `editorial` | `current` | `2026-12-06` |
+| [实战手册（方法论署名样章）](field-playbooks/README.zh-CN.md) | [Field Playbooks (Methodology Samples)](field-playbooks/README.en-US.md) | `editorial` | `current` | `2026-12-09` |
+| [Apple 年龄分级新问卷：共享位置与约会关系实战手册](field-playbooks/apple-age-rating-2027-playbook.zh-CN.md) | [Apple Age-Rating Questionnaire: Shared Location and Dating & Relationships](field-playbooks/apple-age-rating-2027-playbook.en-US.md) | `operational` | `current` | `2026-12-09` |
+| [Apple 中国大陆 AIGC 与合规声明实战手册](field-playbooks/apple-cn-aigc-compliance-playbook.zh-CN.md) | [Apple China Mainland AIGC and Compliance Declarations](field-playbooks/apple-cn-aigc-compliance-playbook.en-US.md) | `operational` | `current` | `2026-12-09` |
+| [Apple 动态功能与审核一致性 A/B 治理实战手册](field-playbooks/apple-oct-2026-ab-governance-playbook.zh-CN.md) | [Apple Dynamic-Feature and Review-Parity A/B Governance](field-playbooks/apple-oct-2026-ab-governance-playbook.en-US.md) | `operational` | `current` | `2026-12-09` |
+| [Apple 订阅留存消息实战手册](field-playbooks/apple-retention-messaging-playbook.zh-CN.md) | [Apple Subscription Retention Messaging](field-playbooks/apple-retention-messaging-playbook.en-US.md) | `operational` | `current` | `2026-12-09` |
+| [Google Play 普通应用与游戏折叠屏/API 37 实战手册](field-playbooks/google-play-adaptive-foldables-api37-playbook.zh-CN.md) | [Google Play General Apps, Games, Foldables, and API 37](field-playbooks/google-play-adaptive-foldables-api37-playbook.en-US.md) | `operational` | `current` | `2026-12-09` |
 | [提交前快速检查](pre-submission/quick-check.zh-CN.md) | [Pre-submission Quick Check](pre-submission/quick-check.en-US.md) | `operational` | `current` | `2026-12-06` |
 | [App 代码仓提审合规预检 Skill 与静态扫描工具](preflight-skill/preflight-skill.zh-CN.md) | [Mobile Repo Compliance Preflight Skill & Static Scanner](preflight-skill/preflight-skill.en-US.md) | `implementation-note` | `current` | `2026-12-06` |
 | [双端拒审、执行处置与申诉路由](rejection-and-appeals/README.zh-CN.md) | [Cross-Platform Rejection, Enforcement, and Appeals Router](rejection-and-appeals/README.en-US.md) | `operational` | `current` | `2026-12-06` |

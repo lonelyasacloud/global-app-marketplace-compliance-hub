@@ -18,6 +18,8 @@ A source-backed, bilingual compliance knowledge base for global mobile app relea
 | Your current task | Recommended entry |
 | --- | --- |
 | Explore the hub for the first time | [Knowledge-Base Map](docs/navigation/knowledge-base-map.en-US.md) · [Docs Root](docs/README.en-US.md) |
+| 🗓️ Track store compliance milestones and countdowns | [Store Compliance Calendar & Countdowns](docs/operations/deadlines/README.en-US.md) |
+| 🧭 Triage work and close the evidence loop | [Field Playbooks (Methodology Samples)](docs/operations/field-playbooks/README.en-US.md) |
 | Run a final check before app submission | [Pre-Submission Quick Check](docs/operations/pre-submission/quick-check.en-US.md) |
 | Compare iOS & Android obligations side by side | [Shared Controls & Cross-Platform Matrices](docs/shared/README.en-US.md) |
 | Look up Apple App Store review & privacy rules | [Apple App Store Categorized Map](docs/apple-app-store/README.en-US.md) |
@@ -34,6 +36,7 @@ A source-backed, bilingual compliance knowledge base for global mobile app relea
 
 ## ✨ Tier-1 Release Readiness Capabilities
 
+- **🗓️ Store Compliance Calendar ↔ 🧭 Field Playbooks:** use the [Store Compliance Calendar](docs/operations/deadlines/README.en-US.md) for *when* and the [Field Playbooks](docs/operations/field-playbooks/README.en-US.md) for *how to triage, decide, and close with minimum evidence*.
 - **Apple high-frequency rejection playbooks:** [Rejection map](docs/apple-app-store/rejections/README.md) covers integrity and hardware demos, WebView/template apps, Sign in with Apple, and UGC plus third-party LLM consent paths.
 - **Google Play `Action Required` triage:** [Email triage guide](docs/google-play/action-required-email-triage/action-required-email-triage.en-US.md) separates five response tracks, the 30-second phishing verification gate, and countdown handling; [common rejection playbooks](docs/google-play/common-rejection-playbooks/common-rejection-playbooks.en-US.md) cover stale test-track artifacts, test accounts, sensitive permissions, Data Safety, SDK, and metadata remediation.
 - **Cross-platform matrices:** [Third-party SDK governance](docs/shared/sdk-governance/third-party-sdk-compliance-matrix.en-US.md) and [AIGC/UGC moderation](docs/shared/ai-and-ugc/aigc-and-ugc-moderation-matrix.en-US.md) map Apple Privacy Manifest/ATT controls to Google Play SDK Index/Data Safety controls.

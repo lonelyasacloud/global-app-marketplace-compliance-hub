@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 游戏大屏与折叠屏上架质量新规预告（2027 年 4 月 / 8 月）](games-foldables-and-large-screens.zh-CN.md) | [Google Play Large-Screen & Foldable Quality Requirements for Games (April & August 2027 Preview)](games-foldables-and-large-screens.en-US.md) | `operational` | `future-dated` | `2026-12-06` |
+| [Google Play 普通应用与游戏的大屏/折叠屏质量新规预告（2027 年 4 月 / 8 月）](games-foldables-and-large-screens.zh-CN.md) | [Google Play Large-Screen & Foldable Quality Preview for General Apps and Games (April & August 2027)](games-foldables-and-large-screens.en-US.md) | `operational` | `future-dated` | `2026-12-09` |

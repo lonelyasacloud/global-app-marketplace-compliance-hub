@@ -4,11 +4,12 @@ platform: google-play
 language: en-US
 authority: normative
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-09
+review_due: 2027-03-09
 regions: [global]
 topics: [target-api, target-sdk, android-migration, release-deadline]
 source_url: https://support.google.com/googleplay/android-developer/answer/11926878?hl=en
+source_url_en: https://developer.android.com/blog/posts/google-play-adaptive-quality-standards
 source_url_zh: https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN
 coverage_status: detailed-summary
 risk: medium
@@ -23,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-09` · **Review due:** `2027-03-09` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en) · [English Official](https://developer.android.com/blog/posts/google-play-adaptive-quality-standards) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
@@ -89,6 +90,12 @@ These are implementation/testing references; they do not change Play's February 
 - **Related references and script limits:** The [NDK prebuilt-libraries guide](https://developer.android.com/ndk/guides/prebuilts) explains selecting prebuilt libraries by ABI. The [zipalign documentation](https://developer.android.com/tools/zipalign) explains `-P 16` and APK-signing order. The Android guide's `check_elf_alignment.sh` link was not readable in Code Search, but its source was opened in the [current AOSP Gitiles branch](https://android.googlesource.com/platform/system/extras/+/refs/heads/main/tools/check_elf_alignment.sh). The current implementation uses `head -1` to take only the first `LOAD` alignment value for each ELF, so an `ALIGNED` result alone does not prove that every other `LOAD` segment meets the requirement; inspect each `objdump -p` line as Google's guide directs. The script's Build Tools `35.0.0-rc3` install hint may be stale; the current Android guide requires Build Tools 35.0.0 or higher. The source may change, so follow the current Android guide.
 
 For custom memory allocators (not Android's standard `scudo` allocator), adjust release thresholds to the runtime page size, fill existing pages densely, align pools to page-size multiples, and release large cached pages promptly. See the Android 16 KB guide for details. Ordinary Java/Kotlin apps do not need to copy these native allocator optimizations, though regression testing in a 16 KB environment is still useful.
+
+## August 2027 Official Blog Preview: Target API 37 (Android 17)
+
+The [Android Developers official blog preview for adaptive app quality](https://developer.android.com/blog/posts/google-play-adaptive-quality-standards) states that new and updated apps must target **API 37 (Android 17)** from **August 2027**. This remains an official blog preview and should be tracked separately from the formal [Google Play Policy Deadlines table](https://support.google.com/googleplay/android-developer/table/12921780?hl=en); only the month is published, so no exact-day countdown should be generated.
+
+Engineering plans should also test Android 17 orientation and resizability restrictions on large screens and preserve state through fold/unfold transitions. The General Apps April 2027 Tier 3 and `2 + 3` foldable-screenshot cards are separate calendar items and cannot be satisfied by reaching API 37 alone.
 
 ## Android 16 behavior-change register (official pages updated October 16, 2026)
 

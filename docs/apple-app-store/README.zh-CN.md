@@ -4,8 +4,8 @@ platform: apple
 language: zh-CN
 authority: editorial
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-09
+review_due: 2027-03-09
 regions: [global]
 topics: [apple, app-review, privacy, payments, regional]
 coverage_status: entry-map
@@ -68,7 +68,7 @@ owner: platform-apple
 | [Developer Program 许可协议摘要](developer-program/license-agreement.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](developer-program/license-agreement.en-US.md) |
 | [新闻公告直链与目标页分析](news/news-link-targets.zh-CN.md) | `operational` | `partial` | `medium` | `2026-11-09` | [English](news/news-link-targets.en-US.md) |
 | [Apple Developer News 索引](news/news-rss-index.zh-CN.md) | `operational` | `partial` | `medium` | `2026-12-06` | [English](news/news-rss-index.en-US.md) |
-| [App Store 提交构建的 SDK 与最低目标系统要求（2027 年 4 月新门槛）](pre-submission/sdk-and-os-requirements.zh-CN.md) | `normative` | `future-dated` | `high` | `2026-12-06` | [English](pre-submission/sdk-and-os-requirements.en-US.md) |
+| [App Store 提交构建的 SDK 与最低目标系统要求（2027 年 4 月新门槛）](pre-submission/sdk-and-os-requirements.zh-CN.md) | `normative` | `future-dated` | `high` | `2026-12-09` | [English](pre-submission/sdk-and-os-requirements.en-US.md) |
 | [上架前检查清单](pre-submission/submission-checklist.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](pre-submission/submission-checklist.en-US.md) |
 | [审核材料、提交对象与时间](review-workflow/review-workflow.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](review-workflow/review-workflow.en-US.md) |
 

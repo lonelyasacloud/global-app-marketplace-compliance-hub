@@ -18,6 +18,8 @@
 | 你的当前任务 | 推荐阅读入口 |
 | --- | --- |
 | 第一次了解全库内容 | [知识库总导航](docs/navigation/knowledge-base-map.zh-CN.md) · [文档根目录](docs/README.zh-CN.md) |
+| 🗓️ 查询商店合规节点与倒计时 | [商店合规日历与关键节点倒计时](docs/operations/deadlines/README.zh-CN.md) |
+| 🧭 按场景执行分流与证据闭环 | [实战手册（方法论署名样章）](docs/operations/field-playbooks/README.zh-CN.md) |
 | App 即将提审，做最后核查 | [提交前快速检查清单](docs/operations/pre-submission/quick-check.zh-CN.md) |
 | 同时发 iOS 与 Android，对比差异 | [跨平台共性控制与双端对照矩阵](docs/shared/README.zh-CN.md) |
 | 查询 Apple App Store 审核与合规规则 | [Apple App Store 分组专题地图](docs/apple-app-store/README.zh-CN.md) |
@@ -34,6 +36,7 @@
 
 ## ✨ 第一梯队提审能力
 
+- **🗓️ 商店合规日历 ↔ 🧭 实战手册：** 先用[商店合规日历](docs/operations/deadlines/README.zh-CN.md)确认何时处理，再用[实战手册署名样章](docs/operations/field-playbooks/README.zh-CN.md)完成分流、决策与最小证据闭环。
 - **Apple 高频拒审拆解：** [拒审专题地图](docs/apple-app-store/rejections/README.md) 覆盖完整性与硬件演示、WebView/模板应用、Sign in with Apple，以及 UGC 与第三方大模型数据共享同意。
 - **Google Play `Action Required` 分流：** [邮件分流手册](docs/google-play/action-required-email-triage/action-required-email-triage.zh-CN.md) 区分 5 类处置链路、30 秒钓鱼验真、倒计时阶梯；[常见拒审剧本](docs/google-play/common-rejection-playbooks/common-rejection-playbooks.zh-CN.md) 覆盖测试轨道残包、测试账号、敏感权限、Data Safety、SDK 与元数据排障。
 - **双端横向矩阵：** [第三方 SDK 治理矩阵](docs/shared/sdk-governance/third-party-sdk-compliance-matrix.zh-CN.md) 与 [AIGC/UGC 审核风控矩阵](docs/shared/ai-and-ugc/aigc-and-ugc-moderation-matrix.zh-CN.md) 对照 Apple Privacy Manifest/ATT 与 Google Play SDK Index/Data Safety。

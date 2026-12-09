@@ -4,8 +4,8 @@ platform: shared
 language: zh-CN
 authority: editorial
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-09
+review_due: 2027-03-09
 regions: [global]
 topics: [shared, privacy, account, ugc, sdk, payments]
 coverage_status: entry-map

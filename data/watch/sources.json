@@ -184,6 +184,29 @@
       ]
     },
     {
+      "id": "apple.asc-china-compliance",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "App Store Connect: View China Mainland Compliance Information",
+      "url": "https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/",
+      "impacted_topic_ids": [
+        "regions.cn.apple-app-store-release",
+        "operations.playbooks.apple-cn-aigc",
+        "navigation.operations-deadlines"
+      ]
+    },
+    {
+      "id": "apple.asc-screenshot-specs",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "App Store Connect Screenshot Specifications",
+      "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications",
+      "impacted_topic_ids": [
+        "apple.pre-submission.sdk-and-os-requirements",
+        "navigation.operations-deadlines"
+      ]
+    },
+    {
       "id": "apple.asc-release-notes",
       "platform": "apple",
       "kind": "html_fingerprint",
@@ -209,6 +232,19 @@
         "regions.uk.app-marketplace-release",
         "regions.sea.app-marketplace-release",
         "regions.us.state-age-assurance-and-apis"
+      ]
+    },
+    {
+      "id": "android.blog-adaptive-quality-standards",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Android Developers Blog: Google Play Adaptive Quality Standards",
+      "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards",
+      "impacted_topic_ids": [
+        "google-play.games-foldables-large-screens",
+        "google-play.target-api-level",
+        "operations.playbooks.google-play-adaptive-api37",
+        "navigation.operations-deadlines"
       ]
     },
     {

@@ -26,6 +26,9 @@ owner: platform-apple
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
+> [!TIP]
+> **Field route:** when remote flags, A/B experiments, or reviewer-visible feature differences are involved, use the [Hidden-Feature & A/B Governance Field Playbook sample](../../operations/field-playbooks/apple-oct-2026-ab-governance-playbook.en-US.md) and log release gates and review milestones in the [Store Compliance Calendar](../../operations/deadlines/README.en-US.md).
+
 > [!NOTE]
 > This is an `operational` troubleshooting summary, not the Apple guideline text. The current reviewer message, Resolution Center, and live English guidelines control.
 

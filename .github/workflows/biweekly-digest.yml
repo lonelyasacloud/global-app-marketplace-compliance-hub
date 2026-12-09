@@ -53,6 +53,7 @@ jobs:
 
       - name: Normalize, sync, and validate knowledge base
         run: |
+          TZ=Asia/Shanghai python scripts/sync_calendar.py --as-of "$(TZ=Asia/Shanghai date +%F)"
           python scripts/normalize_github_ux.py
           python scripts/sync_indexes.py
           python scripts/validate_kb.py
@@ -68,7 +69,7 @@ jobs:
       - name: Detect documentation changes
         id: changes
         run: |
-          if [ -n "$(git status --porcelain docs/)" ]; then
+          if [ -n "$(git status --porcelain docs/ data/calendar/)" ]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -88,7 +89,7 @@ jobs:
             REMOTE_BRANCH_SHA=""
           fi
           git checkout -B "$BRANCH" origin/main
-          git add docs/
+          git add docs/ data/calendar/events.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: publish bi-weekly compliance digest"

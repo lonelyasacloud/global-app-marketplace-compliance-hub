@@ -41,7 +41,7 @@ python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 `.github/workflows/source-health.yml` 按计划任务与手动触发运行 `scripts/watch_upstream.py`：
 
 1. **上游总阀门与规范指纹监控**：对照 `data/watch/sources.json` 与 `data/watch/baseline.json`，检查 Apple Developer News RSS、Apple《App Review Guidelines》更新日期与章节正文指纹、Google Play 政策公告栏、截止日期表及合并版政策核心章节指纹。
-2. **五类信号分级**：严格区分 `CONTENT_CHANGED`（正文或更新日期变化）、`NEW_ANNOUNCEMENT`（新公告条目）、`NEW_LINK_DISCOVERED`（目录发现的新官方链接）、`REVIEW_DUE`（本地专题复核到期）与 `ACCESS_ISSUE`（429/超时/网络波动，绝不误判为政策变更）。当前雷达配置覆盖 35 个官方监控源。
+2. **五类信号分级**：严格区分 `CONTENT_CHANGED`（正文或更新日期变化）、`NEW_ANNOUNCEMENT`（新公告条目）、`NEW_LINK_DISCOVERED`（目录发现的新官方链接）、`REVIEW_DUE`（本地专题复核到期）与 `ACCESS_ISSUE`（429/超时/网络波动，绝不误判为政策变更）。当前雷达配置覆盖 38 个官方监控源。
 3. **GitHub Issue 自动派单**：发现需人工复核的变更、目录新链接或到期专题时，自动输出 Job Summary 并创建/更新去重的维护 Issue（附带受影响的本地 `blob/main/...` 文件链接），由维护者核对官方原文后提交双语更新 PR。
 
 ## 3. 日常运维自动化闭环

@@ -28,6 +28,9 @@ owner: payments
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
+> [!TIP]
+> **Field route:** when designing win-back messaging, the 700 ms real-time response path, and cancellation access, use the [Retention Messaging Field Playbook sample](../../operations/field-playbooks/apple-retention-messaging-playbook.en-US.md) and log review milestones in the [Store Compliance Calendar](../../operations/deadlines/README.en-US.md).
+
 ## Core model
 
 Auto-renewable subscriptions provide ongoing access to content, services, or premium features and renew until the user cancels. They are configured in App Store Connect and implemented with StoreKit and, where needed, App Store Server API/Notifications.

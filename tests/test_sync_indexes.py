@@ -164,9 +164,9 @@ class SyncIndexesTests(unittest.TestCase):
 
             self.assertIn("../operations/templates/README.zh-CN.md", zh_map)
             self.assertIn("operations/templates/README.zh-CN.md", docs_zh)
-            self.assertIn("7 组", docs_zh)
+            self.assertIn("8 组", docs_zh)
             self.assertIn("operations/templates/README.en-US.md", docs_en)
-            self.assertIn("7 sets", docs_en)
+            self.assertIn("8 sets", docs_en)
             self.assertIn("operations/templates/README.zh-CN.md", docs_compat)
             self.assertTrue((docs / "operations" / "templates" / "README.md").exists())
 
@@ -339,8 +339,8 @@ class SyncIndexesTests(unittest.TestCase):
             self.assertIn("automation/automation-and-webhooks.en-US.md", root_map_en)
             self.assertIn("operations/automation/automation-and-webhooks.zh-CN.md", docs_zh)
             self.assertIn("operations/automation/automation-and-webhooks.en-US.md", docs_en)
-            self.assertIn("7 组", docs_zh)
-            self.assertIn("7 sets", docs_en)
+            self.assertIn("8 组", docs_zh)
+            self.assertIn("8 sets", docs_en)
 
 
 if __name__ == "__main__":

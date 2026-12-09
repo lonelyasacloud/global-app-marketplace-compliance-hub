@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: editorial
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-09
+review_due: 2027-03-09
 regions: [global]
 topics: [google-play, policy, data-safety, payments, release]
 coverage_status: entry-map
@@ -64,7 +64,7 @@ This directory organizes all **91 paired bilingual Google Play topics** into **7
 | [Google Play Integrity API: data boundaries, anti-abuse, and implementation practices](play-integrity-api/play-integrity-api.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](play-integrity-api/play-integrity-api.zh-CN.md) |
 | [Permissions and APIs that Access Sensitive Information](sensitive-permissions/sensitive-permissions.en-US.md) | `normative` | `current` | `medium` | `2026-12-06` | [简体中文](sensitive-permissions/sensitive-permissions.zh-CN.md) |
 | [SMS and Call Log permissions](sms-call-log/sms-call-log.en-US.md) | `normative` | `current` | `medium` | `2026-12-06` | [简体中文](sms-call-log/sms-call-log.zh-CN.md) |
-| [Google Play target API requirements and Android migration](target-api/target-api-level.en-US.md) | `normative` | `current` | `medium` | `2026-12-06` | [简体中文](target-api/target-api-level.zh-CN.md) |
+| [Google Play target API requirements and Android migration](target-api/target-api-level.en-US.md) | `normative` | `current` | `medium` | `2026-12-09` | [简体中文](target-api/target-api-level.zh-CN.md) |
 | [Google Play VpnService Policy and Android VPN Implementation](vpnservice-policy-and-implementation/vpnservice-policy-and-implementation.en-US.md) | `normative` | `current` | `medium` | `2026-12-06` | [简体中文](vpnservice-policy-and-implementation/vpnservice-policy-and-implementation.zh-CN.md) |
 
 ## 4. Billing, Subscriptions & Regional External Link Programs (4 topics)
@@ -130,7 +130,7 @@ This directory organizes all **91 paired bilingual Google Play topics** into **7
 | [Google Play Common Rejection Troubleshooting Playbooks](common-rejection-playbooks/common-rejection-playbooks.en-US.md) | `operational` | `current` | `high` | `2026-12-06` | [简体中文](common-rejection-playbooks/common-rejection-playbooks.zh-CN.md) |
 | [Google Play Custom Audiences and Grouping API](custom-audiences-and-grouping-api/custom-audiences-and-grouping-api.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](custom-audiences-and-grouping-api/custom-audiences-and-grouping-api.zh-CN.md) |
 | [Google Play enforcement, appeals, and EEA mediation](enforcement-and-appeals/enforcement-and-appeals.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](enforcement-and-appeals/enforcement-and-appeals.zh-CN.md) |
-| [Google Play Large-Screen & Foldable Quality Requirements for Games (April & August 2027 Preview)](games-foldables-and-large-screens/games-foldables-and-large-screens.en-US.md) | `operational` | `future-dated` | `high` | `2026-12-06` | [简体中文](games-foldables-and-large-screens/games-foldables-and-large-screens.zh-CN.md) |
+| [Google Play Large-Screen & Foldable Quality Preview for General Apps and Games (April & August 2027)](games-foldables-and-large-screens/games-foldables-and-large-screens.en-US.md) | `operational` | `future-dated` | `high` | `2026-12-09` | [简体中文](games-foldables-and-large-screens/games-foldables-and-large-screens.zh-CN.md) |
 | [Google Play Policy Announcement Child-Link Inventory and Analysis](google-play-announcement-resources/google-play-announcement-resources.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](google-play-announcement-resources/google-play-announcement-resources.zh-CN.md) |
 | [Google Play Policy Announcements Digest](google-play-policy-announcements/google-play-policy-announcements.en-US.md) | `historical` | `current` | `medium` | `2026-10-24` | [简体中文](google-play-policy-announcements/google-play-policy-announcements.zh-CN.md) |
 | [Google Play Policy Archive and Historical Version Index](google-play-policy-archive/google-play-policy-archive.en-US.md) | `historical` | `current` | `medium` | `2026-10-22` | [简体中文](google-play-policy-archive/google-play-policy-archive.zh-CN.md) |

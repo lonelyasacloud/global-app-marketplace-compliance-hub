@@ -26,6 +26,9 @@ owner: platform-apple
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
+> [!TIP]
+> **实战分流：** 涉及远程开关、A/B 实验或审核员看到的功能差异时，参阅[隐藏功能与 A/B 治理实战手册样章](../../operations/field-playbooks/apple-oct-2026-ab-governance-playbook.zh-CN.md)，并在[商店合规日历](../../operations/deadlines/README.zh-CN.md)记录发布门禁与复核节点。
+
 > [!NOTE]
 > 本页是 `operational` 排障摘要，不是 Apple 指南原文。审核员的当前反馈、Resolution Center 和英文官方指南优先。
 

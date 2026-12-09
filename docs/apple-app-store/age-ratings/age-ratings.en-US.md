@@ -26,6 +26,9 @@ owner: platform-apple
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
+> [!TIP]
+> **Field route:** use the [Age Rating Field Playbook sample](../../operations/field-playbooks/apple-age-rating-2027-playbook.en-US.md) to triage Shared Location and dating signals, then track the January 12, 2027 milestone in the [Store Compliance Calendar](../../operations/deadlines/README.en-US.md).
+
 ## What this page is for
 
 Age rating is required App information in App Store Connect. Developers answer whether content, features, and controls are present and how often they appear. Apple generates the rating from those answers. It is not a marketing label the developer chooses freely. Ratings help parents and guardians manage children’s experiences through parental controls, and help users understand app content.

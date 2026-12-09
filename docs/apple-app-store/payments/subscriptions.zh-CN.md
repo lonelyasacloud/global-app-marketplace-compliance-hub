@@ -28,6 +28,9 @@ owner: payments
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
+> [!TIP]
+> **实战分流：** 需要设计挽回消息、700ms 实时响应与取消路径时，参阅[订阅留存消息实战手册样章](../../operations/field-playbooks/apple-retention-messaging-playbook.zh-CN.md)，并用[商店合规日历](../../operations/deadlines/README.zh-CN.md)记录相关复核节点。
+
 ## 核心模型
 
 自动续期订阅持续提供内容、服务或高级功能，直到用户取消。订阅在 App Store Connect 中配置，并通过 StoreKit 实现；需要时配合 App Store Server API/Notifications。

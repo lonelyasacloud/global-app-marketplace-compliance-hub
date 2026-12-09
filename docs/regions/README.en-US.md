@@ -4,8 +4,8 @@ platform: regional
 language: en-US
 authority: editorial
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-09
+review_due: 2027-03-09
 regions: [EU, US, CN, BR, JP, KR, UK, SEA, global]
 topics: [regions, storefront, legal, payments, distribution]
 coverage_status: entry-map
@@ -26,7 +26,7 @@ This directory maps jurisdiction-specific regulatory frameworks, storefront term
 | Topic | Authority | Status | Risk | Checked | 中文对照 |
 | --- | --- | --- | --- | --- | --- |
 | [Brazil App Marketplace Release Map](brazil/app-marketplace-release.en-US.md) | `regulatory` | `partial` | `high` | `2026-12-05` | [简体中文](brazil/app-marketplace-release.zh-CN.md) |
-| [Apple China Mainland Distribution: ICP Filing and a No-Filing Support Request](china/apple-app-store-release.en-US.md) | `operational` | `partial` | `medium` | `2026-12-06` | [简体中文](china/apple-app-store-release.zh-CN.md) |
+| [Apple China Mainland Distribution: ICP Filing and a No-Filing Support Request](china/apple-app-store-release.en-US.md) | `operational` | `partial` | `medium` | `2026-12-09` | [简体中文](china/apple-app-store-release.zh-CN.md) |
 | [European Union App Marketplace Release Map](eu/app-marketplace-release.en-US.md) | `regulatory` | `partial` | `high` | `2026-12-05` | [简体中文](eu/app-marketplace-release.zh-CN.md) |
 | [Japan App Marketplace Release Map](japan/app-marketplace-release.en-US.md) | `regulatory` | `current` | `high` | `2026-12-06` | [简体中文](japan/app-marketplace-release.zh-CN.md) |
 | [South Korea App Marketplace Release Map](south-korea/app-marketplace-release.en-US.md) | `regulatory` | `current` | `high` | `2026-12-06` | [简体中文](south-korea/app-marketplace-release.zh-CN.md) |

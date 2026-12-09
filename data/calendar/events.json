@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "events": [
+    {
+      "event_id": "apple-2027-01-01-ca-saas-tax",
+      "platform": "apple",
+      "precision": "day",
+      "date": "2027-01-01",
+      "month": "2027-01",
+      "category": "tax-billing",
+      "source_tier": "public-official",
+      "status": "upcoming",
+      "regions": ["US-CA"],
+      "title_zh": "Apple 加州 SaaS 与四类软件税务属性开始适用",
+      "title_en": "Apple California SaaS and Four Software Tax Categories Take Effect",
+      "applies_to_zh": "在美国加利福尼亚州销售的 App 与 App 内购买项目，尤其是 SaaS、软件、培训、约会和提升服务类别",
+      "applies_to_en": "Apps and in-app purchases sold in California, especially SaaS, software, training, dating, and boosting categories",
+      "action_zh": "在 App Store Connect 核对税务属性、商品类别与加州销售税配置，保留价格和税务复核记录。",
+      "action_en": "Review tax attributes, product categories, and California sales-tax settings in App Store Connect and retain the pricing/tax review record.",
+      "channel_note_zh": "Apple Developer News（4o5ie73a）",
+      "channel_note_en": "Apple Developer News (4o5ie73a)",
+      "official_sources": [
+        {
+          "label_zh": "Apple 官方公告",
+          "label_en": "Apple Developer News",
+          "url": "https://developer.apple.com/news/?id=4o5ie73a"
+        }
+      ],
+      "kb_topic_stem": "docs/apple-app-store/payments/tax-and-price-updates",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "us-2027-01-01-ca-ab1043-age-signals",
+      "platform": "shared",
+      "precision": "day",
+      "date": "2027-01-01",
+      "month": "2027-01",
+      "category": "regulatory",
+      "source_tier": "regulatory-statute",
+      "status": "upcoming",
+      "regions": ["US-CA"],
+      "title_zh": "加州 AB 1043 数字年龄保障法定生效节点",
+      "title_en": "California AB 1043 Digital Age Assurance Act Operative Date",
+      "applies_to_zh": "面向加州用户、处理年龄保障或使用平台 Age Signal API 的应用与服务",
+      "applies_to_en": "Apps and services serving California users that handle age assurance or use platform Age Signal APIs",
+      "action_zh": "将法定节点与 Apple、Google 的当前实施口径分开核验；记录诉讼、禁令、年龄信号 API 和产品数据流的判断。",
+      "action_en": "Verify the statutory date separately from current Apple and Google implementation guidance; record litigation, injunction, Age Signal API, and product-data-flow decisions.",
+      "channel_note_zh": "法规节点与平台 Age Signal 官方资料",
+      "channel_note_en": "Statutory milestone and official platform Age Signal material",
+      "official_sources": [
+        {
+          "label_zh": "Google Play Age Signals 官方概览",
+          "label_en": "Google Play Age Signals overview",
+          "url": "https://developer.android.com/google/play/age-signals/overview"
+        }
+      ],
+      "kb_topic_stem": "docs/regions/us/state-age-assurance-and-apis",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "apple-2027-01-12-age-rating-questionnaire",
+      "platform": "apple",
+      "precision": "day",
+      "date": "2027-01-12",
+      "month": "2027-01",
+      "category": "questionnaire-declaration",
+      "source_tier": "public-official",
+      "status": "upcoming",
+      "regions": ["global", "BR"],
+      "title_zh": "Apple 年龄分级新问卷补填截止（共享位置、约会与恋爱关系）",
+      "title_en": "Apple Age-Rating Questionnaire Update Deadline (Shared Location and Dating & Relationships)",
+      "applies_to_zh": "App Store 全部在架与待更新 App，尤其是社交、位置共享、约会和浪漫 AI 伴侣产品",
+      "applies_to_en": "All existing and newly updated App Store apps, especially social, location-sharing, dating, and romantic AI companion products",
+      "action_zh": "在 App Store Connect 完成新增年龄问卷项；按产品真实功能判断共享位置与约会关系，涉及约会与恋爱关系时核对 18+ 下限及巴西 A16/A18 影响。",
+      "action_en": "Complete the new age-rating questions in App Store Connect; assess Shared Location and Dating & Relationships from actual product behavior, including the 18+ floor and Brazil A16/A18 impact where applicable.",
+      "channel_note_zh": "Apple Developer News（yxkh08us）",
+      "channel_note_en": "Apple Developer News (yxkh08us)",
+      "official_sources": [
+        {
+          "label_zh": "Apple 官方公告",
+          "label_en": "Apple Developer News",
+          "url": "https://developer.apple.com/news/?id=yxkh08us"
+        }
+      ],
+      "kb_topic_stem": "docs/apple-app-store/age-ratings/age-ratings",
+      "playbook_stem": "docs/operations/field-playbooks/apple-age-rating-2027-playbook",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "gp-2027-01-27-permissions-min-scope",
+      "platform": "google-play",
+      "precision": "day",
+      "date": "2027-01-27",
+      "month": "2027-01",
+      "category": "technical-sdk",
+      "source_tier": "public-official",
+      "status": "upcoming",
+      "regions": ["global"],
+      "title_zh": "Google Play 联系人、位置、短信与地理围栏前台服务要求生效",
+      "title_en": "Google Play Contacts, Location, SMS, and Geofencing Foreground-Service Requirements Take Effect",
+      "applies_to_zh": "申请联系人、精确位置、短信/通话记录权限，或使用地理围栏前台服务的应用",
+      "applies_to_en": "Apps requesting Contacts, precise Location, SMS/Call Log permissions, or using geofencing foreground services",
+      "action_zh": "按最小权限范围复核权限声明、电话验证和前台服务类型；把产品功能、运行时权限和 Play Console 申报逐项对齐。",
+      "action_en": "Recheck minimum-scope permission declarations, phone verification, and foreground-service types; align product behavior, runtime permissions, and Play Console declarations item by item.",
+      "channel_note_zh": "Google Play Developer 官方公告",
+      "channel_note_en": "Google Play Developer official announcement",
+      "official_sources": [
+        {
+          "label_zh": "Google Play 官方公告",
+          "label_en": "Google Play official announcement",
+          "url": "https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en"
+        }
+      ],
+      "kb_topic_stem": "docs/google-play/contacts-location-permissions/contacts-location-permissions",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "apple-2027-01-31-cn-app-compliance-verification",
+      "platform": "apple",
+      "precision": "day",
+      "date": "2027-01-31",
+      "month": "2027-01",
+      "category": "questionnaire-declaration",
+      "source_tier": "public-official",
+      "status": "upcoming",
+      "regions": ["CN"],
+      "title_zh": "Apple 中国大陆现有 App 合规信息完成并验证截止",
+      "title_en": "Apple China Mainland Existing-App Compliance Information Verification Deadline",
+      "applies_to_zh": "在中国大陆 App Store 上架的现有 App；新 App 自 2026-11-16 起已按新流程即时适用",
+      "applies_to_en": "Existing apps available on the China mainland App Store; new apps are subject to the new flow immediately from 2026-11-16",
+      "action_zh": "在 App Store Connect 的 App Compliance 区域完成 AIGC 服务声明与安全评估声明，并在下一版本提交前确认状态已通过验证。",
+      "action_en": "Complete the AIGC Services Declaration and Security Assessment Declaration in App Store Connect App Compliance, then confirm verification before the next version submission.",
+      "channel_note_zh": "Apple App Store Connect 官方帮助页",
+      "channel_note_en": "Apple App Store Connect official Help page",
+      "official_sources": [
+        {
+          "label_zh": "查看中国大陆合规信息",
+          "label_en": "View China mainland compliance information",
+          "url": "https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/"
+        }
+      ],
+      "kb_topic_stem": "docs/regions/china/apple-app-store-release",
+      "playbook_stem": "docs/operations/field-playbooks/apple-cn-aigc-compliance-playbook",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "gp-2027-02-01-trader-declaration-deadline",
+      "platform": "google-play",
+      "precision": "day",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "category": "questionnaire-declaration",
+      "source_tier": "public-official",
+      "status": "upcoming",
+      "regions": ["global"],
+      "title_zh": "Google Play Trader / Non-trader 身份声明截止",
+      "title_en": "Google Play Trader / Non-trader Status Declaration Deadline",
+      "applies_to_zh": "所有活跃 Google Play 开发者账号",
+      "applies_to_en": "All active Google Play developer accounts",
+      "action_zh": "在 Play Console 完成 Trader 或 Non-trader 身份声明，并保存账号状态与适用地区的复核记录。",
+      "action_en": "Complete the Trader or Non-trader declaration in Play Console and retain the account-status and region-scope review record.",
+      "channel_note_zh": "Google Play Developer 官方帮助页（answer/17594752）",
+      "channel_note_en": "Google Play Developer official Help (answer/17594752)",
+      "official_sources": [
+        {
+          "label_zh": "Trader 身份声明",
+          "label_en": "Trader status declaration",
+          "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en"
+        }
+      ],
+      "kb_topic_stem": "docs/google-play/trader-status-declaration/trader-status-declaration",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "gp-2027-03-01-trader-public-contact-display",
+      "platform": "google-play",
+      "precision": "day",
+      "date": "2027-03-01",
+      "month": "2027-03",
+      "category": "questionnaire-declaration",
+      "source_tier": "public-official",
+      "status": "upcoming",
+      "regions": ["global"],
+      "title_zh": "Google Play Trader 公开联系信息展示节点",
+      "title_en": "Google Play Trader Public Contact-Information Display Milestone",
+      "applies_to_zh": "已声明为 Trader 且在 Google Play 分发的开发者账号",
+      "applies_to_en": "Developer accounts declared as Trader and distributing on Google Play",
+      "action_zh": "核对公开电话号码、地址、D-U-N-S 和服务条款链接的准确性与可持续访问性。",
+      "action_en": "Verify that the public phone number, address, D-U-N-S details, and Terms of Service link are accurate and continuously reachable.",
+      "channel_note_zh": "Google Play Developer 官方帮助页（answer/17594752）",
+      "channel_note_en": "Google Play Developer official Help (answer/17594752)",
+      "official_sources": [
+        {
+          "label_zh": "Trader 身份声明",
+          "label_en": "Trader status declaration",
+          "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en"
+        }
+      ],
+      "kb_topic_stem": "docs/google-play/trader-status-declaration/trader-status-declaration",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "apple-2027-04-sdk-27",
+      "platform": "apple",
+      "precision": "month",
+      "date": null,
+      "month": "2027-04",
+      "category": "technical-sdk",
+      "source_tier": "public-official",
+      "status": "upcoming",
+      "regions": ["global"],
+      "title_zh": "Apple iOS/iPadOS 27 SDK+（及其他平台 27 SDK+）提交要求",
+      "title_en": "Apple iOS/iPadOS 27 SDK+ (and Other Platform 27 SDK+) Submission Requirement",
+      "applies_to_zh": "向 App Store Connect 提交 iOS、iPadOS、tvOS、visionOS 或 watchOS 构建的团队",
+      "applies_to_en": "Teams submitting iOS, iPadOS, tvOS, visionOS, or watchOS builds to App Store Connect",
+      "action_zh": "将构建流水线、Xcode 版本、最低系统目标和截图资产纳入 2027 年 4 月窗口的发布排期；具体日尚未公开。",
+      "action_en": "Put the build pipeline, Xcode version, minimum OS target, and screenshot assets into the April 2027 release window; no exact day is published.",
+      "channel_note_zh": "Apple App Store 提交页（官方月份，具体日待定）",
+      "channel_note_en": "Apple App Store Submitting page (official month, exact day TBD)",
+      "official_sources": [
+        {
+          "label_zh": "提交 App Store",
+          "label_en": "Submitting to the App Store",
+          "url": "https://developer.apple.com/app-store/submitting/"
+        }
+      ],
+      "kb_topic_stem": "docs/apple-app-store/pre-submission/sdk-and-os-requirements",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "apple-2027-04-min-ios-15",
+      "platform": "apple",
+      "precision": "month",
+      "date": null,
+      "month": "2027-04",
+      "category": "technical-sdk",
+      "source_tier": "public-official",
+      "status": "upcoming",
+      "regions": ["global"],
+      "title_zh": "Apple 最低部署目标提升至 iOS 15+",
+      "title_en": "Apple Minimum Deployment Target Moves to iOS 15+",
+      "applies_to_zh": "计划在 2027 年 4 月起提交更新的 iOS/iPadOS App",
+      "applies_to_en": "iOS/iPadOS apps planning submissions from April 2027 onward",
+      "action_zh": "分别核验工程最低部署目标、第三方 SDK、设备覆盖与回归矩阵；不要把月份节点写成具体日期。",
+      "action_en": "Verify the engineering deployment target, third-party SDKs, device coverage, and regression matrix separately; do not convert the month window into a day.",
+      "channel_note_zh": "Apple App Store 提交页（官方月份，具体日待定）",
+      "channel_note_en": "Apple App Store Submitting page (official month, exact day TBD)",
+      "official_sources": [
+        {
+          "label_zh": "提交 App Store",
+          "label_en": "Submitting to the App Store",
+          "url": "https://developer.apple.com/app-store/submitting/"
+        }
+      ],
+      "kb_topic_stem": "docs/apple-app-store/pre-submission/sdk-and-os-requirements",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "apple-2027-04-iphone-duo-screenshots",
+      "platform": "apple",
+      "precision": "month",
+      "date": null,
+      "month": "2027-04",
+      "category": "screenshots-assets",
+      "source_tier": "public-official",
+      "status": "upcoming",
+      "regions": ["global"],
+      "title_zh": "Apple iPhone Duo 截图要求（2027 年 4 月提交）",
+      "title_en": "Apple iPhone Duo Screenshots for April 2027 Submissions",
+      "applies_to_zh": "2027 年 4 月起向 App Store Connect 提交的 App 与游戏；截图规格页当前明确 iOS 27.1 SDK 或更高版本触发要求",
+      "applies_to_en": "Apps and games submitted to App Store Connect from April 2027; the current screenshot-specification page explicitly identifies iOS 27.1 SDK or later",
+      "action_zh": "按 2026-10-05 公告准备所有 2027 年 4 月提交的 App/游戏；为外屏 1398×2034 与内屏 2007×2853 准备并实测成对截图。iOS 27.0 的实际 Console 校验尚未独立证实，不得当作豁免；官方只公布月份，不能生成具体日倒计时。",
+      "action_en": "Prepare every app/game submission from April 2027 under the October 5, 2026 announcement, and test paired screenshots at 1398×2034 for the outer display and 2007×2853 for the inner display. iOS 27.0 Console behavior is not independently verified and must not be treated as an exemption; the official window is month-only.",
+      "channel_note_zh": "Apple 2026-10-05 开发者公告 + App Store Connect 官方截图规格（月份已公告，具体日待定）",
+      "channel_note_en": "Apple October 5, 2026 Developer News + official App Store Connect screenshot specifications (month announced, exact day TBD)",
+      "official_sources": [
+        {
+          "label_zh": "截图规格",
+          "label_en": "Screenshot specifications",
+          "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications"
+        },
+        {
+          "label_zh": "准备并提交 iPhone Duo 应用",
+          "label_en": "Prepare and submit your apps for iPhone Duo",
+          "url": "https://developer.apple.com/news/?id=kkphp5qo"
+        }
+      ],
+      "kb_topic_stem": "docs/apple-app-store/pre-submission/sdk-and-os-requirements",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "gp-2027-04-general-app-foldable-tier3",
+      "platform": "google-play",
+      "precision": "month",
+      "date": null,
+      "month": "2027-04",
+      "category": "technical-sdk",
+      "source_tier": "official-blog-preview",
+      "status": "upcoming",
+      "regions": ["global"],
+      "title_zh": "Google Play 普通应用折叠屏自适应质量 Tier 3",
+      "title_en": "Google Play General-App Foldable Adaptive Quality Tier 3",
+      "applies_to_zh": "普通 Android 应用的新应用与更新提交，尤其是分发到折叠屏设备的应用",
+      "applies_to_en": "New and updated General Android Apps, especially apps distributed to foldable devices",
+      "action_zh": "按普通应用质量轨道做折叠/展开、连续性、可调整大小和大屏体验验证；这是官方博客预告，具体日待定且尚未进入正式截止日期总表。",
+      "action_en": "Validate fold/unfold continuity, resizability, and large-screen experience on the General Apps track; this is an official blog preview with no exact day and is not yet in the formal deadlines table.",
+      "channel_note_zh": "Android Developers Blog 预告（尚未进入正式截止日期总表）",
+      "channel_note_en": "Android Developers Blog preview (not yet in the formal deadlines table)",
+      "official_sources": [
+        {
+          "label_zh": "Google Play 自适应质量标准",
+          "label_en": "Google Play adaptive quality standards",
+          "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards"
+        }
+      ],
+      "kb_topic_stem": "docs/google-play/games-foldables-and-large-screens/games-foldables-and-large-screens",
+      "playbook_stem": "docs/operations/field-playbooks/google-play-adaptive-foldables-api37-playbook",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "gp-2027-04-general-app-foldable-screenshots",
+      "platform": "google-play",
+      "precision": "month",
+      "date": null,
+      "month": "2027-04",
+      "category": "screenshots-assets",
+      "source_tier": "official-blog-preview",
+      "status": "upcoming",
+      "regions": ["global"],
+      "title_zh": "Google Play 普通应用提交 2 张标准手机 + 3 张折叠屏截图",
+      "title_en": "Google Play General-App Submission: 2 Standard-Phone + 3 Foldable Screenshots",
+      "applies_to_zh": "普通 Android 应用的新应用与更新的商店详情资产",
+      "applies_to_en": "Store-listing assets for new and updated General Android Apps",
+      "action_zh": "建立至少 2 张标准手机与 3 张折叠屏截图的资产清单，并验证截图展示的是同一核心体验；月份已公告但具体日待定。",
+      "action_en": "Create an asset checklist with at least 2 standard-phone and 3 foldable screenshots, verifying that the set represents the same core experience; the month is announced but the exact day is TBD.",
+      "channel_note_zh": "Android Developers Blog 预告（尚未进入正式截止日期总表）",
+      "channel_note_en": "Android Developers Blog preview (not yet in the formal deadlines table)",
+      "official_sources": [
+        {
+          "label_zh": "Google Play 自适应质量标准",
+          "label_en": "Google Play adaptive quality standards",
+          "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards"
+        }
+      ],
+      "kb_topic_stem": "docs/google-play/games-foldables-and-large-screens/games-foldables-and-large-screens",
+      "playbook_stem": "docs/operations/field-playbooks/google-play-adaptive-foldables-api37-playbook",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "gp-2027-04-game-foldable-screenshots",
+      "platform": "google-play",
+      "precision": "month",
+      "date": null,
+      "month": "2027-04",
+      "category": "screenshots-assets",
+      "source_tier": "official-blog-preview",
+      "status": "upcoming",
+      "regions": ["global"],
+      "title_zh": "Google Play 游戏需提交 1 张手机 + 至少 3 张折叠屏截图",
+      "title_en": "Google Play Games: 1 Phone + At Least 3 Foldable Screenshots",
+      "applies_to_zh": "新游戏或更新游戏商店详情、且需要展示主要方向体验的游戏团队",
+      "applies_to_en": "Games teams publishing a new game or updating a listing and needing to show the primary-orientation experience",
+      "action_zh": "按主要方向准备 1 张手机与至少 3 张折叠屏截图，并把截图资产复核纳入游戏商店详情发布门禁。",
+      "action_en": "Prepare 1 phone and at least 3 foldable screenshots in the primary orientation and make asset review part of the game-listing release gate.",
+      "channel_note_zh": "Android Developers Blog 预告（尚未进入正式截止日期总表）",
+      "channel_note_en": "Android Developers Blog preview (not yet in the formal deadlines table)",
+      "official_sources": [
+        {
+          "label_zh": "大屏与折叠屏游戏质量",
+          "label_en": "Game quality for large screens and foldables",
+          "url": "https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play"
+        }
+      ],
+      "kb_topic_stem": "docs/google-play/games-foldables-and-large-screens/games-foldables-and-large-screens",
+      "playbook_stem": "docs/operations/field-playbooks/google-play-adaptive-foldables-api37-playbook",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "gp-2027-08-target-api-37",
+      "platform": "google-play",
+      "precision": "month",
+      "date": null,
+      "month": "2027-08",
+      "category": "technical-sdk",
+      "source_tier": "official-blog-preview",
+      "status": "upcoming",
+      "regions": ["global"],
+      "title_zh": "Google Play 普通应用 Target API 37（Android 17）",
+      "title_en": "Google Play General-App Target API 37 (Android 17)",
+      "applies_to_zh": "普通 Android 应用的新应用与更新提交，尤其是受 Android 17 可调整大小与方向限制影响的应用",
+      "applies_to_en": "New and updated General Android Apps, especially apps affected by Android 17 resizability and orientation restrictions",
+      "action_zh": "把 targetSdk、方向策略、折叠/展开连续性和大屏回归纳入工程与发布评审；官方只公布 2027 年 8 月窗口。",
+      "action_en": "Include targetSdk, orientation strategy, fold/unfold continuity, and large-screen regression in engineering and release review; the official window is August 2027 with no exact day.",
+      "channel_note_zh": "Android Developers Blog 预告（尚未进入正式截止日期总表）",
+      "channel_note_en": "Android Developers Blog preview (not yet in the formal deadlines table)",
+      "official_sources": [
+        {
+          "label_zh": "Google Play 自适应质量标准",
+          "label_en": "Google Play adaptive quality standards",
+          "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards"
+        }
+      ],
+      "kb_topic_stem": "docs/google-play/target-api/target-api-level",
+      "playbook_stem": "docs/operations/field-playbooks/google-play-adaptive-foldables-api37-playbook",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "gp-2027-08-game-foldable-tier3",
+      "platform": "google-play",
+      "precision": "month",
+      "date": null,
+      "month": "2027-08",
+      "category": "technical-sdk",
+      "source_tier": "official-blog-preview",
+      "status": "upcoming",
+      "regions": ["global"],
+      "title_zh": "Google Play 游戏大屏与折叠屏 Tier 3（Ready）基线",
+      "title_en": "Google Play Games Large-Screen and Foldable Tier 3 (Ready) Baseline",
+      "applies_to_zh": "新游戏与更新游戏，尤其是需要达到大屏和折叠屏 Ready 质量基线的团队",
+      "applies_to_en": "New and updated games, especially teams targeting the Ready quality baseline for large screens and foldables",
+      "action_zh": "分离游戏质量等级、商店截图和技术兼容性证据，提前安排 Tier 3 预检；该节点只公布月份。",
+      "action_en": "Separate game-quality tier, store-screenshot, and technical-compatibility evidence, and schedule a Tier 3 precheck early; only the month is published.",
+      "channel_note_zh": "Android Developers Blog 预告（尚未进入正式截止日期总表）",
+      "channel_note_en": "Android Developers Blog preview (not yet in the formal deadlines table)",
+      "official_sources": [
+        {
+          "label_zh": "大屏与折叠屏游戏质量",
+          "label_en": "Game quality for large screens and foldables",
+          "url": "https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play"
+        }
+      ],
+      "kb_topic_stem": "docs/google-play/games-foldables-and-large-screens/games-foldables-and-large-screens",
+      "playbook_stem": "docs/operations/field-playbooks/google-play-adaptive-foldables-api37-playbook",
+      "checked_at": "2026-12-09",
+      "history": []
+    },
+    {
+      "event_id": "apple-2026-12-03-price-equalization",
+      "platform": "apple",
+      "precision": "day",
+      "date": "2026-12-03",
+      "month": "2026-12",
+      "category": "tax-billing",
+      "source_tier": "public-official",
+      "status": "recently-passed",
+      "regions": ["global"],
+      "title_zh": "Apple 五个店面的一次性 App 与 IAP 价格自动均衡复盘",
+      "title_en": "Apple Five-Storefront One-Time App and IAP Price Equalization Review",
+      "applies_to_zh": "在博茨瓦纳、哥伦比亚、埃及、卢旺达或土耳其等店面销售一次性 App 或 IAP 的团队",
+      "applies_to_en": "Teams selling one-time apps or IAP in storefronts such as Botswana, Colombia, Egypt, Rwanda, or Türkiye",
+      "action_zh": "复核 Pricing and Availability 中的实际价格、基准店面和例外设置；自动续期订阅与手动定价不纳入本卡。",
+      "action_en": "Review actual prices, base storefront, and exception settings in Pricing and Availability; auto-renewable subscriptions and manual pricing are outside this card.",
+      "channel_note_zh": "Apple Developer News（已生效节点）",
+      "channel_note_en": "Apple Developer News (recently effective checkpoint)",
+      "official_sources": [
+        {
+          "label_zh": "Apple 官方公告",
+          "label_en": "Apple Developer News",
+          "url": "https://developer.apple.com/news/?id=4o5ie73a"
+        }
+      ],
+      "kb_topic_stem": "docs/apple-app-store/payments/tax-and-price-updates",
+      "checked_at": "2026-12-09",
+      "history": []
+    }
+  ]
+}

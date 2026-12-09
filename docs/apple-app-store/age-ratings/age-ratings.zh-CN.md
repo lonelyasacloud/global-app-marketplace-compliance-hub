@@ -26,6 +26,9 @@ owner: platform-apple
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
+> [!TIP]
+> **实战分流：** 先读[年龄分级实战手册样章](../../operations/field-playbooks/apple-age-rating-2027-playbook.zh-CN.md)判断共享位置与约会功能，再在[商店合规日历](../../operations/deadlines/README.zh-CN.md)跟踪 2027-01-12 节点。
+
 ## 这页解决什么问题
 
 年龄分级是 App Store Connect 里必填的 App 信息。开发者按问卷说明各类内容、功能和控件是否出现，以及出现频率。Apple 根据回答生成分级。它不是开发者自行挑选的营销标签。分级帮助家长和监护人用家长控制管理儿童体验，也帮助用户理解 App 内容。
