@@ -128,7 +128,8 @@ import json, re, subprocess, sys
 tracked = subprocess.check_output(["git", "ls-files"], text=True).splitlines()
 status = subprocess.check_output(["git", "status", "--porcelain"], text=True)
 assert not any(f.startswith(("playbooks/", "Field Playbooks/", "demo/")) for f in tracked), "CRITICAL: playbooks/ or demo/ tracked!"
-assert "playbooks" not in status and "demo/" not in status, f"CRITICAL: gitignore broken! {status}"
+status_paths = [(line[3:] if len(line) >= 3 else "") for line in status.splitlines()]
+assert not any(path.startswith(("playbooks/", "Field Playbooks/", "demo/")) for path in status_paths), f"CRITICAL: private roots changed! {status}"
 assert len(list(Path("playbooks").glob("*.html"))) == 6, "Local playbooks/*.html modified!"
 
 html = Path("calendar/index.html").read_text(encoding="utf-8")
@@ -140,6 +141,8 @@ ev_count = len(payload["events"])
 assert ev_count == 16, f"Expected 16 events, got {ev_count}"
 
 for rel in tracked:
+    if rel.startswith(".dev-notes/"):
+        continue
     p = Path(rel)
     if not p.is_file():
         continue

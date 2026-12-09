@@ -114,7 +114,7 @@ class SyncCalendarTests(unittest.TestCase):
         repo_root = Path(__file__).resolve().parents[1]
         payload = json.loads((repo_root / "data/calendar/events.json").read_text(encoding="utf-8"))
         payload = deepcopy(payload)
-        payload["events"][0]["title_en"] = "Unsafe </script><script>alert(1)</script>"
+        payload["events"][0]["title_en"] = "Unsafe </ScRiPt><script>alert(1)</ScRiPt>"
 
         html = sync_calendar.render_html(payload, repo_root / "docs")
 
@@ -125,7 +125,7 @@ class SyncCalendarTests(unittest.TestCase):
             re.DOTALL,
         )
         self.assertIsNotNone(embedded)
-        self.assertNotIn("</script><script>", embedded.group(1))
+        self.assertNotIn("</ScRiPt><script>", embedded.group(1))
         json.loads(embedded.group(1).replace("<\\/script", "</script"))
 
     def test_check_only_fails_when_generated_html_is_modified(self):
@@ -150,6 +150,17 @@ class SyncCalendarTests(unittest.TestCase):
         self.assertIn('document.querySelectorAll("#urgent-ribbon [data-jump-event]")', html)
         self.assertIn('document.querySelectorAll("#calendar-grid [data-jump-event]")', html)
         self.assertIn('document.querySelectorAll("#all-matching [data-jump-event]")', html)
+
+    def test_html_ribbon_jump_clears_filters_when_target_is_hidden(self):
+        repo_root = Path(__file__).resolve().parents[1]
+        payload = json.loads((repo_root / "data/calendar/events.json").read_text(encoding="utf-8"))
+
+        html = sync_calendar.render_html(payload, repo_root / "docs")
+
+        self.assertIn("if (!eventMatches(event))", html)
+        self.assertIn('state.platform = "all"', html)
+        self.assertIn('state.category = "all"', html)
+        self.assertIn('state.precision = "all"', html)
 
 
 if __name__ == "__main__":

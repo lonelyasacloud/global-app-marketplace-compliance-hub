@@ -422,6 +422,14 @@
       function jumpToEvent(eventId) {
         const event = DATA.events.find((item) => item.event_id === eventId);
         if (!event) return;
+        if (!eventMatches(event)) {
+          state.platform = "all";
+          state.category = "all";
+          state.precision = "all";
+          document.getElementById("platform-filter").value = "all";
+          document.getElementById("category-filter").value = "all";
+          document.getElementById("precision-filter").value = "all";
+        }
         state.month = event.month;
         render();
         window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}#${encodeURIComponent(eventId)}`);

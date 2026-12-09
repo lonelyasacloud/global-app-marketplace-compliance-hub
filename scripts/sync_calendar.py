@@ -8,6 +8,7 @@ from datetime import date
 import json
 from pathlib import Path
 import os
+import re
 import sys
 from typing import Any, Iterable, Optional
 
@@ -841,6 +842,14 @@ HTML_TEMPLATE = r'''<!doctype html>
       function jumpToEvent(eventId) {
         const event = DATA.events.find((item) => item.event_id === eventId);
         if (!event) return;
+        if (!eventMatches(event)) {
+          state.platform = "all";
+          state.category = "all";
+          state.precision = "all";
+          document.getElementById("platform-filter").value = "all";
+          document.getElementById("category-filter").value = "all";
+          document.getElementById("precision-filter").value = "all";
+        }
         state.month = event.month;
         render();
         window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}#${encodeURIComponent(eventId)}`);
@@ -906,7 +915,7 @@ HTML_TEMPLATE = r'''<!doctype html>
 def _safe_json_for_script(payload: dict[str, Any]) -> str:
     """Serialize JSON for a script tag without allowing a value to close it."""
     serialized = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
-    return serialized.replace("</script", "<\\/script").replace("</SCRIPT", "<\\/SCRIPT")
+    return re.sub(r"</script", r"<\\/script", serialized, flags=re.IGNORECASE)
 
 
 def render_html(payload: dict[str, Any], docs_root: Path) -> str:
