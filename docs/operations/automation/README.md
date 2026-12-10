@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [自动化巡检、双周简报 PR 与群推送闭环](automation-and-webhooks.zh-CN.md) | [Automated Radar, Digest PRs & Webhooks](automation-and-webhooks.en-US.md) | `operational` | `current` | `2026-12-07` |
+| [自动化巡检、双周简报 PR 与群推送闭环](automation-and-webhooks.zh-CN.md) | [Automated Radar, Digest PRs & Webhooks](automation-and-webhooks.en-US.md) | `operational` | `current` | `2026-12-10` |

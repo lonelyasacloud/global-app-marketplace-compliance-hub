@@ -191,8 +191,8 @@ def launchd_plist(repo_root: Path) -> bytes:
             "COMPLIANCE_AGENT_CMD": os.environ.get("COMPLIANCE_AGENT_CMD", ""),
         },
         "StartCalendarInterval": [
-            {"Weekday": 1, "Hour": 10, "Minute": 45},
-            {"Weekday": 4, "Hour": 10, "Minute": 45},
+            {"Weekday": weekday, "Hour": 12, "Minute": 5}
+            for weekday in range(2, 7)
         ],
         "StandardOutPath": "/tmp/com.lonelycloud.compliance-radar-sync.out.log",
         "StandardErrorPath": "/tmp/com.lonelycloud.compliance-radar-sync.err.log",

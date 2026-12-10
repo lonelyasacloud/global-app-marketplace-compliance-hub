@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 开发者计划政策（合并版）](developer-program-policy.zh-CN.md) | [Google Play Developer Program Policy (Consolidated)](developer-program-policy.en-US.md) | `normative` | `current` | `2026-12-06` |
+| [Google Play 开发者计划政策（合并版）](developer-program-policy.zh-CN.md) | [Google Play Developer Program Policy (Consolidated)](developer-program-policy.en-US.md) | `normative` | `current` | `2026-12-10` |

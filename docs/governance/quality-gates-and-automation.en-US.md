@@ -41,7 +41,7 @@ python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 `.github/workflows/source-health.yml` runs `scripts/watch_upstream.py` on a schedule and via manual dispatch:
 
 1. **Feed & normalized fingerprint tracking:** Compares live responses against `data/watch/sources.json` and `data/watch/baseline.json` across Apple Developer News RSS, Apple App Review Guidelines update dates and section hashes, Google Play Policy Announcements, Policy Deadlines, and Consolidated Policy sections.
-2. **Five-way signal classification:** Separates `CONTENT_CHANGED`, `NEW_ANNOUNCEMENT`, `NEW_LINK_DISCOVERED` (a new official link found in a monitored directory), `REVIEW_DUE`, and transient `ACCESS_ISSUE` (HTTP 429/timeouts are never treated as policy changes). The radar currently covers 38 official sources.
+2. **Five-way signal classification:** Separates `CONTENT_CHANGED`, `NEW_ANNOUNCEMENT`, `NEW_LINK_DISCOVERED` (a new official link found in a monitored directory), `REVIEW_DUE`, and transient `ACCESS_ISSUE` (HTTP 429/timeouts are never treated as policy changes). The radar currently covers 41 official sources.
 3. **Deduplicated GitHub Issue triage:** Publishes a visual Job Summary and opens/updates a single deduplicated maintenance Issue listing impacted `blob/main/...` files for human review, including newly discovered official links.
 
 ## 3. Daily Operations Automation Loop

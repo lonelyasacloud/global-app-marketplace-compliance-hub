@@ -4,9 +4,9 @@ platform: google-play
 language: en-US
 authority: historical
 status: current
-kb_checked_at: 2026-10-24
-review_due: 2027-01-24
-effective_date: historical notices 2016-03 through 2026-07-15; four deadline rows effective 2027-01-27 are upcoming
+kb_checked_at: 2026-12-10
+review_due: 2027-03-10
+effective_date: historical notices 2016-03 through 2026-12-09; upcoming deadlines include 2027-01-27, 2027-02-15, 2027-04-14, and 2027-08-25
 regions: [global]
 topics: [announcements, policy-history, deadlines]
 source_url: https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en
@@ -23,18 +23,23 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `historical` (Historical archive) · **Status:** `current` · **Checked:** `2026-10-24` · **Review due:** `2027-01-24` · **Effective:** `historical notices 2016-03 through 2026-07-15; four deadline rows effective 2027-01-27 are upcoming` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en)
+> **Authority:** `historical` (Historical archive) · **Status:** `current` · **Checked:** `2026-12-10` · **Review due:** `2027-03-10` · **Effective:** `historical notices 2016-03 through 2026-12-09; upcoming deadlines include 2027-01-27, 2027-02-15, 2027-04-14, and 2027-08-25` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
-**Announcement directory rechecked: 2026-10-24**  
-**Coverage:** The current Google Play Developer Help “Announcements” directory numbers its entries 1–58, and the local index includes 58/58. The URL ledger also records all 58 corresponding announcement page bodies as opened in full through at least one official locale and manually summarized. Announcement 52 still returns HTTP 429 in English, but its official `zh-Hans` body is readable. This body count does not close all direct child targets or their descendants; the local library stores paraphrased summaries and source links, not official full-text copies, and other possible Play announcement channels are outside this denominator. Related policies, Help Center articles, courses, and resources are tracked in the [child-link inventory](../google-play-announcement-resources/google-play-announcement-resources.en-US.md) and recursive link graph (snapshot: `google-play-policy-link-graph-en.md`, not imported in this repository). The newest entry is dated July 15, 2026; the oldest is from March 2016.
+**Announcement directory rechecked: 2026-12-10**
+**Coverage:** The original Google Play Developer Help “Announcements” history numbered 1–58 and remains 58/58 in the local historical ledger. This update adds separate recent summaries for October 29, 2026 and December 9, 2026 in the section below; the 58/58 denominator still refers only to the original historical ledger. The URL ledger also records all 58 historical announcement bodies as opened in full through at least one official locale and manually summarized. Announcement 52 still returns HTTP 429 in English, but its official `zh-Hans` body is readable. This body count does not close all direct child targets or their descendants; the local library stores paraphrased summaries and source links, not official full-text copies, and other possible Play announcement channels are outside this denominator. Related policies, Help Center articles, courses, and resources are tracked in the [child-link inventory](../google-play-announcement-resources/google-play-announcement-resources.en-US.md) and recursive link graph (snapshot: `google-play-policy-link-graph-en.md`, not imported in this repository). The newest historical-ledger entry is dated July 15, 2026; the oldest is from March 2016. Recent notices are listed separately below.
 
 > **Currency:** This is a historical announcement index. Effective dates, grace periods, pilot eligibility, regional scope, and policy wording may have changed. Some historical dates have passed, while some requirements may have been extended to later dates. Check the live [Google Play Policy Center](https://play.google.com/about/developer-content-policy/) and [Policy Deadlines](https://support.google.com/googleplay/android-developer/table/12921780) pages before making a compliance decision.
 
 See the [announcement child-link inventory and analysis](../google-play-announcement-resources/google-play-announcement-resources.en-US.md) for the direct links in each announcement, their purpose, and a deduplicated best-practices summary ([中文](../google-play-announcement-resources/google-play-announcement-resources.en-US.md)).
 
-## All announcements (newest first)
+## Recently synchronized announcements (newest first)
+
+1. **2026-12-09 — [Developer Program announcement](https://support.google.com/googleplay/android-developer/answer/19029379):** Clarifies that Deceptive Behavior explicitly prohibits generating or facilitating `government seals`; it also adds [Google Play Product Requirements](../google-play-product-requirements/) covering Memory usage optimization and DEX code optimization, effective **February 15, 2027**, with official thresholds and coverage requirements for apps and games.
+2. **2026-10-29 — [Policy announcement](https://support.google.com/googleplay/android-developer/answer/18100766):** Adds disclosure requirements for ongoing eligibility-based subscription discounts with a **January 27, 2027** deadline; AppFunctions API requirements take effect **April 14, 2027**; Local Network and Manage Contacts permission declarations/minimum-scope requirements take effect **August 25, 2027**. Assess permission necessity against core functionality and system picker alternatives, then complete the applicable Play Console declaration.
+
+## All historical announcements (original 58-entry ledger, newest first)
 
 1. **2026-07-15 — [Policy announcement](https://support.google.com/googleplay/android-developer/answer/17134731):** Tightens requirements for anonymous/random chat and bars anonymous chat apps from targeting children. Phone-call verification is no longer an allowed `READ_CALL_LOG` use case; the notice suggests alternatives including the Digital Credentials API and SMS Retriever. Play apps must complete developer verification registration. It also clarifies earned wage access, third-party AI data handling, content ratings, and location disclosures, and says standardized numbering is rolling out across some policies. The notice's “policies” link points to the Functionality/Content/Experience article, which currently numbers sections 1 and 2 but does not provide a cross-policy numbering catalog. Linked resources include developer verification and Play Console requirements, PolicyBytes, Play Academy’s privacy-policy best-practices video, and Android Skills.
 2. **2026-04-15 — [Policy announcement](https://support.google.com/googleplay/android-developer/answer/16926792):** Adds Contacts Permissions and Account Transfer policies. Use Android Contact Picker for limited contact access and Play Console’s official workflow for ownership transfers. Recommends the location button for precise location, directs geofencing use cases to the Geofence API, and clarifies photo/video permissions, health data, and age-gating for incidental dating features. Linked resources include Health Connect guidance, news/magazine declarations, the prediction-market pilot (the notice’s June 1, 2026 deadline has passed), PolicyBytes, and the developer community.

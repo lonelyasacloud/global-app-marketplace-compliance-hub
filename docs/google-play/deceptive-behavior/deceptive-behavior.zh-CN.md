@@ -4,8 +4,8 @@ platform: google-play
 language: zh-CN
 authority: normative
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-10
+review_due: 2027-03-10
 effective_date: current-policy
 regions: [global]
 topics: [deceptive-behavior, truthful-metadata, manipulated-media, review-evasion, device-settings]
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/17006354?hl=en)
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-10` · **下次复核：** `2027-03-10` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/17006354?hl=en)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
@@ -39,9 +39,11 @@ owner: platform-google
 | --- | --- |
 | 误导性声明 | 名称、图标、描述、截图、视频、分类和评级应准确反映真实功能。禁止虚构无法实现的功能、错误分类、无授权宣称“官方”或伪称政府关联，也禁止可能干扰选举的可证伪虚假信息。 |
 | 欺骗性修改设备设置 | 在应用外更改系统/浏览器设置、书签、快捷方式、小组件或桌面呈现前须取得用户明确知情和同意；改动须容易撤销。不得以广告或第三方服务为目的修改，也不得误导/奖励用户卸载或停用其他应用；可核验的安全服务例外需满足政策条件。 |
-| 促成不诚实行为 | 不得帮助生成假身份证件、护照、文凭、社保号、信用卡、银行账户或驾照；不得仿冒其他应用/网站诱取凭证、展示未经同意的个人信息、隐瞒关键的地区/设备差异或在版本大改时不告知用户。新增下载资源前须提示用户并明确下载大小。 |
+| 促成不诚实行为 | 不得帮助生成假身份证件、护照、文凭、社保号、信用卡、银行账户、政府印章 / 官方印鉴（`government seals`）或驾照；不得仿冒其他应用/网站诱取凭证、展示未经同意的个人信息、隐瞒关键的地区/设备差异或在版本大改时不告知用户。新增下载资源前须提示用户并明确下载大小。 |
 | 操纵媒体 | 不得制作、传播或协助制作可能对敏感事件、政治、社会议题造成伤害的可证伪误导性图像、音频、视频或文字。公共利益、明显虚构、清楚可见的用户提示/水印、讽刺或戏仿可能构成例外，但仍须符合[受限内容政策](../inappropriate-content/inappropriate-content.zh-CN.md)。 |
 | 行为透明度 | 不得藏入隐藏、休眠、未记录的功能，也不得侦测审核环境、动态下载并执行审核时不存在的新功能或混淆代码以逃避审核。应用须按商店页描述工作；应能向 Google 清楚解释应用功能和代码（包括 SDK）的用途。 |
+
+**2026-12-09 官方澄清：** [Developer Program announcement: December 9, 2026](https://support.google.com/googleplay/android-developer/answer/19029379) 明确把 `government seals` 纳入禁止生成或促成生成的不诚实物品示例；本页将其译为“政府印章 / 官方印鉴”，并与假证件、银行账户和驾照并列核验。
 
 ## 直接链接及目标页分析
 

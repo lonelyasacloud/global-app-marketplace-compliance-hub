@@ -4,4 +4,4 @@
 
 | 简体中文专题 (zh-CN) | English Topic (en-US) | Authority | Status | Checked |
 | --- | --- | --- | --- | --- |
-| [Google Play 政策执行控制总表](google-play-policy-operations.zh-CN.md) | [Google Play Policy Operations Control Register](google-play-policy-operations.en-US.md) | `operational` | `current` | `2026-12-06` |
+| [Google Play 政策执行控制总表](google-play-policy-operations.zh-CN.md) | [Google Play Policy Operations Control Register](google-play-policy-operations.en-US.md) | `operational` | `current` | `2026-12-10` |

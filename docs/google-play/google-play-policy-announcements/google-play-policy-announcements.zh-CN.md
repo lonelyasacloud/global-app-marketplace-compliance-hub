@@ -4,9 +4,9 @@ platform: google-play
 language: zh-CN
 authority: historical
 status: current
-kb_checked_at: 2026-10-24
-review_due: 2027-01-24
-effective_date: historical notices 2016-03 through 2026-07-15; four deadline rows effective 2027-01-27 are upcoming
+kb_checked_at: 2026-12-10
+review_due: 2027-03-10
+effective_date: historical notices 2016-03 through 2026-12-09; upcoming deadlines include 2027-01-27, 2027-02-15, 2027-04-14, and 2027-08-25
 regions: [global]
 topics: [announcements, policy-history, deadlines]
 source_url: https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en
@@ -23,18 +23,23 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `historical`（历史归档记录） · **状态：** `current` · **核查日：** `2026-10-24` · **下次复核：** `2027-01-24` · **生效日：** `historical notices 2016-03 through 2026-07-15; four deadline rows effective 2027-01-27 are upcoming` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en)
+> **证据等级：** `historical`（历史归档记录） · **状态：** `current` · **核查日：** `2026-12-10` · **下次复核：** `2027-03-10` · **生效日：** `historical notices 2016-03 through 2026-12-09; upcoming deadlines include 2027-01-27, 2027-02-15, 2027-04-14, and 2027-08-25` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
-**公告目录复核日期：2026-10-24**  
-**覆盖范围：** Google Play Developer Help「Announcements」当前目录正文编号为 1–58，本地索引收录 58/58 条；逐 URL 台账还记录 58/58 个对应公告页面正文已在至少一个官方语言路由完整打开并有人工摘要。公告 52 的英文路由仍返回 HTTP 429，但其官方 `zh-Hans` 正文可读。此项正文统计不表示所有正文子链接目标及其后代均已完整覆盖；本地保存改写摘要和来源链接，不是官方全文副本，也不涵盖 Play 可能存在的其他公告渠道。关联政策、帮助中心文章、课程和资源的子链状态见[公告子链接清单](../google-play-announcement-resources/google-play-announcement-resources.zh-CN.md)及递归链接图（快照：`google-play-policy-link-graph.md`，未导入本仓库）。最新一条公告为 2026-07-15，最早一条为 2016 年 3 月。
+**公告目录复核日期：2026-12-10**
+**覆盖范围：** 原有 Google Play Developer Help「Announcements」1–58 历史公告台账仍收录 58/58 条；本次另在下方“近期同步公告”补入 2026-12-09 与 2026-10-29 两条近期公告摘要，因此 58/58 仍只统计原历史台账，不把新增近期公告误算进原统计。逐 URL 台账还记录原 58/58 个对应公告页面正文已在至少一个官方语言路由完整打开并有人工摘要。公告 52 的英文路由仍返回 HTTP 429，但其官方 `zh-Hans` 正文可读。此项正文统计不表示所有正文子链接目标及其后代均已完整覆盖；本地保存改写摘要和来源链接，不是官方全文副本，也不涵盖 Play 可能存在的其他公告渠道。关联政策、帮助中心文章、课程和资源的子链状态见[公告子链接清单](../google-play-announcement-resources/google-play-announcement-resources.zh-CN.md)及递归链接图（快照：`google-play-policy-link-graph.md`，未导入本仓库）。原历史台账最新一条为 2026-07-15，最早一条为 2016 年 3 月；近期公告单独列于下方。
 
 > **时效说明：** 这是历史公告索引。公告中的生效日、宽限期、试点资格、地区范围和政策措辞可能已变更；部分历史日期已经过去，部分要求可能有新的延长日期。判断当前是否合规时，请从 [Google Play 政策中心](https://play.google.com/about/developer-content-policy/) 和 [政策截止日期](https://support.google.com/googleplay/android-developer/table/12921780) 核实当前原文和日期。
 
 逐条公告的正文子链接、用途分析和去重后的最佳实践汇总见[《政策公告子链接清单与分析》](../google-play-announcement-resources/google-play-announcement-resources.zh-CN.md)（[English](../google-play-announcement-resources/google-play-announcement-resources.zh-CN.md)）。
 
-## 全部公告（新到旧）
+## 近期同步公告（新到旧）
+
+1. **2026-12-09 — [Developer Program announcement](https://support.google.com/googleplay/android-developer/answer/19029379)**：澄清 Deceptive Behavior 明确禁止生成或促成生成 `government seals`（政府印章 / 官方印鉴）；新增 [Google Play Product Requirements](../google-play-product-requirements/) 产品要求，Memory usage optimization 与 DEX code optimization 自 **2027-02-15** 起执行，应用与游戏须按官方阈值和覆盖率要求优化内存，并使优化、缩减（`shrinking`）和混淆指标分别达标。
+2. **2026-10-29 — [Policy announcement](https://support.google.com/googleplay/android-developer/answer/18100766)**：补入订阅持续资格折扣透明披露要求，相关期限为 **2027-01-27**；AppFunctions API 政策要求自 **2027-04-14** 适用；Local Network 与 Manage Contacts 权限声明/最小范围要求自 **2027-08-25** 适用。应用须按核心功能和系统 picker 能力判断权限必要性，并在 Play Console 完成相应声明。
+
+## 全部历史公告（原 58 条台账，新到旧）
 
 1. **2026-07-15 — [Policy announcement](https://support.google.com/googleplay/android-developer/answer/17134731)**：针对未成年人收紧匿名/随机聊天要求，并禁止面向儿童的匿名聊天应用；READ_CALL_LOG 不再可用于电话验证，公告建议采用 Digital Credentials API、SMS Retriever 等替代方式；Play 应用须完成开发者验证注册。另澄清 EWA 贷款、第三方 AI 数据处理、内容分级和 Data safety 位置信息，并宣布部分政策开始逐步采用标准化编号。公告中“policies”直链实际指向功能/内容/体验政策页；该页当前有第 1、2 节编号，但没有提供跨政策统一编号目录。关联资源包括开发者验证与 Play Console 要求、PolicyBytes、Play Academy 隐私政策最佳实践和 Android Skills。
 2. **2026-04-15 — [Policy announcement](https://support.google.com/googleplay/android-developer/answer/16926792)**：新增联系人权限和账户转移政策；低频/有限联系人访问应使用 Android Contact Picker，账户转移走 Play Console 官方流程；精确位置建议采用 location button，围栏场景改用 Geofence API；另澄清照片/视频权限、健康数据和约会功能的未成年人访问限制。关联资源包括 Health Connect 指南、新闻/杂志申报、预测市场试点（公告所列 2026-06-01 截止日已过）、PolicyBytes 与社区。

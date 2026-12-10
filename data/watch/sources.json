@@ -305,6 +305,17 @@
       ]
     },
     {
+      "id": "google-play.product-requirements-topic",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Product Requirements Topic",
+      "url": "https://support.google.com/googleplay/android-developer/topic/18850941?hl=en",
+      "impacted_topic_ids": [
+        "google-play.google-play-product-requirements",
+        "google-play.policy-operations"
+      ]
+    },
+    {
       "id": "google-play.consolidated-policy",
       "platform": "google-play",
       "kind": "html_fingerprint",
@@ -313,6 +324,27 @@
       "impacted_topic_ids": [
         "google-play.developer-program-policy",
         "google-play.developer-policy-center"
+      ]
+    },
+    {
+      "id": "google-play.consolidated-policy-help",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Consolidated Developer Program Policy Help",
+      "url": "https://support.google.com/googleplay/android-developer/answer/18977446?hl=en",
+      "impacted_topic_ids": [
+        "google-play.developer-program-policy",
+        "google-play.policy-operations"
+      ]
+    },
+    {
+      "id": "google-play.deceptive-behavior",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Deceptive Behavior Policy",
+      "url": "https://support.google.com/googleplay/android-developer/answer/17006354?hl=en",
+      "impacted_topic_ids": [
+        "google-play.deceptive-behavior"
       ]
     },
     {

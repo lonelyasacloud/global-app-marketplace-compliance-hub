@@ -4,12 +4,12 @@ platform: google-play
 language: en-US
 authority: normative
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-10
+review_due: 2027-03-10
 regions: [global]
 topics: [developer-program-policy, consolidated-policy]
-source_url: https://support.google.com/googleplay/android-developer/answer/18258653?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans
+source_url: https://support.google.com/googleplay/android-developer/answer/18977446?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/18977446?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -23,15 +23,16 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/18258653?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-10` · **Review due:** `2027-03-10` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/18977446?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/18977446?hl=zh-Hans)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
 ## Source, effect, and scope
 
-- Current consolidated policy: [Developer Program Policy (English)](https://support.google.com/googleplay/android-developer/answer/18258653?hl=en); [Readable Simplified Chinese body (`zh-Hans` route)](https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans); the `zh-CN` route could not be read in this pass.
-- The page states that it is effective **September 30, 2026**, unless otherwise noted.
-- Reviewed 2026-10-24. The English and `zh-Hans` Simplified Chinese bodies were reopened; the Chinese `zh-CN` route returned a fetch error.
+- Current consolidated policy: [Developer Program Policy (English)](https://support.google.com/googleplay/android-developer/answer/18977446?hl=en); [Readable Simplified Chinese body (`zh-Hans` route)](https://support.google.com/googleplay/android-developer/answer/18977446?hl=zh-Hans); the `zh-CN` route could not be read in this pass.
+- The page states that it is effective **December 9, 2026**, unless otherwise noted.
+- Reviewed 2026-12-10. The English and `zh-Hans` Simplified Chinese bodies were reopened; the Chinese `zh-CN` route still returned a fetch error.
+- The older `answer/18258653` route is retained only as the **September 30, 2026 historical batch** reference; other historical snapshot pages keep their original route citations.
 - The policy and the [Developer Distribution Agreement](https://play.google.com/about/developer-distribution-agreement.html) form the main rules framework. Developers must also follow local law, Play Console declaration requirements, and terms for applicable programs.
 - This is a navigation and operational summary, not a full verbatim translation. If requirements conflict, use the applicable official policy, agreement, and current Console requirements.
 

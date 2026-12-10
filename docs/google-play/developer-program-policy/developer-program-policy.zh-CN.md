@@ -4,12 +4,12 @@ platform: google-play
 language: zh-CN
 authority: normative
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-10
+review_due: 2027-03-10
 regions: [global]
 topics: [developer-program-policy, consolidated-policy]
-source_url: https://support.google.com/googleplay/android-developer/answer/18258653?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans
+source_url: https://support.google.com/googleplay/android-developer/answer/18977446?hl=en
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/18977446?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -23,15 +23,16 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/18258653?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans)
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-10` · **下次复核：** `2027-03-10` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/18977446?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/18977446?hl=zh-Hans)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
 ## 来源、效力与范围
 
-- 当前合并版：[Developer Program Policy（英文原文）](https://support.google.com/googleplay/android-developer/answer/18258653?hl=en)；[简体中文正文（可读取的 zh-Hans 路由）](https://support.google.com/googleplay/android-developer/answer/18258653?hl=zh-Hans)；`hl=zh-CN` 入口本轮未能读取
-- 页面标注：除另有说明外，自 **2026-09-30** 起生效。
-- 核对日期：2026-10-24。英文正文和 `hl=zh-Hans` 简体中文正文均已重新打开；中文 `hl=zh-CN` 路由返回抓取错误。
+- 当前合并版：[Developer Program Policy（英文原文）](https://support.google.com/googleplay/android-developer/answer/18977446?hl=en)；[简体中文正文（zh-Hans 路由）](https://support.google.com/googleplay/android-developer/answer/18977446?hl=zh-Hans)；`hl=zh-CN` 入口本轮未能读取
+- 页面标注：除另有说明外，自 **2026-12-09** 起生效。
+- 核对日期：2026-12-10。英文正文和 `hl=zh-Hans` 简体中文正文均已重新打开；中文 `hl=zh-CN` 路由仍返回抓取错误。
+- 旧的 `answer/18258653` 仅作为 **2026-09-30 历史批次**对照保留；其他历史快照页中的旧路由不在本次批量改写范围内。
 - 政策与《[Developer Distribution Agreement](https://play.google.com/about/developer-distribution-agreement.html)》共同构成主要规则框架；此外仍须遵守地区法律、Play Console 声明要求和各专项计划条款。
 - 本条目是全域导航和执行摘要，不是完整逐字译本。发生冲突时以适用的官方政策原文、合同和 Console 中的当前要求为准。
 

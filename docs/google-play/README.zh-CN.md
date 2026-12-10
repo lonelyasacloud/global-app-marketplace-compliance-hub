@@ -30,9 +30,9 @@ owner: platform-google
 | --- | --- | --- | --- | --- | --- |
 | [按应用功能定位 Google Play 政策](app-policy-scope-intake/app-policy-scope-intake.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](app-policy-scope-intake/app-policy-scope-intake.en-US.md) |
 | [Google Play 开发者分发协议](developer-distribution-agreement/developer-distribution-agreement.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-06` | [English](developer-distribution-agreement/developer-distribution-agreement.en-US.md) |
-| [Google Play 开发者计划政策（合并版）](developer-program-policy/developer-program-policy.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-06` | [English](developer-program-policy/developer-program-policy.en-US.md) |
+| [Google Play 开发者计划政策（合并版）](developer-program-policy/developer-program-policy.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-10` | [English](developer-program-policy/developer-program-policy.en-US.md) |
 | [Google Play 开发者政策中心](google-play-developer-policy-center/google-play-developer-policy-center.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](google-play-developer-policy-center/google-play-developer-policy-center.en-US.md) |
-| [Google Play 政策执行控制总表](google-play-policy-operations/google-play-policy-operations.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](google-play-policy-operations/google-play-policy-operations.en-US.md) |
+| [Google Play 政策执行控制总表](google-play-policy-operations/google-play-policy-operations.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-10` | [English](google-play-policy-operations/google-play-policy-operations.en-US.md) |
 | [Google Play Console 服务条款](play-console-terms/play-console-terms.zh-CN.md) | `normative` | `current` | `medium` | `2026-10-22` | [English](play-console-terms/play-console-terms.en-US.md) |
 | [Google Play 交易者身份声明（Trader Status）与全球联系信息公开要求](trader-status-declaration/trader-status-declaration.zh-CN.md) | `normative` | `future-dated` | `high` | `2026-12-06` | [English](trader-status-declaration/trader-status-declaration.en-US.md) |
 
@@ -85,7 +85,7 @@ owner: platform-google
 | [儿童安全：DSA 未成年人指南与透明度实践](child-safety-dsa-transparency/child-safety-dsa-transparency.zh-CN.md) | `regulatory` | `current` | `medium` | `2026-12-06` | [English](child-safety-dsa-transparency/child-safety-dsa-transparency.en-US.md) |
 | [儿童安全地区举报渠道目录](child-safety-regional-reporting/child-safety-regional-reporting.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](child-safety-regional-reporting/child-safety-regional-reporting.en-US.md) |
 | [Google Play 内容分级、目标受众与广告适配](content-ratings/content-ratings.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](content-ratings/content-ratings.en-US.md) |
-| [Google Play 欺骗性行为政策](deceptive-behavior/deceptive-behavior.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-06` | [English](deceptive-behavior/deceptive-behavior.en-US.md) |
+| [Google Play 欺骗性行为政策](deceptive-behavior/deceptive-behavior.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-10` | [English](deceptive-behavior/deceptive-behavior.en-US.md) |
 | [Google Play Families 自认证广告 SDK 计划](families-self-certified-ads-program/families-self-certified-ads-program.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](families-self-certified-ads-program/families-self-certified-ads-program.en-US.md) |
 | [Google Play 非法活动政策](illegal-activities/illegal-activities.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-06` | [English](illegal-activities/illegal-activities.en-US.md) |
 | [Google Play 冒充身份政策](impersonation/impersonation.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-06` | [English](impersonation/impersonation.en-US.md) |
@@ -132,7 +132,7 @@ owner: platform-google
 | [Google Play 执行处置、申诉与 EEA 调解](enforcement-and-appeals/enforcement-and-appeals.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](enforcement-and-appeals/enforcement-and-appeals.en-US.md) |
 | [Google Play 普通应用与游戏的大屏/折叠屏质量新规预告（2027 年 4 月 / 8 月）](games-foldables-and-large-screens/games-foldables-and-large-screens.zh-CN.md) | `operational` | `future-dated` | `high` | `2026-12-09` | [English](games-foldables-and-large-screens/games-foldables-and-large-screens.en-US.md) |
 | [Google Play 政策公告子链接清单与分析](google-play-announcement-resources/google-play-announcement-resources.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](google-play-announcement-resources/google-play-announcement-resources.en-US.md) |
-| [Google Play 政策公告汇编](google-play-policy-announcements/google-play-policy-announcements.zh-CN.md) | `historical` | `current` | `medium` | `2026-10-24` | [English](google-play-policy-announcements/google-play-policy-announcements.en-US.md) |
+| [Google Play 政策公告汇编](google-play-policy-announcements/google-play-policy-announcements.zh-CN.md) | `historical` | `current` | `medium` | `2026-12-10` | [English](google-play-policy-announcements/google-play-policy-announcements.en-US.md) |
 | [Google Play 政策档案与历史版本索引](google-play-policy-archive/google-play-policy-archive.zh-CN.md) | `historical` | `current` | `medium` | `2026-10-22` | [English](google-play-policy-archive/google-play-policy-archive.en-US.md) |
 | [Google Play 产品要求：内存占用与 DEX 优化](google-play-product-requirements/google-play-product-requirements.zh-CN.md) | `normative` | `current` | `high` | `2026-12-10` | [English](google-play-product-requirements/google-play-product-requirements.en-US.md) |
 | [Google Play Shorts 创意素材、内容审核与技术指南](google-play-shorts-creative-guidelines/google-play-shorts-creative-guidelines.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](google-play-shorts-creative-guidelines/google-play-shorts-creative-guidelines.en-US.md) |

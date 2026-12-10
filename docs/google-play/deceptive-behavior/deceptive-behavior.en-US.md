@@ -4,8 +4,8 @@ platform: google-play
 language: en-US
 authority: normative
 status: current
-kb_checked_at: 2026-12-06
-review_due: 2027-03-06
+kb_checked_at: 2026-12-10
+review_due: 2027-03-10
 effective_date: current-policy
 regions: [global]
 topics: [deceptive-behavior, truthful-metadata, manipulated-media, review-evasion, device-settings]
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/17006354?hl=en)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-10` · **Review due:** `2027-03-10` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/17006354?hl=en)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
@@ -39,9 +39,11 @@ The current English Help article is [Deceptive Behavior](https://support.google.
 | --- | --- |
 | Misleading claims | Titles, icons, descriptions, screenshots, video, category, and rating must accurately reflect actual functionality. Do not claim impossible features, miscategorize the app, claim “official” status without rights, falsely claim government affiliation, or publish demonstrably false content that could interfere with elections. |
 | Deceptive device-setting changes | Get the user's explicit knowledge and consent before changing device or browser settings, bookmarks, shortcuts, widgets, or home-screen presentation outside the app; make changes easy to reverse. Do not modify settings for advertising or third parties, or mislead/incentivize users to remove or disable other apps. The verifiable-security-service exception is limited by policy conditions. |
-| Enabling dishonest behavior | Do not generate fake IDs, passports, diplomas, Social Security numbers, credit cards, bank accounts, or driver's licenses; mimic apps/sites to steal credentials; expose private information without consent; conceal material geographic/device differences; or make major version changes without notifying users. Prompt users and disclose download size before downloading additional assets. |
+| Enabling dishonest behavior | Do not generate fake IDs, passports, diplomas, Social Security numbers, credit cards, bank accounts, government seals, or driver's licenses; mimic apps/sites to steal credentials; expose private information without consent; conceal material geographic/device differences; or make major version changes without notifying users. Prompt users and disclose download size before downloading additional assets. |
 | Manipulated media | Do not create, distribute, or enable demonstrably misleading images, audio, video, or text that could cause harm in sensitive-event, political, social, or public-concern contexts. Public interest, clearly artificial media, clear user-facing disclaimers/watermarks, satire, or parody may qualify for exceptions, but the content must still comply with [Restricted Content policies](../inappropriate-content/inappropriate-content.en-US.md). |
 | Behavior transparency | Do not hide dormant, undocumented, or review-only features; detect the review environment; remotely download and execute new functionality absent during review; or obfuscate code to evade review. App behavior must match its listing, and the developer must be able to explain app functionality and code, including SDKs, when requested. |
+
+**Official clarification on December 9, 2026:** The [Developer Program announcement](https://support.google.com/googleplay/android-developer/answer/19029379) explicitly adds `government seals` to the prohibited examples of items an app must not generate or facilitate generating. This page now lists government seals alongside fake documents, bank accounts, and driver's licenses.
 
 ## Direct links and target analysis
 

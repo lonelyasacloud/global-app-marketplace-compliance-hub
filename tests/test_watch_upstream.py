@@ -213,12 +213,12 @@ owner: platform-google
         errors = watch.validate_watch_config(config, topic_index)
         self.assertEqual(errors, [])
 
-    def test_repo_watch_config_covers_new_market_and_age_signal_sources(self):
+    def test_repo_watch_config_covers_new_market_age_signal_and_december_sources(self):
         repo_root = Path(__file__).resolve().parents[1]
         import json
 
         config = json.loads((repo_root / "data" / "watch" / "sources.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(config["sources"]), 38)
+        self.assertEqual(len(config["sources"]), 41)
         self.assertTrue(
             {
                 "japan",
@@ -265,6 +265,29 @@ owner: platform-google
                     "regions.jp.app-marketplace-release",
                     "regions.kr.app-marketplace-release",
                     "shared.payments.billing-matrix",
+                },
+            },
+            "google-play.product-requirements-topic": {
+                "url": "https://support.google.com/googleplay/android-developer/topic/18850941?hl=en",
+                "platform": "google-play",
+                "impacted_topic_ids": {
+                    "google-play.google-play-product-requirements",
+                    "google-play.policy-operations",
+                },
+            },
+            "google-play.consolidated-policy-help": {
+                "url": "https://support.google.com/googleplay/android-developer/answer/18977446?hl=en",
+                "platform": "google-play",
+                "impacted_topic_ids": {
+                    "google-play.developer-program-policy",
+                    "google-play.policy-operations",
+                },
+            },
+            "google-play.deceptive-behavior": {
+                "url": "https://support.google.com/googleplay/android-developer/answer/17006354?hl=en",
+                "platform": "google-play",
+                "impacted_topic_ids": {
+                    "google-play.deceptive-behavior",
                 },
             },
         }

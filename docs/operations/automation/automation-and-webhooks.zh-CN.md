@@ -4,8 +4,8 @@ platform: operations
 language: zh-CN
 authority: operational
 status: current
-kb_checked_at: 2026-12-07
-review_due: 2027-03-07
+kb_checked_at: 2026-12-10
+review_due: 2027-03-10
 regions: [global]
 topics: [operations, automation, github-actions, webhooks, digests, policy-radar, launchd]
 source_url: https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule
@@ -22,7 +22,7 @@ owner: docs-ops
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-07` · **下次复核：** `2027-03-07` · **官方入口：** [主来源](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-10` · **下次复核：** `2027-03-10` · **官方入口：** [主来源](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
@@ -32,7 +32,7 @@ owner: docs-ops
 
 | 层级 | 入口 | 触发与产出 | 无变化时的行为 |
 | --- | --- | --- | --- |
-| 云端政策雷达 | `.github/workflows/source-health.yml` | 每周一、周四北京时间 10:17 检查官方源、复核队列，并创建或更新带 `compliance-watch` 标签的 `[Policy Radar]` Issue | 不创建 Issue，不发送群消息 |
+| 云端政策雷达 | `.github/workflows/source-health.yml` | 每周二至周六北京时间 11:37 检查官方源、复核队列，并创建或更新带 `compliance-watch` 标签的 `[Policy Radar]` Issue（对应 UTC 03:37） | 不创建 Issue，不发送群消息 |
 | 云端双周简报 | `.github/workflows/biweekly-digest.yml` | 每月 1 日与 15 日北京时间 10:30 生成中英简报、更新目录并打开 `chore/biweekly-digest-YYYY-MM-DD` PR | `--skip-if-empty` 使空窗口不产生文件或 PR |
 | 本地 Agent 门控 | `scripts/local_radar_agent_sync.py` | 检查开放告警，生成固定结构任务提示词，再按本地配置调用 Codex、Claude Code、Gemini CLI 或其他命令 | 没有开放告警时打印 0 Token 退出信息并立即结束 |
 
@@ -95,7 +95,7 @@ python3 scripts/check_links.py --root .
 
 ```bash
 python3 scripts/local_radar_agent_sync.py \
-  --repo-root /absolute/path/to/global-app-marketplace-compliance-hub
+  --repo-root .
 ```
 
 如果只想使用一次本地报告，可显式传入：
@@ -110,7 +110,7 @@ python3 scripts/local_radar_agent_sync.py \
 
 ### 4.2 macOS launchd
 
-生成每周一、周四 10:45 执行的 LaunchAgent XML，并检查语法：
+生成每周二至周六 12:05 执行的 LaunchAgent XML，并检查语法：
 
 ```bash
 python3 scripts/local_radar_agent_sync.py --print-launchd \
@@ -131,8 +131,10 @@ launchctl bootout gui/$(id -u)/com.lonelycloud.compliance-radar-sync
 没有 launchd 的环境可以使用 cron：
 
 ```cron
-45 10 * * 1,4 /usr/bin/python3 /absolute/path/to/global-app-marketplace-compliance-hub/scripts/local_radar_agent_sync.py --repo-root /absolute/path/to/global-app-marketplace-compliance-hub >> /tmp/compliance-radar-sync.log 2>&1
+5 12 * * 2-6 cd "${COMPLIANCE_REPO_ROOT:?请在 cron 环境设置仓库根目录}" && python3 scripts/local_radar_agent_sync.py --repo-root . >> /tmp/compliance-radar-sync.log 2>&1
 ```
+
+`COMPLIANCE_REPO_ROOT` 应由本机 cron/LaunchAgent 环境配置为仓库根目录；不要把具体机器路径写入仓库。
 
 有告警时，设置可信的本地命令模板即可执行生成的任务提示词。`{prompt_file}` 与 `{repo_root}` 会由脚本替换为安全转义后的绝对路径：
 
@@ -140,7 +142,7 @@ launchctl bootout gui/$(id -u)/com.lonelycloud.compliance-radar-sync
 export COMPLIANCE_AGENT_CMD='codex exec - < {prompt_file}'
 # 或：export COMPLIANCE_AGENT_CMD='claude -p "$(cat {prompt_file})"'
 # 或：export COMPLIANCE_AGENT_CMD='gemini -p "$(cat {prompt_file})"'
-python3 scripts/local_radar_agent_sync.py --repo-root /absolute/path/to/repo
+python3 scripts/local_radar_agent_sync.py --repo-root .
 ```
 
 命令模板只应来自本机操作者自己的环境变量；不要把访问令牌、真实用户资料或私密工单内容写入提示词。Agent 必须创建分支并开 PR，不能绕过人工审阅直接改写 `main`。

@@ -4,8 +4,8 @@ platform: operations
 language: en-US
 authority: operational
 status: current
-kb_checked_at: 2026-12-07
-review_due: 2027-03-07
+kb_checked_at: 2026-12-10
+review_due: 2027-03-10
 regions: [global]
 topics: [operations, automation, github-actions, webhooks, digests, policy-radar, launchd]
 source_url: https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule
@@ -22,7 +22,7 @@ owner: docs-ops
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-07` · **Review due:** `2027-03-07` · **Official source:** [Primary Source](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-10` · **Review due:** `2027-03-10` · **Official source:** [Primary Source](https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows#schedule)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
@@ -32,7 +32,7 @@ This page describes the three-layer operations loop: the cloud policy radar dete
 
 | Layer | Entry point | Trigger and output | Quiet-run behavior |
 | --- | --- | --- | --- |
-| Cloud policy radar | `.github/workflows/source-health.yml` | Mondays and Thursdays at 10:17 Beijing time; probes official sources and the review queue, then opens or updates a `[Policy Radar]` Issue with the `compliance-watch` label | No Issue and no team notification |
+| Cloud policy radar | `.github/workflows/source-health.yml` | Tuesday through Saturday at 11:37 Beijing time; probes official sources and the review queue, then opens or updates a `[Policy Radar]` Issue with the `compliance-watch` label (03:37 UTC) | No Issue and no team notification |
 | Cloud bi-weekly digest | `.github/workflows/biweekly-digest.yml` | 1st and 15th of each month at 10:30 Beijing time; writes paired digests, updates indexes, and opens `chore/biweekly-digest-YYYY-MM-DD` | `--skip-if-empty` leaves the tree and PR queue unchanged |
 | Local Agent gate | `scripts/local_radar_agent_sync.py` | Checks open alerts, writes a schema-locked task prompt, and optionally invokes Codex, Claude Code, Gemini CLI, or another local command | Prints the zero-token exit message and stops immediately when no alert exists |
 
@@ -95,7 +95,7 @@ Without `--watch-report`, the script calls `gh issue list` for open `compliance-
 
 ```bash
 python3 scripts/local_radar_agent_sync.py \
-  --repo-root /absolute/path/to/global-app-marketplace-compliance-hub
+  --repo-root .
 ```
 
 For a one-off local report, pass it explicitly:
@@ -110,7 +110,7 @@ With no alert, the script does not create `build/radar-sync/`. With an alert, it
 
 ### 4.2 macOS launchd
 
-Generate and validate a LaunchAgent XML scheduled for Mondays and Thursdays at 10:45:
+Generate and validate a LaunchAgent XML scheduled for Tuesday through Saturday at 12:05:
 
 ```bash
 python3 scripts/local_radar_agent_sync.py --print-launchd \
@@ -131,8 +131,10 @@ launchctl bootout gui/$(id -u)/com.lonelycloud.compliance-radar-sync
 On systems without launchd, use cron:
 
 ```cron
-45 10 * * 1,4 /usr/bin/python3 /absolute/path/to/global-app-marketplace-compliance-hub/scripts/local_radar_agent_sync.py --repo-root /absolute/path/to/global-app-marketplace-compliance-hub >> /tmp/compliance-radar-sync.log 2>&1
+5 12 * * 2-6 cd "${COMPLIANCE_REPO_ROOT:?set the repository root in the cron environment}" && python3 scripts/local_radar_agent_sync.py --repo-root . >> /tmp/compliance-radar-sync.log 2>&1
 ```
+
+Configure `COMPLIANCE_REPO_ROOT` in the local cron/LaunchAgent environment to the repository root; do not commit a machine-specific path.
 
 When an alert exists, configure a trusted local command template. `{prompt_file}` and `{repo_root}` are replaced with safely quoted absolute paths:
 
@@ -140,7 +142,7 @@ When an alert exists, configure a trusted local command template. `{prompt_file}
 export COMPLIANCE_AGENT_CMD='codex exec - < {prompt_file}'
 # Or: export COMPLIANCE_AGENT_CMD='claude -p "$(cat {prompt_file})"'
 # Or: export COMPLIANCE_AGENT_CMD='gemini -p "$(cat {prompt_file})"'
-python3 scripts/local_radar_agent_sync.py --repo-root /absolute/path/to/repo
+python3 scripts/local_radar_agent_sync.py --repo-root .
 ```
 
 The command template must come from the local operator’s own environment; do not put access tokens, real user data, or private ticket content in the prompt. The Agent must create a branch and pull request instead of bypassing review and modifying `main` directly.
