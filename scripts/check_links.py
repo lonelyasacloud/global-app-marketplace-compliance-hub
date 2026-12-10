@@ -78,7 +78,7 @@ def _strip_inline_code(text: str) -> str:
             closing = text.find(delimiter, end)
             if closing != -1:
                 if in_link_label(index, closing):
-                    plain.extend(text[end:closing])
+                    plain.extend(text[end:closing].replace("[", " ").replace("]", " "))
                 index = closing + len(delimiter)
                 continue
         plain.append(text[index])
