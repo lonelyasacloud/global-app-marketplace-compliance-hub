@@ -1,8 +1,8 @@
 # 商店合规日历数据 / Store Compliance Calendar Data
 
-`events.json` 是商店合规日历的单一结构化来源。当前包含 44 张纯 Apple App Store / Google Play 官方节点卡：24 张具体日、16 张月份窗口、4 张待定/触发型观察卡。它同时供双语 Markdown 日历与 GitHub Pages 月历使用，并保留稳定的 `event_id`、来源、政策专题和实战手册映射。
+`events.json` 是商店合规日历的单一结构化来源。当前包含 44 张纯 Apple App Store / Google Play 官方节点卡：27 张具体日、13 张月份窗口、4 张待定/触发型观察卡。它同时供双语 Markdown 日历与 GitHub Pages 月历使用，并保留稳定的 `event_id`、来源、政策专题和实战手册映射。
 
-`events.json` is the single structured source for the Store Compliance Calendar. It currently contains 44 pure Apple App Store / Google Play official milestone cards: 24 exact-day, 16 month-window, and 4 seasonal/TBD/trigger-based watchlist cards. It feeds both the bilingual Markdown calendar and the GitHub Pages calendar while preserving stable `event_id`, source, policy-topic, and field-playbook mappings.
+`events.json` is the single structured source for the Store Compliance Calendar. It currently contains 44 pure Apple App Store / Google Play official milestone cards: 27 exact-day, 13 month-window, and 4 seasonal/TBD/trigger-based watchlist cards. It feeds both the bilingual Markdown calendar and the GitHub Pages calendar while preserving stable `event_id`, source, policy-topic, and field-playbook mappings.
 
 ## Schema / 数据结构
 

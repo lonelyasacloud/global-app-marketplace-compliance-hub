@@ -40,6 +40,37 @@ owner: privacy
 
 
 class SyncIndexesTests(unittest.TestCase):
+    def test_source_ledger_count_is_synchronized_from_current_google_play_pairs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            docs = repo / "docs"
+            google_play = docs / "google-play"
+            for stem in ["topic-one/topic-one", "topic-two/topic-two"]:
+                folder, name = stem.rsplit("/", 1)
+                _stub_pair(google_play / folder, name, f"gp.{name}", "google-play")
+
+            ledger = google_play / "source-ledger"
+            ledger.mkdir(parents=True, exist_ok=True)
+            (ledger / "source-ledger.zh-CN.md").write_text(
+                "对照于 2026-12-05 完成。当前 Google 专题集合有 85 对双语主题；参考目录有 85 对主题。\n",
+                encoding="utf-8",
+            )
+            (ledger / "source-ledger.en-US.md").write_text(
+                "The comparison was completed on 2026-12-05. The current Google topic set has 85 bilingual topic pairs.\n",
+                encoding="utf-8",
+            )
+
+            sync_indexes.sync_source_ledger_counts(docs)
+
+            self.assertIn(
+                "当前 `docs/google-play/` 目录（不含分区 README）动态实测为 3 对双语专题",
+                (ledger / "source-ledger.zh-CN.md").read_text(encoding="utf-8"),
+            )
+            self.assertIn(
+                "the current `docs/google-play` directory (excluding section READMEs) dynamically measures 3 bilingual topic pairs",
+                (ledger / "source-ledger.en-US.md").read_text(encoding="utf-8"),
+            )
+
     def test_clean_zh_title_preserves_parenthesized_slashes_and_requires_english_suffix(self):
         self.assertEqual(
             sync_indexes._clean_zh_title("东南亚（印尼 / 越南 / 新加坡）应用商店发布地图"),
