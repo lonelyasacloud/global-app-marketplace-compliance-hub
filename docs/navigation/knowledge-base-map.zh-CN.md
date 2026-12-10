@@ -38,7 +38,7 @@ owner: docs-ops
 - **商业化与安全：** [App 内购买（IAP）](../apple-app-store/payments/in-app-purchase.zh-CN.md) · [自动续期订阅](../apple-app-store/payments/subscriptions.zh-CN.md) · [外部购买路径](../apple-app-store/payments/external-purchase.zh-CN.md) · [儿童与 UGC](../apple-app-store/safety/children-and-ugc.zh-CN.md) · [年龄分级](../apple-app-store/age-ratings/age-ratings.zh-CN.md) · [地区店面条款](../apple-app-store/regional/terms-and-storefronts.zh-CN.md)
 - **高频拒审与申诉：** [2.1/2.5.19 完整性](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.zh-CN.md) · [3.1.x 商业化拒审](../apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.zh-CN.md) · [4.2/4.3 功能与设计垃圾](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.zh-CN.md) · [4.8 登录](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.zh-CN.md)
 
-## 3. Google Play 核心导航（共 91 对专题）
+## 3. Google Play 核心导航（共 92 对专题）
 
 👉 **[进入 Google Play 7 大业务域完整地图](../google-play/README.zh-CN.md)**
 

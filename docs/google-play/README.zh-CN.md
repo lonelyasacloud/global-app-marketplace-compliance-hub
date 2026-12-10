@@ -19,7 +19,7 @@ owner: platform-google
 🌐 **语言 / Language：** [English](README.en-US.md) · 📍 **导航：** [文档目录](../README.zh-CN.md) · [知识库总导航](../navigation/knowledge-base-map.zh-CN.md) · [仓库首页](../../README.zh-CN.md)
 <!-- kb-nav-end -->
 
-本目录按研发与合规决策路径，将全部 **91 对 Google Play 双语专题**划分为 **7 大业务域**，涵盖强制政策、控制台申报、Android API 实现边界、地区专项计划及历史政策档案。
+本目录按研发与合规决策路径，将全部 **92 对 Google Play 双语专题**划分为 **7 大业务域**，涵盖强制政策、控制台申报、Android API 实现边界、地区专项计划及历史政策档案。
 
 > [!IMPORTANT]
 > 英文官方政策页、Play Console Help 与当前《开发者分发协议》是效力基准；**2027-01-27** 等未来生效预告已在对应专题内与现行规则严格隔离。
@@ -109,7 +109,7 @@ owner: platform-google
 | [Google Play 预测市场真钱功能试点](prediction-market-pilot/prediction-market-pilot.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](prediction-market-pilot/prediction-market-pilot.en-US.md) |
 | [Google Play 真钱赌博、游戏与竞赛](real-money-gambling/real-money-gambling.zh-CN.md) | `normative` | `current` | `medium` | `2026-12-06` | [English](real-money-gambling/real-money-gambling.en-US.md) |
 
-## 7. Play Console 运营、提审发布、申诉与生态档案（36 篇）
+## 7. Play Console 运营、提审发布、申诉与生态档案（37 篇）
 
 | 专题 | 权威等级 | 状态 | 风险 | 核查日 | 英文对照 |
 | --- | --- | --- | --- | --- | --- |
@@ -134,6 +134,7 @@ owner: platform-google
 | [Google Play 政策公告子链接清单与分析](google-play-announcement-resources/google-play-announcement-resources.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](google-play-announcement-resources/google-play-announcement-resources.en-US.md) |
 | [Google Play 政策公告汇编](google-play-policy-announcements/google-play-policy-announcements.zh-CN.md) | `historical` | `current` | `medium` | `2026-10-24` | [English](google-play-policy-announcements/google-play-policy-announcements.en-US.md) |
 | [Google Play 政策档案与历史版本索引](google-play-policy-archive/google-play-policy-archive.zh-CN.md) | `historical` | `current` | `medium` | `2026-10-22` | [English](google-play-policy-archive/google-play-policy-archive.en-US.md) |
+| [Google Play 产品要求：内存占用与 DEX 优化](google-play-product-requirements/google-play-product-requirements.zh-CN.md) | `normative` | `current` | `high` | `2026-12-10` | [English](google-play-product-requirements/google-play-product-requirements.en-US.md) |
 | [Google Play Shorts 创意素材、内容审核与技术指南](google-play-shorts-creative-guidelines/google-play-shorts-creative-guidelines.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](google-play-shorts-creative-guidelines/google-play-shorts-creative-guidelines.en-US.md) |
 | [Google Play Academy 政策课程与学习资源](play-academy-policy-courses/play-academy-policy-courses.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](play-academy-policy-courses/play-academy-policy-courses.en-US.md) |
 | [Play Asset Delivery：政策边界、交付模式与实现核查](play-asset-delivery/play-asset-delivery.zh-CN.md) | `operational` | `current` | `medium` | `2026-12-06` | [English](play-asset-delivery/play-asset-delivery.en-US.md) |

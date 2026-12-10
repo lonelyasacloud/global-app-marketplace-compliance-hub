@@ -38,7 +38,7 @@ Curated fast paths across every compliance domain in the hub. Open each platform
 - **Monetization & safety:** [In-App Purchase](../apple-app-store/payments/in-app-purchase.en-US.md) · [Auto-Renewable Subscriptions](../apple-app-store/payments/subscriptions.en-US.md) · [External Purchase](../apple-app-store/payments/external-purchase.en-US.md) · [Children & UGC](../apple-app-store/safety/children-and-ugc.en-US.md) · [Age Ratings](../apple-app-store/age-ratings/age-ratings.en-US.md) · [Regional Storefront Terms](../apple-app-store/regional/terms-and-storefronts.en-US.md)
 - **High-frequency rejection & appeals:** [2.1/2.5.19 completeness](../apple-app-store/rejections/guideline-2-1-and-2-5-19-completeness.en-US.md) · [3.1.x monetization rejections](../apple-app-store/rejections/guideline-3-1-x-monetization-and-steering.en-US.md) · [4.2/4.3 functionality and spam](../apple-app-store/rejections/guideline-4-2-and-4-3-functionality-spam.en-US.md) · [4.8 login](../apple-app-store/rejections/guideline-4-8-sign-in-with-apple.en-US.md)
 
-## 3. Google Play Highlights (91 topic pairs)
+## 3. Google Play Highlights (92 topic pairs)
 
 👉 **[Open Full 7-Domain Google Play Map](../google-play/README.en-US.md)**
 

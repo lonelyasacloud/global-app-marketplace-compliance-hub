@@ -1,6 +1,6 @@
 # Google Play 应用商店合规专题全集
 
-🌐 **选择语言版本 / Choose Language:** **[简体中文 7 大领域完整地图（91 篇）](README.zh-CN.md)** · **[English 7-Domain Categorized Map (91 topics)](README.en-US.md)** · 🏠 [返回上级 / Docs Root](../README.md)
+🌐 **选择语言版本 / Choose Language:** **[简体中文 7 大领域完整地图（92 篇）](README.zh-CN.md)** · **[English 7-Domain Categorized Map (92 topics)](README.en-US.md)** · 🏠 [返回上级 / Docs Root](../README.md)
 
 | 业务域分组 / Compliance Domain | 专题规模 | 快速跳转 |
 | --- | ---: | --- |
@@ -10,7 +10,7 @@
 | 4. 支付计费、订阅与地区外部链接计划 / Billing, Subscriptions & Regional External Link Programs | 4 对 | [中文列表](README.zh-CN.md) · [English List](README.en-US.md) |
 | 5. 内容安全、UGC、AI 生成内容与未成年人保护 / Content Safety, UGC, AI Content & Child Safety | 16 对 | [中文列表](README.zh-CN.md) · [English List](README.en-US.md) |
 | 6. 广告商业化与受监管垂直行业 / Advertising & Regulated Vertical Categories | 7 对 | [中文列表](README.zh-CN.md) · [English List](README.en-US.md) |
-| 7. Play Console 运营、提审发布、申诉与生态档案 / Play Console, Release Workflow, Appeals & Policy Archives | 36 对 | [中文列表](README.zh-CN.md) · [English List](README.en-US.md) |
+| 7. Play Console 运营、提审发布、申诉与生态档案 / Play Console, Release Workflow, Appeals & Policy Archives | 37 对 | [中文列表](README.zh-CN.md) · [English List](README.en-US.md) |
 
 ### 高频必读直达 / Top Fast Paths
 - [开发者分发协议 / DDA](developer-distribution-agreement/developer-distribution-agreement.zh-CN.md) · [English](developer-distribution-agreement/developer-distribution-agreement.en-US.md)

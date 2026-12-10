@@ -28,6 +28,8 @@ owner: platform-google
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
+**2027 年产品要求：**另见[内存占用与 DEX 优化](../google-play-product-requirements/google-play-product-requirements.zh-CN.md)。
+
 **核对日期：2026-10-22。** Play Console Help 的“Other Resources”不是一份单一政策，而是把内容分级、Families 和 Android 各设备形态的质量指南放在同一目录。正式 Developer Program Policy、设备形态质量门槛和一般实现建议应分开判断：有些质量清单会影响该形态应用的审核或发布；一般建议不自动等于所有应用必须满足的 Play 政策。
 
 ## Play Help：“Ensuring app quality”
