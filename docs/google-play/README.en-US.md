@@ -19,7 +19,7 @@ owner: platform-google
 🌐 **Language:** [简体中文](README.zh-CN.md) · 📍 **Navigate:** [Docs Index](../README.en-US.md) · [Knowledge-Base Map](../navigation/knowledge-base-map.en-US.md) · [Repo Home](../../README.en-US.md)
 <!-- kb-nav-end -->
 
-This directory organizes all **91 paired bilingual Google Play topics** into **7 engineering and compliance domains**, separating binding Developer Program Policies from operational Console workflows, Android SDK notes, future previews, and historical archives.
+This directory organizes all **92 paired bilingual Google Play topics** into **7 engineering and compliance domains**, separating binding Developer Program Policies from operational Console workflows, Android SDK notes, future previews, and historical archives.
 
 > [!IMPORTANT]
 > Live English Google Play policies, Play Console Help, and the Developer Distribution Agreement control. Future-dated previews (such as **2027-01-27** permission changes) are kept strictly separate from current obligations.
@@ -109,7 +109,7 @@ This directory organizes all **91 paired bilingual Google Play topics** into **7
 | [Google Play Prediction Market Real-Money Pilot](prediction-market-pilot/prediction-market-pilot.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](prediction-market-pilot/prediction-market-pilot.zh-CN.md) |
 | [Google Play Real-Money Gambling, Games, and Contests](real-money-gambling/real-money-gambling.en-US.md) | `normative` | `current` | `medium` | `2026-12-06` | [简体中文](real-money-gambling/real-money-gambling.zh-CN.md) |
 
-## 7. Play Console, Release Workflow, Appeals & Policy Archives (36 topics)
+## 7. Play Console, Release Workflow, Appeals & Policy Archives (37 topics)
 
 | Topic | Authority | Status | Risk | Checked | 中文对照 |
 | --- | --- | --- | --- | --- | --- |
@@ -134,6 +134,7 @@ This directory organizes all **91 paired bilingual Google Play topics** into **7
 | [Google Play Policy Announcement Child-Link Inventory and Analysis](google-play-announcement-resources/google-play-announcement-resources.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](google-play-announcement-resources/google-play-announcement-resources.zh-CN.md) |
 | [Google Play Policy Announcements Digest](google-play-policy-announcements/google-play-policy-announcements.en-US.md) | `historical` | `current` | `medium` | `2026-10-24` | [简体中文](google-play-policy-announcements/google-play-policy-announcements.zh-CN.md) |
 | [Google Play Policy Archive and Historical Version Index](google-play-policy-archive/google-play-policy-archive.en-US.md) | `historical` | `current` | `medium` | `2026-10-22` | [简体中文](google-play-policy-archive/google-play-policy-archive.zh-CN.md) |
+| [Google Play Product Requirements: Memory and DEX optimization](google-play-product-requirements/google-play-product-requirements.en-US.md) | `normative` | `current` | `high` | `2026-12-10` | [简体中文](google-play-product-requirements/google-play-product-requirements.zh-CN.md) |
 | [Google Play Shorts Creative, Content Review, and Technical Guide](google-play-shorts-creative-guidelines/google-play-shorts-creative-guidelines.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](google-play-shorts-creative-guidelines/google-play-shorts-creative-guidelines.zh-CN.md) |
 | [Google Play Academy Policy Courses and Learning Resources](play-academy-policy-courses/play-academy-policy-courses.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](play-academy-policy-courses/play-academy-policy-courses.zh-CN.md) |
 | [Play Asset Delivery: policy boundary, delivery modes, and implementation checks](play-asset-delivery/play-asset-delivery.en-US.md) | `operational` | `current` | `medium` | `2026-12-06` | [简体中文](play-asset-delivery/play-asset-delivery.zh-CN.md) |

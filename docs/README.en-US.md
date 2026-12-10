@@ -27,7 +27,7 @@ Welcome to the compliance knowledge-base documentation root. Every topic is main
 | --- | --- | ---: |
 | [navigation/](navigation/knowledge-base-map.en-US.md) | Curated panorama map across all domains | Panorama |
 | [apple-app-store/](apple-app-store/README.en-US.md) | Apple App Store 6-domain topic inventory | 28 pairs |
-| [google-play/](google-play/README.en-US.md) | Google Play 7-domain topic inventory | 91 pairs |
+| [google-play/](google-play/README.en-US.md) | Google Play 7-domain topic inventory | 92 pairs |
 | [shared/](shared/README.en-US.md) | Cross-platform baselines & side-by-side matrices | 11 pairs |
 | [regions/](regions/README.en-US.md) | China, EU, US (including state age APIs), Japan, South Korea, UK, Southeast Asia, and Brazil release maps | 9 pairs |
 | [operations/](operations/README.md) | [Quick Check](operations/pre-submission/quick-check.en-US.md) · [Store Compliance Calendar](operations/deadlines/README.en-US.md) · [Field Playbooks](operations/field-playbooks/README.en-US.md) · [Digests](operations/digests/README.en-US.md) · [Preflight Skill](operations/preflight-skill/preflight-skill.en-US.md) · [Rejection & Appeals](operations/rejection-and-appeals/README.en-US.md) · [Templates](operations/templates/README.en-US.md) · [Automated Radar, Digest PRs & Webhooks](operations/automation/automation-and-webhooks.en-US.md) | 8 sets |

@@ -184,14 +184,32 @@ class SyncCalendarTests(unittest.TestCase):
 
         self.assertEqual(len(events), 44)
         self.assertEqual({event["platform"] for event in events}, {"apple", "google-play"})
-        self.assertEqual(sum(event["precision"] == "day" for event in events), 24)
-        self.assertEqual(sum(event["precision"] == "month" for event in events), 16)
+        self.assertEqual(sum(event["precision"] == "day" for event in events), 27)
+        self.assertEqual(sum(event["precision"] == "month" for event in events), 13)
         self.assertEqual(sum(event["precision"] == "window" for event in events), 4)
         day_events = [event for event in events if event["precision"] == "day"]
         self.assertEqual(sum(event["status"] == "recently-passed" for event in day_events), 1)
-        self.assertEqual(sum(event["status"] == "upcoming" for event in day_events), 23)
+        self.assertEqual(sum(event["status"] == "upcoming" for event in day_events), 26)
         self.assertTrue(all(event["kb_topic_stem"] for event in events))
         self.assertTrue(all(event["date"] is None and event["month"] is None for event in events if event["precision"] == "window"))
+
+    def test_google_play_product_requirements_use_the_confirmed_enforcement_day(self):
+        repo_root = Path(__file__).resolve().parents[1]
+        payload = json.loads((repo_root / "data/calendar/events.json").read_text(encoding="utf-8"))
+        ids = {
+            "gp-2027-02-bitmap-memory-threshold",
+            "gp-2027-02-dex-shrinking-optimization",
+            "gp-2027-02-rss-swap-memory-threshold",
+        }
+        upcoming, months, _, _ = sync_calendar.partition_events(payload["events"], payload["snapshot_date"])
+        dated = [e for e in upcoming if e["event_id"] in ids]
+        self.assertEqual({e["event_id"] for e in dated}, ids)
+        self.assertEqual(len(dated), 3)
+        self.assertFalse(any(e["event_id"] in ids for e in months))
+        for event in dated:
+            self.assertEqual(event["date"], "2027-02-15")
+            self.assertIn("google-play-product-requirements", event["kb_topic_stem"])
+            self.assertFalse(re.search(r"TBD|28.day|待定|28 天", event["action_en"] + event["action_zh"]))
 
     def test_html_embeds_all_events_playbooks_and_has_no_external_cdn(self):
         repo_root = Path(__file__).resolve().parents[1]

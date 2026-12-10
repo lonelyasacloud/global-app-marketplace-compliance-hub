@@ -28,6 +28,8 @@ owner: platform-google
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
+**2027 Product Requirements:** See [Memory and DEX optimization](../google-play-product-requirements/google-play-product-requirements.en-US.md).
+
 **Reviewed October 22, 2026.** The Play Console Help “Other Resources” page is an index, not one policy. It groups content ratings, Families, and Android quality guidelines for different device types. Assess the Developer Program Policy, device-specific quality acceptance criteria, and general implementation recommendations separately: some quality checklists affect review or distribution for that form factor, while recommendations do not automatically become universal Play policy.
 
 ## Play Help: “Ensuring app quality”

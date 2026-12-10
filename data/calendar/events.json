@@ -855,71 +855,149 @@
     {
       "event_id": "gp-2027-02-bitmap-memory-threshold",
       "platform": "google-play",
-      "precision": "month",
-      "date": null,
+      "precision": "day",
+      "date": "2027-02-15",
       "month": "2027-02",
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play Bitmap 内存质量阈值",
       "title_en": "Google Play Bitmap Memory Quality Threshold",
-      "applies_to_zh": "手机/平板应用与游戏，按感知服务、后台与缓存内存口径核验",
-      "applies_to_en": "Phone and tablet apps and games assessed against perceptible-service, background, and cache memory limits",
-      "action_zh": "按 RAM 层级和状态复核 Android Vitals；200 MB 感知服务/后台与 400 MB 缓存阈值的具体生效日待定。",
-      "action_en": "Review Android Vitals by RAM tier and state; the exact enforcement day for the 200 MB and 400 MB thresholds is TBD.",
-      "channel_note_zh": "Google Play 应用质量帮助页",
-      "channel_note_en": "Google Play app-quality Help page",
-      "official_sources": [{"label_zh": "应用质量与外形规格", "label_en": "App quality and form-factor guidelines", "url": "https://support.google.com/googleplay/android-developer/answer/17492799?hl=en"}],
-      "kb_topic_stem": "docs/google-play/app-quality-and-form-factor-guidelines/app-quality-and-form-factor-guidelines",
-      "checked_at": "2026-12-09",
-      "history": []
+      "applies_to_zh": "手机和平板应用与游戏，Android 16+ 报告数据",
+      "applies_to_en": "Phone and tablet apps and games; metrics reported on Android 16+",
+      "action_zh": "在 Android vitals 查看滚动 7 天的每日 P90：用户可感知服务和后台各 200 MB，缓存 400 MB；前台不适用。",
+      "action_en": "Check the daily P90 over a rolling seven-day period in Android vitals: 200 MB for user-perceived services and background, 400 MB for cached; foreground N/A.",
+      "channel_note_zh": "Google Play 产品要求，2027-02-15 开始执行",
+      "channel_note_en": "Google Play Product Requirements; enforcement starts February 15, 2027",
+      "official_sources": [
+        {
+          "label_zh": "产品要求公告",
+          "label_en": "Product requirements announcement",
+          "url": "https://support.google.com/googleplay/android-developer/answer/19029379"
+        },
+        {
+          "label_zh": "技术阈值及自查",
+          "label_en": "Technical thresholds and evidence",
+          "url": "https://support.google.com/googleplay/android-developer/answer/18852573?hl=en"
+        },
+        {
+          "label_zh": "官方截止日期表",
+          "label_en": "Official deadlines table",
+          "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"
+        }
+      ],
+      "kb_topic_stem": "docs/google-play/google-play-product-requirements/google-play-product-requirements",
+      "checked_at": "2026-12-10",
+      "history": [
+        {
+          "changed_at": "2026-12-10",
+          "previous_precision": "month",
+          "previous_month": "2027-02",
+          "new_date": "2027-02-15",
+          "source_url": "https://support.google.com/googleplay/android-developer/answer/19029379"
+        }
+      ]
     },
     {
       "event_id": "gp-2027-02-dex-shrinking-optimization",
       "platform": "google-play",
-      "precision": "month",
-      "date": null,
+      "precision": "day",
+      "date": "2027-02-15",
       "month": "2027-02",
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play DEX 代码优化、混淆与压缩质量阈值",
       "title_en": "Google Play DEX Code Optimization, Obfuscation, and Shrinking Threshold",
-      "applies_to_zh": "DEX 超过普通应用 10 MB 或游戏 50 MB 的应用与游戏",
-      "applies_to_en": "Apps and games exceeding the 10 MB General-App or 50 MB Game DEX thresholds",
-      "action_zh": "在 Bundle Explorer 分别核对各 DEX 的 25% 优化目标、R8/ProGuard 规则与回归包；具体日待定。",
-      "action_en": "Review the 25% per-DEX optimization target in Bundle Explorer, R8/ProGuard rules, and regression bundles; exact day TBD.",
-      "channel_note_zh": "Google Play 应用质量帮助页",
-      "channel_note_en": "Google Play app-quality Help page",
-      "official_sources": [{"label_zh": "应用质量与外形规格", "label_en": "App quality and form-factor guidelines", "url": "https://support.google.com/googleplay/android-developer/answer/17492799?hl=en"}],
-      "kb_topic_stem": "docs/google-play/app-quality-and-form-factor-guidelines/app-quality-and-form-factor-guidelines",
-      "checked_at": "2026-12-09",
-      "history": []
+      "applies_to_zh": "普通应用 DEX >10 MB、游戏 DEX >50 MB；所有设备形态",
+      "applies_to_en": "App DEX >10 MB or game DEX >50 MB; all form factors",
+      "action_zh": "在 App Bundle Explorer 核对实际上传的 AAB；每项可用优化、缩减与混淆指标分别至少 25%。",
+      "action_en": "Use App Bundle Explorer for the actual uploaded AAB; each available optimization, shrinking and obfuscation metric must independently reach 25%.",
+      "channel_note_zh": "Google Play 产品要求，2027-02-15 开始执行",
+      "channel_note_en": "Google Play Product Requirements; enforcement starts February 15, 2027",
+      "official_sources": [
+        {
+          "label_zh": "产品要求公告",
+          "label_en": "Product requirements announcement",
+          "url": "https://support.google.com/googleplay/android-developer/answer/19029379"
+        },
+        {
+          "label_zh": "技术阈值及自查",
+          "label_en": "Technical thresholds and evidence",
+          "url": "https://support.google.com/googleplay/android-developer/answer/18852573?hl=en"
+        },
+        {
+          "label_zh": "官方截止日期表",
+          "label_en": "Official deadlines table",
+          "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"
+        }
+      ],
+      "kb_topic_stem": "docs/google-play/google-play-product-requirements/google-play-product-requirements",
+      "checked_at": "2026-12-10",
+      "history": [
+        {
+          "changed_at": "2026-12-10",
+          "previous_precision": "month",
+          "previous_month": "2027-02",
+          "new_date": "2027-02-15",
+          "source_url": "https://support.google.com/googleplay/android-developer/answer/19029379"
+        }
+      ]
     },
     {
       "event_id": "gp-2027-02-rss-swap-memory-threshold",
       "platform": "google-play",
-      "precision": "month",
-      "date": null,
+      "precision": "day",
+      "date": "2027-02-15",
       "month": "2027-02",
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play Anonymous RSS 与 Swap 内存质量阈值",
       "title_en": "Google Play Anonymous RSS and Swap Memory Quality Threshold",
-      "applies_to_zh": "需要按 Android Vitals P90 与 RAM 层级评估内存质量的应用与游戏",
-      "applies_to_en": "Apps and games assessed by Android Vitals P90 and RAM-tier memory behavior",
-      "action_zh": "按 28 天窗口拆分 Anonymous RSS 与 Swap 指标，保留设备层级、状态和版本证据；具体日待定。",
-      "action_en": "Split Anonymous RSS and Swap metrics across the 28-day window and retain device-tier, state, and version evidence; exact day TBD.",
-      "channel_note_zh": "Google Play 应用质量帮助页",
-      "channel_note_en": "Google Play app-quality Help page",
-      "official_sources": [{"label_zh": "应用质量与外形规格", "label_en": "App quality and form-factor guidelines", "url": "https://support.google.com/googleplay/android-developer/answer/17492799?hl=en"}],
-      "kb_topic_stem": "docs/google-play/app-quality-and-form-factor-guidelines/app-quality-and-form-factor-guidelines",
-      "checked_at": "2026-12-09",
-      "history": []
+      "applies_to_zh": "手机和平板应用与游戏，Android 16+ 报告数据",
+      "applies_to_en": "Phone and tablet apps and games; metrics reported on Android 16+",
+      "action_zh": "在 Android vitals 按应用或游戏、RAM 档及适用状态核对 RSS + Swap 合计值，采用滚动 7 天的每日 P90。",
+      "action_en": "Check combined Anonymous RSS + Swap by app/game, RAM tier and applicable process state: Android vitals daily P90 over a rolling seven-day period.",
+      "channel_note_zh": "Google Play 产品要求，2027-02-15 开始执行",
+      "channel_note_en": "Google Play Product Requirements; enforcement starts February 15, 2027",
+      "official_sources": [
+        {
+          "label_zh": "产品要求公告",
+          "label_en": "Product requirements announcement",
+          "url": "https://support.google.com/googleplay/android-developer/answer/19029379"
+        },
+        {
+          "label_zh": "技术阈值及自查",
+          "label_en": "Technical thresholds and evidence",
+          "url": "https://support.google.com/googleplay/android-developer/answer/18852573?hl=en"
+        },
+        {
+          "label_zh": "官方截止日期表",
+          "label_en": "Official deadlines table",
+          "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"
+        }
+      ],
+      "kb_topic_stem": "docs/google-play/google-play-product-requirements/google-play-product-requirements",
+      "checked_at": "2026-12-10",
+      "history": [
+        {
+          "changed_at": "2026-12-10",
+          "previous_precision": "month",
+          "previous_month": "2027-02",
+          "new_date": "2027-02-15",
+          "source_url": "https://support.google.com/googleplay/android-developer/answer/19029379"
+        }
+      ]
     },
     {
       "event_id": "gp-2027-04-zero-tap-restore-credentials",

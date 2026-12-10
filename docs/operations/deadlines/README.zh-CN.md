@@ -48,6 +48,9 @@ owner: release
 | `2027-02-01` | **54 天** | Apple | 技术 / SDK | **Apple 旧版 Sub-CA Developer ID 证书到期**<br>在 App Store 之外为 macOS 应用签名并公证的团队<br>**动作：** 迁移 macOS 外部分发签名证书，验证更新链、签名与公证流程。 | `public-official`<br>Apple Developer 证书帮助页 | [政策专题](../../apple-app-store/developer-program/license-agreement.zh-CN.md) |
 | `2027-02-01` | **54 天** | Google Play | 技术 / SDK | **Google Play 16 KB 内存页兼容性发布拦截**<br>在 64 位设备上发布、target API 35+ 且包含原生库的应用更新<br>**动作：** 审计原生 .so 对齐，在 Android 15+ 16 KB 镜像上测试并保留 Bundle 证据。 | `public-official`<br>Android Developers 页大小指南 | [政策专题](../../google-play/target-api/target-api-level.zh-CN.md) |
 | `2027-02-01` | **54 天** | Google Play | 问卷 / 声明 | **Google Play Trader / Non-trader 身份声明截止**<br>所有活跃 Google Play 开发者账号<br>**动作：** 在 Play Console 完成 Trader 或 Non-trader 身份声明，并保存账号状态与适用地区的复核记录。 | `public-official`<br>Google Play Developer 官方帮助页（answer/17594752） | [政策专题](../../google-play/trader-status-declaration/trader-status-declaration.zh-CN.md) |
+| `2027-02-15` | **68 天** | Google Play | 技术 / SDK | **Google Play Bitmap 内存质量阈值**<br>手机和平板应用与游戏，Android 16+ 报告数据<br>**动作：** 在 Android vitals 查看滚动 7 天的每日 P90：用户可感知服务和后台各 200 MB，缓存 400 MB；前台不适用。 | `public-official`<br>Google Play 产品要求，2027-02-15 开始执行 | [政策专题](../../google-play/google-play-product-requirements/google-play-product-requirements.zh-CN.md) |
+| `2027-02-15` | **68 天** | Google Play | 技术 / SDK | **Google Play DEX 代码优化、混淆与压缩质量阈值**<br>普通应用 DEX >10 MB、游戏 DEX >50 MB；所有设备形态<br>**动作：** 在 App Bundle Explorer 核对实际上传的 AAB；每项可用优化、缩减与混淆指标分别至少 25%。 | `public-official`<br>Google Play 产品要求，2027-02-15 开始执行 | [政策专题](../../google-play/google-play-product-requirements/google-play-product-requirements.zh-CN.md) |
+| `2027-02-15` | **68 天** | Google Play | 技术 / SDK | **Google Play Anonymous RSS 与 Swap 内存质量阈值**<br>手机和平板应用与游戏，Android 16+ 报告数据<br>**动作：** 在 Android vitals 按应用或游戏、RAM 档及适用状态核对 RSS + Swap 合计值，采用滚动 7 天的每日 P90。 | `public-official`<br>Google Play 产品要求，2027-02-15 开始执行 | [政策专题](../../google-play/google-play-product-requirements/google-play-product-requirements.zh-CN.md) |
 | `2027-03-01` | **82 天** | Google Play | 问卷 / 声明 | **Android Developer Verification 分发渠道准备节点**<br>参与 Android Developer Verification 的分发渠道与发布团队<br>**动作：** 准备包名与生产 APK 签名证书 SHA-256 的验证链；把它视为渠道准备目标，不当作所有设备统一截止。 | `public-official`<br>Android Developer Verification 分发者资源 | [政策专题](../../google-play/android-developer-verification/android-developer-verification.zh-CN.md) |
 | `2027-03-01` | **82 天** | Google Play | 问卷 / 声明 | **Google Play EEA / UK 在线市场模式开始**<br>向 EEA 或英国用户分发的 Google Play Trader 应用<br>**动作：** 核对法律实体、联系信息、服务条款与用户通知，并记录地区分发范围。 | `public-official`<br>Google Play Trader 身份声明帮助页 | [政策专题](../../google-play/trader-status-declaration/trader-status-declaration.zh-CN.md) |
 | `2027-03-01` | **82 天** | Google Play | 问卷 / 声明 | **Google Play Trader 公开联系信息展示节点**<br>已声明为 Trader 且在 Google Play 分发的开发者账号<br>**动作：** 核对公开电话号码、地址、D-U-N-S 和服务条款链接的准确性与可持续访问性。 | `public-official`<br>Google Play Developer 官方帮助页（answer/17594752） | [政策专题](../../google-play/trader-status-declaration/trader-status-declaration.zh-CN.md) |
@@ -74,14 +77,6 @@ owner: release
 | 平台 | 分类 | 独立排期事项 | 适用对象与动作 | 官源与核验日 | 政策专题与实战手册 |
 | --- | --- | --- | --- | --- | --- |
 | Google Play | 问卷 / 声明 | **Android Developer Verification 分阶段全球推广开始** | 需要在认证 Android 设备与初始分发渠道保持包名/签名一致的团队<br>**动作：** 核对包名与生产 APK 签名证书 SHA-256，并把博客预告与正式验证节奏分开记录。 | [Android Developer Verification 2027](https://developer.android.com/blog/posts/android-developer-verification-2027)<br>`2026-12-09` | [政策专题](../../google-play/android-developer-verification/android-developer-verification.zh-CN.md) |
-
-### 📅 2027-02
-
-| 平台 | 分类 | 独立排期事项 | 适用对象与动作 | 官源与核验日 | 政策专题与实战手册 |
-| --- | --- | --- | --- | --- | --- |
-| Google Play | 技术 / SDK | **Google Play Bitmap 内存质量阈值** | 手机/平板应用与游戏，按感知服务、后台与缓存内存口径核验<br>**动作：** 按 RAM 层级和状态复核 Android Vitals；200 MB 感知服务/后台与 400 MB 缓存阈值的具体生效日待定。 | [应用质量与外形规格](https://support.google.com/googleplay/android-developer/answer/17492799?hl=en)<br>`2026-12-09` | [政策专题](../../google-play/app-quality-and-form-factor-guidelines/app-quality-and-form-factor-guidelines.zh-CN.md) |
-| Google Play | 技术 / SDK | **Google Play DEX 代码优化、混淆与压缩质量阈值** | DEX 超过普通应用 10 MB 或游戏 50 MB 的应用与游戏<br>**动作：** 在 Bundle Explorer 分别核对各 DEX 的 25% 优化目标、R8/ProGuard 规则与回归包；具体日待定。 | [应用质量与外形规格](https://support.google.com/googleplay/android-developer/answer/17492799?hl=en)<br>`2026-12-09` | [政策专题](../../google-play/app-quality-and-form-factor-guidelines/app-quality-and-form-factor-guidelines.zh-CN.md) |
-| Google Play | 技术 / SDK | **Google Play Anonymous RSS 与 Swap 内存质量阈值** | 需要按 Android Vitals P90 与 RAM 层级评估内存质量的应用与游戏<br>**动作：** 按 28 天窗口拆分 Anonymous RSS 与 Swap 指标，保留设备层级、状态和版本证据；具体日待定。 | [应用质量与外形规格](https://support.google.com/googleplay/android-developer/answer/17492799?hl=en)<br>`2026-12-09` | [政策专题](../../google-play/app-quality-and-form-factor-guidelines/app-quality-and-form-factor-guidelines.zh-CN.md) |
 
 ### 📅 2027-04
 
