@@ -37,7 +37,7 @@ owner: platform-apple
 - 如果 App 没有自有网络服务、仅在支付时调用 Apple IAP，可以把“联系 Apple 申请个案处理”作为一个社区记录的支持路径；它不能替代正式 ICP 备案，也不能保证获批。
 - 如果 App 有自建服务器、账号体系、第三方统计、广告或其他联网能力，应按正式备案和适用许可要求评估，不要把个案记录当成普遍捷径。
 
-## 1.1 中国大陆 AIGC 与安全评估声明（2027-01-31 节点）
+## 1. 中国大陆 AIGC 与安全评估声明（2027-01-31 节点）
 
 Apple 的[查看中国大陆合规信息](https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/)帮助页将入口放在 App Store Connect 的 **App Compliance** 侧栏：所有在中国大陆提供服务的 App 都要声明是否提供受规制功能；新 App 自 **2026-11-16** 起即时适用，现有 App 须在 **2027-01-31** 前完成并通过验证，才能继续在中国大陆店面提供。
 
@@ -47,7 +47,7 @@ Apple 的[查看中国大陆合规信息](https://developer.apple.com/help/app-s
 
 执行判断可参考[中国大陆 AIGC 合规实战手册样章](../../operations/field-playbooks/apple-cn-aigc-compliance-playbook.zh-CN.md)，并在[商店合规日历](../../operations/deadlines/README.zh-CN.md)追踪 2027-01-31 节点。
 
-## 1. Apple 官方要求（规范性来源）
+## 2. Apple 官方要求（规范性来源）
 
 Apple 的中国大陆合规说明指出，中国大陆法律对部分 App 要求额外文件；工信部要求部分 App 具备有效的 Internet Content Provider（ICP）备案号。提交的 ICP 号码和 App Store Connect 中的 App 元数据应与工信部备案信息一致；匹配优先看简体中文本地化，未配置时看主要语言。
 
@@ -59,7 +59,7 @@ Apple 的中国大陆合规说明指出，中国大陆法律对部分 App 要求
 
 Apple 的 2026-11-16 App Store Connect 更新说明称，ICP、游戏许可和医疗器械声明等法规与许可已从 **App Information** 移到新的 **App Compliance** 页面。由于帮助页文字和控制台界面可能存在过渡期差异，实际发布时应以当前 App Store Connect 页面为准，并保存提交时的页面证据。
 
-## 2. 无 ICP 备案号时联系 Apple：社区记录（非官方流程）
+## 3. 无 ICP 备案号时联系 Apple：社区记录（非官方流程）
 
 以下内容来自用户提供的社区文章《国区 App Store 无 icp 上架流程》（2026-11-26，Asia/Shanghai）。文章记录的是一个个案做法；Apple 官方帮助页没有公布一套通用的“无 ICP 豁免”流程。
 
@@ -83,7 +83,7 @@ Apple 的 2026-11-16 App Store Connect 更新说明称，ICP、游戏许可和�
 - 该路径不能代替游戏版号/批准号、出版许可、新闻许可、宗教信息许可、AI 备案或安全评估等其他要求。
 - 不要在公开 issue、日志或知识库中提交 Team ID 以外的个人身份资料、签名、Apple 支持邮件内容或安全上传链接。
 
-## 3. 发布前证据与决策记录
+## 4. 发布前证据与决策记录
 
 针对中国大陆店面，至少记录：
 

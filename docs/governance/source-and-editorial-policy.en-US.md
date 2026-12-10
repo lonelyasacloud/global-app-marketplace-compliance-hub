@@ -32,6 +32,10 @@ owner: docs-ops
 
 High-risk conclusions record URL, publisher/title, source language, source update date, knowledge-base review date, status, platform/region, reviewer, and unresolved questions. A page may contain a summary, but the official source remains the authority.
 
+The `status` in topic frontmatter describes the rule-page lifecycle (for example, `current` / `future-dated`); `data/sources/source-registry.md` uses `status` for upstream-source verification/monitoring state. The vocabularies are independent and must not be conflated.
+
+For official Google Chinese links, `support.google.com` should use the readable `hl=zh-Hans` parameter and `developer.android.com` should use `hl=zh-cn`. Keep these Chinese convenience links in `source_url_zh` or body convenience references; the primary `source_url` remains English.
+
 ## Translation and conflict
 
 English and Chinese pages share a stable ID but are not assumed to be identical. If an official localized page lags, state the gap and label editorial translation. When sources conflict, keep obligations separate; do not merge platform policy, local law, community evidence, and internal controls into one rule.

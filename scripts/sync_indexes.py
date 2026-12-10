@@ -256,7 +256,7 @@ def sync_source_ledger_counts(docs_root: Path = DOCS) -> int:
             f"对照于 {SOURCE_LEDGER_SNAPSHOT_DATE} 完成时，历史对照基线为 {SOURCE_LEDGER_BASELINE_PAIRS} 对双语专题；当前 `docs/google-play/` 目录（不含分区 README）动态实测为 {current_pairs} 对双语专题。",
         ),
         "en-US": (
-            rf"^The comparison was completed on {re.escape(SOURCE_LEDGER_SNAPSHOT_DATE)}\..*?$",
+            rf"^(?:The comparison was completed on {re.escape(SOURCE_LEDGER_SNAPSHOT_DATE)}\.|At the {re.escape(SOURCE_LEDGER_SNAPSHOT_DATE)} comparison snapshot,).*?$",
             f"At the {SOURCE_LEDGER_SNAPSHOT_DATE} comparison snapshot, the historical comparison baseline was {SOURCE_LEDGER_BASELINE_PAIRS} bilingual topic pairs; the current `docs/google-play` directory (excluding section READMEs) dynamically measures {current_pairs} bilingual topic pairs.",
         ),
     }
@@ -513,7 +513,7 @@ This directory organizes all **{len(topics)} paired bilingual Google Play topics
 | --- | ---: | --- |
 {compat_rows}
 
-### 高频必读直达 / Top Fast Paths
+## 高频必读直达 / Top Fast Paths
 - [开发者分发协议 / DDA](developer-distribution-agreement/developer-distribution-agreement.zh-CN.md) · [English](developer-distribution-agreement/developer-distribution-agreement.en-US.md)
 - [合并版开发者计划政策 / Consolidated Policy](developer-program-policy/developer-program-policy.zh-CN.md) · [English](developer-program-policy/developer-program-policy.en-US.md)
 - [用户数据 / User Data](user-data/user-data.zh-CN.md) · [English](user-data/user-data.en-US.md)

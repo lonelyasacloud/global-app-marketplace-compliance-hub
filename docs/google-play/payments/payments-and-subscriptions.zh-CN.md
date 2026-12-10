@@ -184,7 +184,7 @@ Google 的[国际制裁 FAQ](https://support.google.com/googleplay/android-devel
 
 Play Console 的订阅产品按 **subscription → base plan → offer** 管理；每个订阅需先规划不可修改/不可复用的产品 ID，基础方案决定周期与地区/价格，offer 再配置获客/升级资格及免费试用、intro price 等阶段。一次性商品目录正在迁移到新的 **one-time product → purchase option → offer** 对象模型；购买选项可定义买断或租用及地区价格/可用性，offer 可定义预购、折扣或 Play Games 奖励。部分功能处于 Early Access Program (EAP)，需按具体功能确认资格。
 
-#### 一次性商品：CSV 停用后的迁移路径
+### 一次性商品：CSV 停用后的迁移路径
 
 旧版[创建应用内商品](https://support.google.com/googleplay/android-developer/answer/1153481?hl=en)帮助页明确：Play Console 自 **2025-05-19** 起停止 CSV 商品导入/导出，批量管理应使用 Publishing API，单个商品可在 Play Console 管理；但该页后半仍保留上传/导出 CSV 的旧步骤。这些步骤与页首通知冲突，不能再当作当前 Console 操作指南。该页的新入口指向[一次性商品概览](https://support.google.com/googleplay/android-developer/answer/16430488?hl=en)。概览开头笼统说现有商品会自动迁移，但其更具体的“Migration of in-app products”章节按目录管理方式区分三种情况；应以该迁移章节为准，并在账号内核对实际提示。
 
@@ -198,7 +198,7 @@ Play Console 的订阅产品按 **subscription → base plan → offer** 管理�
 
 [Tax and compliance settings](https://support.google.com/googleplay/android-developer/answer/10463498?hl=en) 帮助页要求面向 EEA 用户分发时，把产品分类为 Digital Content 或 Service；该分类会影响 EEA 消费者撤回/退款规则（官方帮助页摘要为数字内容可排除撤回权、服务类购买在特定条件下可在 14 天内退款）。产品类别、地区减税选项和美国流媒体通信/娱乐税设置以 Console 当前表单及当地法规为准；该页说明的税务分类修改仅影响未来交易。
 
-#### EEA 产品分类：法规直链与操作页（2026-10-23 复核）
+### EEA 产品分类：法规直链与操作页（2026-10-23 复核）
 
 该帮助页正文共 155 行：若产品可面向 EEA 用户分发，须在 Console 选择 Digital Content 或 Service，并参考 [Directive 2011/83/EU（Consumer Rights Directive）](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32011L0083) 与 [Directive (EU) 2019/770（Digital Content Directive）](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?from=EN&uri=CELEX%3A32019L0770)；无法确定时，Play 帮助页建议选择 Service。2019/770 主要提供数字内容/数字服务定义及供应、符合性和救济框架；14 天撤回期及数字内容/已完全履行服务的例外主要见 2011/83 体系。官方索引显示相关例外依履行状态及消费者事先明确同意/确认等条件，并非仅凭“数字内容”标签就能推导一概免除义务。Play 帮助页的“Service 可在 14 天内退款”是其操作摘要，不等于每笔交易均自动退款；个案须核对当前合并法文本、成员国实施法、合同及 Console 流程。
 

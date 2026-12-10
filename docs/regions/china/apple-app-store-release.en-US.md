@@ -37,7 +37,7 @@ owner: platform-apple
 - If the app has no self-operated network service and uses Apple IAP only for payment, contacting Apple for case-specific handling can be tracked as a community-recorded support path. It does not replace a formal ICP filing and does not guarantee approval.
 - If the app has its own servers, accounts, third-party analytics, advertising, or other network capabilities, assess formal filing and applicable permits. Do not treat a single case record as a general shortcut.
 
-## 1.1 China Mainland AIGC and Security Assessment Declarations (January 31, 2027)
+## 1. China Mainland AIGC and Security Assessment Declarations (January 31, 2027)
 
 Apple’s [View China mainland compliance information](https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/) Help page places the flow in the App Store Connect **App Compliance** sidebar. Every app available in China mainland must declare whether it offers regulated features; the flow applies immediately to new apps from **November 16, 2026**, while existing apps must complete and pass verification by **January 31, 2027** to remain available in the China mainland storefront.
 
@@ -47,7 +47,7 @@ Apple’s [View China mainland compliance information](https://developer.apple.c
 
 Use the [China mainland AIGC compliance field-playbook sample](../../operations/field-playbooks/apple-cn-aigc-compliance-playbook.en-US.md) for the triage method, and track the January 31, 2027 milestone in the [Store Compliance Calendar](../../operations/deadlines/README.en-US.md).
 
-## 1. Apple’s published requirements (normative source)
+## 2. Apple’s published requirements (normative source)
 
 Apple’s China mainland compliance description says that Chinese law requires additional documentation for some apps, and that MIIT requires some apps to have a valid Internet Content Provider (ICP) Filing Number. The submitted ICP number and App Store Connect app metadata should match the information filed with MIIT. The match is checked against the Simplified Chinese localization, or the primary language if Simplified Chinese is not configured.
 
@@ -59,7 +59,7 @@ Apple’s availability-status page defines:
 
 Apple’s November 16, 2026 App Store Connect release note says that regulations and permits, including ICP, game licenses, and medical device declarations, moved from **App Information** to the new **App Compliance** page. Because help-page wording and console navigation may be in transition, follow the current App Store Connect interface at release time and retain page evidence.
 
-## 2. Contacting Apple without an ICP filing: community record, not an official workflow
+## 3. Contacting Apple without an ICP filing: community record, not an official workflow
 
 The following is based on the user-provided community article, “China mainland App Store listing without ICP” (November 26, 2026, Asia/Shanghai). It describes one case. Apple’s official help pages do not publish a general “no-ICP exemption” workflow.
 
@@ -83,7 +83,7 @@ The reported case involved an app with no self-operated online functionality tha
 - It does not replace game approval numbers, publishing permits, news permits, Internet Religious Information Permits, AI filings, or security-assessment evidence.
 - Do not put personal identity documents, signatures, Apple support correspondence, or secure upload links into public issues, logs, or this knowledge base.
 
-## 3. Release evidence and decision record
+## 4. Release evidence and decision record
 
 For the China mainland storefront, record at least:
 

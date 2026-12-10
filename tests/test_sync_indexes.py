@@ -40,6 +40,13 @@ owner: privacy
 
 
 class SyncIndexesTests(unittest.TestCase):
+    def test_google_compatibility_fast_paths_use_second_level_heading(self):
+        repo_root = Path(__file__).resolve().parents[1]
+        text = (repo_root / "docs/google-play/README.md").read_text(encoding="utf-8")
+
+        self.assertIn("## 高频必读直达 / Top Fast Paths", text)
+        self.assertNotIn("### 高频必读直达 / Top Fast Paths", text)
+
     def test_source_ledger_count_is_synchronized_from_current_google_play_pairs(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
@@ -56,7 +63,7 @@ class SyncIndexesTests(unittest.TestCase):
                 encoding="utf-8",
             )
             (ledger / "source-ledger.en-US.md").write_text(
-                "The comparison was completed on 2026-12-05. The current Google topic set has 85 bilingual topic pairs.\n",
+                "At the 2026-12-05 comparison snapshot, the historical comparison baseline was 85 bilingual topic pairs; the current Google topic set has 85 bilingual topic pairs.\n",
                 encoding="utf-8",
             )
 
