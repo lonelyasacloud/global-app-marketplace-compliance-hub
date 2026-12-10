@@ -25,6 +25,16 @@ class CheckLinksTests(unittest.TestCase):
 
         self.assertEqual(errors, [])
 
+    def test_checks_destination_after_inline_code_link_label(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "index.md").write_text("[`spec`](missing.md)\n", encoding="utf-8")
+
+            errors = check_links.check_tree(root)
+
+        self.assertEqual(len(errors), 1)
+        self.assertIn("missing.md", errors[0])
+
     def test_checks_dev_notes_instead_of_skipping_the_directory(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

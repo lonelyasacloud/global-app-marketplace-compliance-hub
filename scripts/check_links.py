@@ -59,7 +59,14 @@ def _parse_local_link(raw_target: str) -> Optional[tuple[str, str]]:
 
 
 def _strip_inline_code(text: str) -> str:
-    """Remove inline backtick spans before extracting Markdown links."""
+    """Remove inline code spans without hiding destinations of real links."""
+    def in_link_label(start: int, content_end: int) -> bool:
+        label_start = text.rfind("[", 0, start)
+        if label_start == -1 or "]" in text[label_start + 1 : start]:
+            return False
+        label_end = text.find("]", content_end)
+        return label_end != -1 and text[label_end + 1 : label_end + 2] == "("
+
     plain: list[str] = []
     index = 0
     while index < len(text):
@@ -70,6 +77,8 @@ def _strip_inline_code(text: str) -> str:
             delimiter = text[index:end]
             closing = text.find(delimiter, end)
             if closing != -1:
+                if in_link_label(index, closing):
+                    plain.extend(text[end:closing])
                 index = closing + len(delimiter)
                 continue
         plain.append(text[index])
