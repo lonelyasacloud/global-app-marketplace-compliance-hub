@@ -1,5 +1,8 @@
 # Phase-1 Implementation Handoff Plan: Store Compliance Calendar (`events.json`) & Public Field Playbook Sample Chapters
 
+> [!IMPORTANT]
+> **历史归档防呆：** 本计划已执行归档。文中的 `push to main` / `push to origin/main` 仅是当时一次性历史记录，后续严禁照做；现行变更必须新建分支、提 Pull Request，等待人工审阅与仓库所有者批准后合并。
+
 > **🚨 CRITICAL IP & CLEAN-ROOM RULE FOR THE EXECUTING AGENT (READ FIRST!):**
 > 1. **DO NOT read, open, copy, move, rename, or delete ANY file inside the local `playbooks/` directory (renamed from `Field Playbooks/`)!** Those `.html` files are the author's private deliverables and must remain 100% untouched on disk and excluded from Git.
 > 2. **DO NOT delete or overwrite `demo/index.html`!** Keep `demo/` untouched locally and ignored in `.gitignore` during Step 1 (it will be promoted into the `events.json`-driven GitHub Pages calendar UI in Step 2).
@@ -197,4 +200,4 @@ print("IP isolation, privacy, and prose checks 100% passed.")
 '
 ```
 
-Stage and commit all intended files (`.gitignore`, `data/calendar/`, `data/watch/`, `docs/`, `scripts/`, `tests/`, `.github/workflows/`, `README*`, `.dev-notes/`), push to `origin/main`, and confirm `git status -s` is completely empty while local `playbooks/*.html` and `demo/index.html` remain untouched on disk!
+Stage and commit all intended files (`.gitignore`, `data/calendar/`, `data/watch/`, `docs/`, `scripts/`, `tests/`, `.github/workflows/`, `README*`, `.dev-notes/`), push to `origin/main`, and confirm `git status -s` is completely empty while local `playbooks/*.html` and `demo/index.html` remain untouched on disk! **（历史归档批注：仅为当时一次性记录，后续不得直推 `main`。）**

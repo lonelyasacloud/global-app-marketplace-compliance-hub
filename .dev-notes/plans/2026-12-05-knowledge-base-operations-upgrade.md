@@ -1,6 +1,6 @@
 # Knowledge Base Operations Upgrade Implementation Plan
 
-Language versions: [English](2026-12-05-knowledge-base-operations-upgrade.en-US.md) · [简体中文](2026-12-05-knowledge-base-operations-upgrade.zh-CN.md)。This canonical plan remains as an internal record; maintain localized reading entries for user-facing access.
+Language variants are not maintained for this historical archive. This canonical plan remains as an internal record; maintain localized reading entries for user-facing access.
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 

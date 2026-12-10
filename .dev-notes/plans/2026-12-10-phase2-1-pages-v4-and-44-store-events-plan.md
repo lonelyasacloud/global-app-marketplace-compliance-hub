@@ -1,9 +1,12 @@
 # Phase-2.1 Architecture & Handoff Plan: Fix GitHub Pages `@v4` Deployment & Expand Store Compliance Calendar to 44 Pure Apple / Google Play Platform Milestones
 
+> [!IMPORTANT]
+> **历史归档防呆：** 本计划已执行归档。文中的 `push to main` / `push to origin/main` 仅是当时一次性历史记录，后续严禁照做；现行变更必须新建分支、提 Pull Request，等待人工审阅与仓库所有者批准后合并。
+
 > **🚨 CRITICAL CLEAN-ROOM & PRIVACY GUARDRAILS FOR THE EXECUTING AGENT:**
 > 1. **NEVER touch, read, or stage `playbooks/` or `demo/`**, and **NEVER reference any external local filesystem path or CSV filename** in code, comments, commit messages, or documentation.
 > 2. Every calendar card below is defined directly from public official Apple Developer and Google Play Help / Android Developers URLs. **Keep the calendar 100% pure Apple App Store & Google Play platform nodes (`platform: "apple" | "google-play"` ONLY — exclude all statutory/legal-regulation entries including `us-2027-01-01-ca-ab1043-age-signals`, YD/T standards, CVEs, or non-store statutes).**
-> 3. Execute Tasks 1 through 4 in order, run all verification gates, push to `main`, and verify the `Deploy store compliance calendar` GitHub Actions workflow turns **green (`✓`)**!
+> 3. Execute Tasks 1 through 4 in order, run all verification gates, push to `main`, and verify the `Deploy store compliance calendar` GitHub Actions workflow turns **green (`✓`)**! **（历史归档批注：该直推指令仅为当时一次性记录，后续必须改为开分支提 PR 并等待人工批准。）**
 
 ---
 
@@ -84,7 +87,7 @@ Update `data/calendar/README.md` and unit tests in `tests/test_sync_calendar.py`
 
 ## Task 4: Verification Gates, Push & Live GitHub Pages Verification
 
-Run all local checks, push to `main`, and verify the live GitHub Pages deployment succeeds:
+Run all local checks, push to `main`, and verify the live GitHub Pages deployment succeeds: **（历史归档批注：仅为当时一次性记录，后续不得直推 `main`。）**
 
 ```bash
 python3 scripts/sync_calendar.py
@@ -96,6 +99,6 @@ python3 scripts/validate_kb.py
 python3 scripts/check_links.py --root .
 ```
 
-After pushing to `origin/main`:
+After pushing to `origin/main`: **（历史归档批注：仅为当时一次性记录，后续不得直推 `main`。）**
 - Watch the triggered `Deploy store compliance calendar` workflow via `gh run list --workflow deploy-calendar-pages.yml` / `gh run watch` until it completes **`✓` green**!
 - Verify `https://lonelyasacloud.github.io/global-app-marketplace-compliance-hub/` returns **`HTTP 200`**!

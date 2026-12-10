@@ -1,5 +1,8 @@
 # Tier-2 (Direction A — Finale) Implementation Handoff Plan (For Delegated Coding Agent)
 
+> [!IMPORTANT]
+> **历史归档防呆：** 本计划已执行归档。文中的 `push to main` / `push to origin/main` 仅是当时一次性历史记录，后续严禁照做；现行变更必须新建分支、提 Pull Request，等待人工审阅与仓库所有者批准后合并。
+
 > **Instructions for the Executing Agent:**
 > Read [`.dev-notes/specs/2026-12-06-tier2-a-new-markets-and-age-signals-design.md`](../specs/2026-12-06-tier2-a-new-markets-and-age-signals-design.md) first. Execute Tasks 1 through 5 sequentially. Obey all `scripts/kb_core.py` enums, same-locale link rules, Python 3.9 stdlib constraints, and `SECURITY.md` sanitization rules. At Task 5, stage and commit **both** feature changes and `.dev-notes/` so `git status -s` ends 100% empty.
 
@@ -253,4 +256,4 @@ print("Clean prose check passed.")
 python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 ```
 
-**Git Commit Note:** Stage and commit **all** modified/created files including `data/watch/` and `.dev-notes/`, push to `origin/main`, and confirm `git status -s` is completely empty!
+**Git Commit Note:** Stage and commit **all** modified/created files including `data/watch/` and `.dev-notes/`, push to `origin/main`, and confirm `git status -s` is completely empty! **（历史归档批注：仅为当时一次性记录，后续不得直推 `main`。）**

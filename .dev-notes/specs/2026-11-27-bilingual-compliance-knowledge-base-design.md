@@ -1,6 +1,6 @@
 # Bilingual Compliance Knowledge Base Design
 
-Language versions: [English](2026-11-27-bilingual-compliance-knowledge-base-design.en-US.md) · [简体中文](2026-11-27-bilingual-compliance-knowledge-base-design.zh-CN.md)。This canonical design remains as an internal record; maintain localized reading entries for user-facing access.
+语言版本：本历史设计归档不维护独立 `.en-US.md` / `.zh-CN.md` 译本；本文件保留为内部记录，面向读者的双语入口以现行 `docs/` 文档为准。
 
 ## Intent
 

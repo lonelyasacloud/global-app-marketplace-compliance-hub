@@ -1,12 +1,12 @@
 # Knowledge Base Operations Upgrade Design / 知识库运营升级设计
 
-语言版本：[English](2026-12-05-knowledge-base-operations-upgrade-design.en-US.md) · [简体中文](2026-12-05-knowledge-base-operations-upgrade-design.zh-CN.md)。本文件保留为内部设计记录，语言版本用于独立阅读。
+语言版本：本历史设计归档不维护独立 `.en-US.md` / `.zh-CN.md` 译本；本文件保留为内部设计记录，面向读者的双语入口以现行 `docs/` 文档为准。
 
 **设计日期：** 2026-12-05
 **设计基线：** `main`，提交 `38e8810`
 **适用仓库：** `global-app-marketplace-compliance-hub`
 
-> **实施注记：** 本文的指标和缺口描述固定在设计基线提交；当前落地状态以 [覆盖与缺口矩阵](../../governance/content-coverage-and-gap-matrix.md)、[质量门禁说明](../../governance/quality-gates-and-automation.md) 和实施 ledger 为准。第一轮实现先使用 `data/sources/source-registry.md` 与页面 front matter，独立的 `data/catalog/*.yml` 目录保留为后续稳定 source ID 后的升级项。
+> **实施注记：** 本文的指标和缺口描述固定在设计基线提交；当前落地状态以 [覆盖与缺口矩阵](../../docs/governance/content-coverage-and-gap-matrix.zh-CN.md)、[质量门禁说明](../../docs/governance/quality-gates-and-automation.zh-CN.md) 和实施 ledger 为准。第一轮实现先使用 `data/sources/source-registry.md` 与页面 front matter，独立的 `data/catalog/*.yml` 目录保留为后续稳定 source ID 后的升级项。
 
 ## 1. 决策摘要
 
@@ -39,8 +39,8 @@
 
 - [双语知识库设计](2026-11-27-bilingual-compliance-knowledge-base-design.md) 已定义内容层、导航层和站点层。
 - [双语知识库计划](../plans/2026-11-27-bilingual-compliance-knowledge-base.md) 已完成导航、Demo、MkDocs 脚手架、Issue 模板和发布门禁的第一轮落地。
-- [来源与编辑政策](../../governance/source-and-editorial-policy.md) 已定义权威级别、来源记录、翻译和公开仓库安全边界。
-- [发布就绪清单](../../governance/release-readiness.md) 已定义合并前的人工检查项目。
+- [来源与编辑政策](../../docs/governance/source-and-editorial-policy.zh-CN.md) 已定义权威级别、来源记录、翻译和公开仓库安全边界。
+- [发布就绪清单](../../docs/governance/release-readiness.zh-CN.md) 已定义合并前的人工检查项目。
 
 已确认的结构性缺口：
 
