@@ -8,8 +8,8 @@ kb_checked_at: 2026-12-05
 review_due: 2027-03-05
 regions: [global]
 topics: [safety, children, kids, ugc, ai]
-source_url: https://developer.apple.com/cn/app-store/review/guidelines/
-source_url_en: https://developer.apple.com/app-store/review/guidelines/
+source_url: https://developer.apple.com/app-store/review/guidelines/
+source_url_zh: https://developer.apple.com/cn/app-store/review/guidelines/
 source_ids: [apple.children-ugc]
 coverage_status: detailed-summary
 risk: high
@@ -24,7 +24,7 @@ owner: trust-safety
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-05` · **下次复核：** `2027-03-05` · **官方入口：** [主来源](https://developer.apple.com/cn/app-store/review/guidelines/) · [英文原文](https://developer.apple.com/app-store/review/guidelines/)
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-05` · **下次复核：** `2027-03-05` · **官方入口：** [主来源](https://developer.apple.com/app-store/review/guidelines/) · [中文官方页](https://developer.apple.com/cn/app-store/review/guidelines/)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

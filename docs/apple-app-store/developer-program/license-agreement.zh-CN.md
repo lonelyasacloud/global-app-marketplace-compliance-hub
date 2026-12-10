@@ -8,7 +8,8 @@ kb_checked_at: 2026-12-06
 review_due: 2027-02-09
 regions: [global, CN, EU, JP, BR, TW]
 topics: [agreement, payments, distribution, certificates, regional]
-source_url: https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/
+source_url: https://developer.apple.com/support/terms/apple-developer-program-license-agreement/
+source_url_zh: https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/
 coverage_status: detailed-summary
 risk: medium
 owner: platform-apple
@@ -22,7 +23,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/support/terms/apple-developer-program-license-agreement/) · [中文官方页](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

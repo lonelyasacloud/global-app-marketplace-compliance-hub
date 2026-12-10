@@ -8,8 +8,8 @@ kb_checked_at: 2026-12-05
 review_due: 2027-02-05
 regions: [EU, US, CN, TW, JP, BR, global]
 topics: [regional, storefront, terms, payments, distribution]
-source_url: https://developer.apple.com/cn/support/apps-in-the-eu
-source_url_en: https://developer.apple.com/support/apps-in-the-eu
+source_url: https://developer.apple.com/support/apps-in-the-eu
+source_url_zh: https://developer.apple.com/cn/support/apps-in-the-eu
 source_ids: [apple.regional-terms]
 coverage_status: entry-map
 risk: high
@@ -24,7 +24,7 @@ owner: regional
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `partial` · **核查日：** `2026-12-05` · **下次复核：** `2027-02-05` · **官方入口：** [主来源](https://developer.apple.com/cn/support/apps-in-the-eu) · [英文原文](https://developer.apple.com/support/apps-in-the-eu)
+> **证据等级：** `normative`（官方强制规则） · **状态：** `partial` · **核查日：** `2026-12-05` · **下次复核：** `2027-02-05` · **官方入口：** [主来源](https://developer.apple.com/support/apps-in-the-eu) · [中文官方页](https://developer.apple.com/cn/support/apps-in-the-eu)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

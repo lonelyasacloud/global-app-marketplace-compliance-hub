@@ -8,8 +8,8 @@ kb_checked_at: 2026-12-05
 review_due: 2027-03-05
 regions: [global]
 topics: [privacy, account, deletion, subscriptions]
-source_url: https://developer.apple.com/cn/help/app-review/guideline-reference/5-1-1-account-deletion/
-source_url_en: https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/
+source_url: https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/
+source_url_zh: https://developer.apple.com/cn/help/app-review/guideline-reference/5-1-1-account-deletion/
 source_ids: [apple.account-deletion]
 coverage_status: detailed-summary
 risk: high
@@ -24,7 +24,7 @@ owner: privacy
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-05` · **下次复核：** `2027-03-05` · **官方入口：** [主来源](https://developer.apple.com/cn/help/app-review/guideline-reference/5-1-1-account-deletion/) · [英文原文](https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/)
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-05` · **下次复核：** `2027-03-05` · **官方入口：** [主来源](https://developer.apple.com/help/app-review/guideline-reference/5-1-1-account-deletion/) · [中文官方页](https://developer.apple.com/cn/help/app-review/guideline-reference/5-1-1-account-deletion/)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
