@@ -5,12 +5,13 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: current listing guidance; metadata policy is normative; no 2027-01-27
 regions: [global]
 topics: [store-listing, metadata, screenshots, preview-video, best-practices]
 source_url: https://support.google.com/googleplay/android-developer/answer/13393723?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/13393723?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/13393723?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `current listing guidance; metadata policy is normative; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/13393723?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/13393723?hl=zh-CN)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **生效日：** `current listing guidance; metadata policy is normative; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/13393723?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/13393723?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 若想先完成从商店详情到审核访问、测试与拒审修复的整体上架核对，见[上架准备与发布最佳实践](../app-publishing-readiness/app-publishing-readiness.zh-CN.md)。本页详解商店文案、图片/视频素材和不同设备规格。
@@ -103,7 +104,7 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.store-listing-best-practices`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-24。英文文件使用 `hl=en`。中文源文件把最佳实践文章、元数据、预览素材、类别、自定义详情、目标受众、商店详情主题、测试轨道和若干 YouTube 页面记为 `hl=zh-CN`。正文记录的是重新打开英文预览素材页。快照没有记录对这些 `hl=zh-CN` 路由的逐行核对，也没有记录主最佳实践页 `hl=zh-CN` 抓取失败。本仓库中文正文是编辑改写。自定义详情于 2026-10-23 以英文重新打开。知识产权目录上的一条 YouTube 政策视频抓取失败。本页没有记录 2027-01-27。元数据政策是 `normative`。强制素材规格是 operational 要求；缺少它们可能导致移除或暂停。“强烈建议”和设备格式说明是 implementation note，本身不会因此移除详情页。上传素材即授予开发者分发协议中的宣传许可。本页不是全部政策的穷尽清单。
+> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.store-listing-best-practices`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-24。英文文件使用 `hl=en`。中文源文件把最佳实践文章、元数据、预览素材、类别、自定义详情、目标受众、商店详情主题、测试轨道和若干 YouTube 页面记为 `hl=zh-CN`。正文记录的是重新打开英文预览素材页。快照没有记录对这些 `hl=zh-CN` 路由的逐行核对，也没有记录主最佳实践页 `hl=zh-CN` 抓取失败。本仓库中文正文是编辑改写。自定义详情于 2026-10-23 以英文重新打开。知识产权目录上的一条 YouTube 政策视频抓取失败。本页没有记录 2027-01-27。元数据政策是 `normative`。强制素材规格是 operational 要求；缺少它们可能导致移除或暂停。“强烈建议”和设备格式说明是 implementation note，本身不会因此移除详情页。上传素材即授予开发者分发协议中的宣传许可。本页不是全部政策的穷尽清单。
 
 **附加快照与子链接元数据：**
 
@@ -147,6 +148,8 @@ owner: platform-google
 - `source_url_youtube_disable_ads_zh`: [https://support.google.com/youtube/answer/6332943?hl=zh-CN](https://support.google.com/youtube/answer/6332943?hl=zh-CN)
 - `source_url_youtube_privacy_zh`: [https://support.google.com/youtube/answer/157177?hl=zh-CN](https://support.google.com/youtube/answer/157177?hl=zh-CN)
 - `source_url_youtube_embed_zh`: [https://support.google.com/youtube/answer/6301625?hl=zh-CN](https://support.google.com/youtube/answer/6301625?hl=zh-CN)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

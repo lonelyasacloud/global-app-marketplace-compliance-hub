@@ -5,12 +5,13 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: current-policy; consolidated policy 2026-09-30 already current; Medical Records Play policy still being developed
 regions: [global]
 topics: [health, medical, health-connect, medical-device, research, sensitive-data]
 source_url: https://support.google.com/googleplay/android-developer/answer/16679511?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/16679511?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/16679511?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `current-policy; consolidated policy 2026-09-30 already current; Medical Records Play policy still being developed` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16679511?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16679511?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-06` · **Effective:** `current-policy; consolidated policy 2026-09-30 already current; Medical Records Play policy still being developed` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16679511?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16679511?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed: October 24, 2026.** This page synthesizes Google Play's Health Content and Services policy, declaration guidance, Android Health Permissions FAQ, and Health Connect publishing guidance. It is a structured paraphrase, not a verbatim mirror, and does not replace medical-device, privacy, or clinical-research laws in each distribution market.
@@ -317,7 +318,7 @@ This scope covers policy-relevant declaration and category branches; it does not
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.health-apps`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. The English Health Content and Services body was rechecked. The Simplified Chinese root route `hl=zh-CN` remained unreadable to the snapshot’s browser tool. The health-app categories page and the Android Health Permissions FAQ were opened in English; their Chinese destinations were unavailable. The Health apps declaration Help article was opened in English and in `hl=zh-Hans`; the Chinese article warns that it may contain AI-translated content that may be inaccurate. Several Health Connect UI guides, including Matchmaking, were opened in Simplified Chinese (`hl=zh-CN`); the snapshot records a cache miss for the English Matchmaking variant. Those access limits are not a policy change. The Chinese hub text is the snapshot’s editorial paraphrase, except where the source records that a Chinese official page was actually opened. The consolidated Developer Program Policy date 2026-09-30 has passed and is current text for the unapproved-substances rule. No 2027-01-27 health-policy effective date is recorded. Android’s Medical Records guide, updated 2026-10-19, says the APIs remain experimental and that Google Play’s policy for Medical Records access is still being developed. That undeveloped policy is not current Play eligibility. Android 16 body-sensor migration is an API change and is not a new Play effective date. Play health policy is `normative`. Console declaration steps are operational. Health Connect, Matchmaking, and body-sensor migration material is an implementation note. This page is not medical-device, privacy, or clinical-research legal advice.
+> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.health-apps`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. The English Health Content and Services body was rechecked. The Simplified Chinese root route `hl=zh-CN` remained unreadable to the snapshot’s browser tool. The health-app categories page and the Android Health Permissions FAQ were opened in English; their Chinese destinations were unavailable. The Health apps declaration Help article was opened in English and in `hl=zh-Hans`; the Chinese article warns that it may contain AI-translated content that may be inaccurate. Several Health Connect UI guides, including Matchmaking, were opened in Simplified Chinese (`hl=zh-CN`); the snapshot records a cache miss for the English Matchmaking variant. Those access limits are not a policy change. The Chinese hub text is the snapshot’s editorial paraphrase, except where the source records that a Chinese official page was actually opened. The consolidated Developer Program Policy date 2026-09-30 has passed and is current text for the unapproved-substances rule. No 2027-01-27 health-policy effective date is recorded. Android’s Medical Records guide, updated 2026-10-19, says the APIs remain experimental and that Google Play’s policy for Medical Records access is still being developed. That undeveloped policy is not current Play eligibility. Android 16 body-sensor migration is an API change and is not a new Play effective date. Play health policy is `normative`. Console declaration steps are operational. Health Connect, Matchmaking, and body-sensor migration material is an implementation note. This page is not medical-device, privacy, or clinical-research legal advice.
 
 **Additional snapshot & sub-source metadata:**
 
@@ -325,6 +326,8 @@ This scope covers policy-relevant declaration and category branches; it does not
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `source_url_declaration`: [https://support.google.com/googleplay/android-developer/answer/14738291?hl=en](https://support.google.com/googleplay/android-developer/answer/14738291?hl=en)
 - `source_url_declaration_zh`: [https://support.google.com/googleplay/android-developer/answer/14738291?hl=zh-Hans](https://support.google.com/googleplay/android-developer/answer/14738291?hl=zh-Hans)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

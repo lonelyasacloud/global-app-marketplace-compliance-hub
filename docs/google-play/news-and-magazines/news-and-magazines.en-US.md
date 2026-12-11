@@ -5,12 +5,13 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: declaration required since 2025-08-27; that start date has passed; no future effective date
 regions: [global]
 topics: [news, magazines, declaration, content-freshness, publishing]
 source_url: https://support.google.com/googleplay/android-developer/answer/9935326?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/9935326?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9935326?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `declaration required since 2025-08-27; that start date has passed; no future effective date` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9935326?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9935326?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-03-06` · **Effective:** `declaration required since 2025-08-27; that start date has passed; no future effective date` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9935326?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9935326?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 ## Scope and declaration
@@ -89,7 +90,7 @@ The news policy branch links to the JTI home page, whose standards page links on
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.news-and-magazines`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-22. The Chinese source file records `hl=zh-CN` URLs for the policy, the requirements guide, and the declaration article, and the Chinese body cites those routes. The English file uses `hl=en`. The snapshot does not record a failed `hl=zh-CN` fetch and does not record a line-by-line Chinese-versus-English check. The Chinese hub text is the snapshot’s editorial paraphrase. The declaration has been required since 2025-08-27. That start date has passed and is current. No future effective date and no 2027-01-27 date are recorded. The India MIB portal timed out. Rule 18 context stays attributed to the Play guide and is not legal advice. The Console declaration route and the UNESCO classification link did not resolve to a publicly checkable destination. The News policy is `normative`. Declaration steps are operational. JTI and CWA 17493 are industry context, not a Play certification requirement. The CWA PDF says it is not an official CEN standard.**
+> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.news-and-magazines`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-22. The Chinese source file records `hl=zh-CN` URLs for the policy, the requirements guide, and the declaration article, and the Chinese body cites those routes. The English file uses `hl=en`. The snapshot does not record a failed `hl=zh-CN` fetch and does not record a line-by-line Chinese-versus-English check. The Chinese hub text is the snapshot’s editorial paraphrase. The declaration has been required since 2025-08-27. That start date has passed and is current. No future effective date and no 2027-01-27 date are recorded. The India MIB portal timed out. Rule 18 context stays attributed to the Play guide and is not legal advice. The Console declaration route and the UNESCO classification link did not resolve to a publicly checkable destination. The News policy is `normative`. Declaration steps are operational. JTI and CWA 17493 are industry context, not a Play certification requirement. The CWA PDF says it is not an official CEN standard.**
 
 **Additional snapshot & sub-source metadata:**
 
@@ -103,6 +104,8 @@ The news policy branch links to the JTI home page, whose standards page links on
 - `source_url_india_mib`: [https://mib.gov.in/](https://mib.gov.in/)
 - `source_url_requirements_zh`: [https://support.google.com/googleplay/android-developer/answer/10523915?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/10523915?hl=zh-CN)
 - `source_url_declaration_zh`: [https://support.google.com/googleplay/android-developer/answer/16189314?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/16189314?hl=zh-CN)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

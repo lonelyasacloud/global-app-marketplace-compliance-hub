@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: implementation guidance; the narrow dataSync foreground-service exception stays on the device-abuse and foreground-service topics; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `implementation guidance; the narrow dataSync foreground-service exception stays on the device-abuse and foreground-service topics; no 2027-01-27` · **官方入口：** [主来源](https://developer.android.com/guide/playcore/asset-delivery)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **生效日：** `implementation guidance; the narrow dataSync foreground-service exception stays on the device-abuse and foreground-service topics; no 2027-01-27` · **官方入口：** [主来源](https://developer.android.com/guide/playcore/asset-delivery)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本专题从 Play 的 [Device and Network Abuse](https://support.google.com/googleplay/android-developer/answer/16559646?hl=zh-CN) 中 `dataSync` 前台服务（FGS）例外出发，展开 Android 官方 [Play Asset Delivery（PAD）指南](https://developer.android.com/guide/playcore/asset-delivery)及 Java/Kotlin、原生 C/C++、Unity 集成页。PAD 是 Android 实现技术；它不单独授予 Play 政策豁免、权限批准或 Console 审批。
@@ -104,7 +105,7 @@ PAD 主指南及 Java、Native、Unity 三个集成页均已打开；主指南�
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.asset-delivery-implementation`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-24。中文文件把 Device and Network Abuse 父页记为 `hl=zh-CN`。Android PAD 指南使用不带语言参数的 `developer.android.com` 地址。快照没有记录已核对的中文官方 PAD 指南，也没有记录这些 Android 页面的 `hl=zh-CN` 抓取失败。中文是编辑改写。Google Play Instant 总览返回缓存未命中或 Internal Error，没有据此推断 Instant 正文。视频目标没有暴露 URL。这些访问限制不是政策变更。没有 2027-01-27。PAD 是实现说明，不授予 Play 政策豁免。`dataSync` 前台服务例外只适用于 Play Asset Delivery，并留在设备与网络滥用及前台服务专题。证据等级：实现说明。
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.asset-delivery-implementation`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-24。中文文件把 Device and Network Abuse 父页记为 `hl=zh-CN`。Android PAD 指南使用不带语言参数的 `developer.android.com` 地址。快照没有记录已核对的中文官方 PAD 指南，也没有记录这些 Android 页面的 `hl=zh-CN` 抓取失败。中文是编辑改写。Google Play Instant 总览返回缓存未命中或 Internal Error，没有据此推断 Instant 正文。视频目标没有暴露 URL。这些访问限制不是政策变更。没有 2027-01-27。PAD 是实现说明，不授予 Play 政策豁免。`dataSync` 前台服务例外只适用于 Play Asset Delivery，并留在设备与网络滥用及前台服务专题。证据等级：实现说明。
 
 **附加快照与子链接元数据：**
 
@@ -113,6 +114,8 @@ PAD 主指南及 Java、Native、Unity 三个集成页均已打开；主指南�
 - `source_url_java`: [https://developer.android.com/guide/playcore/asset-delivery/integrate-java](https://developer.android.com/guide/playcore/asset-delivery/integrate-java)
 - `source_url_native`: [https://developer.android.com/guide/playcore/asset-delivery/integrate-native](https://developer.android.com/guide/playcore/asset-delivery/integrate-native)
 - `source_url_unity`: [https://developer.android.com/guide/playcore/asset-delivery/integrate-unity](https://developer.android.com/guide/playcore/asset-delivery/integrate-unity)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

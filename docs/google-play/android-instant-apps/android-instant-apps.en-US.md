@@ -5,6 +5,7 @@ language: en-US
 authority: historical
 status: historical
 kb_checked_at: 2026-10-22
+snapshot_checked_at: 2026-10-22
 review_due: 2027-01-22
 effective_date: retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27
 regions: [global]
@@ -23,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!WARNING]
-> **Authority:** `historical` (Historical archive) · **Status:** `historical` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9904549)
+> **Authority:** `historical` (Historical archive) · **Status:** `historical` · **Hub updated:** `2026-10-22` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9904549)
 > This page is a **historical archive / retired program record** retained for audit history, not a current store requirement.
 <!-- kb-alert-end -->
 
@@ -88,7 +89,7 @@ This topic is a bilingual historical summary of the retired policy page, officia
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-instant-apps`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-22. Both language files cite the English `hl=en` Instant Apps Help article. The snapshot does not record a checked Chinese official policy page or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. The program ended in December 2025. Instant Apps can no longer be published through Google Play, Instant APIs no longer work, and Play no longer serves Instant Apps. Technical and UX pages updated 2026-06-24 still carry the retirement notice. Those update dates do not revive the program. No 2027-01-27 date is recorded. Historical Instant clauses are not current publishing requirements. Current Developer Program Policy, user-data, and permission rules still apply to installed apps. Evidence level: Historical.
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-instant-apps`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-22. Both language files cite the English `hl=en` Instant Apps Help article. The snapshot does not record a checked Chinese official policy page or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. The program ended in December 2025. Instant Apps can no longer be published through Google Play, Instant APIs no longer work, and Play no longer serves Instant Apps. Technical and UX pages updated 2026-06-24 still carry the retirement notice. Those update dates do not revive the program. No 2027-01-27 date is recorded. Historical Instant clauses are not current publishing requirements. Current Developer Program Policy, user-data, and permission rules still apply to installed apps. Evidence level: Historical.
 
 **Additional snapshot & sub-source metadata:**
 
@@ -101,6 +102,8 @@ This topic is a bilingual historical summary of the retired policy page, officia
 - `source_url_credential_manager`: [https://developer.android.com/training/sign-in/passkeys/](https://developer.android.com/training/sign-in/passkeys/)
 - `source_url_deep_links_console`: [https://support.google.com/googleplay/android-developer/answer/12463044](https://support.google.com/googleplay/android-developer/answer/12463044)
 - `source_url_android_app_links`: [https://developer.android.com/training/app-links](https://developer.android.com/training/app-links)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 regions: [global]
 topics: [release-workflow, play-console, testing, app-review, staged-rollout]
@@ -22,8 +23,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9859348?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9859348?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 ## Scope and review basis
@@ -335,12 +336,14 @@ These URLs are in the snapshot YAML and do not appear as the same link in the bo
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 1).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot. It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the six topics in this batch now point at the hub files. The snapshot cites the English *Prepare and roll out a release* Help article as the primary source, reviewed **October 22, 2026**. The paired Chinese page is an editorial paraphrase of that English guide and the related Help pages. The snapshot does not record a separate Chinese-versus-English lag for this primary guide. Some white-label announcement URLs in the Chinese source file use `hl=zh-CN`. This page describes Play Console operations and does not replace the Developer Program Policy or the Developer Distribution Agreement. Evidence level: `operational`.
+> **Import note (Google batch 1).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot. It is not a verbatim copy of a Google page. The English official page is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the six topics in this batch now point at the hub files. The snapshot cites the English *Prepare and roll out a release* Help article as the primary source, reviewed **October 22, 2026**. The paired Chinese page is an editorial paraphrase of that English guide and the related Help pages. The snapshot does not record a separate Chinese-versus-English lag for this primary guide. Some white-label announcement URLs in the Chinese source file use `hl=zh-CN`. This page describes Play Console operations and does not replace the Developer Program Policy or the Developer Distribution Agreement. Evidence level: `operational`.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.release-workflow
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

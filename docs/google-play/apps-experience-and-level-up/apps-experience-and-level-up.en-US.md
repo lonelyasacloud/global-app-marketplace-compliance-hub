@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview` · **Official source:** [Primary Source](https://developer.android.com/distribute/aep/aep-req-phishing-resistant-auth)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-23` · **Review due:** `2027-03-06` · **Effective:** `voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview` · **Official source:** [Primary Source](https://developer.android.com/distribute/aep/aep-req-phishing-resistant-auth)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 23, 2026.** This topic summarizes Google's Apps Experience Program (AEP) and revamped Google Play Games Level Up. Both are voluntary programs. Eligible apps or games can receive a program rate card after Google review; the programs are not baseline requirements for every Google Play developer and do not replace the Developer Program Policy, Payments policy, local law, or Play Console review.
@@ -210,7 +211,7 @@ This is a bilingual paraphrase, not a full-text mirror. Revisit official sources
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.apps-experience-level-up`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Both language files cite the English `hl=en` enrollment article. The snapshot does not record a checked Chinese official enrollment page or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. Three help, community, or support targets returned internal errors in the enrollment-article pass. Their signed-in contents were not inferred. Program dates kept separate from the 2027-01-27 permissions preview include 2026-09-30, Googlebook by 2027-03-01 for Apps Experience form-factor support, dynamic-memory enforcement expected from February 2027, Android MCP enforcement deferred until 2027-03-01 or three months after self-service registration, Level Up rewards from 2027-03-01, and Level Up XR, TV, Googlebook, and Auto distribution from 2027-09-30. The older March 1, 2027 Googlebook date is not carried forward onto the current Level Up device-distribution row. These are voluntary programs. They do not replace the Developer Program Policy or the Payments policy, and a program rate card is not baseline Play policy. Evidence level: Operational.
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.apps-experience-level-up`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Both language files cite the English `hl=en` enrollment article. The snapshot does not record a checked Chinese official enrollment page or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. Three help, community, or support targets returned internal errors in the enrollment-article pass. Their signed-in contents were not inferred. Program dates kept separate from the 2027-01-27 permissions preview include 2026-09-30, Googlebook by 2027-03-01 for Apps Experience form-factor support, dynamic-memory enforcement expected from February 2027, Android MCP enforcement deferred until 2027-03-01 or three months after self-service registration, Level Up rewards from 2027-03-01, and Level Up XR, TV, Googlebook, and Auto distribution from 2027-09-30. The older March 1, 2027 Googlebook date is not carried forward onto the current Level Up device-distribution row. These are voluntary programs. They do not replace the Developer Program Policy or the Payments policy, and a program rate card is not baseline Play policy. Evidence level: Operational.
 
 **Additional snapshot & sub-source metadata:**
 
@@ -234,6 +235,8 @@ This is a bilingual paraphrase, not a full-text mirror. Revisit official sources
 - `source_url_premium_growth_tools`: [https://google.play/business/guides/premium-growth-tools/](https://google.play/business/guides/premium-growth-tools/)
 - `source_url_youtube_play_videos`: [https://support.google.com/googleplay/android-developer/answer/15501235](https://support.google.com/googleplay/android-developer/answer/15501235)
 - `source_url_promotional_content`: [https://support.google.com/googleplay/android-developer/topic/12932623](https://support.google.com/googleplay/android-developer/topic/12932623)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-23`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

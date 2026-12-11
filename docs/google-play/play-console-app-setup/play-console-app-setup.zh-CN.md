@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: operational setup; Personal-account closed-test gate applies to accounts created after 2023-11-13; target-API extension 2026-11-01 kept separate from 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `operational setup; Personal-account closed-test gate applies to accounts created after 2023-11-13; target-API extension 2026-11-01 kept separate from 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9859152?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **生效日：** `operational setup; Personal-account closed-test gate applies to accounts created after 2023-11-13; target-API extension 2026-11-01 kept separate from 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9859152?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本文依据官方[创建和设置应用](https://support.google.com/googleplay/android-developer/answer/9859152?hl=en)页面整理，覆盖新建应用、Dashboard 准备任务、构建与签名、商店详情、联系人和它直接指向的重要帮助页。评分发现度子链另行核验了分析群组、测试反馈、回复权限与 API 范围。页面是操作指南，不等于对某个应用的审核结论；账号状态、动态政策期限和 Console 表单需在对应开发者账号中核验。
@@ -141,13 +142,15 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.app-setup`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-24。两种语言文件都把创建应用的 `source_url` 记为 `hl=en`。快照没有记录已核对的中文官方创建应用页，也没有记录该主文章 `hl=zh-CN` 路由抓取失败。本仓库中文正文是编辑改写。中文文件的部分后代链接使用 `hl=zh-CN`。“Creating a compelling store listing” 的点击返回 Internal Error，没有暴露 href。帮助社区和 Contact us 抓取失败。旧的订阅 `revoke` 与 `refund` API 路径返回 404。这些访问限制不是政策变更。目标 API 延期到 2026-11-01 与要求页记录的是同一个目标 API 日期。按本源文件引用的 2026-10-22 核对，该日期当时仍未到来，也不是 2027-01-27 预告。2023-11-13 之后创建的个人账号封闭测试是该账号群体的现行门槛，不是未来预告。本页没有记录 2027-01-27。本页是 operational 的设置指南。接受条款或完成仪表盘任务不表示应用已通过审核。版本号和 App Bundle 材料是 implementation note。
+> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.app-setup`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-24。两种语言文件都把创建应用的 `source_url` 记为 `hl=en`。快照没有记录已核对的中文官方创建应用页，也没有记录该主文章 `hl=zh-CN` 路由抓取失败。本仓库中文正文是编辑改写。中文文件的部分后代链接使用 `hl=zh-CN`。“Creating a compelling store listing” 的点击返回 Internal Error，没有暴露 href。帮助社区和 Contact us 抓取失败。旧的订阅 `revoke` 与 `refund` API 路径返回 404。这些访问限制不是政策变更。目标 API 延期到 2026-11-01 与要求页记录的是同一个目标 API 日期。按本源文件引用的 2026-10-22 核对，该日期当时仍未到来，也不是 2027-01-27 预告。2023-11-13 之后创建的个人账号封闭测试是该账号群体的现行门槛，不是未来预告。本页没有记录 2027-01-27。本页是 operational 的设置指南。接受条款或完成仪表盘任务不表示应用已通过审核。版本号和 App Bundle 材料是 implementation note。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.app-setup
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `source_url_search_discoverability`: [https://support.google.com/googleplay/android-developer/answer/4448378?hl=en](https://support.google.com/googleplay/android-developer/answer/4448378?hl=en)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

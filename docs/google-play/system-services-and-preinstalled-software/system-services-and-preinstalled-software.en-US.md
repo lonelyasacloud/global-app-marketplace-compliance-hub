@@ -5,12 +5,13 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27
 regions: [global]
 topics: [system-services, preinstalled, OEM, carrier, SoC, exemption]
 source_url: https://support.google.com/googleplay/android-developer/answer/12085265?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/12085265?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-03-06` · **Effective:** `public eligibility pointer only; Partner Center criteria were not readable; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/12085265?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/12085265?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** The public Help article is short. This topic covers its entire public policy statement and records the linked Partner Center destination and its access limit; it does not reconstruct partner-only rules.
@@ -77,13 +78,15 @@ Google describes System services as **pre-installed software that supports core 
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.system-services`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-22. The Chinese file records the Help URL as `hl=zh-CN`. The snapshot does not record a failed fetch of that route or a line-by-line comparison with English. The Chinese hub text is an editorial paraphrase of the short public page. The Partner Center guide returned a cache miss and requires partner access. No internal eligibility criteria are recorded. Help Community returned a cache miss. Contact support hit an anti-automation page. Those access limits are not an exemption. No 2027-01-27 date is recorded. The public page names carriers, SoC vendors, and OEMs with pre-installed or bundled software. It is not a general exemption for third-party apps, and it does not replace Managed Google Play private-app rules, Android developer verification, or target API requirements. Evidence level: Operational.
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.system-services`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-22. The Chinese file records the Help URL as `hl=zh-CN`. The snapshot does not record a failed fetch of that route or a line-by-line comparison with English. The Chinese hub text is an editorial paraphrase of the short public page. The Partner Center guide returned a cache miss and requires partner access. No internal eligibility criteria are recorded. Help Community returned a cache miss. Contact support hit an anti-automation page. Those access limits are not an exemption. No 2027-01-27 date is recorded. The public page names carriers, SoC vendors, and OEMs with pre-installed or bundled software. It is not a general exemption for third-party apps, and it does not replace Managed Google Play private-app rules, Android developer verification, or target API requirements. Evidence level: Operational.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.system-services
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `source_url_partner_center`: [https://docs.partner.android.com/partners/guides/system-services](https://docs.partner.android.com/partners/guides/system-services)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

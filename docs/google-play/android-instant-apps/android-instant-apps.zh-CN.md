@@ -5,6 +5,7 @@ language: zh-CN
 authority: historical
 status: historical
 kb_checked_at: 2026-10-22
+snapshot_checked_at: 2026-10-22
 review_due: 2027-01-22
 effective_date: retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27
 regions: [global]
@@ -23,7 +24,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!WARNING]
-> **证据等级：** `historical`（历史归档记录） · **状态：** `historical` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **生效日：** `retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9904549)
+> **证据等级：** `historical`（历史归档记录） · **状态：** `historical` · **仓库更新 / Hub updated：** `2026-10-22` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-01-22` · **生效日：** `retired December 2025; checklist pages updated 2026-06-24 do not revive the program; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9904549)
 > 本页为**历史归档/已退役项目记录**，仅供变更追溯，不作为现行上架强制规则。
 <!-- kb-alert-end -->
 
@@ -83,7 +84,7 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-instant-apps`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-22。两种语言文件引用的 Instant Apps 帮助页都是英文 `hl=en`。快照没有记录已核对的中文官方政策页，也没有记录 `hl=zh-CN` 抓取失败。中文是编辑改写。该项目已于 2025 年 12 月停用。不能再通过 Google Play 发布 Instant App，Instant API 不再工作，Play 也不再以任何机制提供 Instant Apps。技术和体验页标注 2026-06-24 更新，但仍载明停用通知。这些更新日期不表示项目恢复。没有 2027-01-27。历史 Instant 条款不是现行发布要求。已安装应用仍适用现行开发者计划政策、用户数据和权限规则。证据等级：Historical。
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-instant-apps`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-22。两种语言文件引用的 Instant Apps 帮助页都是英文 `hl=en`。快照没有记录已核对的中文官方政策页，也没有记录 `hl=zh-CN` 抓取失败。中文是编辑改写。该项目已于 2025 年 12 月停用。不能再通过 Google Play 发布 Instant App，Instant API 不再工作，Play 也不再以任何机制提供 Instant Apps。技术和体验页标注 2026-06-24 更新，但仍载明停用通知。这些更新日期不表示项目恢复。没有 2027-01-27。历史 Instant 条款不是现行发布要求。已安装应用仍适用现行开发者计划政策、用户数据和权限规则。证据等级：Historical。
 
 **附加快照与子链接元数据：**
 
@@ -96,6 +97,8 @@ owner: platform-google
 - `source_url_credential_manager`: [https://developer.android.com/training/sign-in/passkeys/](https://developer.android.com/training/sign-in/passkeys/)
 - `source_url_deep_links_console`: [https://support.google.com/googleplay/android-developer/answer/12463044](https://support.google.com/googleplay/android-developer/answer/12463044)
 - `source_url_android_app_links`: [https://developer.android.com/training/app-links](https://developer.android.com/training/app-links)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

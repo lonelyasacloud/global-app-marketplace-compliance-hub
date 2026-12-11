@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: pilot; 2026-06-01 deadline for apps already on Play has passed; no recorded end date; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `pilot; 2026-06-01 deadline for apps already on Play has passed; no recorded end date; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16902027?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-03-06` · **Effective:** `pilot; 2026-06-01 deadline for apps already on Play has passed; no recorded end date; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16902027?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 ## Current status
@@ -85,13 +86,15 @@ On October 22, 2026, all **11 body-link occurrences across 9 unique targets** on
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.prediction-market-pilot`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-22. Both language files cite the English Help page `hl=en`. The snapshot does not record a Chinese official URL or a checked Chinese official pilot page. The Chinese hub text is an editorial paraphrase of the English source. The 2026-06-01 deadline for apps already on Play has passed. The Help page does not state the pilot’s end date. Google may modify, suspend, or terminate it. No 2027-01-27 date is recorded. This pilot is operational program guidance. It does not replace the Real-Money Gambling policy. Apps offered under a gambling or gaming license are excluded from this pilot and follow that policy. A global announcement is not current eligibility for every market. As of this review, the Help page accepted only U.S. financial or equivalent licenses for apps targeting the United States.**
+> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.prediction-market-pilot`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-22. Both language files cite the English Help page `hl=en`. The snapshot does not record a Chinese official URL or a checked Chinese official pilot page. The Chinese hub text is an editorial paraphrase of the English source. The 2026-06-01 deadline for apps already on Play has passed. The Help page does not state the pilot’s end date. Google may modify, suspend, or terminate it. No 2027-01-27 date is recorded. This pilot is operational program guidance. It does not replace the Real-Money Gambling policy. Apps offered under a gambling or gaming license are excluded from this pilot and follow that policy. A global announcement is not current eligibility for every market. As of this review, the Help page accepted only U.S. financial or equivalent licenses for apps targeting the United States.**
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.prediction-market-pilot
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `source_url_application`: [https://support.google.com/googleplay/android-developer/contact/Application_Pilot_Program_for_Prediction_Market_Apps](https://support.google.com/googleplay/android-developer/contact/Application_Pilot_Program_for_Prediction_Market_Apps)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

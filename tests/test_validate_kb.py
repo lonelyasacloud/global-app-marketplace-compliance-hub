@@ -116,6 +116,34 @@ class ValidateKnowledgeBaseTests(unittest.TestCase):
 
         self.assertTrue(any("review_due" in error and "kb_checked_at" in error for error in errors))
 
+    def test_snapshot_package_requires_a_separate_snapshot_checked_at(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            content = page("en-US", extra_body="- `snapshot_package`: GooglePlay.zip\n")
+            (root / "topic.en-US.md").write_text(content, encoding="utf-8")
+            (root / "topic.zh-CN.md").write_text(content.replace("en-US", "zh-CN"), encoding="utf-8")
+
+            errors = validate_kb.validate_docs(root)
+
+        self.assertTrue(any("snapshot_checked_at" in error for error in errors))
+
+    def test_snapshot_and_live_checked_at_must_be_iso_dates(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            content = page("en-US").replace(
+                "kb_checked_at: 2026-12-01\n",
+                "kb_checked_at: 2026-12-01\n"
+                "snapshot_checked_at: 2026-10-24\n"
+                "live_checked_at: not-a-date\n",
+            )
+            content += "- `snapshot_package`: GooglePlay.zip\n"
+            (root / "topic.en-US.md").write_text(content, encoding="utf-8")
+            (root / "topic.zh-CN.md").write_text(content.replace("en-US", "zh-CN"), encoding="utf-8")
+
+            errors = validate_kb.validate_docs(root)
+
+        self.assertTrue(any("live_checked_at" in error and "ISO date" in error for error in errors))
+
     def test_future_dated_page_requires_effective_date_or_boundary_note(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 regions: [global]
 topics: [restricted-content, sexual-content, hate-speech, violence, extremism, sensitive-events, harassment, dangerous-products]
@@ -22,8 +23,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9878810?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-23` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9878810?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** Google Play 的“不当内容”政策涵盖九类内容风险。本页按帮助文章的政策章节改写要点，帮助识别上架审核风险；政策摘要不是逐字全文，具体判定应回到[官方中文政策正文](https://support.google.com/googleplay/android-developer/answer/9878810?hl=zh-CN)及目标地区法律。
@@ -74,12 +75,14 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.inappropriate-content`，核对日 2026-10-23），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。核对日 2026-10-23。快照复核了英文政策正文和简体中文正文。中文 URL 被重定向到 `hl=zh-Hans`，页面提示翻译可能由 AI 生成。本中文页是快照改写，不是对已完整核对的 `zh-CN` 页面的逐行复核。英文受限内容目录返回 HTTP 429；简体中文路由打开的是导航，不是十篇政策正文。该检索限制不表示政策已经变更。本政策没有记录未来生效日。九类内容规则是 `normative`。EDSA、地区可用性和产品特例都是有条件的。当地合法本身不是 Play 批准。
+> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.inappropriate-content`，核对日 2026-10-23），不是官方页面的逐字文本。英文官方来源是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。核对日 2026-10-23。快照复核了英文政策正文和简体中文正文。中文 URL 被重定向到 `hl=zh-Hans`，页面提示翻译可能由 AI 生成。本中文页是快照改写，不是对已完整核对的 `zh-CN` 页面的逐行复核。英文受限内容目录返回 HTTP 429；简体中文路由打开的是导航，不是十篇政策正文。该检索限制不表示政策已经变更。本政策没有记录未来生效日。九类内容规则是 `normative`。EDSA、地区可用性和产品特例都是有条件的。当地合法本身不是 Play 批准。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.inappropriate-content
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-23`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

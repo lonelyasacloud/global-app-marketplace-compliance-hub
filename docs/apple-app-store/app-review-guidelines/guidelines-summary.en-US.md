@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-11-10
 review_due: 2027-02-09
 regions: [global]
 topics: [review, safety, privacy, payments, metadata, ugc, kids]
@@ -22,8 +23,8 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-11-10` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 ## Sources and evidence level
@@ -37,7 +38,7 @@ This page is an operational summary of the App Review Guidelines. It is not Appl
 | [October 16, 2026 guidelines update](https://developer.apple.com/news/?id=92th7e5i) | Change notice | 2026-10-16 |
 | [Nonconsensual intimate imagery and bait-and-switch enforcement note](https://developer.apple.com/news/?id=vvzx6cul) | Companion enforcement notice | 2026-10-16 |
 
-`kb_checked_at` is the snapshot check date **2026-11-09** (package dated 2026-11-10). This import did not reopen the live pages and does not record a newer online verification.
+`snapshot_checked_at` records the imported snapshot review date; `kb_checked_at` is the repository update / Hub updated date, not a full live reread. This import did not reopen the live pages and does not record a newer online verification.
 
 ## English / Simplified Chinese official-page gap
 
@@ -173,6 +174,8 @@ This page does not replace the [current English guidelines](https://developer.ap
 
 - `snapshot_package`: 2026-11-10
 - `editorial_note`: English App Review Guidelines page updated 2026-10-16; Simplified Chinese official page in the snapshot shows 2026-06-08. Chinese wording for newer English rules is an editorial translation, not Apple's published Chinese text. Snapshot checked 2026-11-09; package dated 2026-11-10. Guideline-page comparison inside the snapshot is dated 2026-10-21. This import did not re-check live pages.
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-11-10`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

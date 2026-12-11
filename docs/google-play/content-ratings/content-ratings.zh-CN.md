@@ -5,11 +5,12 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 regions: [global]
 topics: [content-ratings, target-audience, ads, iarc, families, store-listing]
 source_url: https://support.google.com/googleplay/android-developer/answer/9859655?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9859655?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-CN)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-23` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9859655?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** 本专题整理了 Play Console Help 的英文内容分级要求正文及其主要政策/执行链接。简体中文页面在本次访问中不可读取；中文内容为对英文来源的改写摘要。分级结果由各地区评级机构依据开发者问卷独立生成，不能用一个市场的标签代替所有市场，也不能把内容分级当作目标受众声明或年龄限制的替代品。
@@ -193,12 +194,14 @@ AdMob 最大分级文章正文还链接至[通过 AdMob 遵守 Families](https:/
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.content-ratings`，核对日 2026-10-23），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照 YAML 的 `reviewed_on` 是 2026-10-23。英文开篇写核对日 2026-10-22，中文开篇写 2026-10-23。这两个快照日期不视为政策变更。该次复核中简体中文页面不可读取；本中文页是对英文来源的改写，不是已核对的中文官方页面。该访问失败不表示政策已经变更。分级规则没有记录未来生效的 Play 日期。政策摘要页上的 IARC 要求是 `normative`。问卷、目标受众和 Console 步骤是 operational，不替代 Families 规则、年龄限制或广告适配。
+> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.content-ratings`，核对日 2026-10-23），不是官方页面的逐字文本。英文官方来源是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照 YAML 的 `reviewed_on` 是 2026-10-23。英文开篇写核对日 2026-10-22，中文开篇写 2026-10-23。这两个快照日期不视为政策变更。该次复核中简体中文页面不可读取；本中文页是对英文来源的改写，不是已核对的中文官方页面。该访问失败不表示政策已经变更。分级规则没有记录未来生效的 Play 日期。政策摘要页上的 IARC 要求是 `normative`。问卷、目标受众和 Console 步骤是 operational，不替代 Families 规则、年龄限制或广告适配。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.content-ratings
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-23`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

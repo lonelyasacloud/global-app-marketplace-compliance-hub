@@ -5,12 +5,13 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: router only; 2027-01-27 kept separate from other deadlines
 regions: [global]
 topics: [scope-intake, release-checklist, navigation]
 source_url: https://play.google.com/about/developer-content-policy/
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-Hans
 coverage_status: editorial-index
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `router only; 2027-01-27 kept separate from other deadlines` · **Official source:** [Primary Source](https://play.google.com/about/developer-content-policy/) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-23` · **Review due:** `2027-03-06` · **Effective:** `router only; 2027-01-27 kept separate from other deadlines` · **Official source:** [Primary Source](https://play.google.com/about/developer-content-policy/) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 23, 2026.** This is a policy-navigation and release-preparation worksheet, not a compliance finding for a particular app. Answer from actual features, audience, data flows, distribution markets, and SDKs. For “Yes” or “Not sure,” open the linked topic and current official source. Support a “No” answer with product, code, and SDK evidence. Missing a trigger here does not exempt an app from the Developer Program Policy, Developer Distribution Agreement, local law, or Play Console requirements.
@@ -122,12 +123,14 @@ This router locates selected topics already in the library. Policy Center and Co
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 9).** The body is the paraphrased release router from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.app-policy-scope-intake`, reviewed 2026-10-23). It is not a verbatim copy of an official page and it is not a compliance finding for any app. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. The Chinese source records the app-review article as `hl=zh-CN` and the deadlines table as `hl=en`. The English source uses `hl=en` for the app-review article. The snapshot does not record a line-by-line comparison of that `hl=zh-CN` review article or a failed fetch. The Chinese hub text is an editorial router. January 27, 2027 is an upcoming Contacts, location, SMS/Call Log, and geofencing-foreground-service preview. It stays separate from the November 1, 2026 extensions, the December 1, 2026 US External Content Links report, February 1, 2027 16 KB compatibility, March 15, 2027 India merchant KYC, and March 31, 2027 Japan external payments. The offline wiki named in the snapshot is not imported. Evidence level: Operational.
+> **Import note (Google batch 9).** The body is the paraphrased release router from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.app-policy-scope-intake`, reviewed 2026-10-23). It is not a verbatim copy of an official page and it is not a compliance finding for any app. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. The Chinese source records the app-review article as `hl=zh-CN` and the deadlines table as `hl=en`. The English source uses `hl=en` for the app-review article. The snapshot does not record a line-by-line comparison of that `hl=zh-CN` review article or a failed fetch. The Chinese hub text is an editorial router. January 27, 2027 is an upcoming Contacts, location, SMS/Call Log, and geofencing-foreground-service preview. It stays separate from the November 1, 2026 extensions, the December 1, 2026 US External Content Links report, February 1, 2027 16 KB compatibility, March 15, 2027 India merchant KYC, and March 31, 2027 Japan external payments. The offline wiki named in the snapshot is not imported. Evidence level: Operational.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.app-policy-scope-intake
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-23`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

@@ -5,11 +5,12 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 regions: [global]
 topics: [account-deletion, data-deletion, data-safety, user-data, retention, privacy]
 source_url: https://support.google.com/googleplay/android-developer/answer/13327111?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/13327111?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/13327111?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/13327111?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/13327111?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/13327111?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/13327111?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 24, 2026.** If any part of an app lets users create an app account—including a registration flow the app sends them to outside the app—the Google Play User Data policy requires a way to request account deletion. Mobile apps need initiation paths both in and outside the app. Developers must also accurately answer the deletion questions in the Play Console Data safety form. Logging out, deactivating, or freezing an account is not deletion.
@@ -128,12 +129,14 @@ This is a structured paraphrase. Actual deletion requests must also follow appli
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.account-deletion`, reviewed 2026-10-24). It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot reopened the English Help article and the Simplified Chinese `hl=zh-Hans` body and records that they agree on scope, in-app and external paths, associated-data deletion, processors, timing, and exceptions. The exact `hl=zh-CN` route was inaccessible in that pass; the Chinese content check used the opened `zh-Hans` page, and the two locale outcomes stay separate. That fetch failure is not a content change. The Chinese hub text is the snapshot paraphrase, not Google’s published Chinese page text. December 7, 2023 and May 31, 2024 remain expired migration dates. The account-deletion requirement is `normative`. Data safety form answers and Play Console fields described here are operational and do not replace the User Data requirement. This topic stays separate from the User Data and Data safety pages.
+> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.account-deletion`, reviewed 2026-10-24). It is not a verbatim copy of a Google page. The English official page is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot reopened the English Help article and the Simplified Chinese `hl=zh-Hans` body and records that they agree on scope, in-app and external paths, associated-data deletion, processors, timing, and exceptions. The exact `hl=zh-CN` route was inaccessible in that pass; the Chinese content check used the opened `zh-Hans` page, and the two locale outcomes stay separate. That fetch failure is not a content change. The Chinese hub text is the snapshot paraphrase, not Google’s published Chinese page text. December 7, 2023 and May 31, 2024 remain expired migration dates. The account-deletion requirement is `normative`. Data safety form answers and Play Console fields described here are operational and do not replace the User Data requirement. This topic stays separate from the User Data and Data safety pages.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.account-deletion
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

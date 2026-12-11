@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: operational-help; no future Play policy date
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `operational-help; no future Play policy date` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/15854918?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-23` · **Review due:** `2027-03-06` · **Effective:** `operational-help; no future Play policy date` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/15854918?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 23, 2026.** This page summarizes Play Console Help for custom store listings and custom audiences. These documents describe growth tools and workflows for eligible developers; they are not a general policy exemption or a guarantee that every app can use the feature.
@@ -97,7 +98,7 @@ The [Premium growth tools eligibility page](https://google.play/business/guides/
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.custom-audiences-and-grouping-api`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. The snapshot uses the readable English Help bodies. The corresponding `?hl=zh-CN` pages were inaccessible in that fetch. The Chinese hub text is a paraphrase of the English source, not a verified Google Chinese translation and not a checked Chinese official page. That access failure is not a policy change. No future-effective Play policy date is recorded. The 5,000-address threshold, about 24-hour matching, 90-day audience expiry, 30-day token TTL, and 90-day tag TTL are product parameters recorded in the Help articles; the integration guide says values may change. They are not Play policy effective dates, and a CSV threshold is not a legal basis to collect or upload email addresses. These pages describe growth tools for eligible developers. They are operational Console guidance, not a Developer Program Policy exemption and not a guarantee that every account can use the feature. User Data and Data safety obligations stay on their own pages and remain `normative` there.
+> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.custom-audiences-and-grouping-api`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. The snapshot uses the readable English Help bodies. The corresponding `?hl=zh-CN` pages were inaccessible in that fetch. The Chinese hub text is a paraphrase of the English source, not a verified Google Chinese translation and not a checked Chinese official page. That access failure is not a policy change. No future-effective Play policy date is recorded. The 5,000-address threshold, about 24-hour matching, 90-day audience expiry, 30-day token TTL, and 90-day tag TTL are product parameters recorded in the Help articles; the integration guide says values may change. They are not Play policy effective dates, and a CSV threshold is not a legal basis to collect or upload email addresses. These pages describe growth tools for eligible developers. They are operational Console guidance, not a Developer Program Policy exemption and not a guarantee that every account can use the feature. User Data and Data safety obligations stay on their own pages and remain `normative` there.
 
 **Additional snapshot & sub-source metadata:**
 
@@ -105,6 +106,8 @@ The [Premium growth tools eligibility page](https://google.play/business/guides/
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `source_url_custom_listings`: [https://support.google.com/googleplay/android-developer/answer/9867158?hl=en](https://support.google.com/googleplay/android-developer/answer/9867158?hl=en)
 - `source_url_grouping_api`: [https://support.google.com/googleplay/android-developer/answer/14840298?hl=en](https://support.google.com/googleplay/android-developer/answer/14840298?hl=en)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-23`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

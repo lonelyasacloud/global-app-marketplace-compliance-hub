@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-10-22
+snapshot_checked_at: 2026-10-22
 review_due: 2027-01-22
 effective_date: 2020-04-29; English version controls; existing-user changes generally no sooner than 30 days after posting; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-10-22` · **下次复核：** `2027-01-22` · **生效日：** `2020-04-29; English version controls; existing-user changes generally no sooner than 30 days after posting; no 2027-01-27` · **官方入口：** [主来源](https://play.google.com/console/terms-of-service/)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-10-22` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-01-22` · **生效日：** `2020-04-29; English version controls; existing-user changes generally no sooner than 30 days after posting; no 2027-01-27` · **官方入口：** [主来源](https://play.google.com/console/terms-of-service/)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** 官方英文页面标注“Effective as of April 29, 2020”；本轮正文已打开。该条款称自身是使用 Play Console 的法律合同，且英文版本控制；账号通知可能另行更新具体条款或生效日，因此签约和运营时应查看 Console 中的当前通知。
@@ -70,7 +71,7 @@ Play Console Terms 管理 Console 用户对管理工具的使用、Console 使�
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.console-terms`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-22。条款自 2020-04-29 起生效。英文正文已打开，并写明英文版本具有控制力。两种语言文件引用的是同一个不带语言参数的条款 URL。快照没有记录已核对的中文官方 Console 条款页。本仓库中文正文是编辑改写。本页没有记录 2027-01-27。这些条款是个人 Console 用户的合同（对 Console 使用而言是 `normative`）。它们附加于开发者分发协议；使用 Developer API 时还与 Developer API Terms 并列。它们不替代开发者计划政策，也不表示应用已通过审核。对既有用户，修改通常在载明日期生效，且一般不少于发布后 30 天。该通知期是合同条款，不是 2027-01-27 预告。新功能变化或法律要求的变化可以立即生效。
+> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.console-terms`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-22。条款自 2020-04-29 起生效。英文正文已打开，并写明英文版本具有控制力。两种语言文件引用的是同一个不带语言参数的条款 URL。快照没有记录已核对的中文官方 Console 条款页。本仓库中文正文是编辑改写。本页没有记录 2027-01-27。这些条款是个人 Console 用户的合同（对 Console 使用而言是 `normative`）。它们附加于开发者分发协议；使用 Developer API 时还与 Developer API Terms 并列。它们不替代开发者计划政策，也不表示应用已通过审核。对既有用户，修改通常在载明日期生效，且一般不少于发布后 30 天。该通知期是合同条款，不是 2027-01-27 预告。新功能变化或法律要求的变化可以立即生效。
 
 **附加快照与子链接元数据：**
 
@@ -78,6 +79,8 @@ Play Console Terms 管理 Console 用户对管理工具的使用、Console 使�
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `source_url_daa`: [https://play.google.com/developer-distribution-agreement.html](https://play.google.com/developer-distribution-agreement.html)
 - `source_url_api_terms`: [https://developers.google.com/android-publisher/terms](https://developers.google.com/android-publisher/terms)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

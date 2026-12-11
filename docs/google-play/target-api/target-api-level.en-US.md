@@ -5,12 +5,13 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-09
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-09
 regions: [global]
 topics: [target-api, target-sdk, android-migration, release-deadline]
 source_url: https://support.google.com/googleplay/android-developer/answer/11926878?hl=en
 source_url_en: https://developer.android.com/blog/posts/google-play-adaptive-quality-standards
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-09` · **Review due:** `2027-03-09` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en) · [English Official](https://developer.android.com/blog/posts/google-play-adaptive-quality-standards) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-09` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-09` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/11926878?hl=en) · [English Official](https://developer.android.com/blog/posts/google-play-adaptive-quality-standards) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/11926878?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 24, 2026.** Google Play uses target API requirements to move new apps and updates to recent Android versions. The rule has two distinct outcomes: a new app or update may be blocked from submission, while an existing app may become unavailable to new users on newer Android devices. Thresholds vary by form factor, so do not reduce the rule to a single “API 36” requirement.
@@ -202,12 +203,14 @@ Related knowledge pages: [Sensitive permissions and APIs](../sensitive-permissio
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.target-api-level`, reviewed 2026-10-24). It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot records that the `?hl=zh-CN` Play Help view remained inaccessible, so the Chinese summary of the Play rules is based on the readable English body. That fetch failure is not a policy change. The English and Simplified Chinese Android migration-guide views were both read and remained aligned; their footers show October 16 and “Last updated (UTC): October 17,” with no corresponding policy-content difference recorded. Play submission and discoverability requirements on this page are `normative`. Android migration and behavior-change guides are implementation notes and do not by themselves establish Play eligibility. Form-factor thresholds stay separate; this page does not reduce the rule to a single API level.
+> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.target-api-level`, reviewed 2026-10-24). It is not a verbatim copy of a Google page. The English official page is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot records that the `?hl=zh-CN` Play Help view remained inaccessible, so the Chinese summary of the Play rules is based on the readable English body. That fetch failure is not a policy change. The English and Simplified Chinese Android migration-guide views were both read and remained aligned; their footers show October 16 and “Last updated (UTC): October 17,” with no corresponding policy-content difference recorded. Play submission and discoverability requirements on this page are `normative`. Android migration and behavior-change guides are implementation notes and do not by themselves establish Play eligibility. Form-factor thresholds stay separate; this page does not reduce the rule to a single API level.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.target-api-level
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

@@ -5,6 +5,7 @@ language: zh-CN
 authority: regulatory
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 regions: [EU, EEA, UK]
 topics: [child-safety, dsa, transparency-reporting, age-appropriate-design, external-guidance]
@@ -22,8 +23,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `regulatory`（法规与监管来源） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `regulatory`（法规与监管来源） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核验日期：2026-10-22。** 本页把 Google Play 儿童安全规则旁边的欧盟法规、官方指南和行业实践分开整理。它们可以帮助做跨境产品风险审查，但**不自动成为 Google Play 新增政策义务**。Play 申报与审核仍以 Google Play 当前规则为准；欧盟 DSA、英国儿童设计规范等应按服务角色、所在地和适用范围分别判断。
@@ -127,12 +128,14 @@ Trust PDF 直接链接到 ECPAT 的 Luxembourg Guidelines；ECPAT 页面还提�
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`external.child-safety-dsa-transparency`，核对日 2026-10-22），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。本页记录欧盟与行业的儿童安全透明度材料，不构成新的 Google Play 政策要求。欧委会于 2025-07-14 发布第 28 条指南；官方公报文本为 2025-10-10 的 C/2025/5519；快照所引欧委会说明更新于 2026-04-22。这些是来源日期，不是 Play 的未来生效日。快照没有记录这些外部来源的已核对中文官方页面。本中文页是快照的编辑改写。源文件记录的 EUR-Lex 自动抓取限制是访问限制，不是法律变更。DSA 文本和欧委会指南的证据等级是 `regulatory`；Tech Coalition 材料是行业指南，不是 Play 规则、欧盟法律或欧委会指南。
+> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`external.child-safety-dsa-transparency`，核对日 2026-10-22），不是官方页面的逐字文本。英文官方来源是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。本页记录欧盟与行业的儿童安全透明度材料，不构成新的 Google Play 政策要求。欧委会于 2025-07-14 发布第 28 条指南；官方公报文本为 2025-10-10 的 C/2025/5519；快照所引欧委会说明更新于 2026-04-22。这些是来源日期，不是 Play 的未来生效日。快照没有记录这些外部来源的已核对中文官方页面。本中文页是快照的编辑改写。源文件记录的 EUR-Lex 自动抓取限制是访问限制，不是法律变更。DSA 文本和欧委会指南的证据等级是 `regulatory`；Tech Coalition 材料是行业指南，不是 Play 规则、欧盟法律或欧委会指南。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: external.child-safety-dsa-transparency
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: device enforcement began 2026-09-30 in Brazil, Indonesia, Singapore, and Thailand; global expansion is 2027 and beyond, not 2027-01-27
 regions: [global]
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `device enforcement began 2026-09-30 in Brazil, Indonesia, Singapore, and Thailand; global expansion is 2027 and beyond, not 2027-01-27` · **官方入口：** [主来源](https://developer.android.com/developer-verification?hl=en) · [中文官方页](https://developer.android.com/developer-verification?hl=zh-cn)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **生效日：** `device enforcement began 2026-09-30 in Brazil, Indonesia, Singapore, and Thailand; global expansion is 2027 and beyond, not 2027-01-27` · **官方入口：** [主来源](https://developer.android.com/developer-verification?hl=en) · [中文官方页](https://developer.android.com/developer-verification?hl=zh-cn)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** Android 开发者验证把开发者的真实身份与应用包名/签名密钥关联起来。它与 Google Play 开发者账号验证、Play 政策审核相关，但不是同一项检查：Play 管理中心账号状态、包名注册和经过认证设备上的安装验证应分别核对。
@@ -405,7 +406,7 @@ Android 普通用户帮助页另解释 Android Developer Verifier 系统服务�
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`android.developer-verification`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-24。设备侧执行自 2026-09-30 起适用于巴西、印度尼西亚、新加坡和泰国的已认证 Android 7+ 设备。后续全球扩展写的是 2027 年及以后。这不是 2027-01-27 的联系人、位置或地理围栏预告。快照记录的重开结果是：英文有限分发指南（标注 2026-10-23 更新）和简体中文专页（标注 2026-09-30 更新）都写最多 20 台经最终用户授权的设备。较早观察到的英文“50 台”未能复现，在本专题标为过时。另外的 Android Developer Console 账号专题仍记录中文本地化有限分发指南、指南总览和 FAQ 为 20 台，而 2026-10-23 更新的英文专用指南为 50 台。两份快照记录保持分开，不合并成一个数字。中国证件的简体中文视图提示译文可能由 AI 翻译，以英文为准。组织核验 PDF 抓取失败。Play Console 和总览页的 YouTube 目标缓存未命中。旧 Android Developer Console 预览 URL 返回 404。这些访问限制不是登记规则变更。快照 URL 中的 Play Console 数字开发者 ID 不写入本公开页面。这是已认证 Android 设备的操作登记说明，不替代开发者分发协议或开发者计划政策。制裁说明和 ITU-T E.164 是监管或标准背景，不是 Play 条款。证据等级：Operational。
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`android.developer-verification`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-24。设备侧执行自 2026-09-30 起适用于巴西、印度尼西亚、新加坡和泰国的已认证 Android 7+ 设备。后续全球扩展写的是 2027 年及以后。这不是 2027-01-27 的联系人、位置或地理围栏预告。快照记录的重开结果是：英文有限分发指南（标注 2026-10-23 更新）和简体中文专页（标注 2026-09-30 更新）都写最多 20 台经最终用户授权的设备。较早观察到的英文“50 台”未能复现，在本专题标为过时。另外的 Android Developer Console 账号专题仍记录中文本地化有限分发指南、指南总览和 FAQ 为 20 台，而 2026-10-23 更新的英文专用指南为 50 台。两份快照记录保持分开，不合并成一个数字。中国证件的简体中文视图提示译文可能由 AI 翻译，以英文为准。组织核验 PDF 抓取失败。Play Console 和总览页的 YouTube 目标缓存未命中。旧 Android Developer Console 预览 URL 返回 404。这些访问限制不是登记规则变更。快照 URL 中的 Play Console 数字开发者 ID 不写入本公开页面。这是已认证 Android 设备的操作登记说明，不替代开发者分发协议或开发者计划政策。制裁说明和 ITU-T E.164 是监管或标准背景，不是 Play 条款。证据等级：Operational。
 
 **附加快照与子链接元数据：**
 
@@ -432,6 +433,8 @@ Android 普通用户帮助页另解释 Android Developer Verifier 系统服务�
 - `source_url_full_distribution_en`: [https://developer.android.com/developer-verification/guides/full-distribution?hl=en](https://developer.android.com/developer-verification/guides/full-distribution?hl=en)
 - `source_url_play_console_en`: [https://developer.android.com/developer-verification/guides/google-play-console?hl=en](https://developer.android.com/developer-verification/guides/google-play-console?hl=en)
 - `source_url_faq_en`: [https://developer.android.com/developer-verification/guides/faq?hl=en](https://developer.android.com/developer-verification/guides/faq?hl=en)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->
