@@ -1,7 +1,10 @@
 # Operations Automation Implementation Handoff Plan (For Delegated Coding Agent)
 
+> [!IMPORTANT]
+> **历史归档防呆：** 本计划已执行归档。文中的 `push to main` / `push to origin/main` 仅是当时一次性历史记录，后续严禁照做；现行变更必须新建分支、提 Pull Request，等待人工审阅与仓库所有者批准后合并。
+
 > **Instructions for the Executing Agent:**
-> Read [`.dev-notes/specs/2026-12-07-ops-automation-digest-webhook-and-local-agent-design.md`](../specs/2026-12-07-ops-automation-digest-webhook-and-local-agent-design.md) first. Execute Tasks 1 through 6 in order. Keep all scripts compatible with Python 3.9+ stdlib only (`from __future__ import annotations`, zero third-party packages, no backslashes inside `{...}` f-strings). Run all verification gates in Task 6 before committing and pushing to `main`.
+> Read [`.dev-notes/specs/2026-12-07-ops-automation-digest-webhook-and-local-agent-design.md`](../specs/2026-12-07-ops-automation-digest-webhook-and-local-agent-design.md) first. Execute Tasks 1 through 6 in order. Keep all scripts compatible with Python 3.9+ stdlib only (`from __future__ import annotations`, zero third-party packages, no backslashes inside `{...}` f-strings). Run all verification gates in Task 6 before committing and pushing to `main`. **（历史归档批注：该直推指令仅为当时一次性记录，后续必须改为开分支提 PR 并等待人工批准。）**
 
 ---
 
@@ -167,4 +170,4 @@ python3 scripts/notify_webhook.py --dry-run --webhook-url "https://open.feishu.c
 python3 scripts/local_radar_agent_sync.py --print-launchd > /dev/null
 ```
 
-Stage and commit **all** modified/created files including `.github/workflows/`, `scripts/`, `docs/`, `tests/`, `README*`, and `.dev-notes/`, push to `origin/main`, and verify `git status -s` is completely empty!
+Stage and commit **all** modified/created files including `.github/workflows/`, `scripts/`, `docs/`, `tests/`, `README*`, and `.dev-notes/`, push to `origin/main`, and verify `git status -s` is completely empty! **（历史归档批注：仅为当时一次性记录，后续不得直推 `main`。）**

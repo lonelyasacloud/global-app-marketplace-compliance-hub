@@ -19,6 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 CHECKED_DATE = "2026-12-09"
 REVIEW_DUE = "2027-03-09"
+SOURCE_LEDGER_SNAPSHOT_DATE = "2026-12-05"
+SOURCE_LEDGER_BASELINE_PAIRS = 85
 
 APPLE_GROUPS = [
     (
@@ -223,6 +225,51 @@ def _collect_section_topics(section_dir: Path) -> list[dict[str, Any]]:
             }
         )
     return topics
+
+
+def _count_bilingual_pairs(section_dir: Path) -> int:
+    """Count paired localized pages while excluding README landing pages."""
+    zh = {
+        path.relative_to(section_dir).as_posix()[:-9]
+        for path in section_dir.rglob("*.zh-CN.md")
+        if path.name != "README.zh-CN.md"
+    }
+    en = {
+        path.relative_to(section_dir).as_posix()[:-9]
+        for path in section_dir.rglob("*.en-US.md")
+        if path.name != "README.en-US.md"
+    }
+    return len(zh & en)
+
+
+def sync_source_ledger_counts(docs_root: Path = DOCS) -> int:
+    """Synchronize the Google Play source-ledger historical/current pair counts."""
+    google_dir = docs_root / "google-play"
+    current_pairs = _count_bilingual_pairs(google_dir)
+    ledger_files = {
+        "zh-CN": google_dir / "source-ledger" / "source-ledger.zh-CN.md",
+        "en-US": google_dir / "source-ledger" / "source-ledger.en-US.md",
+    }
+    replacements = {
+        "zh-CN": (
+            rf"^对照于 {re.escape(SOURCE_LEDGER_SNAPSHOT_DATE)}.*?$",
+            f"对照于 {SOURCE_LEDGER_SNAPSHOT_DATE} 完成时，历史对照基线为 {SOURCE_LEDGER_BASELINE_PAIRS} 对双语专题；当前 `docs/google-play/` 目录（不含分区 README）动态实测为 {current_pairs} 对双语专题。",
+        ),
+        "en-US": (
+            rf"^(?:The comparison was completed on {re.escape(SOURCE_LEDGER_SNAPSHOT_DATE)}\.|At the {re.escape(SOURCE_LEDGER_SNAPSHOT_DATE)} comparison snapshot,).*?$",
+            f"At the {SOURCE_LEDGER_SNAPSHOT_DATE} comparison snapshot, the historical comparison baseline was {SOURCE_LEDGER_BASELINE_PAIRS} bilingual topic pairs; the current `docs/google-play` directory (excluding section READMEs) dynamically measures {current_pairs} bilingual topic pairs.",
+        ),
+    }
+    for language, path in ledger_files.items():
+        if not path.is_file():
+            continue
+        text = path.read_text(encoding="utf-8")
+        pattern, replacement = replacements[language]
+        updated, count = re.subn(pattern, replacement, text, count=1, flags=re.MULTILINE)
+        if count != 1:
+            raise ValueError(f"{path}: source-ledger count sentence is missing or ambiguous")
+        path.write_text(updated, encoding="utf-8")
+    return current_pairs
 
 
 def _partition_topics(
@@ -466,7 +513,7 @@ This directory organizes all **{len(topics)} paired bilingual Google Play topics
 | --- | ---: | --- |
 {compat_rows}
 
-### 高频必读直达 / Top Fast Paths
+## 高频必读直达 / Top Fast Paths
 - [开发者分发协议 / DDA](developer-distribution-agreement/developer-distribution-agreement.zh-CN.md) · [English](developer-distribution-agreement/developer-distribution-agreement.en-US.md)
 - [合并版开发者计划政策 / Consolidated Policy](developer-program-policy/developer-program-policy.zh-CN.md) · [English](developer-program-policy/developer-program-policy.en-US.md)
 - [用户数据 / User Data](user-data/user-data.zh-CN.md) · [English](user-data/user-data.en-US.md)
@@ -958,6 +1005,7 @@ def _sync_subdirectory_readmes(docs_root: Path) -> int:
 def sync_all(docs_root: Path = DOCS, repo_root: Path = ROOT) -> dict[str, int]:
     apple_count = _sync_apple_maps(docs_root, repo_root)
     google_count = _sync_google_maps(docs_root, repo_root)
+    google_source_ledger_count = sync_source_ledger_counts(docs_root)
     reg_count, shared_count, shared_matrix_count, vertical_count = _sync_regions_and_shared(
         docs_root, repo_root
     )
@@ -975,6 +1023,7 @@ def sync_all(docs_root: Path = DOCS, repo_root: Path = ROOT) -> dict[str, int]:
     return {
         "apple_pairs": apple_count,
         "google_pairs": google_count,
+        "google_source_ledger_pairs": google_source_ledger_count,
         "regional_pairs": reg_count,
         "shared_pairs": shared_count,
         "subdir_readmes": subdir_count,

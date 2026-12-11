@@ -13,7 +13,7 @@ from pathlib import Path
 import re
 import sys
 from typing import Any, Optional
-from urllib.parse import unquote
+from urllib.parse import parse_qsl, unquote, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import kb_core  # noqa: E402
@@ -116,6 +116,17 @@ def parse_front_matter(text: str) -> dict[str, str]:
     return kb_core.parse_front_matter_scalars(text)
 
 
+def _is_chinese_primary_source_url(source_url: str) -> bool:
+    """Reject only Chinese locale routes in the frontmatter primary source field."""
+    if re.search(r"developer\.apple\.com/cn/", source_url, flags=re.IGNORECASE):
+        return True
+    try:
+        query = parse_qsl(urlsplit(source_url).query, keep_blank_values=True)
+    except ValueError:
+        return False
+    return any(key.lower() == "hl" and value.lower().startswith("zh") for key, value in query)
+
+
 def validate_page(
     path: Path,
     language: str,
@@ -160,6 +171,11 @@ def validate_page(
         errors.append(f"{path}: missing tracking metadata {', '.join(missing_tracking)}")
 
     source_url = str(structured.get("source_url", ""))
+    if source_url and _is_chinese_primary_source_url(source_url):
+        errors.append(
+            f"{path}: primary source_url points to a Chinese-localized route; "
+            "use an English official URL and keep the Chinese convenience URL in source_url_zh"
+        )
     has_external_body_link = bool(
         re.search(r"\[[^\]]+\]\(https?://(?!github\.com/lonelyasacloud/global-app-marketplace-compliance-hub)", text)
     )

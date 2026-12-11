@@ -1,6 +1,7 @@
 import importlib.util
 import json
 import re
+import shutil
 import tempfile
 import unittest
 from copy import deepcopy
@@ -193,6 +194,51 @@ class SyncCalendarTests(unittest.TestCase):
         self.assertTrue(all(event["kb_topic_stem"] for event in events))
         self.assertTrue(all(event["date"] is None and event["month"] is None for event in events if event["precision"] == "window"))
 
+    def test_calendar_counts_are_derived_from_payload_and_public_playbooks(self):
+        repo_root = Path(__file__).resolve().parents[1]
+        payload = json.loads((repo_root / "data/calendar/events.json").read_text(encoding="utf-8"))
+
+        self.assertEqual(
+            sync_calendar.calendar_counts(payload),
+            {"total": 44, "day": 27, "month": 13, "window": 4, "playbooks": 5},
+        )
+
+    def test_check_only_covers_calendar_and_data_readme_count_summaries(self):
+        source_root = Path(__file__).resolve().parents[1]
+
+        for relative_path, old_count, stale_count in (
+            (Path("calendar/README.md"), "44", "43"),
+            (Path("data/calendar/README.md"), "44", "43"),
+        ):
+            with self.subTest(relative_path=relative_path):
+                with tempfile.TemporaryDirectory() as temporary_dir:
+                    repo_root = Path(temporary_dir)
+                    shutil.copytree(source_root / "docs", repo_root / "docs")
+                    (repo_root / "data" / "calendar").mkdir(parents=True)
+                    shutil.copy2(
+                        source_root / "data" / "calendar" / "events.json",
+                        repo_root / "data" / "calendar" / "events.json",
+                    )
+                    (repo_root / "calendar").mkdir(parents=True)
+                    shutil.copy2(source_root / "calendar" / "index.html", repo_root / "calendar" / "index.html")
+                    shutil.copy2(source_root / "calendar" / "README.md", repo_root / "calendar" / "README.md")
+                    shutil.copy2(
+                        source_root / "data" / "calendar" / "README.md",
+                        repo_root / "data" / "calendar" / "README.md",
+                    )
+                    target = repo_root / relative_path
+                    target.write_text(
+                        target.read_text(encoding="utf-8").replace(old_count, stale_count, 1),
+                        encoding="utf-8",
+                    )
+                    with self.assertRaises(ValueError):
+                        sync_calendar.run(
+                            repo_root / "data" / "calendar" / "events.json",
+                            repo_root / "docs",
+                            html_out=repo_root / "calendar" / "index.html",
+                            check_only=True,
+                        )
+
     def test_google_play_product_requirements_use_the_confirmed_enforcement_day(self):
         repo_root = Path(__file__).resolve().parents[1]
         payload = json.loads((repo_root / "data/calendar/events.json").read_text(encoding="utf-8"))
@@ -254,12 +300,25 @@ class SyncCalendarTests(unittest.TestCase):
         json.loads(embedded.group(1).replace("<\\/script", "</script"))
 
     def test_check_only_fails_when_generated_html_is_modified(self):
-        repo_root = Path(__file__).resolve().parents[1]
-        events_path = repo_root / "data/calendar/events.json"
-        docs_root = repo_root / "docs"
+        source_root = Path(__file__).resolve().parents[1]
 
         with tempfile.TemporaryDirectory() as temporary_dir:
-            html_path = Path(temporary_dir) / "calendar" / "index.html"
+            repo_root = Path(temporary_dir)
+            shutil.copytree(source_root / "docs", repo_root / "docs")
+            (repo_root / "data" / "calendar").mkdir(parents=True)
+            shutil.copy2(
+                source_root / "data" / "calendar" / "events.json",
+                repo_root / "data" / "calendar" / "events.json",
+            )
+            (repo_root / "calendar").mkdir(parents=True)
+            shutil.copy2(source_root / "calendar" / "README.md", repo_root / "calendar" / "README.md")
+            shutil.copy2(
+                source_root / "data" / "calendar" / "README.md",
+                repo_root / "data" / "calendar" / "README.md",
+            )
+            events_path = repo_root / "data/calendar/events.json"
+            docs_root = repo_root / "docs"
+            html_path = repo_root / "calendar" / "index.html"
             sync_calendar.run(events_path, docs_root, html_out=html_path)
             html_path.write_text(html_path.read_text(encoding="utf-8") + "<!-- manual edit -->\n", encoding="utf-8")
 

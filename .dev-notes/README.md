@@ -4,6 +4,11 @@
 
 This directory archives historical architecture designs and implementation plans. These files are internal engineering records and are intentionally excluded from reader-facing compliance navigation.
 
+> [!IMPORTANT]
+> **现行变更规则：** 本仓库的所有现行变更一律通过新建功能分支、提交 Pull Request、经审阅并由仓库所有者批准后合并。Agent 严禁照搬历史计划中的直推 `main` / `origin/main` 指令；历史计划中的 push 文字只代表当时的一次性记录。
+
+For current changes, always create a feature branch and open a Pull Request for review and repository-owner approval. Agents must not copy the historical plans' direct-push-to-`main` instructions.
+
 ## Archived Records / 归档记录
 
 - [2026-11-27 Bilingual Compliance Knowledge Base Design](specs/2026-11-27-bilingual-compliance-knowledge-base-design.md)

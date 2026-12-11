@@ -29,7 +29,7 @@ EXPLICIT_LOCALE_LABELS = {
     "zh",
     "zh-cn",
 }
-SKIP_DIR_NAMES = {".git", ".dev-notes", ".superpowers", "build", "site", "__pycache__", ".pytest_cache"}
+SKIP_DIR_NAMES = {".git", ".superpowers", "build", "site", "__pycache__", ".pytest_cache"}
 
 
 def _iter_markdown_files(root: Path) -> list[Path]:
@@ -58,6 +58,34 @@ def _parse_local_link(raw_target: str) -> Optional[tuple[str, str]]:
     return unquote(cleaned), ""
 
 
+def _strip_inline_code(text: str) -> str:
+    """Remove inline code spans without hiding destinations of real links."""
+    def in_link_label(start: int, content_end: int) -> bool:
+        label_start = text.rfind("[", 0, start)
+        if label_start == -1 or "]" in text[label_start + 1 : start]:
+            return False
+        label_end = text.find("]", content_end)
+        return label_end != -1 and text[label_end + 1 : label_end + 2] == "("
+
+    plain: list[str] = []
+    index = 0
+    while index < len(text):
+        if text[index] == "`":
+            end = index
+            while end < len(text) and text[end] == "`":
+                end += 1
+            delimiter = text[index:end]
+            closing = text.find(delimiter, end)
+            if closing != -1:
+                if in_link_label(index, closing):
+                    plain.extend(text[end:closing].replace("[", " ").replace("]", " "))
+                index = closing + len(delimiter)
+                continue
+        plain.append(text[index])
+        index += 1
+    return "".join(plain)
+
+
 def check_tree(
     root: Path,
     *,
@@ -77,7 +105,7 @@ def check_tree(
 
     for path in md_files:
         src_lang = kb_core.page_language(path)
-        text = kb_core.strip_fenced_code(path.read_text(encoding="utf-8"))
+        text = _strip_inline_code(kb_core.strip_fenced_code(path.read_text(encoding="utf-8")))
         for raw_label, raw_target in MARKDOWN_LINK_WITH_LABEL.findall(text):
             parsed = _parse_local_link(raw_target)
             if parsed is None:

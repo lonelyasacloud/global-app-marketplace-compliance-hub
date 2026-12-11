@@ -12,7 +12,7 @@
 | 6. 广告商业化与受监管垂直行业 / Advertising & Regulated Vertical Categories | 7 对 | [中文列表](README.zh-CN.md) · [English List](README.en-US.md) |
 | 7. Play Console 运营、提审发布、申诉与生态档案 / Play Console, Release Workflow, Appeals & Policy Archives | 37 对 | [中文列表](README.zh-CN.md) · [English List](README.en-US.md) |
 
-### 高频必读直达 / Top Fast Paths
+## 高频必读直达 / Top Fast Paths
 - [开发者分发协议 / DDA](developer-distribution-agreement/developer-distribution-agreement.zh-CN.md) · [English](developer-distribution-agreement/developer-distribution-agreement.en-US.md)
 - [合并版开发者计划政策 / Consolidated Policy](developer-program-policy/developer-program-policy.zh-CN.md) · [English](developer-program-policy/developer-program-policy.en-US.md)
 - [用户数据 / User Data](user-data/user-data.zh-CN.md) · [English](user-data/user-data.en-US.md)

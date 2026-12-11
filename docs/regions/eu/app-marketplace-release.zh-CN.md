@@ -9,8 +9,8 @@ review_due: 2027-01-05
 effective_date: 2026-10-01
 regions: [EU, EEA]
 topics: [regional, payment, distribution, storefront, privacy, dsa]
-source_url: https://developer.apple.com/cn/support/apps-in-the-eu
-source_url_en: https://developer.apple.com/support/apps-in-the-eu
+source_url: https://developer.apple.com/support/apps-in-the-eu
+source_url_zh: https://developer.apple.com/cn/support/apps-in-the-eu
 source_url_google: https://support.google.com/googleplay/android-developer/answer/14659200?hl=en
 source_ids: [regional.eu.apple, regional.eu.google-play]
 coverage_status: entry-map
@@ -26,7 +26,7 @@ owner: regional
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `regulatory`（法规与监管来源） · **状态：** `partial` · **核查日：** `2026-12-05` · **下次复核：** `2027-01-05` · **生效日：** `2026-10-01` · **官方入口：** [主来源](https://developer.apple.com/cn/support/apps-in-the-eu) · [英文原文](https://developer.apple.com/support/apps-in-the-eu)
+> **证据等级：** `regulatory`（法规与监管来源） · **状态：** `partial` · **核查日：** `2026-12-05` · **下次复核：** `2027-01-05` · **生效日：** `2026-10-01` · **官方入口：** [主来源](https://developer.apple.com/support/apps-in-the-eu) · [中文官方页](https://developer.apple.com/cn/support/apps-in-the-eu)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

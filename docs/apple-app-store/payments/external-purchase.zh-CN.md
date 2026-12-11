@@ -8,8 +8,8 @@ kb_checked_at: 2026-12-05
 review_due: 2027-02-05
 regions: [EU, US, KR, global]
 topics: [payments, external-purchase, entitlements, regional]
-source_url: https://developer.apple.com/cn/documentation/storekit/external-purchase
-source_url_en: https://developer.apple.com/documentation/storekit/external-purchase
+source_url: https://developer.apple.com/documentation/storekit/external-purchase
+source_url_zh: https://developer.apple.com/cn/documentation/storekit/external-purchase
 source_ids: [apple.external-purchase]
 coverage_status: detailed-summary
 risk: high
@@ -24,7 +24,7 @@ owner: payments
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `partial` · **核查日：** `2026-12-05` · **下次复核：** `2027-02-05` · **官方入口：** [主来源](https://developer.apple.com/cn/documentation/storekit/external-purchase) · [英文原文](https://developer.apple.com/documentation/storekit/external-purchase)
+> **证据等级：** `normative`（官方强制规则） · **状态：** `partial` · **核查日：** `2026-12-05` · **下次复核：** `2027-02-05` · **官方入口：** [主来源](https://developer.apple.com/documentation/storekit/external-purchase) · [中文官方页](https://developer.apple.com/cn/documentation/storekit/external-purchase)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 

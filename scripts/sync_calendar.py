@@ -22,6 +22,8 @@ import normalize_github_ux  # noqa: E402
 DEFAULT_EVENTS = Path("data/calendar/events.json")
 DEFAULT_DOCS = Path("docs")
 DEFAULT_HTML = Path("calendar/index.html")
+CALENDAR_README = Path("calendar/README.md")
+DATA_CALENDAR_README = Path("data/calendar/README.md")
 CALENDAR_DIR = Path("operations/deadlines")
 PAGES_URL = "https://lonelyasacloud.github.io/global-app-marketplace-compliance-hub/"
 REPO_BLOB_BASE = "https://github.com/lonelyasacloud/global-app-marketplace-compliance-hub/blob/main"
@@ -71,6 +73,80 @@ FIELD_PLAYBOOKS = [
         "stem": "docs/operations/field-playbooks/google-play-adaptive-foldables-api37-playbook",
     },
 ]
+
+
+def calendar_counts(payload: dict[str, Any]) -> dict[str, int]:
+    """Return card and public field-playbook counts from the structured data."""
+    events = payload.get("events", [])
+    precision_counts = {
+        precision: sum(event.get("precision") == precision for event in events)
+        for precision in PRECISIONS
+    }
+    return {
+        "total": len(events),
+        "day": precision_counts["day"],
+        "month": precision_counts["month"],
+        "window": precision_counts["window"],
+        "playbooks": len(FIELD_PLAYBOOKS),
+    }
+
+
+def _replace_readme_line(text: str, pattern: str, replacement: str, path: Path) -> str:
+    updated, replacements = re.subn(pattern, replacement, text, count=1, flags=re.MULTILINE)
+    if replacements != 1:
+        raise ValueError(f"{path}: expected one generated count line matching {pattern!r}")
+    return updated
+
+
+def _render_calendar_readme(text: str, counts: dict[str, int], path: Path) -> str:
+    total = counts["total"]
+    day = counts["day"]
+    month = counts["month"]
+    window = counts["window"]
+    playbooks = counts["playbooks"]
+    text = _replace_readme_line(
+        text,
+        r"^`calendar/index\.html` embeds the validated .*?$",
+        f"`calendar/index.html` embeds the validated {total}-card dataset and {playbooks} public Field Playbook descriptors ({day} exact-day, {month} month-window, and {window} seasonal/TBD/trigger-based watchlist cards), so it works on GitHub Pages and offline via `file://` without a CDN or build step. The `deploy-calendar-pages.yml` workflow publishes only the calendar HTML and public calendar JSON.",
+        path,
+    )
+    return _replace_readme_line(
+        text,
+        r"^`index\.html` 是由 .*?$",
+        f"`index.html` 是由 [`data/calendar/events.json`](../data/calendar/events.json) 经 `python3 scripts/sync_calendar.py` 确定性生成的双语单文件月历；它内嵌 {total} 张排期卡与 {playbooks} 篇公开实战手册元数据（其中 {day} 张具体日、{month} 张月份窗口、{window} 张待定/触发型观察卡），在 GitHub Pages 和本地 `file://` 下均无需外部 CDN 或构建步骤。`deploy-calendar-pages.yml` 只部署公开日历 HTML 与 JSON。",
+        path,
+    )
+
+
+def _render_data_calendar_readme(text: str, counts: dict[str, int], path: Path) -> str:
+    total = counts["total"]
+    day = counts["day"]
+    month = counts["month"]
+    window = counts["window"]
+    text = _replace_readme_line(
+        text,
+        r"^`events\.json` 是商店合规日历的单一结构化来源。.*?$",
+        f"`events.json` 是商店合规日历的单一结构化来源。当前包含 {total} 张纯 Apple App Store / Google Play 官方节点卡：{day} 张具体日、{month} 张月份窗口、{window} 张待定/触发型观察卡。它同时供双语 Markdown 日历与 GitHub Pages 月历使用，并保留稳定的 `event_id`、来源、政策专题和实战手册映射。",
+        path,
+    )
+    text = _replace_readme_line(
+        text,
+        r"^`events\.json` is the single structured source .*?$",
+        f"`events.json` is the single structured source for the Store Compliance Calendar. It currently contains {total} pure Apple App Store / Google Play official milestone cards: {day} exact-day, {month} month-window, and {window} seasonal/TBD/trigger-based watchlist cards. It feeds both the bilingual Markdown calendar and the GitHub Pages calendar while preserving stable `event_id`, source, policy-topic, and field-playbook mappings.",
+        path,
+    )
+    text = _replace_readme_line(
+        text,
+        r"^- `events`: .*?$",
+        f"- `events`: {total} 张独立排期卡数组；`platform` 仅允许 `apple` 或 `google-play`，每张卡必须有全局唯一、不可变的 `event_id`、状态、双语事项、已有 `kb_topic_stem` 与至少一个 Apple/Google 官方来源。",
+        path,
+    )
+    return _replace_readme_line(
+        text,
+        r"^- `events`: .*?atomic work-item cards;.*?$",
+        f"- `events`: {total} atomic work-item cards; `platform` is restricted to `apple` or `google-play`, and every card has a globally unique immutable `event_id`, status, bilingual descriptions, an existing `kb_topic_stem`, and at least one Apple/Google official source.",
+        path,
+    )
 
 
 def _iso_date(value: Any, field: str) -> date:
@@ -1143,8 +1219,7 @@ def run(
         _iso_date(as_of, "--as-of")
         payload["snapshot_date"] = as_of
     validate_events(payload)
-    if len(payload["events"]) != 44:
-        raise ValueError(f"expected exactly 44 calendar events, found {len(payload['events'])}")
+    counts = calendar_counts(payload)
     missing = find_missing_stems(payload["events"], docs_root)
     if missing:
         raise ValueError("missing bilingual document stems:\n" + "\n".join(missing))
@@ -1157,7 +1232,20 @@ def run(
         for language in OUTPUT_NAMES
     }
     expected_html = render_html(payload, docs_root)
+    repo_root = docs_root.parent
+    readme_specs = (
+        (repo_root / CALENDAR_README, _render_calendar_readme),
+        (repo_root / DATA_CALENDAR_README, _render_data_calendar_readme),
+    )
+    expected_readmes: dict[Path, str] = {}
     stale: list[str] = []
+    for readme_path, renderer in readme_specs:
+        if not readme_path.is_file():
+            stale.append(str(readme_path))
+            continue
+        expected_readmes[readme_path] = renderer(
+            readme_path.read_text(encoding="utf-8"), counts, readme_path
+        )
     for language, filename in OUTPUT_NAMES.items():
         output_path = docs_root / CALENDAR_DIR / filename
         if check_only:
@@ -1172,10 +1260,18 @@ def run(
     else:
         html_out.parent.mkdir(parents=True, exist_ok=True)
         html_out.write_text(expected_html, encoding="utf-8")
+    for readme_path, expected_readme in expected_readmes.items():
+        if check_only:
+            if readme_path.read_text(encoding="utf-8") != expected_readme:
+                stale.append(str(readme_path))
+        else:
+            readme_path.parent.mkdir(parents=True, exist_ok=True)
+            readme_path.write_text(expected_readme, encoding="utf-8")
     if stale:
         raise ValueError("rendered calendar is out of date:\n" + "\n".join(stale))
     print(
-        f"Calendar {'check' if check_only else 'sync'} passed: {len(payload['events'])} events, "
+        f"Calendar {'check' if check_only else 'sync'} passed: {counts['total']} events "
+        f"({counts['day']} day, {counts['month']} month, {counts['window']} window), "
         f"{len(expected)} locales + HTML, snapshot {payload['snapshot_date']}."
     )
     return 0

@@ -12,6 +12,64 @@ SPEC.loader.exec_module(check_links)
 
 
 class CheckLinksTests(unittest.TestCase):
+    def test_ignores_inline_code_link_literals_and_lang_placeholders(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "index.md").write_text(
+                "`[example]({lang}.md)`\n\n[valid](topic.md)\n",
+                encoding="utf-8",
+            )
+            (root / "topic.md").write_text("# Topic\n", encoding="utf-8")
+
+            errors = check_links.check_tree(root)
+
+        self.assertEqual(errors, [])
+
+    def test_checks_destination_after_inline_code_link_label(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "index.md").write_text("[`spec`](missing.md)\n", encoding="utf-8")
+
+            errors = check_links.check_tree(root)
+
+        self.assertEqual(len(errors), 1)
+        self.assertIn("missing.md", errors[0])
+
+    def test_code_label_brackets_do_not_hide_outer_destination(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "index.md").write_text("[See `items[0]`](missing.md)\n", encoding="utf-8")
+
+            errors = check_links.check_tree(root)
+
+        self.assertEqual(len(errors), 1)
+        self.assertIn("missing.md", errors[0])
+
+    def test_nested_example_link_in_code_label_does_not_create_false_target(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "index.md").write_text(
+                "[See `[example]({lang}.md)`](topic.md)\n",
+                encoding="utf-8",
+            )
+            (root / "topic.md").write_text("# Topic\n", encoding="utf-8")
+
+            errors = check_links.check_tree(root)
+
+        self.assertEqual(errors, [])
+
+    def test_checks_dev_notes_instead_of_skipping_the_directory(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            notes = root / ".dev-notes"
+            notes.mkdir()
+            (notes / "archive.md").write_text("[missing](not-present.md)\n", encoding="utf-8")
+
+            errors = check_links.check_tree(root)
+
+        self.assertEqual(len(errors), 1)
+        self.assertIn("not-present.md", errors[0])
+
     def test_reports_missing_local_markdown_target(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

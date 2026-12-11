@@ -8,7 +8,8 @@ kb_checked_at: 2026-12-06
 review_due: 2027-02-09
 regions: [global, CN, EU, JP, BR, TW]
 topics: [agreement, payments, distribution, certificates, regional]
-source_url: https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/
+source_url: https://developer.apple.com/support/terms/apple-developer-program-license-agreement/
+source_url_zh: https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/
 coverage_status: detailed-summary
 risk: medium
 owner: platform-apple
@@ -22,7 +23,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/support/terms/apple-developer-program-license-agreement/) · [Simplified Chinese](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 

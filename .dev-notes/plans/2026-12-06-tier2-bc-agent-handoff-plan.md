@@ -1,5 +1,8 @@
 # Tier-2 (Directions B + C) Implementation Handoff Plan (For Delegated Coding Agent)
 
+> [!IMPORTANT]
+> **历史归档防呆：** 本计划已执行归档。文中的 `push to main` / `push to origin/main` 仅是当时一次性历史记录，后续严禁照做；现行变更必须新建分支、提 Pull Request，等待人工审阅与仓库所有者批准后合并。
+
 > **Instructions for the Executing Agent:**
 > Read [`.dev-notes/specs/2026-12-06-tier2-bc-verticals-and-3-1-x-design.md`](../specs/2026-12-06-tier2-bc-verticals-and-3-1-x-design.md) first. Execute Tasks 1 through 5 sequentially. Follow all controlled vocabulary, same-locale link, Python 3.9, and sanitization invariants. At Task 5, stage and commit **both** the feature files and `.dev-notes/` so the working tree ends completely clean.
 
@@ -238,4 +241,4 @@ print("Clean prose check passed.")
 python3 scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 ```
 
-**Git Commit Note:** Stage and commit **both** all new/modified feature files AND `.dev-notes/` (`git add docs scripts skills tests README* .dev-notes`) so `git status -s` is **100% empty** after pushing to `origin/main`!
+**Git Commit Note:** Stage and commit **both** all new/modified feature files AND `.dev-notes/` (`git add docs scripts skills tests README* .dev-notes`) so `git status -s` is **100% empty** after pushing to `origin/main`! **（历史归档批注：仅为当时一次性记录，后续不得直推 `main`。）**

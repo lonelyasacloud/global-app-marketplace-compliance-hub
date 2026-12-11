@@ -48,6 +48,54 @@ owner: {owner}
 
 
 class ValidateKnowledgeBaseTests(unittest.TestCase):
+    def test_primary_source_url_rejects_apple_chinese_route(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            content = page("en-US").replace(
+                "topics: [test]\n",
+                "topics: [test]\nsource_url: https://developer.apple.com/cn/app-store/review/guidelines/\n",
+            )
+            (root / "topic.en-US.md").write_text(content, encoding="utf-8")
+            (root / "topic.zh-CN.md").write_text(content.replace("en-US", "zh-CN"), encoding="utf-8")
+
+            errors = validate_kb.validate_docs(root)
+
+        self.assertTrue(any("primary source_url" in error and "Chinese" in error for error in errors))
+
+    def test_primary_source_url_rejects_case_insensitive_google_chinese_query(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            content = page("en-US").replace(
+                "topics: [test]\n",
+                "topics: [test]\nsource_url: https://support.google.com/googleplay/answer/1?HL=ZH-HANS\n",
+            )
+            (root / "topic.en-US.md").write_text(content, encoding="utf-8")
+            (root / "topic.zh-CN.md").write_text(content.replace("en-US", "zh-CN"), encoding="utf-8")
+
+            errors = validate_kb.validate_docs(root)
+
+        self.assertTrue(any("primary source_url" in error and "Chinese" in error for error in errors))
+
+    def test_primary_source_url_guard_ignores_convenience_fields_and_body_links(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            content = page("en-US").replace(
+                "topics: [test]\n",
+                "topics: [test]\n"
+                "source_url: https://example.com/english\n"
+                "source_url_zh: https://developer.apple.com/cn/app-store/review/guidelines/\n"
+                "source_url_en: https://support.google.com/googleplay/answer/1?hl=zh-CN\n",
+            ).replace(
+                "[Official source](https://example.com/test)",
+                "[Convenience](https://developer.apple.com/cn/app-store/review/guidelines/)",
+            )
+            (root / "topic.en-US.md").write_text(content, encoding="utf-8")
+            (root / "topic.zh-CN.md").write_text(content.replace("en-US", "zh-CN"), encoding="utf-8")
+
+            errors = validate_kb.validate_docs(root)
+
+        self.assertFalse(any("primary source_url" in error for error in errors))
+
     def test_pair_metadata_mismatch_is_reported(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

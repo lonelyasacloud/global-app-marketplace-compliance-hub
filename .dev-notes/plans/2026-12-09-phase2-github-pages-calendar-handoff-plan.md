@@ -1,5 +1,8 @@
 # Phase-2 Implementation Handoff Plan: Interactive GitHub Pages Store Compliance Calendar
 
+> [!IMPORTANT]
+> **历史归档防呆：** 本计划已执行归档。文中的 `push to main` / `push to origin/main` 仅是当时一次性历史记录，后续严禁照做；现行变更必须新建分支、提 Pull Request，等待人工审阅与仓库所有者批准后合并。
+
 > **🚨 CRITICAL IP & CLEAN-ROOM GUARDRAIL (CONTINUES FROM PHASE 1):**
 > 1. **NEVER touch, read, stage, or copy anything from `playbooks/`!** `playbooks/` must remain `.gitignore`d with all 6 private `.html` files untouched on disk.
 > 2. You MAY read `demo/index.html` (your own 34-line calendar UI prototype) to carry forward its visual palette (`#f8f7f2` / `#183d38`), accessible focus styles, responsive `2fr + 1fr` grid, and `星屿图鉴 / Star Isles` fictional preview, while keeping `demo/` in `.gitignore` untouched on disk.
@@ -156,4 +159,4 @@ print("Phase-2 calendar HTML, clean-room isolation, and prose checks 100% passed
 '
 ```
 
-Stage and commit all intended files (`calendar/`, `scripts/`, `docs/`, `tests/`, `.github/workflows/`, `README*`, `.dev-notes/`), push to `origin/main`, and confirm `git status -s` is completely empty!
+Stage and commit all intended files (`calendar/`, `scripts/`, `docs/`, `tests/`, `.github/workflows/`, `README*`, `.dev-notes/`), push to `origin/main`, and confirm `git status -s` is completely empty! **（历史归档批注：仅为当时一次性记录，后续不得直推 `main`。）**
