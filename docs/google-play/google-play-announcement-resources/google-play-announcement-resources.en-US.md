@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: historical notice catalog; 2027-01-27 preview stays on the SMS topic
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `historical notice catalog; 2027-01-27 preview stays on the SMS topic` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-06` · **Effective:** `historical notice catalog; 2027-01-27 preview stays on the SMS topic` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Checked: 2026-10-24**  
@@ -237,12 +238,14 @@ Play Policy Insights, named in the 2026-07-15 and 2025-10-30 notices, is an [off
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 9).** The body is a structured catalog condensed from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.announcement-resources`, checked 2026-10-24). It keeps the direct-link inventory, the deduplicated resource list, the two official posts outside the 58 Help announcements, the PolicyBytes access table, and the maintenance note. It does not reproduce the snapshot’s per-target child-page tables. It is not a verbatim copy of official announcement text. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. Announcement 52’s English route still returns HTTP 429; the official `zh-Hans` body was readable. The snapshot does not record a full `hl=zh-CN` body for that notice. Cache misses, sign-in walls, and videos without captions are access limits, not policy changes. The opened SMS/Call Log child of the 2026-07-15 notice says phone-account verification through `READ_CALL_LOG` ends on 2027-01-27. That date stays a future preview on the SMS and Call Log topic. It is not a current rule of this catalog. Play Policy Insights is an official Android developer tool, not Play policy text. Evidence level: Operational catalog of historical notices.
+> **Import note (Google batch 9).** The body is a structured catalog condensed from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.announcement-resources`, checked 2026-10-24). It keeps the direct-link inventory, the deduplicated resource list, the two official posts outside the 58 Help announcements, the PolicyBytes access table, and the maintenance note. It does not reproduce the snapshot’s per-target child-page tables. It is not a verbatim copy of official announcement text. The English official source is the source of truth. `snapshot_checked_at` records the imported snapshot review date; `kb_checked_at` is the repository update / Hub updated date, not a full live reread. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. Announcement 52’s English route still returns HTTP 429; the official `zh-Hans` body was readable. The snapshot does not record a full `hl=zh-CN` body for that notice. Cache misses, sign-in walls, and videos without captions are access limits, not policy changes. The opened SMS/Call Log child of the 2026-07-15 notice says phone-account verification through `READ_CALL_LOG` ends on 2027-01-27. That date stays a future preview on the SMS and Call Log topic. It is not a current rule of this catalog. Play Policy Insights is an official Android developer tool, not Play policy text. Evidence level: Operational catalog of historical notices.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.announcement-resources
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

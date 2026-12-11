@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-10
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-10
 regions: [global]
 topics: [developer-program-policy, consolidated-policy]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-10` · **下次复核：** `2027-03-10` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/18977446?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/18977446?hl=zh-Hans)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-10` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-10` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/18977446?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/18977446?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 ## 来源、效力与范围
@@ -90,13 +91,15 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 1）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写摘要，不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向本批六个专题的相对链接已改到本仓库路径。 合并版 Developer Program Policy 除官方页面另有说明外自 **2026-09-30** 起生效；不要把更早措辞当作现行规则。快照记录：英文正文与可读的 `hl=zh-Hans` 简体中文正文已于 2026-10-24 打开，`hl=zh-CN` 入口返回抓取错误。本页中文是编辑改写。证据等级：`normative`。
+> **导入说明（Google batch 1）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写摘要，不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向本批六个专题的相对链接已改到本仓库路径。 合并版 Developer Program Policy 除官方页面另有说明外自 **2026-09-30** 起生效；不要把更早措辞当作现行规则。快照记录：英文正文与可读的 `hl=zh-Hans` 简体中文正文已于 2026-10-24 打开，`hl=zh-CN` 入口返回抓取错误。本页中文是编辑改写。证据等级：`normative`。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.developer-program-policy
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `effective_on`: 2026-09-30
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

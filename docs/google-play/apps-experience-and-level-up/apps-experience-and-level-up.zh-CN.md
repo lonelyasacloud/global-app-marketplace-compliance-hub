@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview` · **官方入口：** [主来源](https://developer.android.com/distribute/aep/aep-req-phishing-resistant-auth)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-23` · **下次复核：** `2027-03-06` · **生效日：** `voluntary program dates include 2026-09-30, 2027-03-01, February 2027, and 2027-09-30; none of these is the 2027-01-27 permissions preview` · **官方入口：** [主来源](https://developer.android.com/distribute/aep/aep-req-phishing-resistant-auth)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** 本专题汇总 Android Apps Experience Program（AEP）与 revamped Google Play Games Level Up。两者是可自愿申请的专项计划，符合条件并经 Google 审核后可获得项目费率；它们不是所有 Google Play 开发者的基础政策，也不取代 Developer Program Policy、付款政策、当地法律或 Play Console 审核。
@@ -211,7 +212,7 @@ Game Stats 指南仍保留一句“UI 将于 2026 年 9 月开放”的未来式
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.apps-experience-level-up`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-23。两种语言文件引用的入组文章都是英文 `hl=en`。快照没有记录已核对的中文官方入组页，也没有记录 `hl=zh-CN` 抓取失败。中文是编辑改写。入组文章那一轮有 3 个帮助、社区或支持目标返回内部错误，没有推断登录后的内容。与 2027-01-27 权限预告分开的计划日期包括：2026-09-30；Apps Experience 形态支持中的 Googlebook 为 2027-03-01；动态内存预计 2027 年 2 月执行；Android MCP 执法延后至 2027-03-01 或自助注册开放后三个月；Level Up 奖励自 2027-03-01 起；Level Up 的 XR、TV、Googlebook 和 Auto 分发自 2027-09-30 起。旧的 2027-03-01 Googlebook 日期不沿用到当前 Level Up 设备分发行。这是自愿计划，不替代开发者计划政策或付款政策。项目费率不是基础 Play 政策。证据等级：Operational。
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.apps-experience-level-up`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-23。两种语言文件引用的入组文章都是英文 `hl=en`。快照没有记录已核对的中文官方入组页，也没有记录 `hl=zh-CN` 抓取失败。中文是编辑改写。入组文章那一轮有 3 个帮助、社区或支持目标返回内部错误，没有推断登录后的内容。与 2027-01-27 权限预告分开的计划日期包括：2026-09-30；Apps Experience 形态支持中的 Googlebook 为 2027-03-01；动态内存预计 2027 年 2 月执行；Android MCP 执法延后至 2027-03-01 或自助注册开放后三个月；Level Up 奖励自 2027-03-01 起；Level Up 的 XR、TV、Googlebook 和 Auto 分发自 2027-09-30 起。旧的 2027-03-01 Googlebook 日期不沿用到当前 Level Up 设备分发行。这是自愿计划，不替代开发者计划政策或付款政策。项目费率不是基础 Play 政策。证据等级：Operational。
 
 **附加快照与子链接元数据：**
 
@@ -235,6 +236,8 @@ Game Stats 指南仍保留一句“UI 将于 2026 年 9 月开放”的未来式
 - `source_url_premium_growth_tools`: [https://google.play/business/guides/premium-growth-tools/](https://google.play/business/guides/premium-growth-tools/)
 - `source_url_youtube_play_videos`: [https://support.google.com/googleplay/android-developer/answer/15501235](https://support.google.com/googleplay/android-developer/answer/15501235)
 - `source_url_promotional_content`: [https://support.google.com/googleplay/android-developer/topic/12932623](https://support.google.com/googleplay/android-developer/topic/12932623)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-23`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

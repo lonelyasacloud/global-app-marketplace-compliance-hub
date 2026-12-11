@@ -5,12 +5,13 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: router only; 2027-01-27 kept separate from other deadlines
 regions: [global]
 topics: [scope-intake, release-checklist, navigation]
 source_url: https://play.google.com/about/developer-content-policy/
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-Hans
 coverage_status: editorial-index
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `router only; 2027-01-27 kept separate from other deadlines` · **官方入口：** [主来源](https://play.google.com/about/developer-content-policy/) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-CN)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-23` · **下次复核：** `2027-03-06` · **生效日：** `router only; 2027-01-27 kept separate from other deadlines` · **官方入口：** [主来源](https://play.google.com/about/developer-content-policy/) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9859455?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** 这是一份政策导航和发布准备问卷，不是对具体应用的合规结论。按实际功能、受众、数据流、分发地区和 SDK 回答；选“是”或“说不清”时，打开对应专题及当前官方原文。选“否”也要有代码、SDK 清单或产品事实支撑。没有触发导航条目，不代表无需遵守开发者计划政策、开发者分发协议、当地法律或 Play Console 要求。
@@ -122,12 +123,14 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 9）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.app-policy-scope-intake`，核对日 2026-10-23）的改写发布分流页，不是官方页面的逐字副本，也不是对任何应用的合规结论。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–8 或本批八个专题的相对链接改为本仓库文件。中文源文件把审核准备文章记为 `hl=zh-CN`，把期限表记为 `hl=en`。英文源文件的审核准备文章使用 `hl=en`。快照没有记录该 `hl=zh-CN` 审核文章的逐行对照，也没有记录抓取失败。中文正文是编辑分流。2027-01-27 是联系人、位置、SMS/通话记录和地理围栏前台服务的未来预告，与 2026-11-01 的延期、2026-12-01 的美国外部内容链接报告、2027-02-01 的 16 KB 兼容、2027-03-15 的印度商户 KYC，以及 2027-03-31 的日本外部支付分开。快照中的离线 Wiki 没有导入。证据等级：Operational。
+> **导入说明（Google batch 9）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.app-policy-scope-intake`，核对日 2026-10-23）的改写发布分流页，不是官方页面的逐字副本，也不是对任何应用的合规结论。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–8 或本批八个专题的相对链接改为本仓库文件。中文源文件把审核准备文章记为 `hl=zh-CN`，把期限表记为 `hl=en`。英文源文件的审核准备文章使用 `hl=en`。快照没有记录该 `hl=zh-CN` 审核文章的逐行对照，也没有记录抓取失败。中文正文是编辑分流。2027-01-27 是联系人、位置、SMS/通话记录和地理围栏前台服务的未来预告，与 2026-11-01 的延期、2026-12-01 的美国外部内容链接报告、2027-02-01 的 16 KB 兼容、2027-03-15 的印度商户 KYC，以及 2027-03-31 的日本外部支付分开。快照中的离线 Wiki 没有导入。证据等级：Operational。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.app-policy-scope-intake
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-23`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

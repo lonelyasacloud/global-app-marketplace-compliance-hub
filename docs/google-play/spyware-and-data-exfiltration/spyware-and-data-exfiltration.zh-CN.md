@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: current-policy
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/14745000?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/14745000?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** Google Play 的间谍软件解释页把风险核心表述为：应用、代码或行为收集、窃取、外传或分享与合规功能无关的用户/设备数据，或在用户没有充分通知与同意时监视用户。用户同意并不会把与合规功能无关或有害的数据处理自动变成允许行为。此专题总结的是 Spyware 分支，不等于完整 Malware 分类清单。
@@ -80,12 +81,14 @@ Play 的 Malware/Stalkerware 规则只允许专为家长监护孩子或企业管
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.spyware-and-data-exfiltration`，核对日 2026-10-22）。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。中文源文件的 Spyware 解释页地址是 `hl=zh-CN`。链接审计表记录已打开的是英文解释页全文。快照没有记录该主文的 `hl=zh-CN` 抓取失败，也没有记录已逐行核对的中文官方页面与英文页面的差异。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。本专题没有记录未来生效日。Play Academy MUwS 课程页显示 2020-07-08，且视频没有可读字幕；培训材料不替代现行政策。Spyware 解释页上的数据限制是 `normative`，但本页不是完整 Malware 分类。醒目披露文章是操作建议，不能只靠隐私政策代替应用内披露。监控类应用的窄范围例外不是对配偶或其他成年人跟踪的许可。
+> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.spyware-and-data-exfiltration`，核对日 2026-10-22）。它不是官方页面的逐字文本。英文官方来源是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。中文源文件的 Spyware 解释页地址是 `hl=zh-CN`。链接审计表记录已打开的是英文解释页全文。快照没有记录该主文的 `hl=zh-CN` 抓取失败，也没有记录已逐行核对的中文官方页面与英文页面的差异。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。本专题没有记录未来生效日。Play Academy MUwS 课程页显示 2020-07-08，且视频没有可读字幕；培训材料不替代现行政策。Spyware 解释页上的数据限制是 `normative`，但本页不是完整 Malware 分类。醒目披露文章是操作建议，不能只靠隐私政策代替应用内披露。监控类应用的窄范围例外不是对配偶或其他成年人跟踪的许可。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.spyware-and-data-exfiltration
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

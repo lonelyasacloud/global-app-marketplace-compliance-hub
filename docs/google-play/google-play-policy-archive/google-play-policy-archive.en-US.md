@@ -5,12 +5,13 @@ language: en-US
 authority: historical
 status: current
 kb_checked_at: 2026-10-22
+snapshot_checked_at: 2026-10-22
 review_due: 2027-01-22
 effective_date: historical PDFs labeled 2016-03 through 2026-08-26; not current policy
 regions: [global]
 topics: [policy-archive, historical-pdf, change-history]
 source_url: https://support.google.com/googleplay/android-developer/answer/13386702?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/13386702?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/13386702?hl=zh-Hans
 coverage_status: historical-record
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `historical` (Historical archive) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `historical PDFs labeled 2016-03 through 2026-08-26; not current policy` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/13386702?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/13386702?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `historical` (Historical archive) · **Status:** `current` · **Hub updated:** `2026-10-22` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `historical PDFs labeled 2016-03 through 2026-08-26; not current policy` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/13386702?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/13386702?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 On the review date, the official [Policy Archive index](https://support.google.com/googleplay/android-developer/answer/13386702?hl=en) listed 56 dated Developer Program Policy PDF snapshots, from 2026-08-26 back to 2016-03. This page records each displayed date, official PDF target, and fetch status.
@@ -107,12 +108,14 @@ The archive index identifies historical version dates; it does not explain each 
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 9).** The body is the paraphrased historical-version index from the already separated 2026-10-24 Google Play knowledge-base snapshot (`policy-archive-snapshots`, reviewed 2026-10-22). It is not a verbatim copy of the archived PDFs. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. The English source URL is `hl=en`. The Chinese source URL is `hl=zh-CN`. Both indexes are recorded as listing the same 56 PDF date labels, from 2026-08-26 back to 2016-03. The snapshot does not record a failed fetch of the `hl=zh-CN` index or a line-by-line comparison beyond that shared inventory. The Chinese hub text is an editorial paraphrase. Of 56 PDF targets, 39 returned a PDF body, 2 timed out, 4 exceeded the reader size limit, and 11 were not accessible through the browser tool. A returned body was not summarized version by version. These PDFs are historical. They are not current policy, and none of them is the 2027-01-27 preview. Evidence level: Historical.
+> **Import note (Google batch 9).** The body is the paraphrased historical-version index from the already separated 2026-10-24 Google Play knowledge-base snapshot (`policy-archive-snapshots`, reviewed 2026-10-22). It is not a verbatim copy of the archived PDFs. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. The English source URL is `hl=en`. The Chinese source URL is `hl=zh-CN`. Both indexes are recorded as listing the same 56 PDF date labels, from 2026-08-26 back to 2016-03. The snapshot does not record a failed fetch of the `hl=zh-CN` index or a line-by-line comparison beyond that shared inventory. The Chinese hub text is an editorial paraphrase. Of 56 PDF targets, 39 returned a PDF body, 2 timed out, 4 exceeded the reader size limit, and 11 were not accessible through the browser tool. A returned body was not summarized version by version. These PDFs are historical. They are not current policy, and none of them is the 2027-01-27 preview. Evidence level: Historical.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: policy-archive-snapshots
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

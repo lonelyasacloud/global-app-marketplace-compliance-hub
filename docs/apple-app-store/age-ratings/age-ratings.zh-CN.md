@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-11-10
 review_due: 2027-02-09
 regions: [global, AU, BR, KR, VN]
 topics: [age-rating, kids, regional, ugc]
@@ -22,8 +23,8 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-11-10` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 > [!TIP]
@@ -136,6 +137,8 @@ App Store Connect 将于 **2026-11-16** 在年龄分级问卷中新增“共享�
 
 - `snapshot_package`: 2026-11-10
 - `editorial_note`: Snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. Age-rating help pages are cited in English and Simplified Chinese; the snapshot does not record a date lag between those two help pages. Shared Location and Dating and Relationships deadlines come from the English news notice of 2026-11-02. Chinese wording of that notice is an editorial summary, not a claim that Apple published this Chinese text. The separate App Review Guidelines language gap (English 2026-10-16 vs Simplified Chinese 2026-06-08) is disclosed in the guidelines summary.
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-11-10`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

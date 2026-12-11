@@ -5,12 +5,13 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: current FGS policy; geofencing FGS change 2027-01-27 kept separate; precise-location compliance 2027-01-27 kept separate
 regions: [global]
 topics: [foreground-service, geofencing, background-location, uidt, android-14]
 source_url: https://support.google.com/googleplay/android-developer/answer/16559646?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/16559646?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/16559646?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `current FGS policy; geofencing FGS change 2027-01-27 kept separate; precise-location compliance 2027-01-27 kept separate` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/16559646?hl=zh-CN)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **生效日：** `current FGS policy; geofencing FGS change 2027-01-27 kept separate; precise-location compliance 2027-01-27 kept separate` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/16559646?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **FGS 与 Android 系统行为分支复核日期：2026-10-23。** Google Play 的前台服务（Foreground Service，FGS）规则同时涉及 Android 运行条件和 Play 政策审核。两者都满足才够：Manifest 写了服务类型不等于 Play 已批准；Play 表单提交了，也不等于 Android 允许该时机启动服务。
@@ -266,7 +267,7 @@ Play FGS 政策正文中的“declaration form”短链接本次返回 Internal 
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.foreground-services`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 YAML 的 `reviewed_on` 是 2026-10-24。开篇写前台服务与 Android 系统行为分支复核于 2026-10-23。这两个快照日期不是政策变更。英文文件的 Play 地址使用 `hl=en`。中文文件的 YAML 记录了 `hl=zh-CN` 的 Play 帮助地址和 `hl=zh-cn` 的 Android 地址。快照正文没有记录对中文官方 Play 前台服务页面的逐项核对，也没有记录这些 `hl=zh-CN` 路由抓取失败。本仓库中文正文是快照的编辑改写，不是 Google 已发布的中文页面文本。现行前台服务资格、申报和 Android 启动规则与更晚的日期分开。地理围栏自 2027-01-27 起不再是获准的前台服务用例。该日期不是现行政策文本。另一项前台精确位置最小范围政策把 Play Console 的 `ACCESS_FINE_LOCATION` 声明安排为 2026 年 11 月开放，合规自 2027-01-27 起。Location Button 不替代后台位置审核，也不改变地理围栏日期。Android 允许由地理围栏事件在后台启动前台服务，并不表示 Play 允许该用途。没有记录中文页面核对，并不表示政策已经变更。Play 前台服务规则是 `normative`。Android 服务类型、UIDT、Doze 和 Geofence API 是实现说明。Manifest 类型或系统启动豁免不是 Play 批准。
+> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.foreground-services`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 YAML 的 `reviewed_on` 是 2026-10-24。开篇写前台服务与 Android 系统行为分支复核于 2026-10-23。这两个快照日期不是政策变更。英文文件的 Play 地址使用 `hl=en`。中文文件的 YAML 记录了 `hl=zh-CN` 的 Play 帮助地址和 `hl=zh-cn` 的 Android 地址。快照正文没有记录对中文官方 Play 前台服务页面的逐项核对，也没有记录这些 `hl=zh-CN` 路由抓取失败。本仓库中文正文是快照的编辑改写，不是 Google 已发布的中文页面文本。现行前台服务资格、申报和 Android 启动规则与更晚的日期分开。地理围栏自 2027-01-27 起不再是获准的前台服务用例。该日期不是现行政策文本。另一项前台精确位置最小范围政策把 Play Console 的 `ACCESS_FINE_LOCATION` 声明安排为 2026 年 11 月开放，合规自 2027-01-27 起。Location Button 不替代后台位置审核，也不改变地理围栏日期。Android 允许由地理围栏事件在后台启动前台服务，并不表示 Play 允许该用途。没有记录中文页面核对，并不表示政策已经变更。Play 前台服务规则是 `normative`。Android 服务类型、UIDT、Doze 和 Geofence API 是实现说明。Manifest 类型或系统启动豁免不是 Play 批准。
 
 **附加快照与子链接元数据：**
 
@@ -275,6 +276,8 @@ Play FGS 政策正文中的“declaration form”短链接本次返回 Internal 
 - `source_url_fgs`: [https://support.google.com/googleplay/android-developer/answer/13392821?hl=en](https://support.google.com/googleplay/android-developer/answer/13392821?hl=en)
 - `source_url_fgs_zh`: [https://support.google.com/googleplay/android-developer/answer/13392821?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/13392821?hl=zh-CN)
 - `source_url_preview`: [https://support.google.com/googleplay/android-developer/answer/16965181?hl=en](https://support.google.com/googleplay/android-developer/answer/16965181?hl=en)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

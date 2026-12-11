@@ -5,12 +5,13 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: quality guidance; linked 2027 contacts preview stays on the contacts topic; no 2027-01-27 quality effective date
 regions: [global]
 topics: [app-quality, form-factors, adaptive-apps, android-tv, wear-os, android-auto, automotive, android-xr]
 source_url: https://support.google.com/googleplay/android-developer/answer/9877021?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/9877021?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9877021?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `quality guidance; linked 2027 contacts preview stays on the contacts topic; no 2027-01-27 quality effective date` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9877021?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9877021?hl=zh-CN)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **生效日：** `quality guidance; linked 2027 contacts preview stays on the contacts topic; no 2027-01-27 quality effective date` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9877021?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9877021?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **2027 年产品要求：**另见[内存占用与 DEX 优化](../google-play-product-requirements/google-play-product-requirements.zh-CN.md)。
@@ -263,7 +264,7 @@ Android Vitals 还展示 ANR、崩溃、低内存终止、启动时间、游戏�
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.app-quality-form-factor`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。YAML 核对日是 2026-10-24，开篇写 2026-10-22。这两个快照日期不表示政策变更。英文 App Discovery 正文已打开，其 `hl=zh-CN` 返回 Internal Error，因此发现与排名一节的中文依据英文正文。快照记录 Android XR 出现在英文开发者政策中心，简体中文政策中心目录没有对应入口。本仓库中文是编辑改写。帮助社区重试和部分 Vitals 视频的缓存未命中是访问限制，不是政策变更。所链接的联系人权限变更在联系人专题记为 2027-01-27，不是本质量指南的现行生效日。Desktop Preview 是 Android Studio 预览通道，不是 Play 生效日。某一设备形态的验收标准可能影响该形态的审核或分发。Android 质量支柱、Vitals 阈值和帧率建议是实现说明，不是统一的 Play 违规门槛。所链接的 Play 政策在各自页面仍是 normative。证据等级：Play Help 质量索引为 Operational；Android 工程指导为实现说明。
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.app-quality-form-factor`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。YAML 核对日是 2026-10-24，开篇写 2026-10-22。这两个快照日期不表示政策变更。英文 App Discovery 正文已打开，其 `hl=zh-CN` 返回 Internal Error，因此发现与排名一节的中文依据英文正文。快照记录 Android XR 出现在英文开发者政策中心，简体中文政策中心目录没有对应入口。本仓库中文是编辑改写。帮助社区重试和部分 Vitals 视频的缓存未命中是访问限制，不是政策变更。所链接的联系人权限变更在联系人专题记为 2027-01-27，不是本质量指南的现行生效日。Desktop Preview 是 Android Studio 预览通道，不是 Play 生效日。某一设备形态的验收标准可能影响该形态的审核或分发。Android 质量支柱、Vitals 阈值和帧率建议是实现说明，不是统一的 Play 违规门槛。所链接的 Play 政策在各自页面仍是 normative。证据等级：Play Help 质量索引为 Operational；Android 工程指导为实现说明。
 
 **附加快照与子链接元数据：**
 
@@ -301,6 +302,8 @@ Android Vitals 还展示 ANR、崩溃、低内存终止、启动时间、游戏�
 - `source_url_car`: [https://developer.android.com/docs/quality-guidelines/car-app-quality](https://developer.android.com/docs/quality-guidelines/car-app-quality)
 - `source_url_daydream`: [https://developers.google.com/vr/distribute/daydream/app-quality](https://developers.google.com/vr/distribute/daydream/app-quality)
 - `source_url_discovery_en`: [https://support.google.com/googleplay/android-developer/answer/9958766?hl=en](https://support.google.com/googleplay/android-developer/answer/9958766?hl=en)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

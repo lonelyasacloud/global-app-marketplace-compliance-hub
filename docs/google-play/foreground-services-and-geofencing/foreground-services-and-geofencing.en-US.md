@@ -5,12 +5,13 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: current FGS policy; geofencing FGS change 2027-01-27 kept separate; precise-location compliance 2027-01-27 kept separate
 regions: [global]
 topics: [foreground-service, geofencing, background-location, uidt, android-14]
 source_url: https://support.google.com/googleplay/android-developer/answer/16559646?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/16559646?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/16559646?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `current FGS policy; geofencing FGS change 2027-01-27 kept separate; precise-location compliance 2027-01-27 kept separate` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16559646?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-06` · **Effective:** `current FGS policy; geofencing FGS change 2027-01-27 kept separate; precise-location compliance 2027-01-27 kept separate` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16559646?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **FGS and Android system-behavior branch rechecked: 2026-10-23.** Google Play foreground service (FGS) compliance combines Android runtime conditions with Play policy review. Both layers matter: a manifest declaration is not Play approval, and a submitted Play form does not make an otherwise invalid Android service start legal.
@@ -266,7 +267,7 @@ This is a bilingual structured paraphrase, not a full-text mirror. Android API d
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.foreground-services`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. YAML `reviewed_on` is 2026-10-24. The opening line says the foreground-service and Android system-behavior branch was rechecked on 2026-10-23. Those snapshot dates are not a policy change. The English file’s Play URLs use `hl=en`. The Chinese file’s YAML records `hl=zh-CN` Play Help URLs and `hl=zh-cn` Android URLs. The snapshot body does not record a line-by-line check of a Chinese official Play foreground-service page, and it does not record a failed fetch of those `hl=zh-CN` routes. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. Current foreground-service eligibility, declarations, and Android start rules stay separate from later dates. Geofencing stops being an approved foreground-service use case on 2027-01-27. That date is not current policy text. The separate foreground precise-location minimum-scope policy schedules the Play Console `ACCESS_FINE_LOCATION` declaration to open in November 2026 and compliance starting 2027-01-27. The Location Button does not replace background-location review and does not change the geofencing date. Android’s ability to start a foreground service from a geofencing event does not mean Play allows that use. The lack of a recorded Chinese-page check is not a policy change. Play foreground-service rules are `normative`. Android service types, UIDT, Doze, and the Geofence API are implementation notes. A manifest type or a system start exemption is not Play approval.
+> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.foreground-services`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. YAML `reviewed_on` is 2026-10-24. The opening line says the foreground-service and Android system-behavior branch was rechecked on 2026-10-23. Those snapshot dates are not a policy change. The English file’s Play URLs use `hl=en`. The Chinese file’s YAML records `hl=zh-CN` Play Help URLs and `hl=zh-cn` Android URLs. The snapshot body does not record a line-by-line check of a Chinese official Play foreground-service page, and it does not record a failed fetch of those `hl=zh-CN` routes. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. Current foreground-service eligibility, declarations, and Android start rules stay separate from later dates. Geofencing stops being an approved foreground-service use case on 2027-01-27. That date is not current policy text. The separate foreground precise-location minimum-scope policy schedules the Play Console `ACCESS_FINE_LOCATION` declaration to open in November 2026 and compliance starting 2027-01-27. The Location Button does not replace background-location review and does not change the geofencing date. Android’s ability to start a foreground service from a geofencing event does not mean Play allows that use. The lack of a recorded Chinese-page check is not a policy change. Play foreground-service rules are `normative`. Android service types, UIDT, Doze, and the Geofence API are implementation notes. A manifest type or a system start exemption is not Play approval.
 
 **Additional snapshot & sub-source metadata:**
 
@@ -275,6 +276,8 @@ This is a bilingual structured paraphrase, not a full-text mirror. Android API d
 - `source_url_fgs`: [https://support.google.com/googleplay/android-developer/answer/13392821?hl=en](https://support.google.com/googleplay/android-developer/answer/13392821?hl=en)
 - `source_url_fgs_zh`: [https://support.google.com/googleplay/android-developer/answer/13392821?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/13392821?hl=zh-CN)
 - `source_url_preview`: [https://support.google.com/googleplay/android-developer/answer/16965181?hl=en](https://support.google.com/googleplay/android-developer/answer/16965181?hl=en)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

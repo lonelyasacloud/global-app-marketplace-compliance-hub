@@ -5,6 +5,7 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: publisher policy; EAA product changes recorded from 2025-06-28; not an Android app-review policy; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `publisher policy; EAA product changes recorded from 2025-06-28; not an Android app-review policy; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/books/partner/answer/1067634?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-23` · **Review due:** `2027-03-06` · **Effective:** `publisher policy; EAA product changes recorded from 2025-06-28; not an Android app-review policy; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/books/partner/answer/1067634?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed: 2026-10-23.** This topic covers ebook and audiobook content and publisher accounts submitted through Google Play Books Partner Center. It is a distinct publisher-content policy system, not an Android app-review policy and not a replacement for the Developer Distribution Agreement or mobile-app policies. Publisher metadata, catalog, previews, pricing, and sales-report operations are also governed by Publisher Program Policies and applicable agreements.
@@ -174,7 +175,7 @@ Related topics: [Intellectual Property](../intellectual-property/intellectual-pr
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.books-content-policies`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-23. Both language files record English `hl=en` Books Partner Help URLs. The snapshot does not record a Chinese official Books content-policy URL, a checked Chinese official page, or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase of the English sources. The European Accessibility Act FAQ records product changes as global from 2025-06-28. That date has passed. It is product guidance and does not replace EU Member State law. No 2027-01-27 date is recorded. Auto-narrated audiobooks remain labeled Beta. This is a `normative` publisher-content policy for Google Play Books. It is not an Android app-review policy and does not replace the Developer Distribution Agreement or mobile-app policies. Appeal steps are operational. The EAA FAQ is regulatory context plus product guidance. The narrator-library count is a 2026-10-23 snapshot, not a frozen catalog. New Client Services Agreement applications were not being accepted at review. The consumer Play Terms page recorded in the snapshot was labeled 2026-07-29 and said an update was planned for 2026-11-17. This import did not re-open that page, so the planned date is not treated as a confirmed change and is not a Play Books policy effective date.**
+> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.books-content-policies`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-23. Both language files record English `hl=en` Books Partner Help URLs. The snapshot does not record a Chinese official Books content-policy URL, a checked Chinese official page, or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase of the English sources. The European Accessibility Act FAQ records product changes as global from 2025-06-28. That date has passed. It is product guidance and does not replace EU Member State law. No 2027-01-27 date is recorded. Auto-narrated audiobooks remain labeled Beta. This is a `normative` publisher-content policy for Google Play Books. It is not an Android app-review policy and does not replace the Developer Distribution Agreement or mobile-app policies. Appeal steps are operational. The EAA FAQ is regulatory context plus product guidance. The narrator-library count is a 2026-10-23 snapshot, not a frozen catalog. New Client Services Agreement applications were not being accepted at review. The consumer Play Terms page recorded in the snapshot was labeled 2026-07-29 and said an update was planned for 2026-11-17. This import did not re-open that page, so the planned date is not treated as a confirmed change and is not a Play Books policy effective date.**
 
 **Additional snapshot & sub-source metadata:**
 
@@ -200,6 +201,8 @@ Related topics: [Intellectual Property](../intellectual-property/intellectual-pr
 - `source_url_file_protection`: [https://support.google.com/books/partner/answer/170679?hl=en](https://support.google.com/books/partner/answer/170679?hl=en)
 - `source_url_add_single_book`: [https://support.google.com/books/partner/answer/3289675](https://support.google.com/books/partner/answer/3289675)
 - `source_url_narrator_library`: [https://support.google.com/books/partner/table/10957334](https://support.google.com/books/partner/table/10957334)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-23`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-05
+snapshot_checked_at: 2026-11-10
 review_due: 2027-03-05
 regions: [global]
 topics: [payments, subscriptions, storekit, renewal]
@@ -24,8 +25,8 @@ owner: payments
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-05` · **下次复核：** `2027-03-05` · **官方入口：** [主来源](https://developer.apple.com/app-store/subscriptions/) · [中文官方页](https://developer.apple.com/cn/app-store/subscriptions/)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-05` · **快照核对 / Snapshot checked：** `2026-11-10` · **下次复核：** `2027-03-05` · **官方入口：** [主来源](https://developer.apple.com/app-store/subscriptions/) · [中文官方页](https://developer.apple.com/cn/app-store/subscriptions/)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 > [!TIP]
@@ -63,6 +64,8 @@ Apple 订阅页面于 2026-12-05 核查。价格、收益、优惠、店面和�
 **附加快照与子链接元数据：**
 
 - `snapshot_package`: 2026-11-10
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-11-10`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

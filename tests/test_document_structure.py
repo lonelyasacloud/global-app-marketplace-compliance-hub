@@ -33,6 +33,21 @@ class DocumentStructureTests(unittest.TestCase):
             self.assertNotIn("#### EEA 产品分类", section)
             self.assertNotIn("#### EEA product classification", section)
 
+            if language == "zh-CN":
+                self.assertIn("### 一次性商品：CSV 停用后的迁移路径", section)
+                self.assertIn("### EEA 产品分类：法规直链与操作页（2026-10-23 复核）", section)
+            else:
+                self.assertIn("### One-time products: migration after CSV retirement", section)
+                self.assertIn(
+                    "### EEA product classification: legal links and operational pages (reviewed October 23, 2026)",
+                    section,
+                )
+
+    def test_validate_workflow_runs_offline_policy_watch(self):
+        workflow = (ROOT / ".github/workflows/validate-docs.yml").read_text(encoding="utf-8")
+
+        self.assertIn("python3 scripts/watch_upstream.py --offline-only", workflow)
+
     def test_governance_policy_defines_status_vocabularies_and_google_locale_parameters(self):
         zh = (ROOT / "docs/governance/source-and-editorial-policy.zh-CN.md").read_text(encoding="utf-8")
         en = (ROOT / "docs/governance/source-and-editorial-policy.en-US.md").read_text(encoding="utf-8")

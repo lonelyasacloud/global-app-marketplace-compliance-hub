@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: 2026-08-26
 regions: [global]
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `2026-08-26` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16302250?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/16302250?hl=zh-Hans)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **生效日：** `2026-08-26` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16302250?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/16302250?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** Google Play 自 **2026-08-26** 起将年龄限制、Child Safety Standards 和 Families 政策扩展到匿名聊天/随机聊天应用。该日期已经生效。适用范围要按 Google 对不同应用类别的判定方式分别核对：匿名/随机聊天看核心功能；Social/Dating 则按 Play Console 中申报的类别判断。商店类别和应用体验仍须如实匹配，年龄门槛或“仅限成人”声明本身不会豁免儿童安全标准。
@@ -567,12 +568,14 @@ FTC 六步指南的五个可见 HTTP 正文目标均已点击或由已审计规�
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.age-restricted-child-safety`，核对日 2026-10-24），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照的 `effective_date` 是 2026-08-26。源文件写明该日期已经生效，是政策更新生效日，不代表某个应用已经通过审核。2026-10-22 同时重开了英文年龄限制政策和简体中文 `hl=zh-Hans` 页面。Google 提示中文页可能使用 AI 翻译且可能不准确，实质判断以英文措辞为准。Families 数据实践页于 2026-10-24 以英文和 `zh-Hans` 打开，同样带有 AI 翻译提示。`zh-Hans` Data safety 目录请求返回 Cache miss；该访问限制不表示政策已经变更。COPPA 一般合规日 2026-04-22 和 16 CFR Part 312 的 2025-06-23 生效日在源文件中记为已过。Texas SB 2420 的 2026-01-01 生效日及源文件摘要的诉讼状态是 regulatory 说明，不是 Play 政策。Age Signals 的“未来生效日”是重大变更通知的 Console 字段，不是 Play 政策预告。所链接的前台服务预览是未导入本仓库的另一快照专题，不是儿童安全的生效日。本页的年龄限制、Child Safety Standards 和 Families 规则是 `normative`。COPPA、GDPR、DSA 和州法段落是 regulatory，不替代这些 Play 规则。Age Signals API 与 AdMob 配置步骤是 implementation note。
+> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.age-restricted-child-safety`，核对日 2026-10-24），不是官方页面的逐字文本。英文官方来源是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照的 `effective_date` 是 2026-08-26。源文件写明该日期已经生效，是政策更新生效日，不代表某个应用已经通过审核。2026-10-22 同时重开了英文年龄限制政策和简体中文 `hl=zh-Hans` 页面。Google 提示中文页可能使用 AI 翻译且可能不准确，实质判断以英文措辞为准。Families 数据实践页于 2026-10-24 以英文和 `zh-Hans` 打开，同样带有 AI 翻译提示。`zh-Hans` Data safety 目录请求返回 Cache miss；该访问限制不表示政策已经变更。COPPA 一般合规日 2026-04-22 和 16 CFR Part 312 的 2025-06-23 生效日在源文件中记为已过。Texas SB 2420 的 2026-01-01 生效日及源文件摘要的诉讼状态是 regulatory 说明，不是 Play 政策。Age Signals 的“未来生效日”是重大变更通知的 Console 字段，不是 Play 政策预告。所链接的前台服务预览是未导入本仓库的另一快照专题，不是儿童安全的生效日。本页的年龄限制、Child Safety Standards 和 Families 规则是 `normative`。COPPA、GDPR、DSA 和州法段落是 regulatory，不替代这些 Play 规则。Age Signals API 与 AdMob 配置步骤是 implementation note。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.age-restricted-child-safety
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

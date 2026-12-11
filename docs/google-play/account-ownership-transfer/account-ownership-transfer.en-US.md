@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: official feature required from 2026-05-27, which has passed; announcement 30-day wording kept separate; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `official feature required from 2026-05-27, which has passed; announcement 30-day wording kept separate; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10788890?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-06` · **Effective:** `official feature required from 2026-05-27, which has passed; announcement 30-day wording kept separate; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/10788890?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 24, 2026.** This page summarizes the policy boundary and current public workflow for changing account ownership. It is a standalone navigation topic within [Play Console Requirements](../play-console-requirements/play-console-requirements.en-US.md), based on the English official text; the Simplified Chinese Help route was inaccessible in this review. It is not an application form and cannot verify eligibility, verification progress, or an individual case in the signed-in Play Console.
@@ -89,7 +90,7 @@ The ownership article's ten generic sidebar entries are tracked separately from 
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.account-ownership-transfer`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-24. Both language files cite English `hl=en` Help URLs. The snapshot says the Simplified Chinese Help route was inaccessible. The Chinese hub text is an editorial paraphrase. That access failure is not a policy change. The policy was announced on 2026-04-15. The official blog says ownership changes must use the official feature starting 2026-05-27. That date has passed. The announcement’s “at least 30 days” wording and the blog’s feature-switch date stay separate. The announcement’s original target `answer/16911971` redirects to Play Console Requirements. It is not a separate policy. No 2027-01-27 date is recorded. This page is an operational ownership workflow. It does not replace single-app transfer. A monetizing Personal account that cannot use this flow is directed to app transfer instead. Signed-in eligibility cannot be verified from the public Help page.
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.account-ownership-transfer`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-24. Both language files cite English `hl=en` Help URLs. The snapshot says the Simplified Chinese Help route was inaccessible. The Chinese hub text is an editorial paraphrase. That access failure is not a policy change. The policy was announced on 2026-04-15. The official blog says ownership changes must use the official feature starting 2026-05-27. That date has passed. The announcement’s “at least 30 days” wording and the blog’s feature-switch date stay separate. The announcement’s original target `answer/16911971` redirects to Play Console Requirements. It is not a separate policy. No 2027-01-27 date is recorded. This page is an operational ownership workflow. It does not replace single-app transfer. A monetizing Personal account that cannot use this flow is directed to app transfer instead. Signed-in eligibility cannot be verified from the public Help page.
 
 **Additional snapshot & sub-source metadata:**
 
@@ -102,6 +103,8 @@ The ownership article's ten generic sidebar entries are tracked separately from 
 - `source_url_app_transfer`: [https://support.google.com/googleplay/android-developer/answer/6230247?hl=en](https://support.google.com/googleplay/android-developer/answer/6230247?hl=en)
 - `source_url_policy_blog`: [https://android-developers.googleblog.com/2026/04/giving-users-clearer-choice-and-everyone-a-safer-more-trusted-app-ecosystem.html](https://android-developers.googleblog.com/2026/04/giving-users-clearer-choice-and-everyone-a-safer-more-trusted-app-ecosystem.html)
 - `source_url_transfer_form`: [https://support.google.com/googleplay/android-developer/contact/general_contact](https://support.google.com/googleplay/android-developer/contact/general_contact)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

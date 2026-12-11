@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: current Play versionCode ceiling 2100000000; AAB dates August 2021 and June 2023 are historical format requirements; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `current Play versionCode ceiling 2100000000; AAB dates August 2021 and June 2023 are historical format requirements; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/17367361?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **生效日：** `current Play versionCode ceiling 2100000000; AAB dates August 2021 and June 2023 are historical format requirements; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/17367361?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 ## 范围和证据
@@ -143,12 +144,14 @@ Filters 页面正文有 24 个可见链接引用；相同 `<uses-sdk>` 的不同
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.version-codes-and-apk-distribution`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-24。两种语言文件引用的版本号文章都是英文 `hl=en`。快照没有记录已核对的中文官方版本号页，也没有记录该主文章 `hl=zh-CN` 抓取失败。中文是编辑改写。Android NDK 精确工具页和版本号图示返回缓存未命中，Android compatibility 返回 Internal Error。这些失败不是政策变更。Play 上限 2,100,000,000 是现行上传限制。2021 年 8 月和 2023 年 6 月是已经过去的 App Bundle 格式日期。没有 2027-01-27。版本号上限来自 Play Help。多 APK、Manifest、筛选和 App Bundle 是实现说明，不证明审核已通过。证据等级：Play Help 为 Operational；Android 发布机制为实现说明。
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.version-codes-and-apk-distribution`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-24。两种语言文件引用的版本号文章都是英文 `hl=en`。快照没有记录已核对的中文官方版本号页，也没有记录该主文章 `hl=zh-CN` 抓取失败。中文是编辑改写。Android NDK 精确工具页和版本号图示返回缓存未命中，Android compatibility 返回 Internal Error。这些失败不是政策变更。Play 上限 2,100,000,000 是现行上传限制。2021 年 8 月和 2023 年 6 月是已经过去的 App Bundle 格式日期。没有 2027-01-27。版本号上限来自 Play Help。多 APK、Manifest、筛选和 App Bundle 是实现说明，不证明审核已通过。证据等级：Play Help 为 Operational；Android 发布机制为实现说明。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.version-codes-and-apk-distribution
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

@@ -5,12 +5,13 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27
 regions: [global]
 topics: [country-requirements, distribution, age-signals, licensing, regional-compliance]
 source_url: https://support.google.com/googleplay/android-developer/answer/6223646?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-CN)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-23` · **下次复核：** `2027-03-06` · **生效日：** `Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** Google Play 的[特定国家/地区帮助页](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en)明确说明，页面不是发布应用所需法律要求的完整清单，也不能单独用来判断法律或 Play 政策合规。以下是该页当前列出的重点市场快照；国家规则、Console 表单、许可证、费率、年龄工具和执法状态均可能变化。
@@ -82,7 +83,7 @@ Google Play Age Signals API 的 [Overview](https://developer.android.com/google/
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.country-specific-distribution`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-23。英文来源地址是 `hl=en`。中文来源地址是 `hl=zh-CN`。快照没有记录该 `hl=zh-CN` Play 帮助路由抓取失败，也没有记录中英文逐行对照。本仓库中文正文是快照的编辑改写。该差距不是政策变更。Play 帮助页写明它不是法律要求的完整清单。所链接的印度《Promotion and Regulation of Online Gaming Act, 2025》正文 §1(3) 写明，法律自中央政府另行公告的日期起施行。本页记录的是 Play 帮助页表述，不把该帮助页当作法律已经施行的证明。韩国 MOGEF 返回缓存未命中，KCC 请求超时，GRAC 指引页被拦截，日本 CAA 链接无法打开，越南 ABEI 主站返回内部错误。这些外部站点限制不是 Play 政策变更。本页没有记录 2027-01-27。本页是 operational 的 Play 帮助，加上 regulatory 引用。某一市场的一行不是全球 Play 许可，也不是完整的当地法律意见。Age Signals 材料是 implementation note。**
+> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.country-specific-distribution`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-23。英文来源地址是 `hl=en`。中文来源地址是 `hl=zh-CN`。快照没有记录该 `hl=zh-CN` Play 帮助路由抓取失败，也没有记录中英文逐行对照。本仓库中文正文是快照的编辑改写。该差距不是政策变更。Play 帮助页写明它不是法律要求的完整清单。所链接的印度《Promotion and Regulation of Online Gaming Act, 2025》正文 §1(3) 写明，法律自中央政府另行公告的日期起施行。本页记录的是 Play 帮助页表述，不把该帮助页当作法律已经施行的证明。韩国 MOGEF 返回缓存未命中，KCC 请求超时，GRAC 指引页被拦截，日本 CAA 链接无法打开，越南 ABEI 主站返回内部错误。这些外部站点限制不是 Play 政策变更。本页没有记录 2027-01-27。本页是 operational 的 Play 帮助，加上 regulatory 引用。某一市场的一行不是全球 Play 许可，也不是完整的当地法律意见。Age Signals 材料是 implementation note。**
 
 **附加快照与子链接元数据：**
 
@@ -95,6 +96,8 @@ Google Play Age Signals API 的 [Overview](https://developer.android.com/google/
 - `source_url_korea_grac`: [https://www.grac.or.kr/english/](https://www.grac.or.kr/english/)
 - `source_url_india_online_gaming_act`: [https://www.meity.gov.in/static/uploads/2025/10/8a7f103cefc68ed8aaa2ebc9a2ed7c13.pdf](https://www.meity.gov.in/static/uploads/2025/10/8a7f103cefc68ed8aaa2ebc9a2ed7c13.pdf)
 - `source_url_vietnam_game_licensing`: [https://giayphep.abei.gov.vn/](https://giayphep.abei.gov.vn/)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-23`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

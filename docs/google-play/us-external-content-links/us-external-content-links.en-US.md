@@ -5,12 +5,13 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: ECL terms effective 2025-12-09; other qualifying transactions from 2026-10-01; successful-download reporting deadline 2026-12-01 kept separate from 2027-01-27
 regions: [US]
 topics: [us, external-content-links, billing, transaction-reporting, service-fees]
 source_url: https://support.google.com/googleplay/android-developer/answer/16470497?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/16470497?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/16470497?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `ECL terms effective 2025-12-09; other qualifying transactions from 2026-10-01; successful-download reporting deadline 2026-12-01 kept separate from 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16470497?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16470497?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-03-06` · **Effective:** `ECL terms effective 2025-12-09; other qualifying transactions from 2026-10-01; successful-download reporting deadline 2026-12-01 kept separate from 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16470497?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16470497?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** This page separates the US External Content Links (ECL) program terms from Android/Play Billing implementation guidance. ECL is an optional program for eligible, approved Play apps serving users in the US and its territories. It allows links to off-app digital-content purchases or app downloads not managed by Google Play; it is not a worldwide permission for off-Play links and does not replace regional program eligibility elsewhere.
@@ -173,7 +174,7 @@ Official sources: [US ECL program terms](https://support.google.com/googleplay/a
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.us-external-content-links`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-22. The Chinese source file records `hl=zh-CN` as `source_url` and also records the English URL. The English file records both. The Chinese closing line cites the English ECL page as the official source and calls the Chinese text a structured summary. The snapshot does not record a line-by-line check of the `hl=zh-CN` page and does not record a failed fetch of that route. The ECL Developer Terms took effect on 2025-12-09. The English version controls, and translations are for reference only. Reporting and fees for qualifying transactions other than successful downloads began 2026-10-01. The deadline to report successful app-download events and pay the related fees is 2026-12-01. That download-reporting extension does not defer the 2026-10-01 start for other qualifying transactions. Neither date is a 2027-01-27 preview. No 2027-01-27 date is recorded. The March 4, 2026 settlement request does not, on this snapshot, replace current program terms. This page is operational program guidance. Android billing APIs are implementation notes. US ECL, US alternative billing, and EEA External Offers stay separate. The captured fee table did not reliably align three column headings with two extracted percentages, so this page does not infer which percentage belongs to which column.**
+> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.us-external-content-links`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-22. The Chinese source file records `hl=zh-CN` as `source_url` and also records the English URL. The English file records both. The Chinese closing line cites the English ECL page as the official source and calls the Chinese text a structured summary. The snapshot does not record a line-by-line check of the `hl=zh-CN` page and does not record a failed fetch of that route. The ECL Developer Terms took effect on 2025-12-09. The English version controls, and translations are for reference only. Reporting and fees for qualifying transactions other than successful downloads began 2026-10-01. The deadline to report successful app-download events and pay the related fees is 2026-12-01. That download-reporting extension does not defer the 2026-10-01 start for other qualifying transactions. Neither date is a 2027-01-27 preview. No 2027-01-27 date is recorded. The March 4, 2026 settlement request does not, on this snapshot, replace current program terms. This page is operational program guidance. Android billing APIs are implementation notes. US ECL, US alternative billing, and EEA External Offers stay separate. The captured fee table did not reliably align three column headings with two extracted percentages, so this page does not infer which percentage belongs to which column.**
 
 **Additional snapshot & sub-source metadata:**
 
@@ -190,6 +191,8 @@ Official sources: [US ECL program terms](https://support.google.com/googleplay/a
 - `source_url_external_links_form`: [https://support.google.com/googleplay/android-developer/contact/external_content_links](https://support.google.com/googleplay/android-developer/contact/external_content_links)
 - `source_url_program_terms`: [https://support.google.com/googleplay/android-developer/answer/16471405](https://support.google.com/googleplay/android-developer/answer/16471405)
 - `source_url_external_offers_eea`: [https://support.google.com/googleplay/android-developer/answer/14372887?hl=en](https://support.google.com/googleplay/android-developer/answer/14372887?hl=en)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

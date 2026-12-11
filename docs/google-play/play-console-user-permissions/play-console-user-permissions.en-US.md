@@ -5,12 +5,13 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: current-as-reviewed on 2026-10-22; no 2027-01-27
 regions: [global]
 topics: [play-console, users, permissions, account-access, audit]
 source_url: https://support.google.com/googleplay/android-developer/answer/9844686?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/9844686?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9844686?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `current-as-reviewed on 2026-10-22; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9844686?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9844686?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-03-06` · **Effective:** `current-as-reviewed on 2026-10-22; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9844686?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9844686?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed: October 22, 2026.** The full English [Add developer account users and manage permissions](https://support.google.com/googleplay/android-developer/answer/9844686?hl=en) Help article was opened and summarized. The Simplified Chinese URL could not be accessed in this review, so the Chinese page is a bilingual paraphrase of the English source, not a claim of line-by-line translation parity. This is an operational Play Console access guide, not a standalone Developer Program Policy or proof of any account's live grants.
@@ -135,12 +136,14 @@ The current English permissions article, its parseable body links, and the 15-it
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.console-user-permissions`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-22. The English Help article was opened. The `hl=zh-CN` URL could not be accessed, so the Chinese hub text is an editorial paraphrase and is not a line-by-line check of a Chinese official page. That access failure is not a policy change. The source records `effective_date: current-as-reviewed`. No 2027-01-27 date is recorded. An organization-verification PDF is offered in Simplified Chinese, English, Japanese, Korean, and Brazilian Portuguese. The snapshot opened the entry and did not reproduce the PDF’s internal steps. The developer-account settings directory page fetch failed. This page is operational Console access guidance. It is not a Developer Program Policy and it does not prove an account’s live grants. Play app permissions declarations remain a separate topic.
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.console-user-permissions`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-22. The English Help article was opened. The `hl=zh-CN` URL could not be accessed, so the Chinese hub text is an editorial paraphrase and is not a line-by-line check of a Chinese official page. That access failure is not a policy change. The source records `effective_date: current-as-reviewed`. No 2027-01-27 date is recorded. An organization-verification PDF is offered in Simplified Chinese, English, Japanese, Korean, and Brazilian Portuguese. The snapshot opened the entry and did not reproduce the PDF’s internal steps. The developer-account settings directory page fetch failed. This page is operational Console access guidance. It is not a Developer Program Policy and it does not prove an account’s live grants. Play app permissions declarations remain a separate topic.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.console-user-permissions
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-10
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-10
 effective_date: current-policy
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-10` · **下次复核：** `2027-03-10` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/17006354?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-10` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-03-10` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/17006354?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 ## 政策范围
@@ -111,12 +112,14 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.deceptive-behavior`，核对日 2026-10-22），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照记录的是 2026-10-22 核对的现行英文帮助页。它没有记录已核对的中文官方欺骗性行为页面。本中文页是快照对该英文文章的编辑改写，不是 Google 已发布的中文页面文本。源文件所引 2025-04-10 公告写明，其对操纵媒体的澄清不是新的或更新的政策。所链接的 2026 年 4 月权限预告把联系人与位置变更排在 2027-01-27；该预告不是现行欺骗性行为文本，两类日期保持分开。本政策是 `normative`。虚假陈述、用户数据、敏感权限、设备滥用和目标 API 仍是独立专题。
+> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.deceptive-behavior`，核对日 2026-10-22），不是官方页面的逐字文本。英文官方来源是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照记录的是 2026-10-22 核对的现行英文帮助页。它没有记录已核对的中文官方欺骗性行为页面。本中文页是快照对该英文文章的编辑改写，不是 Google 已发布的中文页面文本。源文件所引 2025-04-10 公告写明，其对操纵媒体的澄清不是新的或更新的政策。所链接的 2026 年 4 月权限预告把联系人与位置变更排在 2027-01-27；该预告不是现行欺骗性行为文本，两类日期保持分开。本政策是 `normative`。虚假陈述、用户数据、敏感权限、设备滥用和目标 API 仍是独立专题。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.deceptive-behavior
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

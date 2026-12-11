@@ -5,6 +5,7 @@ language: en-US
 authority: historical
 status: current
 kb_checked_at: 2026-10-23
+snapshot_checked_at: 2026-10-23
 review_due: 2027-01-23
 effective_date: campaign table dates are historical start dates, not current universal deadlines; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `historical` (Historical archive) · **Status:** `current` · **Checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `campaign table dates are historical start dates, not current universal deadlines; no 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/privacy-and-security/googleplay-asi)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `historical` (Historical archive) · **Status:** `current` · **Hub updated:** `2026-10-23` · **Snapshot checked:** `2026-10-23` · **Review due:** `2027-01-23` · **Effective:** `campaign table dates are historical start dates, not current universal deadlines; no 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/privacy-and-security/googleplay-asi)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 ## Scope and how to interpret dates
@@ -109,12 +110,14 @@ The remediation pages that opened also link to Android APIs/guides, Play Console
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-app-security-improvement-campaigns`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Of 35 distinct campaign support targets, 21 bodies were opened, 12 were partial official-index reads, and 2 remained unread: SQL Injection and the Vungle SDK page. SQL Injection stayed unread in English, Simplified Chinese, and Spanish. Vungle stopped on a Google verification page. No vulnerability or fix is inferred for unread pages. Campaign table dates are historical start dates, not current universal deadlines. No 2027-01-27 date is recorded. The program can still notify developers, and an account-specific Console deadline controls that app. Evidence level: Historical for campaign floors; Operational for the current notification program.
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.android-app-security-improvement-campaigns`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Of 35 distinct campaign support targets, 21 bodies were opened, 12 were partial official-index reads, and 2 remained unread: SQL Injection and the Vungle SDK page. SQL Injection stayed unread in English, Simplified Chinese, and Spanish. Vungle stopped on a Google verification page. No vulnerability or fix is inferred for unread pages. Campaign table dates are historical start dates, not current universal deadlines. No 2027-01-27 date is recorded. The program can still notify developers, and an account-specific Console deadline controls that app. Evidence level: Historical for campaign floors; Operational for the current notification program.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.android-app-security-improvement-campaigns
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-23`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

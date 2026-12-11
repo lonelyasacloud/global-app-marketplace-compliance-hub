@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: Android 17 platform preview and feedback path; not a Play permission rule; the 2027-01-27 contacts and location preview stays on the contacts topic
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `Android 17 platform preview and feedback path; not a Play permission rule; the 2027-01-27 contacts and location preview stays on the contacts topic` · **官方入口：** [主来源](https://android-developers.googleblog.com/2026/03/location-privacy.html)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-23` · **下次复核：** `2027-03-06` · **生效日：** `Android 17 platform preview and feedback path; not a Play permission rule; the 2027-01-27 contacts and location preview stays on the contacts topic` · **官方入口：** [主来源](https://android-developers.googleblog.com/2026/03/location-privacy.html)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** 本页追踪 2026-04-15 Play 公告引用的 Android 17 位置隐私博客，再到博客正文中的官方反馈入口。这里记录的是 Android 平台实现和 Beta 测试流程；它不新增 Google Play 权限资格、声明或审核规则。Play 义务仍以[联系人与前台位置政策专题](../contacts-location-permissions/contacts-location-permissions.zh-CN.md)和当前 Play Console 为准。
@@ -76,7 +77,7 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`reference.android17-beta-feedback`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-23。两种语言文件使用不带语言参数的 Android 和博客地址。快照没有记录已核对的中文官方反馈页，也没有记录该主页面 `hl=zh-CN` 抓取失败。中文是编辑改写。2026-04-15 Play 公告和公告资源索引未导入本仓库。反馈页有 4 个链接返回 Internal Error 且没有暴露 URL，没有据此推断目标。本页是 Android 17 平台实现和 Beta 反馈路径，不新增 Play 权限资格、声明或申诉渠道。2027-01-27 的联系人与前台位置预告留在联系人专题。版本说明上的 Beta 日期是平台预览日期，不是该项 Play 预告。证据等级：位置变更为实现说明；反馈流程为 Operational。
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`reference.android17-beta-feedback`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-23。两种语言文件使用不带语言参数的 Android 和博客地址。快照没有记录已核对的中文官方反馈页，也没有记录该主页面 `hl=zh-CN` 抓取失败。中文是编辑改写。2026-04-15 Play 公告和公告资源索引未导入本仓库。反馈页有 4 个链接返回 Internal Error 且没有暴露 URL，没有据此推断目标。本页是 Android 17 平台实现和 Beta 反馈路径，不新增 Play 权限资格、声明或申诉渠道。2027-01-27 的联系人与前台位置预告留在联系人专题。版本说明上的 Beta 日期是平台预览日期，不是该项 Play 预告。证据等级：位置变更为实现说明；反馈流程为 Operational。
 
 **附加快照与子链接元数据：**
 
@@ -89,6 +90,8 @@ owner: platform-google
 - `source_url_issue_tracker_subscribe`: [https://developers.google.com/issue-tracker/guides/subscribe](https://developers.google.com/issue-tracker/guides/subscribe)
 - `source_url_issue_tracker_edit`: [https://developers.google.com/issue-tracker/guides/edit-issue-ui](https://developers.google.com/issue-tracker/guides/edit-issue-ui)
 - `source_url_android_security_updates`: [https://source.android.com/docs/security/overview/updates-resources](https://source.android.com/docs/security/overview/updates-resources)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-23`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

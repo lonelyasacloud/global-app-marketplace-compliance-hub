@@ -5,6 +5,7 @@ language: zh-CN
 authority: historical
 status: current
 kb_checked_at: 2026-12-10
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-10
 effective_date: historical notices 2016-03 through 2026-12-09; upcoming deadlines include 2027-01-27, 2027-02-15, 2027-04-14, and 2027-08-25
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `historical`（历史归档记录） · **状态：** `current` · **核查日：** `2026-12-10` · **下次复核：** `2027-03-10` · **生效日：** `historical notices 2016-03 through 2026-12-09; upcoming deadlines include 2027-01-27, 2027-02-15, 2027-04-14, and 2027-08-25` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `historical`（历史归档记录） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-10` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-10` · **生效日：** `historical notices 2016-03 through 2026-12-09; upcoming deadlines include 2027-01-27, 2027-02-15, 2027-04-14, and 2027-08-25` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **公告目录复核日期：2026-12-10**
@@ -149,12 +150,14 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 9）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.policy-announcements`，目录于 2026-10-24 复核）的改写公告汇编，不是官方公告的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–8 或本批八个专题的相对链接改为本仓库文件。Help 公告目录在 `hl=en` 复核，列出 1–58 项。公告 52 的英文路由仍返回 HTTP 429，其官方 `zh-Hans` 正文可读。快照没有记录公告 52 的完整 `hl=zh-CN` 正文，也没有记录每条公告中文路由的逐行对照。中文汇编是编辑改写。这些公告是历史材料。期限快照里于 2027-01-27 生效的四行是尚未生效的预告，不是现行规则。证据等级：公告为 Historical。期限行是指向现行期限页的 Operational 指针，不是第二份政策。
+> **导入说明（Google batch 9）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.policy-announcements`，目录于 2026-10-24 复核）的改写公告汇编，不是官方公告的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录导入快照的核对日；`kb_checked_at` 表示仓库更新 / Hub updated。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–8 或本批八个专题的相对链接改为本仓库文件。Help 公告目录在 `hl=en` 复核，列出 1–58 项。公告 52 的英文路由仍返回 HTTP 429，其官方 `zh-Hans` 正文可读。快照没有记录公告 52 的完整 `hl=zh-CN` 正文，也没有记录每条公告中文路由的逐行对照。中文汇编是编辑改写。这些公告是历史材料。期限快照里于 2027-01-27 生效的四行是尚未生效的预告，不是现行规则。证据等级：公告为 Historical。期限行是指向现行期限页的 Operational 指针，不是第二份政策。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.policy-announcements
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

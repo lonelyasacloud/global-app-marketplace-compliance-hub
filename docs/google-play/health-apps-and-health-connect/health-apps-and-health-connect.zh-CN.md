@@ -5,12 +5,13 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: current-policy; consolidated policy 2026-09-30 already current; Medical Records Play policy still being developed
 regions: [global]
 topics: [health, medical, health-connect, medical-device, research, sensitive-data]
 source_url: https://support.google.com/googleplay/android-developer/answer/16679511?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/16679511?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/16679511?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `current-policy; consolidated policy 2026-09-30 already current; Medical Records Play policy still being developed` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16679511?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/16679511?hl=zh-CN)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **生效日：** `current-policy; consolidated policy 2026-09-30 already current; Medical Records Play policy still being developed` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16679511?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/16679511?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本页综合 Google Play 的 Health Content and Services 政策、声明表单说明、健康权限 FAQ 与 Android Health Connect 发布指南。按政策结构改写并梳理主要要求，不是官网逐字镜像，也不替代国家/地区医疗器械、隐私或临床研究法规。
@@ -318,7 +319,7 @@ FAQ 的通用侧栏另列 **32 个**政策教育/应用要求入口；它们不�
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.health-apps`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 英文 Health Content and Services 正文已复核。简体中文根路由 `hl=zh-CN` 在快照的浏览器工具中仍不可读。健康应用分类页和 Android Health Permissions FAQ 打开的是英文正文；其中文目标不可用。健康应用声明帮助页的英文和 `hl=zh-Hans` 正文都已打开；中文页提示可能包含不准确的 AI 翻译。若干 Health Connect 界面指南（包括 Matchmaking）打开的是简体中文（`hl=zh-CN`）；快照记录英文 Matchmaking 变体缓存未命中。这些访问限制不是政策变更。本仓库中文正文是快照的编辑改写，除非源文件记录某一中文官方页面确已打开。合并版开发者计划政策的 2026-09-30 已经过去，是未批准物质规则的现行文本。快照没有记录 2027-01-27 的健康政策生效日。Android 医疗记录指南标注更新于 2026-10-19，称相关 API 仍在开发且为实验性，Google Play 对医疗记录访问的政策仍在制定。这项尚未完成的政策不是现行 Play 资格。Android 16 身体传感器迁移是 API 变化，不是新的 Play 生效日。Play 健康政策是 `normative`。Console 声明步骤是操作说明。Health Connect、Matchmaking 和身体传感器迁移是实现说明。本页不是医疗器械、隐私或临床研究方面的法律意见。
+> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.health-apps`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 英文 Health Content and Services 正文已复核。简体中文根路由 `hl=zh-CN` 在快照的浏览器工具中仍不可读。健康应用分类页和 Android Health Permissions FAQ 打开的是英文正文；其中文目标不可用。健康应用声明帮助页的英文和 `hl=zh-Hans` 正文都已打开；中文页提示可能包含不准确的 AI 翻译。若干 Health Connect 界面指南（包括 Matchmaking）打开的是简体中文（`hl=zh-CN`）；快照记录英文 Matchmaking 变体缓存未命中。这些访问限制不是政策变更。本仓库中文正文是快照的编辑改写，除非源文件记录某一中文官方页面确已打开。合并版开发者计划政策的 2026-09-30 已经过去，是未批准物质规则的现行文本。快照没有记录 2027-01-27 的健康政策生效日。Android 医疗记录指南标注更新于 2026-10-19，称相关 API 仍在开发且为实验性，Google Play 对医疗记录访问的政策仍在制定。这项尚未完成的政策不是现行 Play 资格。Android 16 身体传感器迁移是 API 变化，不是新的 Play 生效日。Play 健康政策是 `normative`。Console 声明步骤是操作说明。Health Connect、Matchmaking 和身体传感器迁移是实现说明。本页不是医疗器械、隐私或临床研究方面的法律意见。
 
 **附加快照与子链接元数据：**
 
@@ -326,6 +327,8 @@ FAQ 的通用侧栏另列 **32 个**政策教育/应用要求入口；它们不�
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `source_url_declaration`: [https://support.google.com/googleplay/android-developer/answer/14738291?hl=en](https://support.google.com/googleplay/android-developer/answer/14738291?hl=en)
 - `source_url_declaration_zh`: [https://support.google.com/googleplay/android-developer/answer/14738291?hl=zh-Hans](https://support.google.com/googleplay/android-developer/answer/14738291?hl=zh-Hans)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

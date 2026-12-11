@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: creative and review guidance; built-in captions planned for the end of 2026; manage-guide display was US-only on the review date; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `creative and review guidance; built-in captions planned for the end of 2026; manage-guide display was US-only on the review date; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/18611720?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-06` · **Effective:** `creative and review guidance; built-in captions planned for the end of 2026; manage-guide display was US-only on the review date; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/18611720?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 ## Scope and availability
@@ -96,13 +97,15 @@ This topic summarizes the English Help body, visible technical table, creative r
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.google-play-shorts`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-24. The English article was reopened from the unnumbered link on the Target API Help page. The `?hl=zh-CN` variant was inaccessible, so the Chinese hub text is an editorial paraphrase of the English body. That access failure is not a policy change. The safe-zones document and the third-party pitch presentation returned cache misses on 2026-10-23. Their contents are unknown. Built-in captions are described as planned for the end of 2026. That plan is not 2027-01-27. The separate manage guide, read 2026-10-23, said access was limited to selected partners and display was US-only. A 30–90 second story mention does not override the 60-second upload cap. This is operational creative and review guidance. It does not replace the Developer Program Policy, store-listing rules, or content ratings, and it is not a Target API requirement. Evidence level: Operational.
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.google-play-shorts`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-24. The English article was reopened from the unnumbered link on the Target API Help page. The `?hl=zh-CN` variant was inaccessible, so the Chinese hub text is an editorial paraphrase of the English body. That access failure is not a policy change. The safe-zones document and the third-party pitch presentation returned cache misses on 2026-10-23. Their contents are unknown. Built-in captions are described as planned for the end of 2026. That plan is not 2027-01-27. The separate manage guide, read 2026-10-23, said access was limited to selected partners and display was US-only. A 30–90 second story mention does not override the 60-second upload cap. This is operational creative and review guidance. It does not replace the Developer Program Policy, store-listing rules, or content ratings, and it is not a Target API requirement. Evidence level: Operational.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.google-play-shorts
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `source_url_2`: [https://support.google.com/googleplay/android-developer/answer/17165227?hl=en](https://support.google.com/googleplay/android-developer/answer/17165227?hl=en)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

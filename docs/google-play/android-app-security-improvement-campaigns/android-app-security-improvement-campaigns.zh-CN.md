@@ -5,6 +5,7 @@ language: zh-CN
 authority: historical
 status: current
 kb_checked_at: 2026-10-23
+snapshot_checked_at: 2026-10-23
 review_due: 2027-01-23
 effective_date: campaign table dates are historical start dates, not current universal deadlines; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `historical`（历史归档记录） · **状态：** `current` · **核查日：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `campaign table dates are historical start dates, not current universal deadlines; no 2027-01-27` · **官方入口：** [主来源](https://developer.android.com/privacy-and-security/googleplay-asi)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `historical`（历史归档记录） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-10-23` · **快照核对 / Snapshot checked：** `2026-10-23` · **下次复核：** `2027-01-23` · **生效日：** `campaign table dates are historical start dates, not current universal deadlines; no 2027-01-27` · **官方入口：** [主来源](https://developer.android.com/privacy-and-security/googleplay-asi)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 ## 适用范围与期限判断
@@ -109,12 +110,14 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-app-security-improvement-campaigns`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-23。35 个不同的活动支持目标中，21 个正文已打开，12 个只读到官方索引片段，2 个仍未读：SQL Injection 和 Vungle SDK。SQL Injection 的英文、简体中文和西班牙语直开都未取回正文。Vungle 停在 Google 验证页。未读页面不推断漏洞或修复。活动表日期是历史启动日，不是当前统一截止日。没有 2027-01-27。该计划仍可能通知开发者；某个应用的期限以该账号的 Console 告警为准。证据等级：活动门槛为 Historical；现行通知计划为 Operational。
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-app-security-improvement-campaigns`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-23。35 个不同的活动支持目标中，21 个正文已打开，12 个只读到官方索引片段，2 个仍未读：SQL Injection 和 Vungle SDK。SQL Injection 的英文、简体中文和西班牙语直开都未取回正文。Vungle 停在 Google 验证页。未读页面不推断漏洞或修复。活动表日期是历史启动日，不是当前统一截止日。没有 2027-01-27。该计划仍可能通知开发者；某个应用的期限以该账号的 Console 告警为准。证据等级：活动门槛为 Historical；现行通知计划为 Operational。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.android-app-security-improvement-campaigns
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-23`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

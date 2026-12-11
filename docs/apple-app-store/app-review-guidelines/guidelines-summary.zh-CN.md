@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-11-10
 review_due: 2027-02-09
 regions: [global]
 topics: [review, safety, privacy, payments, metadata, ugc, kids]
@@ -22,8 +23,8 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/app-store/review/guidelines/)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-11-10` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/app-store/review/guidelines/)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 ## 来源与证据等级
@@ -37,7 +38,7 @@ owner: platform-apple
 | [2026-10-16 指南更新公告](https://developer.apple.com/news/?id=92th7e5i) | 变更说明 | 2026-10-16 |
 | [非自愿亲密影像与 bait-and-switch 执行说明](https://developer.apple.com/news/?id=vvzx6cul) | 同期执行公告 | 2026-10-16 |
 
-知识库核查日 `kb_checked_at` 使用快照核对日 **2026-11-09**（包日期 2026-11-10）。本次导入没有重新打开实时页面，不把该日期写成新的在线复核。
+快照核对日 `snapshot_checked_at` **2026-11-09**（包日期 2026-11-10）。本次导入没有重新打开实时页面，不把该日期写成新的在线复核。
 
 ## 中英文官方页差异
 
@@ -173,6 +174,8 @@ owner: platform-apple
 
 - `snapshot_package`: 2026-11-10
 - `editorial_note`: English App Review Guidelines page updated 2026-10-16; Simplified Chinese official page in the snapshot shows 2026-06-08. Chinese wording for newer English rules is an editorial translation, not Apple's published Chinese text. Snapshot checked 2026-11-09; package dated 2026-11-10. Guideline-page comparison inside the snapshot is dated 2026-10-21. This import did not re-check live pages.
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-11-10`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

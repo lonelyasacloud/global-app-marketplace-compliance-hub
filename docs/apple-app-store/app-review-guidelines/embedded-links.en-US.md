@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: partial
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-11-10
 review_due: 2027-02-09
 regions: [global]
 topics: [review, sources, guidelines]
@@ -22,8 +23,8 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Checked:** `2026-12-06` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `partial` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-11-10` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 ## What this page is
@@ -32,7 +33,7 @@ This page is an operational link catalog, not a review rule. It lists direct lin
 
 English URLs are the canonical references. A Simplified Chinese page is listed when this crawl confirmed it. A listed resource does not mean the feature applies to every app or storefront.
 
-The catalog’s own crawl date is **2026-10-21**. `kb_checked_at` is the snapshot package check on **2026-11-09** (package dated 2026-11-10). This import did not re-crawl the links.
+The catalog’s own crawl date is **2026-10-21**. `snapshot_checked_at` records the imported snapshot review date; `kb_checked_at` is the repository update / Hub updated date, not a full live reread. This import did not re-crawl the links.
 
 Source pages:
 
@@ -173,6 +174,8 @@ The snapshot package did not contain full standalone pages for these payment, pr
 
 - `snapshot_package`: 2026-11-10
 - `editorial_note`: Operational link catalog, not a policy rule. The catalog crawl inside the snapshot is dated 2026-10-21. kb_checked_at is the package check 2026-11-09. This import did not re-crawl the links. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08. Some form URLs did not resolve, and some design links returned a crawler 404. The supplied /cn/ license URL rendered English on 2026-11-09; that later fact is noted below and does not rewrite the 2026-10-21 catalog row.
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-11-10`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

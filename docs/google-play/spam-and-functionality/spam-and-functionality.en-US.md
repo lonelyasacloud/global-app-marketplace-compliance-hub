@@ -5,6 +5,7 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: current-policy
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9899034?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9899034?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** The Play Center groups Spam and Functionality, Content, and User Experience together, but they have separate Help articles. This topic summarizes both: apps must not fill Google Play with spam or repetitive low-value experiences, and must provide stable functionality and meaningful content.
@@ -90,12 +91,14 @@ This is a bilingual paraphrased summary, not a full-text mirror. Illustrations, 
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.spam-and-functionality`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The Spam, Functionality, and Help-topic URLs recorded in the snapshot are English. The snapshot does not record a checked Chinese official Spam or Functionality page. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded. The “1 / 2” numbering locates the current Help article. It does not mean other policies use the same permanent global scheme. The pre-release test list is operational advice for the stability requirement, not an exhaustive test list printed on the policy page. The Play Academy course is training and does not replace the policy text. Spam and Functionality are two separate `normative` Help articles. Check them apart from MUwS, malware, deceptive behavior, and ad fraud.
+> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.spam-and-functionality`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The Spam, Functionality, and Help-topic URLs recorded in the snapshot are English. The snapshot does not record a checked Chinese official Spam or Functionality page. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded. The “1 / 2” numbering locates the current Help article. It does not mean other policies use the same permanent global scheme. The pre-release test list is operational advice for the stability requirement, not an exhaustive test list printed on the policy page. The Play Academy course is training and does not replace the policy text. Spam and Functionality are two separate `normative` Help articles. Check them apart from MUwS, malware, deceptive behavior, and ad fraud.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.spam-and-functionality
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

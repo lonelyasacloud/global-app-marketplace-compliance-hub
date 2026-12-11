@@ -5,11 +5,12 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 regions: [global]
 topics: [background-location, location-permission, disclosure, permissions-declaration, foreground-service]
 source_url: https://support.google.com/googleplay/android-developer/answer/9799150?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/9799150?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9799150?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9799150?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9799150?hl=zh-CN)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-23` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9799150?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9799150?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** Google Play 把设备位置视为个人和敏感数据。后台位置只适用于对用户有明显价值、且与应用核心功能直接相关的场景；需要在 Play Console 完成权限申报并通过审核。Android 系统运行时授权与 Play 审核是两层要求，拿到系统授权不代表通过 Play 政策审核。
@@ -192,12 +193,14 @@ Android 17/API 37 的前台精确位置最小范围要求另见联系人与前�
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.background-location`，核对日 2026-10-23），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照记录现行英文正文已经打开。它没有把这篇主帮助页记为 `hl=zh-CN` 抓取失败，也没有记录中英文内容滞后。本中文页是快照中的结构化改写。后代路由上的抓取错误，包括一条旧 User Data URL，是正文里记录的访问限制，不是政策变更。Play 将地理围栏移出获批前台服务用例的日期是 2027-01-27，正文单独标注，不并入当前后台位置规则。本页 Play 位置规则的证据等级是 `normative`。Android 位置、前台服务和闹钟材料是 implementation note，不能单独证明 Play 分发资格。系统权限授权不等于 Play 政策批准。
+> **导入说明（Google batch 2）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.background-location`，核对日 2026-10-23），不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1 或本批七个专题的相对链接已改到本仓库路径。快照记录现行英文正文已经打开。它没有把这篇主帮助页记为 `hl=zh-CN` 抓取失败，也没有记录中英文内容滞后。本中文页是快照中的结构化改写。后代路由上的抓取错误，包括一条旧 User Data URL，是正文里记录的访问限制，不是政策变更。Play 将地理围栏移出获批前台服务用例的日期是 2027-01-27，正文单独标注，不并入当前后台位置规则。本页 Play 位置规则的证据等级是 `normative`。Android 位置、前台服务和闹钟材料是 implementation note，不能单独证明 Play 分发资格。系统权限授权不等于 Play 政策批准。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.background-location
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-23`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

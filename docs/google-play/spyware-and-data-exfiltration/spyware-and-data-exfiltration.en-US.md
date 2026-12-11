@@ -5,6 +5,7 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: current-policy
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/14745000?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/14745000?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** Google Play's Spyware explainer defines the central risk as apps, code, or behavior collecting, stealing, exfiltrating, or sharing user/device data unrelated to policy-compliant functionality, or spying without adequate user notice and consent. User consent does not automatically legitimize harmful or unrelated data processing. This topic covers the Spyware branch, not the complete Malware taxonomy.
@@ -80,12 +81,14 @@ The selected Spyware explainer's body and direct policy/training destinations ar
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.spyware-and-data-exfiltration`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The Chinese source file’s Spyware explainer URL is `hl=zh-CN`. The link-audit table records the English explainer as opened in full. The snapshot does not record a failed `hl=zh-CN` fetch of that primary article, and it does not record a line-by-line check of a Chinese official page against English. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded. The Play Academy MUwS course page is dated 2020-07-08, and its video has no readable transcript. Training material does not replace current policy. The data limits on the Spyware explainer are `normative`, and this page is not the full Malware taxonomy. The prominent-disclosure article is operational guidance; a privacy policy alone does not replace an in-app disclosure. The narrow monitoring-app exception is not permission to track a spouse or another adult.
+> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.spyware-and-data-exfiltration`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The Chinese source file’s Spyware explainer URL is `hl=zh-CN`. The link-audit table records the English explainer as opened in full. The snapshot does not record a failed `hl=zh-CN` fetch of that primary article, and it does not record a line-by-line check of a Chinese official page against English. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded. The Play Academy MUwS course page is dated 2020-07-08, and its video has no readable transcript. Training material does not replace current policy. The data limits on the Spyware explainer are `normative`, and this page is not the full Malware taxonomy. The prominent-disclosure article is operational guidance; a privacy policy alone does not replace an in-app disclosure. The narrow monitoring-app exception is not permission to track a spouse or another adult.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.spyware-and-data-exfiltration
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

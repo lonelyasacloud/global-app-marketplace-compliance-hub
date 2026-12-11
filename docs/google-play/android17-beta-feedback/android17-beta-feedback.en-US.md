@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: Android 17 platform preview and feedback path; not a Play permission rule; the 2027-01-27 contacts and location preview stays on the contacts topic
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `Android 17 platform preview and feedback path; not a Play permission rule; the 2027-01-27 contacts and location preview stays on the contacts topic` · **Official source:** [Primary Source](https://android-developers.googleblog.com/2026/03/location-privacy.html)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-23` · **Review due:** `2027-03-06` · **Effective:** `Android 17 platform preview and feedback path; not a Play permission rule; the 2027-01-27 contacts and location preview stays on the contacts topic` · **Official source:** [Primary Source](https://android-developers.googleblog.com/2026/03/location-privacy.html)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed: 2026-10-23.** This page follows the Android 17 location privacy blog cited by the April 15, 2026 Play announcement, then the blog's official feedback link. It covers Android platform implementation and beta testing; it adds no Google Play permission eligibility, declaration, or review rule. Play obligations remain governed by the [Contacts and foreground-location policy topic](../contacts-location-permissions/contacts-location-permissions.en-US.md) and the current Play Console.
@@ -76,7 +77,7 @@ This branch includes the blog, Feedback page, six readable direct targets, and t
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`reference.android17-beta-feedback`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Both language files use unlocalized Android and blog URLs. The snapshot does not record a checked Chinese official feedback page or a failed `hl=zh-CN` fetch of this primary page. The Chinese hub text is an editorial paraphrase. The April 15, 2026 Play announcement and the announcement-resource index are not imported in this repository. Four feedback-page links returned Internal Error and exposed no URL. No destination was inferred. This page is Android 17 platform implementation and a beta feedback path. It adds no Play permission eligibility, declaration, or appeal route. The 2027-01-27 contacts and foreground-location preview stays on the contacts topic. Beta dates on the release notes are platform preview dates, not that Play preview. Evidence level: Implementation note for the location changes; Operational for the feedback workflow.
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`reference.android17-beta-feedback`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Both language files use unlocalized Android and blog URLs. The snapshot does not record a checked Chinese official feedback page or a failed `hl=zh-CN` fetch of this primary page. The Chinese hub text is an editorial paraphrase. The April 15, 2026 Play announcement and the announcement-resource index are not imported in this repository. Four feedback-page links returned Internal Error and exposed no URL. No destination was inferred. This page is Android 17 platform implementation and a beta feedback path. It adds no Play permission eligibility, declaration, or appeal route. The 2027-01-27 contacts and foreground-location preview stays on the contacts topic. Beta dates on the release notes are platform preview dates, not that Play preview. Evidence level: Implementation note for the location changes; Operational for the feedback workflow.
 
 **Additional snapshot & sub-source metadata:**
 
@@ -89,6 +90,8 @@ This branch includes the blog, Feedback page, six readable direct targets, and t
 - `source_url_issue_tracker_subscribe`: [https://developers.google.com/issue-tracker/guides/subscribe](https://developers.google.com/issue-tracker/guides/subscribe)
 - `source_url_issue_tracker_edit`: [https://developers.google.com/issue-tracker/guides/edit-issue-ui](https://developers.google.com/issue-tracker/guides/edit-issue-ui)
 - `source_url_android_security_updates`: [https://source.android.com/docs/security/overview/updates-resources](https://source.android.com/docs/security/overview/updates-resources)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-23`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

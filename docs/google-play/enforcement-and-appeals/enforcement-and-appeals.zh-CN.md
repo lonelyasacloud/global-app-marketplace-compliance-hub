@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 regions: [global]
 topics: [enforcement, appeals, account-termination, dormant-account, eea, mediation, policy-status]
@@ -22,8 +23,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9899234?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-23` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9899234?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** 本专题解释 Google Play 对应用/账号的主要处置类型、申诉和外围流程。具体案件以开发者账号收到的邮件、Play Console 当前状态与相关合同/政策为准。
@@ -134,12 +135,14 @@ CEDR 的调解协议要求双方预先签署，规定调解员角色、保密、
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.enforcement-and-appeals`，核对日 2026-10-23），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照 YAML 的 `reviewed_on` 是 2026-10-23。两种语言的开篇都写核对日 2026-10-22，部分所链英文帮助正文于 2026-10-23 重开。这些快照日期不是政策变更。快照记录已打开英文帮助正文，没有记录执行类文章的已核对中文官方页面。本中文页是快照的编辑改写。CEDR 材料通常为英文。本页没有记录未来生效的 Play 政策日期。申诉步骤、Policy status 和 EEA 调解方案是 `operational`。它们不替代开发者分发协议或开发者计划政策；后两者仍是执行权限的 normative 来源，并保留在各自页面。
+> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.enforcement-and-appeals`，核对日 2026-10-23），不是官方页面的逐字文本。英文官方来源是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照 YAML 的 `reviewed_on` 是 2026-10-23。两种语言的开篇都写核对日 2026-10-22，部分所链英文帮助正文于 2026-10-23 重开。这些快照日期不是政策变更。快照记录已打开英文帮助正文，没有记录执行类文章的已核对中文官方页面。本中文页是快照的编辑改写。CEDR 材料通常为英文。本页没有记录未来生效的 Play 政策日期。申诉步骤、Policy status 和 EEA 调解方案是 `operational`。它们不替代开发者分发协议或开发者计划政策；后两者仍是执行权限的 normative 来源，并保留在各自页面。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.enforcement-and-appeals
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-23`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->
