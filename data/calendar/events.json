@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-09",
+  "snapshot_date": "2026-12-16",
   "timezone": "Asia/Shanghai",
   "events": [
     {
@@ -12,7 +12,9 @@
       "category": "tax-billing",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["US-CA"],
+      "regions": [
+        "US-CA"
+      ],
       "title_zh": "Apple 加州 SaaS 与四类软件税务属性开始适用",
       "title_en": "Apple California SaaS and Four Software Tax Categories Take Effect",
       "applies_to_zh": "在美国加利福尼亚州销售的 App 与 App 内购买项目，尤其是 SaaS、软件、培训、约会和提升服务类别",
@@ -41,7 +43,11 @@
       "category": "tax-billing",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["KR", "TR", "ZA"],
+      "regions": [
+        "KR",
+        "TR",
+        "ZA"
+      ],
       "title_zh": "Google Play 韩国、土耳其与南非扩展计费选择上线",
       "title_en": "Google Play Expanded Billing Choice Rolls Out in South Korea, Turkey, and South Africa",
       "applies_to_zh": "在韩国、土耳其或南非分发且符合资格的应用",
@@ -50,7 +56,13 @@
       "action_en": "Verify eligibility, external-link or alternative-billing APIs, reporting, and payment data flows; optional participation does not remove disclosure duties.",
       "channel_note_zh": "Google Play 国家/地区分发与计费帮助页",
       "channel_note_en": "Google Play country-specific distribution and billing Help page",
-      "official_sources": [{"label_zh": "国家/地区分发要求", "label_en": "Country-specific distribution requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "国家/地区分发要求",
+          "label_en": "Country-specific distribution requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/country-specific-distribution/country-specific-distribution",
       "checked_at": "2026-12-09",
       "history": []
@@ -64,7 +76,11 @@
       "category": "tax-billing",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["KR", "TR", "ZA"],
+      "regions": [
+        "KR",
+        "TR",
+        "ZA"
+      ],
       "title_zh": "Google Play 韩国、土耳其与南非新服务费模型上线",
       "title_en": "Google Play New Service-Fee Model Rolls Out in South Korea, Turkey, and South Africa",
       "applies_to_zh": "在韩国、土耳其或南非销售数字商品的开发者",
@@ -73,7 +89,13 @@
       "action_en": "Verify new-install versus existing-install fee tiers, SKU mapping, settlement, and tax reconciliation.",
       "channel_note_zh": "Google Play 国家/地区分发与计费帮助页",
       "channel_note_en": "Google Play country-specific distribution and billing Help page",
-      "official_sources": [{"label_zh": "国家/地区分发要求", "label_en": "Country-specific distribution requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "国家/地区分发要求",
+          "label_en": "Country-specific distribution requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/payments/payments-and-subscriptions",
       "checked_at": "2026-12-09",
       "history": []
@@ -87,7 +109,11 @@
       "category": "tax-billing",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["KR", "TR", "ZA"],
+      "regions": [
+        "KR",
+        "TR",
+        "ZA"
+      ],
       "title_zh": "Google Play 韩国、土耳其与南非 Apps Experience / Games Level Up 开放",
       "title_en": "Google Play Apps Experience / Games Level Up Availability in South Korea, Turkey, and South Africa",
       "applies_to_zh": "评估韩国、土耳其或南非市场项目资格的应用与游戏",
@@ -96,7 +122,13 @@
       "action_en": "Assess enrollment criteria, engineering integration, settlement, and support impact for this optional program.",
       "channel_note_zh": "Google Play 国家/地区分发与计费帮助页",
       "channel_note_en": "Google Play country-specific distribution and billing Help page",
-      "official_sources": [{"label_zh": "国家/地区分发要求", "label_en": "Country-specific distribution requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "国家/地区分发要求",
+          "label_en": "Country-specific distribution requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/apps-experience-and-level-up/apps-experience-and-level-up",
       "checked_at": "2026-12-09",
       "history": []
@@ -110,7 +142,10 @@
       "category": "questionnaire-declaration",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global", "BR"],
+      "regions": [
+        "global",
+        "BR"
+      ],
       "title_zh": "Apple 年龄分级新问卷补填截止（共享位置、约会与恋爱关系）",
       "title_en": "Apple Age-Rating Questionnaire Update Deadline (Shared Location and Dating & Relationships)",
       "applies_to_zh": "App Store 全部在架与待更新 App，尤其是社交、位置共享、约会和浪漫 AI 伴侣产品",
@@ -140,7 +175,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play READ_CALL_LOG 账号验证限制生效",
       "title_en": "Google Play READ_CALL_LOG Account-Verification Restriction Takes Effect",
       "applies_to_zh": "使用 READ_CALL_LOG 且以电话号码验证账号的应用",
@@ -149,7 +186,13 @@
       "action_en": "Migrate phone-number verification to Digital Credentials or SMS Retriever and retain Console, fallback, and permission evidence.",
       "channel_note_zh": "Google Play 权限要求表",
       "channel_note_en": "Google Play permissions requirements table",
-      "official_sources": [{"label_zh": "权限要求表", "label_en": "Permissions requirements table", "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "权限要求表",
+          "label_en": "Permissions requirements table",
+          "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/sms-call-log/sms-call-log",
       "checked_at": "2026-12-09",
       "history": []
@@ -163,7 +206,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play READ_CONTACTS 基线合规要求生效",
       "title_en": "Google Play READ_CONTACTS Baseline Compliance Takes Effect",
       "applies_to_zh": "targetSdk 37+ 且确需广泛读取联系人的应用",
@@ -172,7 +217,13 @@
       "action_en": "Evaluate Contact Picker first, complete the Console declaration, and record any 30-day extension or enterprise/private-app exception.",
       "channel_note_zh": "Google Play 联系人权限帮助页",
       "channel_note_en": "Google Play contacts-permissions Help page",
-      "official_sources": [{"label_zh": "联系人权限要求", "label_en": "Contacts permissions requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "联系人权限要求",
+          "label_en": "Contacts permissions requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/contacts-location-permissions/contacts-location-permissions",
       "checked_at": "2026-12-09",
       "history": []
@@ -186,7 +237,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play 地理围栏前台服务政策生效",
       "title_en": "Google Play Geofencing Foreground-Service Policy Takes Effect",
       "applies_to_zh": "使用地理围栏与前台服务组合的应用",
@@ -195,7 +248,13 @@
       "action_en": "Migrate to the Geofencing API and audit foreground-service types, runtime permissions, and declarations.",
       "channel_note_zh": "Google Play 权限要求表",
       "channel_note_en": "Google Play permissions requirements table",
-      "official_sources": [{"label_zh": "权限要求表", "label_en": "Permissions requirements table", "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "权限要求表",
+          "label_en": "Permissions requirements table",
+          "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/foreground-services-and-geofencing/foreground-services-and-geofencing",
       "checked_at": "2026-12-09",
       "history": []
@@ -209,7 +268,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play ACCESS_FINE_LOCATION 声明与基线合规生效",
       "title_en": "Google Play ACCESS_FINE_LOCATION Declaration Baseline Takes Effect",
       "applies_to_zh": "申请精确位置权限的适用应用；API 37+ 的 Location Button 义务另行核对",
@@ -218,7 +279,13 @@
       "action_en": "Complete the fine-location declaration, technical justification, and 60-day extension assessment; review background location separately.",
       "channel_note_zh": "Google Play 联系人与位置权限帮助页",
       "channel_note_en": "Google Play contacts and location permissions Help page",
-      "official_sources": [{"label_zh": "位置权限要求", "label_en": "Location permissions requirements", "url": "https://support.google.com/googleplay/android-developer/answer/17033915?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "位置权限要求",
+          "label_en": "Location permissions requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/17033915?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/contacts-location-permissions/contacts-location-permissions",
       "checked_at": "2026-12-09",
       "history": []
@@ -232,7 +299,9 @@
       "category": "tax-billing",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play 订阅优惠资格政策生效",
       "title_en": "Google Play Eligibility-Based Subscriptions Policy Takes Effect",
       "applies_to_zh": "提供按资格发放订阅优惠或差异化价格的应用",
@@ -241,7 +310,13 @@
       "action_en": "Disclose offer eligibility, verification, and post-ineligibility pricing; retain server and Play Console reconciliation evidence.",
       "channel_note_zh": "Google Play 权限要求表",
       "channel_note_en": "Google Play permissions requirements table",
-      "official_sources": [{"label_zh": "权限要求表", "label_en": "Permissions requirements table", "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "权限要求表",
+          "label_en": "Permissions requirements table",
+          "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/payments/payments-and-subscriptions",
       "checked_at": "2026-12-09",
       "history": []
@@ -255,7 +330,9 @@
       "category": "questionnaire-declaration",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["CN"],
+      "regions": [
+        "CN"
+      ],
       "title_zh": "Apple 中国大陆现有 App 合规信息完成并验证截止",
       "title_en": "Apple China Mainland Existing-App Compliance Information Verification Deadline",
       "applies_to_zh": "在中国大陆 App Store 上架的现有 App；新 App 自 2026-11-16 起已按新流程即时适用",
@@ -285,7 +362,9 @@
       "category": "questionnaire-declaration",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play Trader / Non-trader 身份声明截止",
       "title_en": "Google Play Trader / Non-trader Status Declaration Deadline",
       "applies_to_zh": "所有活跃 Google Play 开发者账号",
@@ -314,7 +393,9 @@
       "category": "questionnaire-declaration",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play Trader 公开联系信息展示节点",
       "title_en": "Google Play Trader Public Contact-Information Display Milestone",
       "applies_to_zh": "已声明为 Trader 且在 Google Play 分发的开发者账号",
@@ -343,7 +424,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Apple 旧版 Sub-CA Developer ID 证书到期",
       "title_en": "Apple Legacy Sub-CA Developer ID Certificates Expire",
       "applies_to_zh": "在 App Store 之外为 macOS 应用签名并公证的团队",
@@ -352,7 +435,13 @@
       "action_en": "Migrate macOS outside-App-Store signing certificates and verify updates, signing, and notarization.",
       "channel_note_zh": "Apple Developer 证书帮助页",
       "channel_note_en": "Apple Developer certificates Help page",
-      "official_sources": [{"label_zh": "替换 Developer ID 证书", "label_en": "Replace Developer ID certificates", "url": "https://developer.apple.com/help/account/certificates/replace-developer-id-certificates"}],
+      "official_sources": [
+        {
+          "label_zh": "替换 Developer ID 证书",
+          "label_en": "Replace Developer ID certificates",
+          "url": "https://developer.apple.com/help/account/certificates/replace-developer-id-certificates"
+        }
+      ],
       "kb_topic_stem": "docs/apple-app-store/developer-program/license-agreement",
       "checked_at": "2026-12-09",
       "history": []
@@ -366,7 +455,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play 16 KB 内存页兼容性发布拦截",
       "title_en": "Google Play 16 KB Memory-Page Compatibility Release Block",
       "applies_to_zh": "在 64 位设备上发布、target API 35+ 且包含原生库的应用更新",
@@ -375,7 +466,13 @@
       "action_en": "Audit native .so alignment, test Android 15+ 16 KB images, and retain Bundle evidence.",
       "channel_note_zh": "Android Developers 页大小指南",
       "channel_note_en": "Android Developers page-size guidance",
-      "official_sources": [{"label_zh": "页大小", "label_en": "Page sizes", "url": "https://developer.android.com/guide/practices/page-sizes"}],
+      "official_sources": [
+        {
+          "label_zh": "页大小",
+          "label_en": "Page sizes",
+          "url": "https://developer.android.com/guide/practices/page-sizes"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/target-api/target-api-level",
       "checked_at": "2026-12-09",
       "history": []
@@ -389,7 +486,9 @@
       "category": "questionnaire-declaration",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Android Developer Verification 分发渠道准备节点",
       "title_en": "Android Developer Verification Distributor Readiness Target",
       "applies_to_zh": "参与 Android Developer Verification 的分发渠道与发布团队",
@@ -398,7 +497,13 @@
       "action_en": "Prepare package-name and production APK signing-certificate SHA-256 verification; treat this as distributor readiness, not a universal device cutoff.",
       "channel_note_zh": "Android Developer Verification 分发者资源",
       "channel_note_en": "Android Developer Verification distributor resources",
-      "official_sources": [{"label_zh": "分发者资源", "label_en": "Distributor resources", "url": "https://developer.android.com/developer-verification/guides/distributor-resources"}],
+      "official_sources": [
+        {
+          "label_zh": "分发者资源",
+          "label_en": "Distributor resources",
+          "url": "https://developer.android.com/developer-verification/guides/distributor-resources"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/android-developer-verification/android-developer-verification",
       "checked_at": "2026-12-09",
       "history": []
@@ -412,7 +517,10 @@
       "category": "questionnaire-declaration",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["EEA", "GB"],
+      "regions": [
+        "EEA",
+        "GB"
+      ],
       "title_zh": "Google Play EEA / UK 在线市场模式开始",
       "title_en": "Google Play EEA / UK Online-Marketplace Mode Begins",
       "applies_to_zh": "向 EEA 或英国用户分发的 Google Play Trader 应用",
@@ -421,7 +529,13 @@
       "action_en": "Verify legal entity, contact disclosures, Terms of Service, user notices, and regional distribution scope.",
       "channel_note_zh": "Google Play Trader 身份声明帮助页",
       "channel_note_en": "Google Play Trader status declaration Help page",
-      "official_sources": [{"label_zh": "Trader 身份声明", "label_en": "Trader status declaration", "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "Trader 身份声明",
+          "label_en": "Trader status declaration",
+          "url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/trader-status-declaration/trader-status-declaration",
       "checked_at": "2026-12-09",
       "history": []
@@ -435,7 +549,9 @@
       "category": "tax-billing",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["JP"],
+      "regions": [
+        "JP"
+      ],
       "title_zh": "Google Play 日本外部支付迁移至 Billing Choice 截止",
       "title_en": "Google Play Japan External-Payments to Billing Choice Migration Deadline",
       "applies_to_zh": "在日本使用旧外部支付方案的 Google Play 应用",
@@ -444,7 +560,13 @@
       "action_en": "Migrate to Billing Choice and update APIs, reporting, disclosures, and settlement; the legacy program closed to new apps on 2026-09-30.",
       "channel_note_zh": "Google Play 日本计费帮助页",
       "channel_note_en": "Google Play Japan billing Help page",
-      "official_sources": [{"label_zh": "日本替代计费", "label_en": "Japan alternative billing", "url": "https://support.google.com/googleplay/android-developer/answer/16787536?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "日本替代计费",
+          "label_en": "Japan alternative billing",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16787536?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/regions/japan/app-marketplace-release",
       "checked_at": "2026-12-09",
       "history": []
@@ -458,7 +580,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play AppFunctions API 政策生效",
       "title_en": "Google Play AppFunctions API Policy Takes Effect",
       "applies_to_zh": "暴露 AppFunctions、供 AI agent 调用的 Android 应用",
@@ -467,7 +591,13 @@
       "action_en": "Audit cross-app actions, privilege escalation, deceptive behavior, and security boundaries; retain API and review evidence.",
       "channel_note_zh": "Google Play 官方要求表",
       "channel_note_en": "Google Play official requirements table",
-      "official_sources": [{"label_zh": "政策要求表", "label_en": "Policy requirements table", "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "政策要求表",
+          "label_en": "Policy requirements table",
+          "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/ai-generated-content/ai-generated-content",
       "checked_at": "2026-12-09",
       "history": []
@@ -481,7 +611,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play Local Network 权限政策生效",
       "title_en": "Google Play Local Network Permission Policy Takes Effect",
       "applies_to_zh": "targetSdk 37+ 且请求 ACCESS_LOCAL_NETWORK 的应用",
@@ -490,7 +622,13 @@
       "action_en": "Justify core necessity, assess system device-picker substitutes, submit the Console declaration, and record any 30-day extension.",
       "channel_note_zh": "Google Play 联系人与位置权限帮助页",
       "channel_note_en": "Google Play contacts and location permissions Help page",
-      "official_sources": [{"label_zh": "权限要求", "label_en": "Permissions requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "权限要求",
+          "label_en": "Permissions requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/sensitive-permissions/sensitive-permissions",
       "checked_at": "2026-12-09",
       "history": []
@@ -504,7 +642,9 @@
       "category": "tax-billing",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play 其余市场扩展计费选择上线",
       "title_en": "Google Play Expanded Billing Choice Rolls Out to Remaining Markets",
       "applies_to_zh": "在尚未覆盖市场分发且符合资格的应用",
@@ -513,7 +653,13 @@
       "action_en": "Verify market eligibility, APIs, reporting, disclosures, and payment data flows.",
       "channel_note_zh": "Google Play 国家/地区分发与计费帮助页",
       "channel_note_en": "Google Play country-specific distribution and billing Help page",
-      "official_sources": [{"label_zh": "国家/地区分发要求", "label_en": "Country-specific distribution requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "国家/地区分发要求",
+          "label_en": "Country-specific distribution requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/country-specific-distribution/country-specific-distribution",
       "checked_at": "2026-12-09",
       "history": []
@@ -527,7 +673,9 @@
       "category": "tax-billing",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play 其余市场新服务费模型上线",
       "title_en": "Google Play New Service-Fee Model Rolls Out to Remaining Markets",
       "applies_to_zh": "在其余市场销售数字商品的开发者",
@@ -536,7 +684,13 @@
       "action_en": "Verify new-install and existing-install fee tiers, SKU mapping, settlement, and tax reconciliation.",
       "channel_note_zh": "Google Play 国家/地区分发与计费帮助页",
       "channel_note_en": "Google Play country-specific distribution and billing Help page",
-      "official_sources": [{"label_zh": "国家/地区分发要求", "label_en": "Country-specific distribution requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "国家/地区分发要求",
+          "label_en": "Country-specific distribution requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/payments/payments-and-subscriptions",
       "checked_at": "2026-12-09",
       "history": []
@@ -550,7 +704,9 @@
       "category": "tax-billing",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play 其余市场 Apps Experience / Games Level Up 上线",
       "title_en": "Google Play Apps Experience / Games Level Up Rolls Out to Remaining Markets",
       "applies_to_zh": "评估其余市场项目资格的应用与游戏",
@@ -559,7 +715,13 @@
       "action_en": "Assess optional-program eligibility, engineering integration, settlement, and support impact.",
       "channel_note_zh": "Google Play 国家/地区分发与计费帮助页",
       "channel_note_en": "Google Play country-specific distribution and billing Help page",
-      "official_sources": [{"label_zh": "国家/地区分发要求", "label_en": "Country-specific distribution requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "国家/地区分发要求",
+          "label_en": "Country-specific distribution requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16954621?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/apps-experience-and-level-up/apps-experience-and-level-up",
       "checked_at": "2026-12-09",
       "history": []
@@ -573,7 +735,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Apple iOS/iPadOS 27 SDK+（及其他平台 27 SDK+）提交要求",
       "title_en": "Apple iOS/iPadOS 27 SDK+ (and Other Platform 27 SDK+) Submission Requirement",
       "applies_to_zh": "向 App Store Connect 提交 iOS、iPadOS、tvOS、visionOS 或 watchOS 构建的团队",
@@ -602,7 +766,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Apple 最低部署目标提升至 iOS 15+",
       "title_en": "Apple Minimum Deployment Target Moves to iOS 15+",
       "applies_to_zh": "计划在 2027 年 4 月起提交更新的 iOS/iPadOS App",
@@ -631,7 +797,9 @@
       "category": "screenshots-assets",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Apple iPhone Duo 截图要求（2027 年 4 月提交）",
       "title_en": "Apple iPhone Duo Screenshots for April 2027 Submissions",
       "applies_to_zh": "2027 年 4 月起向 App Store Connect 提交的 App 与游戏；截图规格页当前明确 iOS 27.1 SDK 或更高版本触发要求",
@@ -665,7 +833,9 @@
       "category": "technical-sdk",
       "source_tier": "official-blog-preview",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play 普通应用折叠屏自适应质量 Tier 3",
       "title_en": "Google Play General-App Foldable Adaptive Quality Tier 3",
       "applies_to_zh": "普通 Android 应用的新应用与更新提交，尤其是分发到折叠屏设备的应用",
@@ -695,7 +865,9 @@
       "category": "screenshots-assets",
       "source_tier": "official-blog-preview",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play 普通应用提交 2 张标准手机 + 3 张折叠屏截图",
       "title_en": "Google Play General-App Submission: 2 Standard-Phone + 3 Foldable Screenshots",
       "applies_to_zh": "普通 Android 应用的新应用与更新的商店详情资产",
@@ -725,7 +897,9 @@
       "category": "screenshots-assets",
       "source_tier": "official-blog-preview",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play 游戏需提交 1 张手机 + 至少 3 张折叠屏截图",
       "title_en": "Google Play Games: 1 Phone + At Least 3 Foldable Screenshots",
       "applies_to_zh": "新游戏或更新游戏商店详情、且需要展示主要方向体验的游戏团队",
@@ -755,7 +929,9 @@
       "category": "technical-sdk",
       "source_tier": "official-blog-preview",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play 普通应用 Target API 37（Android 17）",
       "title_en": "Google Play General-App Target API 37 (Android 17)",
       "applies_to_zh": "普通 Android 应用的新应用与更新提交，尤其是受 Android 17 可调整大小与方向限制影响的应用",
@@ -785,7 +961,9 @@
       "category": "technical-sdk",
       "source_tier": "official-blog-preview",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play 游戏大屏与折叠屏 Tier 3（Ready）基线",
       "title_en": "Google Play Games Large-Screen and Foldable Tier 3 (Ready) Baseline",
       "applies_to_zh": "新游戏与更新游戏，尤其是需要达到大屏和折叠屏 Ready 质量基线的团队",
@@ -815,7 +993,9 @@
       "category": "questionnaire-declaration",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play ACCESS_FINE_LOCATION Console 声明开放窗口",
       "title_en": "Google Play ACCESS_FINE_LOCATION Console Declaration Opening Window",
       "applies_to_zh": "申请精确位置权限且受新声明流程影响的应用",
@@ -824,7 +1004,13 @@
       "action_en": "Verify the live Console opening timeline and prepare necessity, product-flow, and least-privilege evidence; no exact day is published.",
       "channel_note_zh": "Google Play 位置权限帮助页（月份窗口）",
       "channel_note_en": "Google Play location-permissions Help page (month window)",
-      "official_sources": [{"label_zh": "位置权限要求", "label_en": "Location permissions requirements", "url": "https://support.google.com/googleplay/android-developer/answer/17033915?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "位置权限要求",
+          "label_en": "Location permissions requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/17033915?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/contacts-location-permissions/contacts-location-permissions",
       "checked_at": "2026-12-09",
       "history": []
@@ -838,7 +1024,9 @@
       "category": "questionnaire-declaration",
       "source_tier": "official-blog-preview",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Android Developer Verification 分阶段全球推广开始",
       "title_en": "Android Developer Verification Phased Global Rollout Begins",
       "applies_to_zh": "需要在认证 Android 设备与初始分发渠道保持包名/签名一致的团队",
@@ -847,7 +1035,13 @@
       "action_en": "Verify package names and production APK signing SHA-256, keeping the blog preview separate from formal enforcement timing.",
       "channel_note_zh": "Android Developers 官方博客预告",
       "channel_note_en": "Android Developers official blog preview",
-      "official_sources": [{"label_zh": "Android Developer Verification 2027", "label_en": "Android Developer Verification 2027", "url": "https://developer.android.com/blog/posts/android-developer-verification-2027"}],
+      "official_sources": [
+        {
+          "label_zh": "Android Developer Verification 2027",
+          "label_en": "Android Developer Verification 2027",
+          "url": "https://developer.android.com/blog/posts/android-developer-verification-2027"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/android-developer-verification/android-developer-verification",
       "checked_at": "2026-12-09",
       "history": []
@@ -1008,7 +1202,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play Zero-Tap Sign-In（Restore Credentials）设备迁移",
       "title_en": "Google Play Zero-Tap Sign-In (Restore Credentials) Device Migration",
       "applies_to_zh": "符合资格的登录类应用；游戏、永久私有应用和企业设备管理应用例外",
@@ -1017,7 +1213,13 @@
       "action_en": "Assess Restore Credentials and Block Store migration, recording exemptions and early requests for regulated apps.",
       "channel_note_zh": "Google Play 应用质量帮助页",
       "channel_note_en": "Google Play app-quality Help page",
-      "official_sources": [{"label_zh": "应用质量与外形规格", "label_en": "App quality and form-factor guidelines", "url": "https://support.google.com/googleplay/android-developer/answer/17492799?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "应用质量与外形规格",
+          "label_en": "App quality and form-factor guidelines",
+          "url": "https://support.google.com/googleplay/android-developer/answer/17492799?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/app-quality-and-form-factor-guidelines/app-quality-and-form-factor-guidelines",
       "checked_at": "2026-12-09",
       "history": []
@@ -1031,7 +1233,9 @@
       "category": "questionnaire-declaration",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play ACCESS_LOCAL_NETWORK 声明提示窗口",
       "title_en": "Google Play ACCESS_LOCAL_NETWORK Declaration Prompt Window",
       "applies_to_zh": "预计进入 Local Network 声明流程、但尚未到 2027-08-25 执行日的应用",
@@ -1040,7 +1244,13 @@
       "action_en": "Prepare necessity, system-picker alternatives, and Console evidence without inventing an exact day.",
       "channel_note_zh": "Google Play 联系人与位置权限帮助页",
       "channel_note_en": "Google Play contacts and location permissions Help page",
-      "official_sources": [{"label_zh": "权限要求", "label_en": "Permissions requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "权限要求",
+          "label_en": "Permissions requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/sensitive-permissions/sensitive-permissions",
       "checked_at": "2026-12-09",
       "history": []
@@ -1054,7 +1264,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play MANAGE_CONTACTS 合规月份节点",
       "title_en": "Google Play MANAGE_CONTACTS Compliance Month-Level Milestone",
       "applies_to_zh": "使用 ACTION_INSERT/EDIT 联系人写入能力的应用",
@@ -1063,7 +1275,13 @@
       "action_en": "Audit alternatives, core-function necessity, and Console declaration; the Help page gives August plus a 30-day extension, so no exact day is assumed.",
       "channel_note_zh": "Google Play 联系人权限帮助页",
       "channel_note_en": "Google Play contacts-permissions Help page",
-      "official_sources": [{"label_zh": "联系人权限要求", "label_en": "Contacts permissions requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "联系人权限要求",
+          "label_en": "Contacts permissions requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/contacts-location-permissions/contacts-location-permissions",
       "checked_at": "2026-12-09",
       "history": []
@@ -1079,7 +1297,9 @@
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Apple On-Demand Resources 新应用上传限制观察",
       "title_en": "Apple On-Demand Resources Upload Restriction for New Apps",
       "applies_to_zh": "新应用或不再使用 ODR 的现有应用，需评估 Background Assets 迁移",
@@ -1088,7 +1308,13 @@
       "action_en": "Check App Store Connect Release Notes and assess migration to Background Assets; the official timing is only an early-2027 window.",
       "channel_note_zh": "App Store Connect Release Notes（窗口观察）",
       "channel_note_en": "App Store Connect Release Notes (window watch)",
-      "official_sources": [{"label_zh": "App Store Connect 发布说明", "label_en": "App Store Connect release notes", "url": "https://developer.apple.com/help/app-store-connect/release-notes/"}],
+      "official_sources": [
+        {
+          "label_zh": "App Store Connect 发布说明",
+          "label_en": "App Store Connect release notes",
+          "url": "https://developer.apple.com/help/app-store-connect/release-notes/"
+        }
+      ],
       "kb_topic_stem": "docs/apple-app-store/pre-submission/sdk-and-os-requirements",
       "checked_at": "2026-12-09",
       "history": []
@@ -1104,7 +1330,9 @@
       "category": "questionnaire-declaration",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play MANAGE_CONTACTS 声明提示窗口",
       "title_en": "Google Play MANAGE_CONTACTS Declaration Prompt Window",
       "applies_to_zh": "使用联系人写入能力、需准备窄意图与核心必要性说明的应用",
@@ -1113,7 +1341,13 @@
       "action_en": "Prepare the declaration prompt, core-function proof, and alternative-API assessment; the seasonal window stays outside month cells.",
       "channel_note_zh": "Google Play 联系人权限帮助页",
       "channel_note_en": "Google Play contacts-permissions Help page",
-      "official_sources": [{"label_zh": "联系人权限要求", "label_en": "Contacts permissions requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "联系人权限要求",
+          "label_en": "Contacts permissions requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/contacts-location-permissions/contacts-location-permissions",
       "checked_at": "2026-12-09",
       "history": []
@@ -1129,7 +1363,9 @@
       "category": "technical-sdk",
       "source_tier": "official-blog-preview",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play 自适应质量 Tier 2 / Tier 1 分阶段 rollout",
       "title_en": "Google Play Adaptive Quality Higher Tiers 2 / 1 Phased Rollout",
       "applies_to_zh": "希望提前准备更高自适应质量等级的普通应用与游戏团队",
@@ -1138,7 +1374,13 @@
       "action_en": "Monitor the official blog for Tier 2 / Tier 1 criteria; no mandatory date is announced, so no artificial countdown is set.",
       "channel_note_zh": "Android Developers Blog 预告",
       "channel_note_en": "Android Developers Blog preview",
-      "official_sources": [{"label_zh": "Google Play 自适应质量标准", "label_en": "Google Play adaptive quality standards", "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards"}],
+      "official_sources": [
+        {
+          "label_zh": "Google Play 自适应质量标准",
+          "label_en": "Google Play adaptive quality standards",
+          "url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/games-foldables-and-large-screens/games-foldables-and-large-screens",
       "checked_at": "2026-12-09",
       "history": []
@@ -1154,7 +1396,9 @@
       "category": "tax-billing",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["JP"],
+      "regions": [
+        "JP"
+      ],
       "title_zh": "Google Payments Center 日本分期销售法补充实体与法律史声明",
       "title_en": "Google Payments Center Japan Installment Sales Act Supplemental Declaration",
       "applies_to_zh": "收到账号通知或产生首笔日本收入的新卖家",
@@ -1163,7 +1407,13 @@
       "action_en": "On notice or first Japan sale, verify entity information and legal history; keep this distinct from PSA prepaid-coin rules.",
       "channel_note_zh": "Google Payments Center 日本帮助页",
       "channel_note_en": "Google Payments Center Japan Help page",
-      "official_sources": [{"label_zh": "日本分期销售法信息", "label_en": "Japan Installment Sales Act information", "url": "https://support.google.com/paymentscenter/answer/17595997?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "日本分期销售法信息",
+          "label_en": "Japan Installment Sales Act information",
+          "url": "https://support.google.com/paymentscenter/answer/17595997?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/regions/japan/app-marketplace-release",
       "checked_at": "2026-12-09",
       "history": []
@@ -1177,7 +1427,9 @@
       "category": "tax-billing",
       "source_tier": "public-official",
       "status": "recently-passed",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Apple 五个店面的一次性 App 与 IAP 价格自动均衡复盘",
       "title_en": "Apple Five-Storefront One-Time App and IAP Price Equalization Review",
       "applies_to_zh": "在博茨瓦纳、哥伦比亚、埃及、卢旺达或土耳其等店面销售一次性 App 或 IAP 的团队",

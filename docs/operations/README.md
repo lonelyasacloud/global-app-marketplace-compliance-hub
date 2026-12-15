@@ -7,6 +7,7 @@
 | [自动化巡检、双周简报 PR 与群推送闭环](automation/automation-and-webhooks.zh-CN.md) | [Automated Radar, Digest PRs & Webhooks](automation/automation-and-webhooks.en-US.md) | `operational` | `current` | `2026-12-10` |
 | [商店合规日历与关键节点倒计时](deadlines/README.zh-CN.md) | [Store Compliance Calendar & Milestone Countdowns](deadlines/README.en-US.md) | `operational` | `current` | `2026-12-09` |
 | [双周合规动态简报（2026-12-06 期：11 月下旬～12 月初四大双端新规）](digests/2026-12-06-biweekly-digest.zh-CN.md) | [Bi-Weekly Compliance Digest (2026-12-06: Four Key Apple & Google Play Updates)](digests/2026-12-06-biweekly-digest.en-US.md) | `operational` | `current` | `2026-12-06` |
+| [双周合规动态简报（2026-12-15 期）](digests/2026-12-15-biweekly-digest.zh-CN.md) | [Bi-Weekly Compliance Digest (2026-12-15)](digests/2026-12-15-biweekly-digest.en-US.md) | `operational` | `current` | `2026-12-15` |
 | [双周合规动态简报与产研通知中心](digests/README.zh-CN.md) | [Bi-Weekly Compliance Digests & Team Broadcast Hub](digests/README.en-US.md) | `editorial` | `current` | `2026-12-06` |
 | [实战手册（方法论署名样章）](field-playbooks/README.zh-CN.md) | [Field Playbooks (Methodology Samples)](field-playbooks/README.en-US.md) | `editorial` | `current` | `2026-12-09` |
 | [Apple 年龄分级新问卷：共享位置与约会关系实战手册](field-playbooks/apple-age-rating-2027-playbook.zh-CN.md) | [Apple Age-Rating Questionnaire: Shared Location and Dating & Relationships](field-playbooks/apple-age-rating-2027-playbook.en-US.md) | `operational` | `current` | `2026-12-09` |

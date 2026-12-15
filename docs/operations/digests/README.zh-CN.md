@@ -27,6 +27,7 @@ owner: operations
 
 | 期次日期 | 覆盖窗口与核心事项 | 中文简报 | English Digest |
 | --- | --- | --- | --- |
+| **2026-12-15** | 2026-12-06 ～ 2026-12-15：自动汇总 129 个近期核验与未来节点 | [阅读与复制群通知](2026-12-15-biweekly-digest.zh-CN.md) | [English](2026-12-15-biweekly-digest.en-US.md) |
 | **2026-12-06** | 2026-11-17 ～ 2026-12-06：Apple 27 SDK + iOS 15 新门槛、Apple 税务/SaaS 属性与价格更新、Google Play Trader 身份声明（2027-02-01 截止 / 03-01 全球公开联系方式）、Google 游戏折叠屏截图与 Tier 3 预告 | [阅读与复制群通知](2026-12-06-biweekly-digest.zh-CN.md) | [English](2026-12-06-biweekly-digest.en-US.md) |
 
 ## 自动生成下期简报草稿

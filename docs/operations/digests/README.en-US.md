@@ -27,6 +27,7 @@ See [Automated Radar, Digest PRs & Webhooks](../automation/automation-and-webhoo
 
 | Issue Date | Window & Key Updates | English Digest | 中文简报 |
 | --- | --- | --- | --- |
+| **2026-12-15** | 2026-12-06 – 2026-12-15: 129 recently verified and upcoming topics | [Read & Copy Broadcast](2026-12-15-biweekly-digest.en-US.md) | [简体中文](2026-12-15-biweekly-digest.zh-CN.md) |
 | **2026-12-06** | 2026-11-17 – 2026-12-06: Apple April 2027 SDK 27 + iOS 15 gate, Apple Tax/SaaS attributes & storefront price updates, Google Play Trader Status (Feb 1 deadline / Mar 1 global contact display), Google Play Game Foldable Apr/Aug 2027 preview | [Read & Copy Broadcast](2026-12-06-biweekly-digest.en-US.md) | [简体中文](2026-12-06-biweekly-digest.zh-CN.md) |
 
 ## Generate Next Digest Draft Automatically
