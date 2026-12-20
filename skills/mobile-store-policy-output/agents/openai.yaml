@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动应用商店政策结论与 HTML 产出"
+  short_description: "把 Apple App Store 与 Google Play 政策变化整理成可追溯结论与交互式 HTML"
+  default_prompt: "Use $mobile-store-policy-output to turn an Apple App Store or Google Play policy change into a source-backed conclusion, cross-platform impact matrix, and versioned HTML deliverable."
