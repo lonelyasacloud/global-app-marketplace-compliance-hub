@@ -12,12 +12,18 @@ class CrosswalkTest(unittest.TestCase):
     def load(self,doc):
         with tempfile.TemporaryDirectory() as x:
             p=Path(x)/"map.json";p.write_text(json.dumps(doc));return mod.load_dispatch_crosswalk(self.events,p)
-    def test_exact_nine_unique_links(self):
+    def test_exact_twelve_unique_links(self):
         a=self.load(self.doc)
-        self.assertEqual(len(a),9)
-        self.assertEqual(len({r["dispatch_event_id"] for rows in a.values() for r in rows}),6)
+        self.assertEqual(len(a),12)
+        self.assertEqual(len({r["dispatch_event_id"] for rows in a.values() for r in rows}),8)
         self.assertEqual(a,self.load(self.doc))
         self.assertTrue(all(set(row)=={"dispatch_event_id","relation"} for rows in a.values() for row in rows))
+    def test_window_and_precision_contract(self):
+        a=self.load(self.doc)
+        self.assertEqual(a["apple-al-age-assurance-rollout-paused-watch"][0]["relation"],"window_watch")
+        for row_id, relation in [("apple-al-age-assurance-rollout-paused-watch","implementation"),("apple-2027-01-01-ca-age-range-sharing","window_watch")]:
+            d=deepcopy(self.doc);next(r for r in d["links"] if r["hub_event_id"]==row_id)["relation"]=relation
+            with self.assertRaises(ValueError):self.load(d)
     def test_reject_date_source_id_duplicate_extra_field(self):
         for k,v in [("date","2099-01-01"),("official_url","https://evil.invalid"),("hub_event_id","missing"),("dispatch_event_id","../../etc"),("relation","same_case")]:
             d=deepcopy(self.doc);d["links"][0][k]=v

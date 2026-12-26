@@ -1112,8 +1112,10 @@ def load_dispatch_crosswalk(events, path):
         event = by_id[h]
         if any(row[key] != event[key] for key in ("date", "month", "precision")) or row["official_url"] not in {source["url"] for source in event["official_sources"]}:
             raise ValueError("crosswalk date or official-source drift")
-        if row["relation"] not in {"deadline", "implementation", "obligation", "month_preview"}:
+        if row["relation"] not in {"deadline", "implementation", "obligation", "month_preview", "window_watch"}:
             raise ValueError("invalid crosswalk relation")
+        if (row["precision"] == "window") != (row["relation"] == "window_watch") or (row["precision"] == "month") != (row["relation"] == "month_preview"):
+            raise ValueError("crosswalk relation/precision mismatch")
         seen.add((d, h))
         out.setdefault(h, []).append({"dispatch_event_id": d, "relation": row["relation"]})
     return out

@@ -1,8 +1,8 @@
 {
   "schema_version": "lonelycloud-dispatch-hub-crosswalk/v1",
-  "dispatch_revision": "371833a57c8621cb6a5ce7fe6cbf0cc935ee44eb",
-  "hub_revision": "64d8167e1fd7d0bf8620d5772859c3898d6541c6",
-  "reviewed_at": "2026-12-25",
+  "dispatch_revision": "ea88d2910402251b38d7455b25b7dd8dcbbbb857",
+  "hub_revision": "c655b054cb7fdf815d4f0a70d7beb22c1ce170f4",
+  "reviewed_at": "2026-12-26",
   "links": [
     {
       "dispatch_event_id": "apple-shared-location-dating-age-ratings-2026-11-02",
@@ -84,6 +84,33 @@
       "date": null,
       "month": "2027-04",
       "precision": "month"
+    },
+    {
+      "dispatch_event_id": "apple-age-assurance-frameworks-update-2026-12-23",
+      "hub_event_id": "apple-2027-01-01-ca-age-range-sharing",
+      "relation": "implementation",
+      "official_url": "https://developer.apple.com/support/age-assurance/",
+      "date": "2027-01-01",
+      "month": "2027-01",
+      "precision": "day"
+    },
+    {
+      "dispatch_event_id": "apple-age-assurance-frameworks-update-2026-12-23",
+      "hub_event_id": "apple-al-age-assurance-rollout-paused-watch",
+      "relation": "window_watch",
+      "official_url": "https://developer.apple.com/support/age-assurance/",
+      "date": null,
+      "month": null,
+      "precision": "window"
+    },
+    {
+      "dispatch_event_id": "play-oct29-contacts-2026-10-29",
+      "hub_event_id": "gp-2027-08-manage-contacts-month-level",
+      "relation": "implementation",
+      "official_url": "https://support.google.com/googleplay/android-developer/answer/16909972",
+      "date": "2027-08-25",
+      "month": "2027-08",
+      "precision": "day"
     }
   ]
 }
