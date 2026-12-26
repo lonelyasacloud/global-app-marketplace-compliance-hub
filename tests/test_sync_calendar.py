@@ -178,19 +178,19 @@ class SyncCalendarTests(unittest.TestCase):
 
         self.assertEqual(missing, [])
 
-    def test_real_calendar_has_44_pure_store_events_by_precision(self):
+    def test_real_calendar_has_47_pure_store_events_by_precision(self):
         repo_root = Path(__file__).resolve().parents[1]
         payload = json.loads((repo_root / "data/calendar/events.json").read_text(encoding="utf-8"))
         events = payload["events"]
 
-        self.assertEqual(len(events), 44)
+        self.assertEqual(len(events), 47)
         self.assertEqual({event["platform"] for event in events}, {"apple", "google-play"})
-        self.assertEqual(sum(event["precision"] == "day" for event in events), 27)
-        self.assertEqual(sum(event["precision"] == "month" for event in events), 13)
-        self.assertEqual(sum(event["precision"] == "window" for event in events), 4)
+        self.assertEqual(sum(event["precision"] == "day" for event in events), 29)
+        self.assertEqual(sum(event["precision"] == "month" for event in events), 12)
+        self.assertEqual(sum(event["precision"] == "window" for event in events), 6)
         day_events = [event for event in events if event["precision"] == "day"]
         self.assertEqual(sum(event["status"] == "recently-passed" for event in day_events), 1)
-        self.assertEqual(sum(event["status"] == "upcoming" for event in day_events), 26)
+        self.assertEqual(sum(event["status"] == "upcoming" for event in day_events), 28)
         self.assertTrue(all(event["kb_topic_stem"] for event in events))
         self.assertTrue(all(event["date"] is None and event["month"] is None for event in events if event["precision"] == "window"))
 
@@ -200,15 +200,15 @@ class SyncCalendarTests(unittest.TestCase):
 
         self.assertEqual(
             sync_calendar.calendar_counts(payload),
-            {"total": 44, "day": 27, "month": 13, "window": 4, "playbooks": 5},
+            {"total": 47, "day": 29, "month": 12, "window": 6, "playbooks": 5},
         )
 
     def test_check_only_covers_calendar_and_data_readme_count_summaries(self):
         source_root = Path(__file__).resolve().parents[1]
 
         for relative_path, old_count, stale_count in (
-            (Path("calendar/README.md"), "44", "43"),
-            (Path("data/calendar/README.md"), "44", "43"),
+            (Path("calendar/README.md"), "47", "46"),
+            (Path("data/calendar/README.md"), "47", "46"),
         ):
             with self.subTest(relative_path=relative_path):
                 with tempfile.TemporaryDirectory() as temporary_dir:
@@ -238,6 +238,32 @@ class SyncCalendarTests(unittest.TestCase):
                             html_out=repo_root / "calendar" / "index.html",
                             check_only=True,
                         )
+
+    def test_apple_regional_date_and_unannounced_windows_remain_distinct(self):
+        root = Path(__file__).resolve().parents[1]
+        payload = json.loads((root / "data/calendar/events.json").read_text(encoding="utf-8"))
+        events = {e["event_id"]: e for e in payload["events"]}
+        ca = events["apple-2027-01-01-ca-age-range-sharing"]
+        self.assertEqual((ca["precision"],ca["date"],ca["regions"]), ("day","2027-01-01",["US-CA"]))
+        for id in ("apple-al-age-assurance-rollout-paused-watch","apple-id-ae-age-assurance-upcoming-watch"):
+            row = events[id]
+            self.assertEqual((row["precision"],row["date"],row["month"]), ("window",None,None))
+        self.assertEqual(len(events),len(payload["events"]))
+        html = sync_calendar.render_html(payload,root/"docs")
+        self.assertIn('return state.lang === "en-US" ? "Date passed" : "日期已过"',html)
+        markdown = sync_calendar.render_calendar(payload,root/"docs","en-US")
+        self.assertIn("Baseline: "+chr(96)+"2026-12-26"+chr(96),markdown)
+
+    def test_manage_contacts_promotes_original_id_and_keeps_summer_prompt(self):
+        root = Path(__file__).resolve().parents[1]
+        events = json.loads((root / "data/calendar/events.json").read_text(encoding="utf-8"))["events"]
+        rows = [e for e in events if "manage-contacts" in e["event_id"]]
+        self.assertEqual(len(rows),2)
+        dated = next(e for e in rows if e["event_id"] == "gp-2027-08-manage-contacts-month-level")
+        self.assertEqual((dated["precision"],dated["date"]),("day","2027-08-25"))
+        self.assertEqual(dated["history"][-1]["previous_precision"],"month")
+        summer = next(e for e in rows if e["event_id"] == "gp-2027-summer-manage-contacts-declare")
+        self.assertEqual((summer["precision"],summer["date"],summer["month"]),("window",None,None))
 
     def test_google_play_product_requirements_use_the_confirmed_enforcement_day(self):
         repo_root = Path(__file__).resolve().parents[1]
@@ -276,7 +302,7 @@ class SyncCalendarTests(unittest.TestCase):
         )
         self.assertIsNotNone(embedded)
         embedded_payload = json.loads(embedded.group(1))
-        self.assertEqual(len(embedded_payload["events"]), 44)
+        self.assertEqual(len(embedded_payload["events"]), 47)
         self.assertEqual(len(embedded_payload["field_playbooks"]), 5)
         self.assertNotRegex(html, r'<script\b[^>]+src=["\']https?://')
         self.assertNotRegex(html, r'<link\b[^>]+href=["\']https?://')

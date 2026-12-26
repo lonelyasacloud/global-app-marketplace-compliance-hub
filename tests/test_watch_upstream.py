@@ -218,7 +218,7 @@ owner: platform-google
         import json
 
         config = json.loads((repo_root / "data" / "watch" / "sources.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(config["sources"]), 41)
+        self.assertEqual(len(config["sources"]), 44)
         self.assertTrue(
             {
                 "japan",

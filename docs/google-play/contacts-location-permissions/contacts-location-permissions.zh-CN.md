@@ -6,7 +6,7 @@ authority: normative
 status: current
 kb_checked_at: 2026-12-06
 review_due: 2027-03-06
-effective_date: preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS date is 2027 with no exact day
+effective_date: preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS preview 2027-08-25; summer declaration prompt remains a window
 regions: [global]
 topics: [contacts, foreground-location, contact-picker, location-button, read-contacts, manage-contacts]
 source_url: https://support.google.com/googleplay/android-developer/answer/16909972?hl=en
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS date is 2027 with no exact day` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16909972?hl=en)
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS preview 2027-08-25; summer declaration prompt remains a window` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16909972?hl=en)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
@@ -68,6 +68,10 @@ Android 17/API 37 的系统 Picker 让应用先声明需要的数据字段，再
 官方 Contact Picker 指南正文的三处示例链接都指向同一个[固定 GitHub 源码提交](https://github.com/android/snippets/blob/e72c9d1fdc9658b16537b8b137ba517e229b02ab/contacts/src/main/java/com/example/contacts/ContactPickerActivity.kt)。2026-10-23 通过 Android 官方仓库的 GitHub 文件页直接读取该固定 `e72c9d1f…` 提交（288 行、265 行代码）；同日尝试的 raw 镜像仍缓存未命中，但这不再影响固定版本源码的核验。样例显式请求系统 Picker，分别演示邮箱/电话字段单选、最多 5 人的多选，以及只请求电话号码并选择具体号码；用户取消或系统 Picker 不可用时不继续处理，并显示不可用提示。成功结果仅使用本次 Picker 返回的 Session URI，在 `Dispatchers.IO` 上投影 `LOOKUP_KEY`、显示名、MIME 类型和数据列，再按 `LOOKUP_KEY` 合并同一联系人的多行；查询不传自定义 `selection`/`selectionArgs`。源码文件头声明 Apache 2.0。知识库另留有[仓库 `main` 分支同路径文件](https://github.com/android/snippets/blob/main/contacts/src/main/java/com/example/contacts/ContactPickerActivity.kt)作为可变分支的旁证；它不是指南正文的直接链接，也不用于替代固定提交。该代码示例不证明应用的 Manifest、Play Console 声明或 `READ_CONTACTS` 资格。2026-10-22 已通过官方 [ContactsPickerSessionContract API 参考](https://developer.android.com/reference/android/provider/ContactsPickerSessionContract) 及其嵌套 [Session API 参考](https://developer.android.com/reference/android/provider/ContactsPickerSessionContract.Session)复核相关成员；大型 API 页只按本专题相关成员审阅，未穷尽全部常量和通用导航。
 
 **API 符号注意：** Android Developers 指南当前正文将请求字段 extra 写作 `EXTRA_REQUESTED_DATA_FIELDS`，但同页 Kotlin 示例和 API 参考使用 `EXTRA_PICK_CONTACTS_REQUESTED_DATA_FIELDS`。实现应以 API 参考符号为准；这是指南正文与示例/API 名称不一致，需留意后续文档更新。
+
+### 2026-12-26 定向复核：MANAGE_CONTACTS 日期原地更新
+
+[官方截止日期表](https://support.google.com/googleplay/android-developer/table/12921780?hl=en) 与[敏感权限政策预览](https://support.google.com/googleplay/android-developer/answer/16909972) 均明确 **2027-08-25**，是尚未生效的政策节点；预览列 Android 18/API 38+ 应用申报条件。此前博客及帮助页的月份说明保留为历史/较低精度证据。[最小范围帮助页](https://support.google.com/googleplay/android-developer/answer/16935362?hl=en) 仍写 Summer 2027 提示、August 2027 合规和 30 天自动延期。保留 Summer 独立观察项；延期以实际 Console 可用状态和适用性为准，不生成统一延期日。READ_CONTACTS 的 2027-01-27 与该权限分开。
 
 ### 新增：写入联系人与 `MANAGE_CONTACTS`（2026-10-21）
 

@@ -527,6 +527,39 @@
         "google-play.us-external-content-links",
         "regions.us.app-marketplace-release"
       ]
+    },
+    {
+      "id": "apple.age-assurance-support",
+      "platform": "apple",
+      "kind": "html_fingerprint",
+      "title": "Apple Regional Age Assurance Frameworks and Updates",
+      "url": "https://developer.apple.com/support/age-assurance/",
+      "impacted_topic_ids": [
+        "regions.us.state-age-assurance-and-apis",
+        "apple.news.rss-index"
+      ]
+    },
+    {
+      "id": "google-play.product-requirements-thresholds",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Memory and DEX Product Requirements Thresholds",
+      "url": "https://support.google.com/googleplay/android-developer/answer/18852573?hl=en",
+      "impacted_topic_ids": [
+        "google-play.google-play-product-requirements",
+        "google-play.policy-operations"
+      ]
+    },
+    {
+      "id": "google-play.sensitive-permissions-preview",
+      "platform": "google-play",
+      "kind": "html_fingerprint",
+      "title": "Google Play Preview Sensitive Permissions and APIs",
+      "url": "https://support.google.com/googleplay/android-developer/answer/16909972?hl=en",
+      "impacted_topic_ids": [
+        "google-play.policy-operations",
+        "google-play.contacts-location-permissions"
+      ]
     }
   ]
 }

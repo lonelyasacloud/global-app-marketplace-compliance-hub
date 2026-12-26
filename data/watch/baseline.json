@@ -707,6 +707,30 @@
       "declared_date": null,
       "final_url": "https://support.google.com/googleplay/android-developer/answer/17006354?hl=en",
       "consecutive_failures": 0
+    },
+    "apple.age-assurance-support": {
+      "kind": "html_fingerprint",
+      "checked_at": "2026-12-26T05:35:23Z",
+      "content_hash": "749d38f6bcf7a6fbd6f3309b3dbf8b0d7156342081eb7ff663ffc63c72ae78ec",
+      "declared_date": null,
+      "final_url": "https://developer.apple.com/support/age-assurance/",
+      "consecutive_failures": 0
+    },
+    "google-play.product-requirements-thresholds": {
+      "kind": "html_fingerprint",
+      "checked_at": "2026-12-26T05:35:23Z",
+      "content_hash": "ebc54f8c3665d378dcc3ddfa774b3d06dab08f778e434f325dd29883d470b993",
+      "declared_date": null,
+      "final_url": "https://support.google.com/googleplay/android-developer/answer/18852573?hl=en",
+      "consecutive_failures": 0
+    },
+    "google-play.sensitive-permissions-preview": {
+      "kind": "html_fingerprint",
+      "checked_at": "2026-12-26T05:35:23Z",
+      "content_hash": "259a555da0b072eb91682075dc6da1e2c6396af2428dd3a11317055c83cacc95",
+      "declared_date": "January 27, 2027",
+      "final_url": "https://support.google.com/googleplay/android-developer/answer/16909972?hl=en",
+      "consecutive_failures": 0
     }
   }
 }

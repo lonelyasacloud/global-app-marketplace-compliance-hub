@@ -62,6 +62,10 @@ In this snapshot the English App Review Guidelines are dated October 16, 2026. T
 
 Rows are sorted newest first within each group.
 
+### December 26, 2026 targeted addition (not a full historical snapshot refresh)
+
+The [December 23 Apple age-assurance announcement](https://developer.apple.com/news/age-assurance-frameworks-and-updates) and its [support page](https://developer.apple.com/support/age-assurance/) were independently checked. December 25 is radar detection, not the official publication date or a universal effective date. California new-account milestone: January 1, 2027; Alabama rollout paused; Indonesia and UAE remain undated watch items. See the [regional age-assurance matrix](../../regions/us/state-age-assurance-and-apis.en-US.md). Historical RSS coverage remains partial.
+
 ## P1 — Submission and compliance actions
 
 | Date | Tier | Article | Summary | Practical note |

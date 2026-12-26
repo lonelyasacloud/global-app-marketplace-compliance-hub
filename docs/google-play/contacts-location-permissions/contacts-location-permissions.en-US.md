@@ -6,7 +6,7 @@ authority: normative
 status: current
 kb_checked_at: 2026-12-06
 review_due: 2027-03-06
-effective_date: preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS date is 2027 with no exact day
+effective_date: preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS preview 2027-08-25; summer declaration prompt remains a window
 regions: [global]
 topics: [contacts, foreground-location, contact-picker, location-button, read-contacts, manage-contacts]
 source_url: https://support.google.com/googleplay/android-developer/answer/16909972?hl=en
@@ -23,7 +23,7 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS date is 2027 with no exact day` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16909972?hl=en)
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `preview-2027-01-27; newsletter 2026-10-28 kept separate; MANAGE_CONTACTS preview 2027-08-25; summer declaration prompt remains a window` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16909972?hl=en)
 > Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
 <!-- kb-alert-end -->
 
@@ -66,6 +66,10 @@ The Android 17/API 37 system picker lets an app request specific data fields and
 The official Contact Picker guide's three sample links currently point to one [pinned GitHub commit](https://github.com/android/snippets/blob/e72c9d1fdc9658b16537b8b137ba517e229b02ab/contacts/src/main/java/com/example/contacts/ContactPickerActivity.kt). That exact commit and its raw mirror returned cache misses on October 22 and 23, 2026; the guide itself contains current inline examples. An older linked commit was opened earlier and remains historical evidence, not proof of the newer file's contents. As separate supplemental evidence, the same-path file on the official repository's [`main` branch](https://github.com/android/snippets/blob/main/contacts/src/main/java/com/example/contacts/ContactPickerActivity.kt) was readable on October 23: it requests email/phone fields through `ACTION_PICK_CONTACTS`, demonstrates single selection, multiple selection (sample limit 5), and phone-only selection, then queries only the returned Session URI on `Dispatchers.IO`, projects lookup key/display name/MIME/data, and groups rows by `LOOKUP_KEY`. It avoids custom `selection`/`selectionArgs`, handles an unavailable picker, and its file header declares Apache 2.0. Because `main` is mutable, this comparison does not establish that the pinned e72 commit has identical content. The code sample is Android implementation guidance and does not expand Play permission eligibility. On October 22, the relevant body sections of the official [ContactsPickerSessionContract API reference](https://developer.android.com/reference/android/provider/ContactsPickerSessionContract) and its nested [Session API reference](https://developer.android.com/reference/android/provider/ContactsPickerSessionContract.Session) were reopened directly. The large API pages were reviewed only for members relevant to this topic, not exhaustively.
 
 **API symbol note:** The current Android Developers guide prose calls the requested-fields extra `EXTRA_REQUESTED_DATA_FIELDS`, while its Kotlin examples and the API reference use `EXTRA_PICK_CONTACTS_REQUESTED_DATA_FIELDS`. Follow the API-reference symbol; the mismatch between guide prose and its examples/API should be rechecked after documentation updates.
+
+### December 26, 2026 targeted check: MANAGE_CONTACTS date promoted
+
+Both the [official deadlines table](https://support.google.com/googleplay/android-developer/table/12921780?hl=en) and [sensitive-permissions preview](https://support.google.com/googleplay/android-developer/answer/16909972) specify **August 25, 2027**, a future policy milestone. The preview specifies the Android 18/API 38+ declaration condition. Earlier blog/month-only Help entries remain historical or less precise evidence. [Minimum-scope Help](https://support.google.com/googleplay/android-developer/answer/16935362?hl=en) still lists a summer prompt, August compliance, and a 30-day automatic extension. Retain summer separately; verify actual Console availability and applicability rather than inventing a uniform extended deadline. January 27, 2027 READ_CONTACTS is separate.
 
 ### New: writing contacts and `MANAGE_CONTACTS` (October 21, 2026)
 

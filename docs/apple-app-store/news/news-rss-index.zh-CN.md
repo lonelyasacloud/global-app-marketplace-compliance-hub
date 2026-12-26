@@ -62,6 +62,10 @@ owner: platform-apple
 
 适用提示是知识库的执行说明，不是 Apple 规则。组内按日期倒序。
 
+### 2026-12-26 定向新增（非历史快照全文复核）
+
+[12 月 23 日 Apple 年龄保障框架更新](https://developer.apple.com/news/age-assurance-frameworks-and-updates) 已独立核对公告及 [支持说明](https://developer.apple.com/support/age-assurance/)。12/25 为雷达发现时间，不是首发或统一生效日。加州新账户节点 2027-01-01；阿拉巴马方案暂缓；印度尼西亚与阿联酋仅待公告窗口。详见[地区年龄保障矩阵](../../regions/us/state-age-assurance-and-apis.zh-CN.md)。历史 RSS 列表的完整性仍为 partial。
+
 ## P1 — 上架与合规动作
 
 | 日期 | 优先级 | 新闻 | 摘要 | 适用提示 |

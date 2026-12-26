@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_date": "2026-12-09",
+  "snapshot_date": "2026-12-26",
   "timezone": "Asia/Shanghai",
   "events": [
     {
@@ -890,7 +890,7 @@
         }
       ],
       "kb_topic_stem": "docs/google-play/google-play-product-requirements/google-play-product-requirements",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-26",
       "history": [
         {
           "changed_at": "2026-12-10",
@@ -913,7 +913,7 @@
       "regions": [
         "global"
       ],
-      "title_zh": "Google Play DEX 代码优化、混淆与压缩质量阈值",
+      "title_zh": "Google Play DEX 代码优化、混淆与缩减质量阈值",
       "title_en": "Google Play DEX Code Optimization, Obfuscation, and Shrinking Threshold",
       "applies_to_zh": "普通应用 DEX >10 MB、游戏 DEX >50 MB；所有设备形态",
       "applies_to_en": "App DEX >10 MB or game DEX >50 MB; all form factors",
@@ -939,7 +939,7 @@
         }
       ],
       "kb_topic_stem": "docs/google-play/google-play-product-requirements/google-play-product-requirements",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-26",
       "history": [
         {
           "changed_at": "2026-12-10",
@@ -988,7 +988,7 @@
         }
       ],
       "kb_topic_stem": "docs/google-play/google-play-product-requirements/google-play-product-requirements",
-      "checked_at": "2026-12-10",
+      "checked_at": "2026-12-26",
       "history": [
         {
           "changed_at": "2026-12-10",
@@ -1048,25 +1048,51 @@
     {
       "event_id": "gp-2027-08-manage-contacts-month-level",
       "platform": "google-play",
-      "precision": "month",
-      "date": null,
+      "precision": "day",
+      "date": "2027-08-25",
       "month": "2027-08",
       "category": "technical-sdk",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
-      "title_zh": "Google Play MANAGE_CONTACTS 合规月份节点",
-      "title_en": "Google Play MANAGE_CONTACTS Compliance Month-Level Milestone",
-      "applies_to_zh": "使用 ACTION_INSERT/EDIT 联系人写入能力的应用",
-      "applies_to_en": "Apps using ACTION_INSERT/EDIT contact-write capabilities",
-      "action_zh": "审计替代方案、核心功能必要性与 Console 声明；官方页面给出 8 月与 30 天延期，暂不假设具体日。",
-      "action_en": "Audit alternatives, core-function necessity, and Console declaration; the Help page gives August plus a 30-day extension, so no exact day is assumed.",
-      "channel_note_zh": "Google Play 联系人权限帮助页",
-      "channel_note_en": "Google Play contacts-permissions Help page",
-      "official_sources": [{"label_zh": "联系人权限要求", "label_en": "Contacts permissions requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"}],
+      "regions": [
+        "global"
+      ],
+      "title_zh": "Google Play MANAGE_CONTACTS 权限政策生效",
+      "title_en": "Google Play MANAGE_CONTACTS Permission Policy Takes Effect",
+      "applies_to_zh": "需联系人管理权限的应用；Android 18/API 38+ 使用该权限时须核对申报，其他场景使用窄范围 Intent。",
+      "applies_to_en": "Apps needing contact management; for Android 18/API 38+ check declaration if requesting the permission; use narrowly scoped intents otherwise.",
+      "action_zh": "按正式截止表核对 2027-08-25，评估核心功能、ACTION_INSERT/EDIT 替代和适用 Console 声明。帮助页仍以 August 表述并提供 30 天自动延期；仅按实际 Console 状态使用延期，不将其视为统一新截止。",
+      "action_en": "Prepare for the official August 25, 2027 date; assess core functionality, ACTION_INSERT/EDIT alternatives, and applicable Console declarations. Help still describes August and a 30-day automatic extension; verify actual Console availability rather than treating it as a universal new deadline.",
+      "channel_note_zh": "Google Play 正式截止表与敏感权限预览明确 2027-08-25；帮助页月份和条件延期分开。",
+      "channel_note_en": "Official deadlines and sensitive-permissions preview specify August 25, 2027; Help month/conditional extension remain separate.",
+      "official_sources": [
+        {
+          "label_zh": "联系人权限要求",
+          "label_en": "Contacts permissions requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"
+        },
+        {
+          "label_zh": "官方截止日期表",
+          "label_en": "Official deadlines table",
+          "url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"
+        },
+        {
+          "label_zh": "敏感权限政策预览",
+          "label_en": "Sensitive-permissions policy preview",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16909972"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/contacts-location-permissions/contacts-location-permissions",
-      "checked_at": "2026-12-09",
-      "history": []
+      "checked_at": "2026-12-26",
+      "history": [
+        {
+          "changed_at": "2026-12-26",
+          "previous_precision": "month",
+          "previous_month": "2027-08",
+          "new_date": "2027-08-25",
+          "source_url": "https://support.google.com/googleplay/android-developer/table/12921780?hl=en"
+        }
+      ]
     },
     {
       "event_id": "apple-2027-early-odr-upload-limit",
@@ -1104,7 +1130,9 @@
       "category": "questionnaire-declaration",
       "source_tier": "public-official",
       "status": "upcoming",
-      "regions": ["global"],
+      "regions": [
+        "global"
+      ],
       "title_zh": "Google Play MANAGE_CONTACTS 声明提示窗口",
       "title_en": "Google Play MANAGE_CONTACTS Declaration Prompt Window",
       "applies_to_zh": "使用联系人写入能力、需准备窄意图与核心必要性说明的应用",
@@ -1113,9 +1141,15 @@
       "action_en": "Prepare the declaration prompt, core-function proof, and alternative-API assessment; the seasonal window stays outside month cells.",
       "channel_note_zh": "Google Play 联系人权限帮助页",
       "channel_note_en": "Google Play contacts-permissions Help page",
-      "official_sources": [{"label_zh": "联系人权限要求", "label_en": "Contacts permissions requirements", "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"}],
+      "official_sources": [
+        {
+          "label_zh": "联系人权限要求",
+          "label_en": "Contacts permissions requirements",
+          "url": "https://support.google.com/googleplay/android-developer/answer/16935362?hl=en"
+        }
+      ],
       "kb_topic_stem": "docs/google-play/contacts-location-permissions/contacts-location-permissions",
-      "checked_at": "2026-12-09",
+      "checked_at": "2026-12-26",
       "history": []
     },
     {
@@ -1196,6 +1230,119 @@
       "kb_topic_stem": "docs/apple-app-store/payments/tax-and-price-updates",
       "checked_at": "2026-12-09",
       "history": []
+    },
+    {
+      "platform": "apple",
+      "category": "technical-sdk",
+      "source_tier": "public-official",
+      "status": "upcoming",
+      "official_sources": [
+        {
+          "label_zh": "Apple 新闻（2026-12-23）",
+          "label_en": "Apple News (2026-12-23)",
+          "url": "https://developer.apple.com/news/age-assurance-frameworks-and-updates"
+        },
+        {
+          "label_zh": "Apple 年龄保障支持页",
+          "label_en": "Apple age-assurance support",
+          "url": "https://developer.apple.com/support/age-assurance/"
+        }
+      ],
+      "kb_topic_stem": "docs/regions/us/state-age-assurance-and-apis",
+      "checked_at": "2026-12-26",
+      "history": [],
+      "event_id": "apple-2027-01-01-ca-age-range-sharing",
+      "precision": "day",
+      "date": "2027-01-01",
+      "month": "2027-01",
+      "regions": [
+        "US-CA"
+      ],
+      "title_zh": "Apple 加州新账户年龄确认与年龄类别共享节点",
+      "title_en": "Apple California New-Account Age Confirmation and Age Category Sharing",
+      "applies_to_zh": "加州新 Apple Accounts（2027-01-01 起）；未满 18 岁的新账户由家长或监护人确认年龄。年龄类别自动共享适用于新账户，须开发者请求 API，iOS/iPadOS/macOS 27.3+。",
+      "applies_to_en": "California Apple Accounts created from January 1, 2027; new under-18 accounts need parent/guardian age confirmation. Age-category sharing for new accounts requires a developer API request on iOS/iPadOS/macOS 27.3+.",
+      "action_zh": "按年龄类别、API/OS 和账户创建日期做适用性与沙盒测试；不要推断所有存量账户会自动共享、不收集生日，按适用法和功能判断年龄门控。",
+      "action_en": "Test eligibility, OS/API and account creation date in Sandbox; do not assume automatic sharing for existing accounts or collect birthdates. Assess age gating under applicable law and product features.",
+      "channel_note_zh": "12/23 新闻；Apple 支持页明确平台账户节点，非所有 App 强制提交截止。",
+      "channel_note_en": "December 23 announcement; support page states the platform-account milestone, not an all-app submission deadline."
+    },
+    {
+      "platform": "apple",
+      "category": "technical-sdk",
+      "source_tier": "public-official",
+      "status": "upcoming",
+      "official_sources": [
+        {
+          "label_zh": "Apple 新闻（2026-12-23）",
+          "label_en": "Apple News (2026-12-23)",
+          "url": "https://developer.apple.com/news/age-assurance-frameworks-and-updates"
+        },
+        {
+          "label_zh": "Apple 年龄保障支持页",
+          "label_en": "Apple age-assurance support",
+          "url": "https://developer.apple.com/support/age-assurance/"
+        }
+      ],
+      "kb_topic_stem": "docs/regions/us/state-age-assurance-and-apis",
+      "checked_at": "2026-12-26",
+      "history": [],
+      "event_id": "apple-al-age-assurance-rollout-paused-watch",
+      "precision": "window",
+      "date": null,
+      "month": null,
+      "window_label_zh": "暂缓 · 待规则制定及 Apple 新通知",
+      "window_label_en": "Paused · pending rulemaking and Apple notice",
+      "regions": [
+        "US-AL"
+      ],
+      "title_zh": "Apple 阿拉巴马州年龄保障方案暂缓观察",
+      "title_en": "Apple Alabama Age-Assurance Solution Rollout Paused",
+      "applies_to_zh": "阿拉巴马州分发 App；Apple 说明州法 HB161 日期与平台方案暂缓为两件事。",
+      "applies_to_en": "Apps distributed in Alabama; Apple distinguishes HB161 timing from its paused platform solution.",
+      "action_zh": "跟进州规则制定及 Apple 方案新通知；由法务独立核实法定义务，不将法律日期填作 Apple 方案上线日期。",
+      "action_en": "Track rulemaking and Apple notices; have counsel independently assess statutory obligations. Do not assign the law date to the platform rollout.",
+      "channel_note_zh": "Apple 支持页：规则制定待定，平台方案暂缓；无新上线日。",
+      "channel_note_en": "Apple support: rulemaking pending, rollout paused; no new launch date."
+    },
+    {
+      "platform": "apple",
+      "category": "technical-sdk",
+      "source_tier": "public-official",
+      "status": "upcoming",
+      "official_sources": [
+        {
+          "label_zh": "Apple 新闻（2026-12-23）",
+          "label_en": "Apple News (2026-12-23)",
+          "url": "https://developer.apple.com/news/age-assurance-frameworks-and-updates"
+        },
+        {
+          "label_zh": "Apple 年龄保障支持页",
+          "label_en": "Apple age-assurance support",
+          "url": "https://developer.apple.com/support/age-assurance/"
+        }
+      ],
+      "kb_topic_stem": "docs/regions/us/state-age-assurance-and-apis",
+      "checked_at": "2026-12-26",
+      "history": [],
+      "event_id": "apple-id-ae-age-assurance-upcoming-watch",
+      "precision": "window",
+      "date": null,
+      "month": null,
+      "window_label_zh": "即将推出 · 日期待官方公布",
+      "window_label_en": "Coming soon · date not announced",
+      "regions": [
+        "ID",
+        "AE"
+      ],
+      "title_zh": "Apple 印度尼西亚与阿联酋账户年龄保障观察",
+      "title_en": "Apple Indonesia and UAE Account Age-Assurance Watch",
+      "applies_to_zh": "印度尼西亚和阿联酋 Apple Accounts；账户设置和儿童、青少年、成人相关功能因地区不同。",
+      "applies_to_en": "Apple Accounts in Indonesia and the UAE; account settings and child, teen and adult features vary by region.",
+      "action_zh": "追踪两个地区的正式支持页、账号范围及可用 API；收到实际日期、范围或条件后再升级相应节点，不先造日期。",
+      "action_en": "Monitor the two regions’ official account rules, scope and API eligibility. Promote milestones only when explicit dates, scope or triggers are announced.",
+      "channel_note_zh": "Apple 支持页仅称即将适用，无精确日/月。",
+      "channel_note_en": "Apple support says forthcoming requirements, no exact day or month."
     }
   ]
 }

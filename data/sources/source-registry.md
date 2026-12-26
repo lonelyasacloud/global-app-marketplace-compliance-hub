@@ -25,9 +25,12 @@ Topic pages store authority as a lowercase token: `normative`, `operational`, `r
 | Community record: China mainland App Store listing without ICP | Apple / community | Community evidence; not official policy | 2026-11-26 user-supplied article; case record only | https://mp.weixin.qq.com/s/TYQ5fMpQNHeFp1YeaqoNxw |
 | Apple age-rating definitions | Apple | Operational | 2026-11-10 supplied snapshot | https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions |
 | Apple Developer Program License Agreement | Apple | Operational summary of the agreement | 2026-11-10 supplied snapshot; the supplied `/cn/` URL rendered English on 2026-11-09 | https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/ |
+| Apple regional age assurance support | Apple | Operational | Targeted live check 2026-12-26; announcement 2026-12-23 | https://developer.apple.com/support/age-assurance/ |
 | Apple Developer News | Apple | Historical / change notices | 2026-11-10 supplied snapshot; RSS boundary not verified | https://developer.apple.com/news/ |
 | Google Play Developer Program Policies | Google Play | Normative | 2026-10-24 supplied snapshot, through Google batch 9 | https://play.google.com/about/developer-content-policy/ |
 | Google Play Developer Policy Center | Google Play | Operational directory | 2026-10-24 supplied snapshot, Google batch 9 | https://play.google/developer-content-policy/ |
+| Google Play Product Requirements thresholds | Google Play | Operational technical thresholds; official product requirements | Targeted live check 2026-12-26; announced 2026-12-09 | https://support.google.com/googleplay/android-developer/answer/18852573?hl=en |
+| Google Play sensitive-permissions policy preview | Google Play | Normative policy preview (not yet effective) | Targeted live check 2026-12-26 | https://support.google.com/googleplay/android-developer/answer/16909972?hl=en |
 | Google Play policy deadlines | Google Play | Operational | 2026-10-24 supplied snapshot, Google batch 9 | https://support.google.com/googleplay/android-developer/table/12921780?hl=en |
 | Google Play policy announcements | Google Play | Historical | 2026-10-24 supplied snapshot, Google batch 9 | https://support.google.com/googleplay/android-developer/announcements/13412212?hl=en |
 | Google Play policy archive | Google Play | Historical | 2026-10-24 supplied snapshot, Google batch 9 | https://support.google.com/googleplay/android-developer/answer/13386702?hl=en |

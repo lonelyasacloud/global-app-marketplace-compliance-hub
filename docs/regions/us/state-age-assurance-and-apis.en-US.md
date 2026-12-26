@@ -38,6 +38,15 @@ This map covers US state app-store age assurance, child/teen features, mature co
 | Platform/API | What are the current storefront, account, API version, Console declaration, and notice requirements? | API access is not proof of legal compliance |
 | Product facts | How do age-sensitive features, data, ads, chat, purchases, and parental controls work? | One global `adult=true` flag is not a state-by-state decision |
 
+### December 26, 2026 targeted check: Apple regional account and API updates (December 23 announcement)
+
+This subsection checks [Apple News](https://developer.apple.com/news/age-assurance-frameworks-and-updates) and its [age-assurance support page](https://developer.apple.com/support/age-assurance/); it does not revalidate the entire US statute matrix.
+
+- **California:** From January 1, 2027, new under-18 Apple Accounts need parent/guardian age confirmation. When developers request age categories for accounts created from that day, automatic sharing is supported on iOS/iPadOS/macOS 27.3+. Do not infer automatic sharing for existing accounts or an all-app submission deadline. An age category is not a birthdate.
+- **Alabama:** Apple identifies January 1, 2027 as the HB161 date but pauses its compliance solution pending rulemaking. Keep statutory timing and the platform rollout separate; a new platform date is not announced.
+- **Indonesia and UAE:** Apple says account age-assurance changes are forthcoming without a specific month or date. Monitor actual regional account rules and scope, and separately assess each jurisdiction’s law.
+- Test eligibility and OS/account conditions in Sandbox. Developers remain responsible for applicable age gating; Apple says its App Review process has not changed.
+
 ## 2. 2026–2027 US state age-assurance and litigation-status table
 
 This table is a release-planning entry point only. Litigation and enforcement are described objectively; for every release, open state/court records, current counsel advice, and the App Store / Play Console surfaces.
