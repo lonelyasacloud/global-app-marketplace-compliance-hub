@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-11-10
 review_due: 2027-02-09
 regions: [global]
 topics: [review, submission, status, deadlines]
@@ -22,8 +23,8 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/overview-of-submitting-for-review)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-11-10` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/overview-of-submitting-for-review)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 本页整理官方帮助文档中的提交对象、状态和时间类型，供发布执行使用。证据等级是**操作性说明**。它不代替 App Store Connect 的当前界面，也不保证审核时长。
@@ -140,6 +141,8 @@ In Review
 
 - `snapshot_package`: 2026-11-10
 - `editorial_note`: Imported from the snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. Dates below are the snapshot's recorded deadlines, not a new verification. review_due is the hub recheck date and is separate from Apple deadlines.
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-11-10`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

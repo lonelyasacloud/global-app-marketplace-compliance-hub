@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: API terms and implementation guidance; not a Play content-policy effective date; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `API terms and implementation guidance; not a Play content-policy effective date; no 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/google/play/integrity)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-23` · **Review due:** `2027-03-06` · **Effective:** `API terms and implementation guidance; not a Play content-policy effective date; no 2027-01-27` · **Official source:** [Primary Source](https://developer.android.com/google/play/integrity)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 23, 2026.** This topic summarizes the API terms, the Data safety explanation on the Terms page, and Android integration guidance. The API is an optional app-security and anti-abuse signal. It is not a requirement for every Play app, a policy waiver, or review approval.
@@ -110,7 +111,7 @@ This is a bilingual paraphrase of official English documentation, not a full cop
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.play-integrity-api`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Both language files use unlocalized `developer.android.com` URLs. The snapshot does not record a checked Chinese official terms page or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. The Device Recall beta form could not be read by the fetch tool. The Go client API was only opened as a large reference. No 2027-01-27 date is recorded. The API is optional anti-abuse infrastructure. The terms forbid using it to fingerprint or track individual users or devices. Those terms are a contract for API use. They are not a Play content policy and do not complete the app’s Data safety form. Evidence level: Implementation note for integration guidance; the API Terms are a contract for callers.
+> **Import note (Google batch 8).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.play-integrity-api`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–7 topics or these thirteen batch 8 topics point at the hub files. Reviewed 2026-10-23. Both language files use unlocalized `developer.android.com` URLs. The snapshot does not record a checked Chinese official terms page or a failed `hl=zh-CN` fetch. The Chinese hub text is an editorial paraphrase. The Device Recall beta form could not be read by the fetch tool. The Go client API was only opened as a large reference. No 2027-01-27 date is recorded. The API is optional anti-abuse infrastructure. The terms forbid using it to fingerprint or track individual users or devices. Those terms are a contract for API use. They are not a Play content policy and do not complete the app’s Data safety form. Evidence level: Implementation note for integration guidance; the API Terms are a contract for callers.
 
 **Additional snapshot & sub-source metadata:**
 
@@ -119,6 +120,8 @@ This is a bilingual paraphrase of official English documentation, not a full cop
 - `source_url_overview`: [https://developer.android.com/google/play/integrity/overview](https://developer.android.com/google/play/integrity/overview)
 - `source_url_terms`: [https://developer.android.com/google/play/integrity/terms](https://developer.android.com/google/play/integrity/terms)
 - `source_url_device_recall`: [https://developer.android.com/google/play/integrity/device-recall](https://developer.android.com/google/play/integrity/device-recall)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-23`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

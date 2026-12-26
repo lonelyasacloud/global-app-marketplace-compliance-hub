@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: current rules; Liechtenstein, Iceland, and Norway “Starting July 2026” has passed; no 2027-01-27 on this page
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `current rules; Liechtenstein, Iceland, and Norway “Starting July 2026” has passed; no 2027-01-27 on this page` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16329703?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-03-06` · **生效日：** `current rules; Liechtenstein, Iceland, and Norway “Starting July 2026” has passed; no 2027-01-27 on this page` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16329703?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** Google Play 将加密货币交易/软件钱包的地区资格、金融功能申报、区块链代币化内容和 NFT 游戏分别规定。国家表格是 Play 当前列出的申报/资质条件摘要，不等于所有适用法律的完整清单，也不证明某开发者或应用已获许可。
@@ -132,7 +133,7 @@ NFT 玩法须与 [Real-Money Gambling, Games, and Contests](https://support.goog
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.crypto-assets-and-nfts`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-22。快照重新打开了英文交易所/软件钱包地区页和英文按国家分发指南。对应的简体中文 Help URL 无法读取。中文摘要依据这些英文正文，不是对中文页面的逐行复核。该访问失败不是政策变更。中文 YAML 仍列出相关政策的 `hl=zh-CN` 地址；链接表记录为已打开的正文是英文。来源把列支敦士登、冰岛和挪威标为“Starting July 2026”起纳入。该日期在核对时已经过去。真钱游戏试点页的生效日 2026-06-04 已经过去，且该页写明当时没有活跃试点。这些日期不是 2027-01-27 预告。本页没有记录 2027-01-27。交易所与钱包资格、金融功能申报和 Blockchain-based Content 是各自独立的 `normative` 要求。非托管钱包不在特殊交易所/软件钱包政策范围内，也不因此豁免其他规则。国家表列出的是 Play 写明的资质，不是当地法律的完整表述。测试轨道的国家目标是 operational 说明，不替代牌照。**
+> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.crypto-assets-and-nfts`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-22。快照重新打开了英文交易所/软件钱包地区页和英文按国家分发指南。对应的简体中文 Help URL 无法读取。中文摘要依据这些英文正文，不是对中文页面的逐行复核。该访问失败不是政策变更。中文 YAML 仍列出相关政策的 `hl=zh-CN` 地址；链接表记录为已打开的正文是英文。来源把列支敦士登、冰岛和挪威标为“Starting July 2026”起纳入。该日期在核对时已经过去。真钱游戏试点页的生效日 2026-06-04 已经过去，且该页写明当时没有活跃试点。这些日期不是 2027-01-27 预告。本页没有记录 2027-01-27。交易所与钱包资格、金融功能申报和 Blockchain-based Content 是各自独立的 `normative` 要求。非托管钱包不在特殊交易所/软件钱包政策范围内，也不因此豁免其他规则。国家表列出的是 Play 写明的资质，不是当地法律的完整表述。测试轨道的国家目标是 operational 说明，不替代牌照。**
 
 **附加快照与子链接元数据：**
 
@@ -148,6 +149,8 @@ NFT 玩法须与 [Real-Money Gambling, Games, and Contests](https://support.goog
 - `source_url_country_distribution`: [https://support.google.com/googleplay/android-developer/answer/7550024?hl=en](https://support.google.com/googleplay/android-developer/answer/7550024?hl=en)
 - `source_url_country_requirements_zh`: [https://support.google.com/googleplay/android-developer/answer/16329703?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/16329703?hl=zh-CN)
 - `source_url_country_distribution_zh`: [https://support.google.com/googleplay/android-developer/answer/7550024?hl=zh-CN](https://support.google.com/googleplay/android-developer/answer/7550024?hl=zh-CN)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

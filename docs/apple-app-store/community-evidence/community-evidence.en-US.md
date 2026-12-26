@@ -5,6 +5,7 @@ language: en-US
 authority: community
 status: current
 kb_checked_at: 2026-11-09
+snapshot_checked_at: 2026-11-10
 review_due: 2027-02-09
 regions: [global]
 topics: [community, review, testing]
@@ -22,7 +23,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!CAUTION]
-> **Authority:** `community` (Community record (non-official)) · **Status:** `current` · **Checked:** `2026-11-09` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/)
+> **Authority:** `community` (Community record (non-official)) · **Status:** `current` · **Hub updated:** `2026-11-09` · **Snapshot checked:** `2026-11-10` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/)
 > This page records **practitioner/community evidence** for test discovery only; it is not official Apple or Google policy.
 <!-- kb-alert-end -->
 
@@ -103,6 +104,8 @@ In this pass, Quora pages were blocked by robots.txt and could not be read or ch
 
 - `snapshot_package`: 2026-11-10
 - `editorial_note`: Community-evidence layer from the snapshot checked 2026-11-09 (package 2026-11-10). Not an Apple official rule. Quora was blocked by robots.txt in that pass and is excluded. This import did not re-check forums or live official pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08.
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-11-10`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

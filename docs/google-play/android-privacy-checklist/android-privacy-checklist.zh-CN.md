@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: android-checklist; referenced 2027-01-27 Play dates stay on their own topics
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `android-checklist; referenced 2027-01-27 Play dates stay on their own topics` · **官方入口：** [主来源](https://developer.android.com/privacy-and-security/about)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **生效日：** `android-checklist; referenced 2027-01-27 Play dates stay on their own topics` · **官方入口：** [主来源](https://developer.android.com/privacy-and-security/about)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 这是 Android 官方技术最佳实践的双语改写，兼作 Google Play 用户数据、权限、Data safety 和后台位置政策的实现导航。根页面最后更新于 2026-09-21；Android 权限概览最后更新于 2026-10-16；Android 最佳实践帮助页最后更新于 2026-10-16。**平台 API 建议不等于 Play 审核批准**，仍须分别满足 Google Play 政策并查看 Play Console 当前要求。
@@ -178,7 +179,7 @@ Android Privacy Checklist 的页面内链接还包括 PDF 隐私速查表、Andr
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-privacy-checklist`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 本页是 Android 实现清单，不是 Google Play 政策。根清单最后更新于 2026-09-21；权限概览和权限最佳实践页最后更新于 2026-10-16。这些是 Android 页面日期，不是未来的 Play 生效日。两种语言文件使用的都是不带语言参数的 `developer.android.com` 地址。快照称正文为双语改写，没有记录已核对的中文官方隐私清单页面，也没有记录本清单主页面 `hl=zh-CN` 抓取失败。本仓库中文正文是快照的编辑改写，不是 Google 已发布的中文页面文本。清单指向的 Play 日期留在各自专题：API 37 联系人变更、地理围栏前台服务变更，以及 `READ_CALL_LOG` 预告，快照都记为 2027-01-27。这些日期不是本清单的现行规则，也不是新的隐私清单生效日。平台 API 建议不等于 Play 已批准该用途。证据等级是实现说明。Play 的 User Data、Data safety 和权限政策在各自页面仍是 `normative`。
+> **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-privacy-checklist`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 本页是 Android 实现清单，不是 Google Play 政策。根清单最后更新于 2026-09-21；权限概览和权限最佳实践页最后更新于 2026-10-16。这些是 Android 页面日期，不是未来的 Play 生效日。两种语言文件使用的都是不带语言参数的 `developer.android.com` 地址。快照称正文为双语改写，没有记录已核对的中文官方隐私清单页面，也没有记录本清单主页面 `hl=zh-CN` 抓取失败。本仓库中文正文是快照的编辑改写，不是 Google 已发布的中文页面文本。清单指向的 Play 日期留在各自专题：API 37 联系人变更、地理围栏前台服务变更，以及 `READ_CALL_LOG` 预告，快照都记为 2027-01-27。这些日期不是本清单的现行规则，也不是新的隐私清单生效日。平台 API 建议不等于 Play 已批准该用途。证据等级是实现说明。Play 的 User Data、Data safety 和权限政策在各自页面仍是 `normative`。
 
 **附加快照与子链接元数据：**
 
@@ -186,6 +187,8 @@ Android Privacy Checklist 的页面内链接还包括 PDF 隐私速查表、Andr
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `source_url_permissions`: [https://developer.android.com/privacy-and-security/minimize-permission-requests](https://developer.android.com/privacy-and-security/minimize-permission-requests)
 - `source_url_play_disclosure`: [https://support.google.com/googleplay/android-developer/answer/11150561](https://support.google.com/googleplay/android-developer/answer/11150561)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

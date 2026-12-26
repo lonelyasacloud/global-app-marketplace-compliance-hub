@@ -5,12 +5,13 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: current policy; ended pilots are historical; no 2027-01-27 on this page
 regions: [global]
 topics: [gambling, licensing, age-rating, daily-fantasy-sports, contests]
 source_url: https://support.google.com/googleplay/android-developer/answer/9877032?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/9877032?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9877032?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `current policy; ended pilots are historical; no 2027-01-27 on this page` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9877032?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9877032?hl=zh-CN)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-23` · **下次复核：** `2027-03-06` · **生效日：** `current policy; ended pilots are historical; no 2027-01-27 on this page` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9877032?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/9877032?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 ## 规则结构
@@ -214,7 +215,7 @@ Play 将在线抓娃娃（OCG）定义为：用户通过手机或电脑远程操
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.real-money-gambling`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。快照 YAML 的 `reviewed_on` 是 2026-10-23。政策结构一段写核对日为 2026-10-22。常见违规文章于 2026-10-23 打开。这些快照日期不是政策变更。中文源文件把政策地址记为 `hl=zh-CN`。其中的地区许可表和常见违规地址是 `hl=en`。快照没有记录 `hl=zh-CN` 抓取失败，也没有记录中英文逐行对照。本仓库中文正文是快照的编辑改写。已经结束的试点是历史材料，不是现行上架例外：印度 DFS/Rummy 宽限期于 2026-01-22 结束，墨西哥 DFS 试点于 2026-06-04 结束，2026-06-04 生效的真钱游戏试点概览写明当时没有活跃试点，日本在线抓娃娃试点于 2023-07-11 结束。本页没有记录 2027-01-27。赌博政策是 `normative`。常见违规文章是 operational 审核清单。地区许可和牌照不是全球 Play 许可。预测市场试点入组是另一项计划。**
+> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.real-money-gambling`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。快照 YAML 的 `reviewed_on` 是 2026-10-23。政策结构一段写核对日为 2026-10-22。常见违规文章于 2026-10-23 打开。这些快照日期不是政策变更。中文源文件把政策地址记为 `hl=zh-CN`。其中的地区许可表和常见违规地址是 `hl=en`。快照没有记录 `hl=zh-CN` 抓取失败，也没有记录中英文逐行对照。本仓库中文正文是快照的编辑改写。已经结束的试点是历史材料，不是现行上架例外：印度 DFS/Rummy 宽限期于 2026-01-22 结束，墨西哥 DFS 试点于 2026-06-04 结束，2026-06-04 生效的真钱游戏试点概览写明当时没有活跃试点，日本在线抓娃娃试点于 2023-07-11 结束。本页没有记录 2027-01-27。赌博政策是 `normative`。常见违规文章是 operational 审核清单。地区许可和牌照不是全球 Play 许可。预测市场试点入组是另一项计划。**
 
 **附加快照与子链接元数据：**
 
@@ -224,6 +225,8 @@ Play 将在线抓娃娃（OCG）定义为：用户通过手机或电脑远程操
 - `source_url_dfs_application`: [https://support.google.com/googleplay/android-developer/contact/dfsform](https://support.google.com/googleplay/android-developer/contact/dfsform)
 - `source_url_country_allowances`: [https://support.google.com/googleplay/android-developer/answer/12256011?hl=en](https://support.google.com/googleplay/android-developer/answer/12256011?hl=en)
 - `source_url_common_violations`: [https://support.google.com/googleplay/android-developer/answer/13381106?hl=en](https://support.google.com/googleplay/android-developer/answer/13381106?hl=en)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-23`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

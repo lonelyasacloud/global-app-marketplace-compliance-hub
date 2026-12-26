@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-11-10
 review_due: 2027-02-09
 regions: [global, CN, EU, JP, BR, TW]
 topics: [agreement, payments, distribution, certificates, regional]
@@ -23,8 +24,8 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/support/terms/apple-developer-program-license-agreement/) · [Simplified Chinese](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-11-10` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/support/terms/apple-developer-program-license-agreement/) · [Simplified Chinese](https://developer.apple.com/cn/support/terms/apple-developer-program-license-agreement/)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 ## Version, language, and evidence level
@@ -149,6 +150,8 @@ This page does not replace the [current English agreement](https://developer.app
 
 - `snapshot_package`: 2026-11-10
 - `editorial_note`: Snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. The supplied /cn/ license URL rendered English. The October 13, 2026 amendment notice said a translation would follow within one month. The paired Chinese page is an editorial summary, not Apple's published translation or legal advice. The separate App Review Guidelines gap (English 2026-10-16 vs Simplified Chinese 2026-06-08) is disclosed in the guidelines summary.
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-11-10`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

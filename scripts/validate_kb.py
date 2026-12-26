@@ -127,6 +127,11 @@ def _is_chinese_primary_source_url(source_url: str) -> bool:
     return any(key.lower() == "hl" and value.lower().startswith("zh") for key, value in query)
 
 
+def _has_snapshot_package(text: str) -> bool:
+    """Detect imported snapshot metadata in front matter or the generated audit block."""
+    return bool(re.search(r"(?im)(?:^snapshot_package\s*:|`snapshot_package`\s*:)", text))
+
+
 def validate_page(
     path: Path,
     language: str,
@@ -196,6 +201,15 @@ def validate_page(
     if checked_date and review_date and review_date < checked_date:
         errors.append(f"{path}: review_due {review_due} is earlier than kb_checked_at {checked_at}")
 
+    snapshot_checked_at = str(structured.get("snapshot_checked_at", ""))
+    live_checked_at = str(structured.get("live_checked_at", ""))
+    if _has_snapshot_package(text) and not snapshot_checked_at:
+        errors.append(f"{path}: snapshot pages require snapshot_checked_at metadata")
+    if snapshot_checked_at and kb_core.parse_iso_date(snapshot_checked_at) is None:
+        errors.append(f"{path}: snapshot_checked_at is not an ISO date: {snapshot_checked_at!r}")
+    if live_checked_at and kb_core.parse_iso_date(live_checked_at) is None:
+        errors.append(f"{path}: live_checked_at is not an ISO date: {live_checked_at!r}")
+
     if status == "future-dated" and not structured.get("effective_date"):
         errors.append(
             f"{path}: future-dated status requires effective_date metadata or an explicit effective-date boundary"
@@ -242,6 +256,8 @@ def validate_page(
         "owner": str(structured.get("owner", "")),
         "coverage_status": str(structured.get("coverage_status", "")),
         "regions": structured.get("regions", []),
+        "snapshot_checked_at": snapshot_checked_at,
+        "live_checked_at": live_checked_at,
     }
 
 
@@ -304,7 +320,7 @@ def validate_docs(
     for stem in sorted(set(zh) ^ set(en)):
         errors.append(f"bilingual pair missing: {stem}")
 
-    parity_fields = ("id", "platform", "authority", "status")
+    parity_fields = ("id", "platform", "authority", "status", "snapshot_checked_at", "live_checked_at")
     if strict_vocab:
         parity_fields = parity_fields + ("risk", "owner", "coverage_status", "regions")
 

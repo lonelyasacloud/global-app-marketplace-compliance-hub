@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: current-snapshot
 regions: [global]
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `current-snapshot` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9900633?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9900633?hl=zh-Hans)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-06` · **Effective:** `current-snapshot` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9900633?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9900633?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 24, 2026.** This topic brings together the program overview, applicability, SDK-provider duties, publisher checks, and every body link on the overview page. It is a bilingual paraphrase and navigation aid, not Google's full text. It links to the existing vendor/version audit instead of duplicating it. On October 24, reopened the English and `zh-Hans` program pages, the English SDK policy, the current version list, and the Policy Deadlines table: new applications remain paused, current participants' requirements remain unchanged, and the live list still has 14 Maven rows across 13 distinct vendor destinations. The October 23 offline version table showed no change; it is not proof of release-time eligibility.
@@ -119,12 +120,14 @@ Per-URL access states, redirects, and descendant boundaries are in the URL sourc
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.families-self-certified-ads-program`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. On 2026-10-24 the snapshot reopened the English and `zh-Hans` program pages. The Chinese direct fetch of the watermark and test-app article returned Internal Error; the English body of that article was opened. That failure is not a policy change. The program page says new applications are paused and that the reopen time will be announced on that page. The snapshot records no reopen date, and the pause is not a prediction that applications will reopen. Current participants’ requirements are recorded as unchanged. Older wording about reapplying after three months is not evidence that an application window is open. These program requirements are `operational` and apply when an ads SDK serves ads to children. They do not replace the Families policy, User Data, or the publisher’s own responsibility. Vendor and SDK version tables stay in the unimported third-party SDK snapshot topic and are not copied here.
+> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.families-self-certified-ads-program`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. On 2026-10-24 the snapshot reopened the English and `zh-Hans` program pages. The Chinese direct fetch of the watermark and test-app article returned Internal Error; the English body of that article was opened. That failure is not a policy change. The program page says new applications are paused and that the reopen time will be announced on that page. The snapshot records no reopen date, and the pause is not a prediction that applications will reopen. Current participants’ requirements are recorded as unchanged. Older wording about reapplying after three months is not evidence that an application window is open. These program requirements are `operational` and apply when an ads SDK serves ads to children. They do not replace the Families policy, User Data, or the publisher’s own responsibility. Vendor and SDK version tables stay in the unimported third-party SDK snapshot topic and are not copied here.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.families-self-certified-ads-program
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

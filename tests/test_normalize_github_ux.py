@@ -68,6 +68,51 @@ owner: platform-google
         self.assertIn("<details>", once)
         self.assertIn("https://developer.android.com/extra", once)
 
+    def test_snapshot_dates_are_preserved_and_labeled_as_separate_tracks(self):
+        sample = """---
+id: google-play.snapshot-sample
+platform: google-play
+language: zh-CN
+authority: normative
+status: current
+kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
+review_due: 2027-03-06
+regions: [global]
+topics: [policy]
+snapshot_package: \"GooglePlay.zip\"
+source_url: https://support.google.com/example?hl=en
+source_url_zh: https://support.google.com/example?hl=zh-CN
+coverage_status: snapshot-summary
+risk: medium
+owner: platform-google
+---
+
+# 示例专题
+
+> **导入说明（Google batch 1）。** `kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。
+
+## 核心规则
+
+必须遵守披露义务。
+"""
+
+        normalized = norm.normalize_page_text(
+            sample,
+            Path("/tmp/docs/google-play/sample/sample.zh-CN.md"),
+            docs_root=Path("/tmp/docs"),
+            repo_root=Path("/tmp"),
+        )
+
+        front_matter = normalized.split("\n---\n", 1)[0]
+        self.assertIn("snapshot_checked_at: 2026-10-23", front_matter)
+        self.assertIn("source_url: https://support.google.com/example?hl=en", front_matter)
+        self.assertIn("source_url_zh: https://support.google.com/example?hl=zh-Hans", front_matter)
+        self.assertIn("**仓库更新 / Hub updated：** `2026-12-06`", normalized)
+        self.assertIn("**快照核对 / Snapshot checked：** `2026-10-23`", normalized)
+        self.assertIn("`snapshot_checked_at` 记录", normalized)
+        self.assertNotIn("`kb_checked_at` 使用快照源文件记录", normalized)
+
 
 if __name__ == "__main__":
     unittest.main()

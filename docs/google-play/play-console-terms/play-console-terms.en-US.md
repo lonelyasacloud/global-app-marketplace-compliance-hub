@@ -5,6 +5,7 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-10-22
+snapshot_checked_at: 2026-10-22
 review_due: 2027-01-22
 effective_date: 2020-04-29; English version controls; existing-user changes generally no sooner than 30 days after posting; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `2020-04-29; English version controls; existing-user changes generally no sooner than 30 days after posting; no 2027-01-27` · **Official source:** [Primary Source](https://play.google.com/console/terms-of-service/)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-10-22` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-01-22` · **Effective:** `2020-04-29; English version controls; existing-user changes generally no sooner than 30 days after posting; no 2027-01-27` · **Official source:** [Primary Source](https://play.google.com/console/terms-of-service/)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed: 2026-10-22.** The official English page says “Effective as of April 29, 2020” and the full body was opened. The Terms form a contract for use of Play Console and state that the English version controls. Check current in-Console notices for later changes and effective dates.
@@ -70,7 +71,7 @@ This is a bilingual paraphrase, not the contract text. The current in-Console no
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.console-terms`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-22. The terms are effective 2020-04-29. The English body was opened and states that the English version controls. Both files cite the same terms URL without a language parameter. The snapshot does not record a checked Chinese official Console Terms page. The Chinese hub text is an editorial paraphrase. No 2027-01-27 date is recorded. These Terms are a contract for individual Console users (`normative` for Console use). They supplement the Developer Distribution Agreement and, when Developer APIs are used, sit alongside the Developer API Terms. They do not replace Developer Program Policies and do not show that an app passed review. For existing users, changes generally take effect on the stated date no sooner than 30 days after posting. That notice period is a contract term, not a 2027-01-27 preview. Changes for new functions or required by law may take effect immediately.
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.console-terms`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-22. The terms are effective 2020-04-29. The English body was opened and states that the English version controls. Both files cite the same terms URL without a language parameter. The snapshot does not record a checked Chinese official Console Terms page. The Chinese hub text is an editorial paraphrase. No 2027-01-27 date is recorded. These Terms are a contract for individual Console users (`normative` for Console use). They supplement the Developer Distribution Agreement and, when Developer APIs are used, sit alongside the Developer API Terms. They do not replace Developer Program Policies and do not show that an app passed review. For existing users, changes generally take effect on the stated date no sooner than 30 days after posting. That notice period is a contract term, not a 2027-01-27 preview. Changes for new functions or required by law may take effect immediately.
 
 **Additional snapshot & sub-source metadata:**
 
@@ -78,6 +79,8 @@ This is a bilingual paraphrase, not the contract text. The current in-Console no
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `source_url_daa`: [https://play.google.com/developer-distribution-agreement.html](https://play.google.com/developer-distribution-agreement.html)
 - `source_url_api_terms`: [https://developers.google.com/android-publisher/terms](https://developers.google.com/android-publisher/terms)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

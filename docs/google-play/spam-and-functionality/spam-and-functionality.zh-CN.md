@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: current-policy
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9899034?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9899034?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** Google Play 把 Spam 与 Functionality、Content and User Experience 放在同一政策目录组内，但它们是两个独立 Help 页面。本专题合并归纳其规则：应用不能以垃圾互动或重复低价值内容充斥 Play，也必须能稳定运行并给用户提供有意义的功能和内容。
@@ -90,12 +91,14 @@ Spam 和 Functionality 页面正文的主要政策条目已分别打开。两页
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.spam-and-functionality`，核对日 2026-10-22）。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照记录的 Spam、Functionality 和帮助目录地址都是英文。快照没有记录已核对的中文官方 Spam 或 Functionality 页面。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。本政策没有记录未来生效日。正文里的“1 / 2”编号只用于定位当前帮助页，不表示其他政策采用同一套永久全局编号。发布前测试清单是落实稳定性要求的操作建议，不是政策页列出的穷尽测试清单。Play Academy 课程是培训，不替代政策条文。Spam 与 Functionality 是两项独立的 `normative` 帮助页，与 MUwS、恶意软件、欺骗性行为和广告欺诈分开核对。
+> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.spam-and-functionality`，核对日 2026-10-22）。它不是官方页面的逐字文本。英文官方来源是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照记录的 Spam、Functionality 和帮助目录地址都是英文。快照没有记录已核对的中文官方 Spam 或 Functionality 页面。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。本政策没有记录未来生效日。正文里的“1 / 2”编号只用于定位当前帮助页，不表示其他政策采用同一套永久全局编号。发布前测试清单是落实稳定性要求的操作建议，不是政策页列出的穷尽测试清单。Play Academy 课程是培训，不替代政策条文。Spam 与 Functionality 是两项独立的 `normative` 帮助页，与 MUwS、恶意软件、欺骗性行为和广告欺诈分开核对。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.spam-and-functionality
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

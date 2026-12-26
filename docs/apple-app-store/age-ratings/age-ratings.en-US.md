@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-11-10
 review_due: 2027-02-09
 regions: [global, AU, BR, KR, VN]
 topics: [age-rating, kids, regional, ugc]
@@ -22,8 +23,8 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-11-10` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 > [!TIP]
@@ -136,6 +137,8 @@ This page does not replace the [English definitions](https://developer.apple.com
 
 - `snapshot_package`: 2026-11-10
 - `editorial_note`: Snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. Age-rating help pages are cited in English and Simplified Chinese; the snapshot does not record a date lag between those two help pages. Shared Location and Dating and Relationships deadlines come from the English news notice of 2026-11-02. Chinese wording of that notice is an editorial summary, not a claim that Apple published this Chinese text. The separate App Review Guidelines language gap (English 2026-10-16 vs Simplified Chinese 2026-06-08) is disclosed in the guidelines summary.
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-11-10`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

@@ -5,6 +5,7 @@ language: en-US
 authority: regulatory
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 regions: [EU, EEA, UK]
 topics: [child-safety, dsa, transparency-reporting, age-appropriate-design, external-guidance]
@@ -22,8 +23,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `regulatory` (Regulatory / legal source) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `regulatory` (Regulatory / legal source) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 22, 2026.** This page separates the EU legal and industry resources adjacent to Google Play's child-safety rules. They can inform cross-border product risk reviews, but **they do not automatically create new Google Play policy requirements**. Use current Google Play rules for Play submissions and assess the EU Digital Services Act (DSA), the UK Children's Code, and other local requirements according to the service's role, location, and scope.
@@ -127,12 +128,14 @@ This pass covers the child-safety/transparency links in the DSA guide, the Trust
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`external.child-safety-dsa-transparency`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. This page records EU and industry child-safety transparency material. It does not create Google Play policy requirements. The Commission published the Article 28 guidelines on 2025-07-14; the Official Journal text is C/2025/5519 dated 2025-10-10; the Commission explainer cited in the snapshot was updated 2026-04-22. Those are source dates, not future Play effective dates. The snapshot does not record a checked Chinese official page for these external sources. The Chinese hub text is the snapshot’s editorial paraphrase. EUR-Lex automated-fetch limits recorded in the source are access limits, not changes to the law. Evidence level: `regulatory` for the DSA text and Commission guidelines; the Tech Coalition materials are industry guidance and are not Play rules, EU law, or Commission guidance.
+> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`external.child-safety-dsa-transparency`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. This page records EU and industry child-safety transparency material. It does not create Google Play policy requirements. The Commission published the Article 28 guidelines on 2025-07-14; the Official Journal text is C/2025/5519 dated 2025-10-10; the Commission explainer cited in the snapshot was updated 2026-04-22. Those are source dates, not future Play effective dates. The snapshot does not record a checked Chinese official page for these external sources. The Chinese hub text is the snapshot’s editorial paraphrase. EUR-Lex automated-fetch limits recorded in the source are access limits, not changes to the law. Evidence level: `regulatory` for the DSA text and Commission guidelines; the Tech Coalition materials are industry guidance and are not Play rules, EU law, or Commission guidance.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: external.child-safety-dsa-transparency
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

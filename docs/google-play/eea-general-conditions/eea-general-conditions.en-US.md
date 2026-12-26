@@ -5,12 +5,13 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: access conditions; 2026-06-30 fee cutover recorded; parent and child fee text stay separate; no 2027-01-27
 regions: [EEA]
 topics: [eea, dma, alternative-billing, external-offers, mediation, service-fees]
 source_url: https://support.google.com/googleplay/android-developer/answer/14659200?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/14659200?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/14659200?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `access conditions; 2026-06-30 fee cutover recorded; parent and child fee text stay separate; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/14659200?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/14659200?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-23` · **Review due:** `2027-03-06` · **Effective:** `access conditions; 2026-06-30 fee cutover recorded; parent and child fee text stay separate; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/14659200?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/14659200?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed: 2026-10-23.** Google describes this page as general access conditions for developers offering apps through Play to EEA users and says the conditions may differ outside the EEA. The English body was fully opened. The linked `zh-CN` version was not readable in this review; this Chinese counterpart is a structured translation, not independent verification of Google's Chinese page.
@@ -102,7 +103,7 @@ This page is a bilingual paraphrase, not the complete contract or legal advice. 
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.eea-general-conditions`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-23. The English body was fully opened. The linked `hl=zh-CN` page was not readable. The Chinese hub text is a structured translation from the snapshot, not an independent check of Google’s Chinese page. That access failure is not a policy change. The fee cutover recorded on the page is 2026-06-30. Section E of this general-conditions page still describes the older three-percentage-point reduction. The linked current EEA alternative-billing Help article uses the 2026-06-30 new-install and existing-install schedule. Those texts stay separate. No 2027-01-27 date is recorded. This page is operational access and program information. It does not replace the Developer Distribution Agreement, which remains `normative`. EEA External Offers, alternative billing, and the 2024 MFN waiver are different mechanisms. Service-fee numbers on this page are not a substitute for the payments topic and Console invoices.**
+> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.eea-general-conditions`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-23. The English body was fully opened. The linked `hl=zh-CN` page was not readable. The Chinese hub text is a structured translation from the snapshot, not an independent check of Google’s Chinese page. That access failure is not a policy change. The fee cutover recorded on the page is 2026-06-30. Section E of this general-conditions page still describes the older three-percentage-point reduction. The linked current EEA alternative-billing Help article uses the 2026-06-30 new-install and existing-install schedule. Those texts stay separate. No 2027-01-27 date is recorded. This page is operational access and program information. It does not replace the Developer Distribution Agreement, which remains `normative`. EEA External Offers, alternative billing, and the 2024 MFN waiver are different mechanisms. Service-fee numbers on this page are not a substitute for the payments topic and Console invoices.**
 
 **Additional snapshot & sub-source metadata:**
 
@@ -111,6 +112,8 @@ This page is a bilingual paraphrase, not the complete contract or legal advice. 
 - `source_url_external_offers`: [https://support.google.com/googleplay/android-developer/answer/14372887?hl=en](https://support.google.com/googleplay/android-developer/answer/14372887?hl=en)
 - `source_url_eea_alternative_billing`: [https://support.google.com/googleplay/android-developer/answer/12348241?hl=en](https://support.google.com/googleplay/android-developer/answer/12348241?hl=en)
 - `source_url_cedr`: [https://www.cedr.com/mediation-services/schemes/platform-to-business-services/google-play-mediation-scheme](https://www.cedr.com/mediation-services/schemes/platform-to-business-services/google-play-mediation-scheme)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-23`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

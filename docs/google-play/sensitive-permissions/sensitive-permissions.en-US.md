@@ -5,12 +5,13 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: mixed-current-and-2027-01-27
 regions: [global]
 topics: [permissions, sensitive-data, privacy, declaration, android-api]
 source_url: https://support.google.com/googleplay/android-developer/answer/16558241?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/16558241?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/16558241?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `mixed-current-and-2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16558241?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16558241?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-06` · **Effective:** `mixed-current-and-2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/16558241?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/16558241?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed: 2026-10-24.** This page summarizes the main sections of the current consolidated permission policy. The official article shows both current rules and changes effective January 27, 2027; treat those dates separately.
@@ -453,12 +454,14 @@ The main sections of the consolidated Help article are summarized, and the `QUER
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.sensitive-permissions`, reviewed 2026-10-24). It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot records that the current English consolidated article and its linked policy preview were reopened. The current `hl=zh-CN` page could not be fetched, so the Chinese hub page is a structured translation from the English article and that preview, not an independent line-by-line review of a Chinese official page. That fetch failure is not a policy change. The official article shows both rules already in effect and changes effective 2027-01-27; those dates stay separate. Play policy clauses on this page are `normative`. Android API, alarm, VPN, and accessibility implementation material is an implementation note and does not by itself establish Play eligibility.
+> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.sensitive-permissions`, reviewed 2026-10-24). It is not a verbatim copy of a Google page. The English official page is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot records that the current English consolidated article and its linked policy preview were reopened. The current `hl=zh-CN` page could not be fetched, so the Chinese hub page is a structured translation from the English article and that preview, not an independent line-by-line review of a Chinese official page. That fetch failure is not a policy change. The official article shows both rules already in effect and changes effective 2027-01-27; those dates stay separate. Play policy clauses on this page are `normative`. Android API, alarm, VPN, and accessibility implementation material is an implementation note and does not by itself establish Play eligibility.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.sensitive-permissions
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

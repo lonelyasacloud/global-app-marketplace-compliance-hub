@@ -5,6 +5,7 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-05
+snapshot_checked_at: 2026-11-10
 review_due: 2027-03-05
 regions: [global, EU]
 topics: [privacy, att, tracking, advertising]
@@ -24,8 +25,8 @@ owner: privacy
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-05` · **Review due:** `2027-03-05` · **Official source:** [Primary Source](https://developer.apple.com/app-store/user-privacy-and-data-use/) · [Simplified Chinese](https://developer.apple.com/cn/app-store/user-privacy-and-data-use/)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-05` · **Snapshot checked:** `2026-11-10` · **Review due:** `2027-03-05` · **Official source:** [Primary Source](https://developer.apple.com/app-store/user-privacy-and-data-use/) · [Simplified Chinese](https://developer.apple.com/cn/app-store/user-privacy-and-data-use/)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 ## Scope and evidence
@@ -70,6 +71,8 @@ Apple’s current page describes an alternative ATT prompt option beginning with
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_package`: 2026-11-10
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-11-10`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

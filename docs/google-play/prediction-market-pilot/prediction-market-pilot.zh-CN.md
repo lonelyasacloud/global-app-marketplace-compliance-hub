@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: pilot; 2026-06-01 deadline for apps already on Play has passed; no recorded end date; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `pilot; 2026-06-01 deadline for apps already on Play has passed; no recorded end date; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16902027?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-03-06` · **生效日：** `pilot; 2026-06-01 deadline for apps already on Play has passed; no recorded end date; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16902027?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 ## 当前状态
@@ -85,13 +86,15 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.prediction-market-pilot`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-22。两种语言文件引用的都是英文帮助页 `hl=en`。快照没有记录中文官方 URL，也没有记录已核对的中文官方试点页。本仓库中文正文是英文来源的编辑改写。已经在 Play 上的应用须在 2026-06-01 前加入试点的期限已经过去。帮助页没有写明试点结束日。Google 可以修改、暂停或终止试点。本页没有记录 2027-01-27。本试点是 operational 计划说明。它不替代真钱赌博政策。以赌博或博彩牌照提供预测市场的应用不在本试点内，应走该政策。全球试点公告不是每个市场的现行资格。截至本次核对，帮助页只接受面向美国、持有美国金融或同等牌照的应用。**
+> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.prediction-market-pilot`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-22。两种语言文件引用的都是英文帮助页 `hl=en`。快照没有记录中文官方 URL，也没有记录已核对的中文官方试点页。本仓库中文正文是英文来源的编辑改写。已经在 Play 上的应用须在 2026-06-01 前加入试点的期限已经过去。帮助页没有写明试点结束日。Google 可以修改、暂停或终止试点。本页没有记录 2027-01-27。本试点是 operational 计划说明。它不替代真钱赌博政策。以赌博或博彩牌照提供预测市场的应用不在本试点内，应走该政策。全球试点公告不是每个市场的现行资格。截至本次核对，帮助页只接受面向美国、持有美国金融或同等牌照的应用。**
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.prediction-market-pilot
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `source_url_application`: [https://support.google.com/googleplay/android-developer/contact/Application_Pilot_Program_for_Prediction_Market_Apps](https://support.google.com/googleplay/android-developer/contact/Application_Pilot_Program_for_Prediction_Market_Apps)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

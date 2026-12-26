@@ -5,6 +5,7 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: current-policy
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9857753?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-23` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9857753?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 ## Sources and scope
@@ -152,12 +153,14 @@ Per-URL access, partial-reading, cache/login/anti-bot states are in the source a
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.ads-and-advertising`, YAML `reviewed_on` 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The snapshot YAML records `hl=zh-CN` source URLs for Ads, App Promotion, and Ad Fraud, and `hl=zh-Hans` for the Advertising ID Help page and, in the Chinese file, the Better Ads Experiences explainer. The body review reopened the English Ads Help article. The snapshot does not record a failed `hl=zh-CN` fetch of the primary Ads article, and it does not record a line-by-line check of a Chinese official Ads page against English. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded for the Play Ads policy itself. The Coalition for Better Ads says adopters should not treat its 2026 web-standards update as live before 2026-05-15. That date is an external industry schedule, not a Google Play deadline or a Play policy change. CBA standards, research, the short-video “first six seconds / first 5 seconds” discrepancy, and the IAB guides are industry material. They do not replace Play Ads text, and web ad-density thresholds are not native-app Play limits. AdMob invalid-traffic and account actions are a separate monetization-account system, not Play app removal or suspension. The Play Ads obligations on this page are `normative`. Android and ad-SDK implementation, and the external standards, are implementation or industry notes.
+> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.ads-and-advertising`, YAML `reviewed_on` 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The snapshot YAML records `hl=zh-CN` source URLs for Ads, App Promotion, and Ad Fraud, and `hl=zh-Hans` for the Advertising ID Help page and, in the Chinese file, the Better Ads Experiences explainer. The body review reopened the English Ads Help article. The snapshot does not record a failed `hl=zh-CN` fetch of the primary Ads article, and it does not record a line-by-line check of a Chinese official Ads page against English. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded for the Play Ads policy itself. The Coalition for Better Ads says adopters should not treat its 2026 web-standards update as live before 2026-05-15. That date is an external industry schedule, not a Google Play deadline or a Play policy change. CBA standards, research, the short-video “first six seconds / first 5 seconds” discrepancy, and the IAB guides are industry material. They do not replace Play Ads text, and web ad-density thresholds are not native-app Play limits. AdMob invalid-traffic and account actions are a separate monetization-account system, not Play app removal or suspension. The Play Ads obligations on this page are `normative`. Android and ad-SDK implementation, and the external standards, are implementation or industry notes.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.ads-and-advertising
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-23`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

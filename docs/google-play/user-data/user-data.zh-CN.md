@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: current-policy
 regions: [global]
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/10144311?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本页覆盖官方页面的主要政策章节，采用中文改写；不替代官方全文。页面中的技术实现链接和帮助页后代仍在递归清单中持续补录。
@@ -195,12 +196,14 @@ User Data 帮助页还有 7 项政策导航。父级[Privacy, Deception and Devi
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 1）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写摘要，不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向本批六个专题的相对链接已改到本仓库路径。 快照记录可读的简体中文官方入口为 `hl=zh-Hans`。本页中文是编辑改写，不是该官方中文页的逐字文本。2026-10-24 再次请求时，英文返回 HTTP 429、中文路由返回 HTTP 500；快照没有把这次失败推断为正文变更，因为同日更早一次完整读取已经完成。醒目披露最佳实践子页在快照中被标为建议，强制要求仍以 User Data 政策为准。证据等级：`normative`；该最佳实践子页为 operational 建议。
+> **导入说明（Google batch 1）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写摘要，不是 Google 已发布中文页面的逐字文本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向本批六个专题的相对链接已改到本仓库路径。 快照记录可读的简体中文官方入口为 `hl=zh-Hans`。本页中文是编辑改写，不是该官方中文页的逐字文本。2026-10-24 再次请求时，英文返回 HTTP 429、中文路由返回 HTTP 500；快照没有把这次失败推断为正文变更，因为同日更早一次完整读取已经完成。醒目披露最佳实践子页在快照中被标为建议，强制要求仍以 User Data 政策为准。证据等级：`normative`；该最佳实践子页为 operational 建议。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.user-data
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

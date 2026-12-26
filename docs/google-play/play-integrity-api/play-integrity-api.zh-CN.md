@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: API terms and implementation guidance; not a Play content-policy effective date; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `API terms and implementation guidance; not a Play content-policy effective date; no 2027-01-27` · **官方入口：** [主来源](https://developer.android.com/google/play/integrity)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-23` · **下次复核：** `2027-03-06` · **生效日：** `API terms and implementation guidance; not a Play content-policy effective date; no 2027-01-27` · **官方入口：** [主来源](https://developer.android.com/google/play/integrity)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-23。** 本专题把 API 服务条款、Terms 页面中的 Data safety 说明和 Android 集成最佳实践并列整理。API 是可选的应用安全/反滥用信号，不是所有应用必须接入的 Play 政策要求，也不构成审核批准或豁免。
@@ -110,7 +111,7 @@ API 的数据处理说明**不能替开发者完成应用级 Data safety 判断*
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.play-integrity-api`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-23。两种语言文件使用不带语言参数的 `developer.android.com` 地址。快照没有记录已核对的中文官方条款页，也没有记录 `hl=zh-CN` 抓取失败。中文是编辑改写。Device Recall 的 Beta 表单未能由抓取工具读取。Go 客户端 API 只作为大型参考打开。没有 2027-01-27。该 API 是可选的反滥用设施。条款禁止用它做个人或设备指纹识别和跟踪。这些条款是 API 调用合同，不是 Play 内容政策，也不完成应用自己的 Data safety 表单。证据等级：集成指导为实现说明；API Terms 是调用方合同。
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.play-integrity-api`，核对日 2026-10-23）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-23。两种语言文件使用不带语言参数的 `developer.android.com` 地址。快照没有记录已核对的中文官方条款页，也没有记录 `hl=zh-CN` 抓取失败。中文是编辑改写。Device Recall 的 Beta 表单未能由抓取工具读取。Go 客户端 API 只作为大型参考打开。没有 2027-01-27。该 API 是可选的反滥用设施。条款禁止用它做个人或设备指纹识别和跟踪。这些条款是 API 调用合同，不是 Play 内容政策，也不完成应用自己的 Data safety 表单。证据等级：集成指导为实现说明；API Terms 是调用方合同。
 
 **附加快照与子链接元数据：**
 
@@ -119,6 +120,8 @@ API 的数据处理说明**不能替开发者完成应用级 Data safety 判断*
 - `source_url_overview`: [https://developer.android.com/google/play/integrity/overview](https://developer.android.com/google/play/integrity/overview)
 - `source_url_terms`: [https://developer.android.com/google/play/integrity/terms](https://developer.android.com/google/play/integrity/terms)
 - `source_url_device_recall`: [https://developer.android.com/google/play/integrity/device-recall](https://developer.android.com/google/play/integrity/device-recall)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-23`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

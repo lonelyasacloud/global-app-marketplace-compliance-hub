@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: current-policy
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9970222?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9970222?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** Google Play 的 Mobile Unwanted Software（MUwS）政策把 Google 的一般不良软件原则应用到 Android/Play 生态。它覆盖应用、二进制代码、框架修改和集成 SDK；代码不必属于传统病毒，只要存在欺骗、隐蔽安装、隐瞒核心功能、不安全数据处理、意外系统影响、广告欺诈或破坏用户体验等特征，也可能触及政策。
@@ -149,12 +150,14 @@ AdMob 的实现帮助中心列出 8 篇相邻指南：[Implementation](https://s
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.mobile-unwanted-software`，核对日 2026-10-22）。它不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照写明英文 MUwS 正文已打开，中文 URL 缓存未命中，中文摘要据英文正文改写。Hostile Downloaders 的中文页未能抓取；Ad Fraud、系统功能仿冒的中文 URL 缓存未命中；Social Engineering 的中文 URL 未能访问。这些抓取失败不表示政策已经变更。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。本政策没有记录未来生效日。Android 测试广告文档标注 2026-10-20 更新，AdMob 行为政策页标注 2024-08-16，都是来源页面日期，不是新的 Play 截止日期。Play 的 MUwS 与广告欺诈规则是 `normative`。AdMob 无效流量、版位指南、测试广告和账户暂停/停用是广告变现账户体系的操作或实现说明，不等于 Play 对应用的下架或暂停。一般 Unwanted Software Policy 与 Software Principles 是背景原则，不是额外的 Play 专项程序。
+> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.mobile-unwanted-software`，核对日 2026-10-22）。它不是官方页面的逐字文本。英文官方来源是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照写明英文 MUwS 正文已打开，中文 URL 缓存未命中，中文摘要据英文正文改写。Hostile Downloaders 的中文页未能抓取；Ad Fraud、系统功能仿冒的中文 URL 缓存未命中；Social Engineering 的中文 URL 未能访问。这些抓取失败不表示政策已经变更。本中文页是快照的编辑改写，不是 Google 已发布中文页面的逐字文本。本政策没有记录未来生效日。Android 测试广告文档标注 2026-10-20 更新，AdMob 行为政策页标注 2024-08-16，都是来源页面日期，不是新的 Play 截止日期。Play 的 MUwS 与广告欺诈规则是 `normative`。AdMob 无效流量、版位指南、测试广告和账户暂停/停用是广告变现账户体系的操作或实现说明，不等于 Play 对应用的下架或暂停。一般 Unwanted Software Policy 与 Software Principles 是背景原则，不是额外的 Play 专项程序。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.mobile-unwanted-software
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

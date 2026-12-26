@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-10
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-10
 effective_date: 2027-01-27 through 2027-08-25 upcoming deadlines tracked separately
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-10` · **Review due:** `2027-03-10` · **Effective:** `2027-01-27 through 2027-08-25 upcoming deadlines tracked separately` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/table/12921780?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-10` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-10` · **Effective:** `2027-01-27 through 2027-08-25 upcoming deadlines tracked separately` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/table/12921780?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed: 2026-12-10**
@@ -153,12 +154,14 @@ The API, terms, and local-law descendants of these pages are expanded as relevan
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 9).** The body is the paraphrased control register from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.policy-operations`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. Reviewed 2026-10-24. Both language files of the snapshot cite English `hl=en` for the consolidated policy and the Policy Deadlines table. The snapshot does not record a checked Chinese official Policy Deadlines page or a failed `hl=zh-CN` fetch of that table. The Chinese hub text is an editorial paraphrase. Current rules stay separate from future dates. The four Policy Deadlines rows effective 2027-01-27 (Contacts, precise location, SMS/Call Log phone verification, and geofencing as a foreground-service use case) are upcoming previews, not rules already in force on the review date. 2026-10-27 is a scheduled tool rollout. 2026-10-28 is an unresolved newsletter milestone, not a confirmed mandatory deadline. The 2026-11-01 extensions, the 2026-12-01 US External Content Links download report, 2027-02-01 16 KB page size, 2027-03-01 program dates, 2027-03-15 India merchant KYC, 2027-03-31 Japan external payments, 2027-09-30 Level Up, and the 2027/2028 Billing Library dates are not that 2027-01-27 preview. `MANAGE_CONTACTS` has no calendar date and is not rewritten as 2027-01-27. This page was live-rechecked on December 10, 2026; the current table now lists the January 27, 2027 ongoing subscription-eligibility discount, February 15, 2027 Product Requirements, April 14, 2027 AppFunctions, and August 25, 2027 Local Network / Manage Contacts rows, which take precedence over this historical snapshot. Evidence level: Operational. The Developer Program Policy and the distribution agreement remain normative.
+> **Import note (Google batch 9).** The body is the paraphrased control register from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.policy-operations`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target Google batch 1–8 topics or these eight batch 9 topics point at the hub files. Reviewed 2026-10-24. Both language files of the snapshot cite English `hl=en` for the consolidated policy and the Policy Deadlines table. The snapshot does not record a checked Chinese official Policy Deadlines page or a failed `hl=zh-CN` fetch of that table. The Chinese hub text is an editorial paraphrase. Current rules stay separate from future dates. The four Policy Deadlines rows effective 2027-01-27 (Contacts, precise location, SMS/Call Log phone verification, and geofencing as a foreground-service use case) are upcoming previews, not rules already in force on the review date. 2026-10-27 is a scheduled tool rollout. 2026-10-28 is an unresolved newsletter milestone, not a confirmed mandatory deadline. The 2026-11-01 extensions, the 2026-12-01 US External Content Links download report, 2027-02-01 16 KB page size, 2027-03-01 program dates, 2027-03-15 India merchant KYC, 2027-03-31 Japan external payments, 2027-09-30 Level Up, and the 2027/2028 Billing Library dates are not that 2027-01-27 preview. `MANAGE_CONTACTS` has no calendar date and is not rewritten as 2027-01-27. This page was live-rechecked on December 10, 2026; the current table now lists the January 27, 2027 ongoing subscription-eligibility discount, February 15, 2027 Product Requirements, April 14, 2027 AppFunctions, and August 25, 2027 Local Network / Manage Contacts rows, which take precedence over this historical snapshot. Evidence level: Operational. The Developer Program Policy and the distribution agreement remain normative.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.policy-operations
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

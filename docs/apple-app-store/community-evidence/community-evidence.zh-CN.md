@@ -5,6 +5,7 @@ language: zh-CN
 authority: community
 status: current
 kb_checked_at: 2026-11-09
+snapshot_checked_at: 2026-11-10
 review_due: 2027-02-09
 regions: [global]
 topics: [community, review, testing]
@@ -22,7 +23,7 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!CAUTION]
-> **证据等级：** `community`（社区个案记录（非官方政策）） · **状态：** `current` · **核查日：** `2026-11-09` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/)
+> **证据等级：** `community`（社区个案记录（非官方政策）） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-11-09` · **快照核对 / Snapshot checked：** `2026-11-10` · **下次复核：** `2027-02-09` · **官方入口：** [主来源](https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/)
 > 本页包含**从业者/社区个案经验**，仅用于排查参考，不代表 Apple 或 Google 官方政策或豁免承诺。
 <!-- kb-alert-end -->
 
@@ -103,6 +104,8 @@ owner: platform-apple
 
 - `snapshot_package`: 2026-11-10
 - `editorial_note`: Community-evidence layer from the snapshot checked 2026-11-09 (package 2026-11-10). Not an Apple official rule. Quora was blocked by robots.txt in that pass and is excluded. This import did not re-check forums or live official pages. English guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official guidelines page shows 2026-06-08.
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-11-10`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

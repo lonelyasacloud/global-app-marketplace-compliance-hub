@@ -5,11 +5,12 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 regions: [global]
 topics: [payments, google-play-billing, subscriptions, alternative-billing, service-fees]
 source_url: https://support.google.com/googleplay/android-developer/answer/9858738?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/9858738?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9858738?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9858738?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9858738?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9858738?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9858738?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 24, 2026.** This topic combines the Payments and Subscriptions requirements with their most relevant Help and implementation descendants. Google Play Billing is the default payment method for digital goods and services distributed through Play. Alternative billing and links to external payment are exceptions controlled by market, product, and program eligibility. Subscription disclosure, cancellation, and recurring-value rules apply independently, including to developers using alternative billing programs.
@@ -611,12 +612,14 @@ Related knowledge pages: [Financial Services/loans/EWA](../financial-services-an
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 1).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot. It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the six topics in this batch now point at the hub files. The snapshot records that the English and Simplified Chinese Payments Help bodies were both opened. The Subscriptions policy `hl=zh-CN` URL was inaccessible, so that check used the English page. The Simplified Chinese variant of the supported-locations Help article was inaccessible. Direct English and Simplified Chinese Merchant guidelines routes returned Cache miss. The snapshot records that the EEA External Offers terms say the English text controls and translations are for reference. Evidence level: Payments and Subscriptions policy requirements are `normative`. Console steps labelled as such in the page are operational. Android Billing and API material is an implementation note. Historical fee and archive comparisons are historical.
+> **Import note (Google batch 1).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot. It is not a verbatim copy of a Google page. The English official page is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the six topics in this batch now point at the hub files. The snapshot records that the English and Simplified Chinese Payments Help bodies were both opened. The Subscriptions policy `hl=zh-CN` URL was inaccessible, so that check used the English page. The Simplified Chinese variant of the supported-locations Help article was inaccessible. Direct English and Simplified Chinese Merchant guidelines routes returned Cache miss. The snapshot records that the EEA External Offers terms say the English text controls and translations are for reference. Evidence level: Payments and Subscriptions policy requirements are `normative`. Console steps labelled as such in the page are operational. Android Billing and API material is an implementation note. Historical fee and archive comparisons are historical.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.payments-subscriptions
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

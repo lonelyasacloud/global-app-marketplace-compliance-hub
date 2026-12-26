@@ -5,6 +5,7 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: current-policy; 2023-08-31 declaration date is historical
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `current-policy; 2023-08-31 declaration date is historical` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/12564964?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-06` · **Effective:** `current-policy; 2023-08-31 declaration date is historical` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/12564964?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 > **Keep the two rule sets separate:** Google Play determines eligibility, declarations, and disclosures. Android Developers documents system APIs, routing, and service lifecycle. A technically correct Android implementation does not establish Play-policy approval.
@@ -167,13 +168,15 @@ The Play explainer's body links are inventoried; five accessible targets were op
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.vpnservice-policy`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. Both language files record the English Play explainer `hl=en` and the Android VPN guide. The snapshot calls the page a bilingual paraphrase and does not record a checked Chinese official VpnService Help page or a failed `hl=zh-CN` fetch of that primary article. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. The explainer’s August 31, 2023 declaration date is historical and has passed; it does not waive the current declaration. No future-effective Play date is recorded. The body link labeled Permissions returned Internal Error without exposing a destination; the imported sensitive-permissions topic is related context, not a confirmed redirect. That access limit is not a policy change. Play eligibility, listing, encryption, disclosure, consent, and the Console declaration are `normative`. `VpnService`, always-on VPN, per-app routing, and ToyVpn are Android implementation notes. A technically correct tunnel is not Play approval.
+> **Import note (Google batch 5).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.vpnservice-policy`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–4 topics or these eight batch 5 topics point at the hub files. Both language files record the English Play explainer `hl=en` and the Android VPN guide. The snapshot calls the page a bilingual paraphrase and does not record a checked Chinese official VpnService Help page or a failed `hl=zh-CN` fetch of that primary article. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. The explainer’s August 31, 2023 declaration date is historical and has passed; it does not waive the current declaration. No future-effective Play date is recorded. The body link labeled Permissions returned Internal Error without exposing a destination; the imported sensitive-permissions topic is related context, not a confirmed redirect. That access limit is not a policy change. Play eligibility, listing, encryption, disclosure, consent, and the Console declaration are `normative`. `VpnService`, always-on VPN, per-app routing, and ToyVpn are Android implementation notes. A technically correct tunnel is not Play approval.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.vpnservice-policy
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
 - `source_url_android_guide`: [https://developer.android.com/develop/connectivity/vpn](https://developer.android.com/develop/connectivity/vpn)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

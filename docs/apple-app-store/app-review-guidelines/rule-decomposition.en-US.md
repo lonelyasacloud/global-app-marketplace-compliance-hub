@@ -5,6 +5,7 @@ language: en-US
 authority: implementation-note
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-11-10
 review_due: 2027-02-09
 regions: [global]
 topics: [review, evidence, safety, performance, business, design, legal]
@@ -22,8 +23,8 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `implementation-note` (Technical implementation note) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `implementation-note` (Technical implementation note) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-11-10` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/app-store/review/guidelines/)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 ## What this page is
@@ -154,6 +155,8 @@ When filling a rule unit, take evidence in this order. A lower layer does not ov
 
 - `snapshot_package`: 2026-11-10
 - `editorial_note`: Editorial and analytical model from the snapshot checked 2026-11-09 (package 2026-11-10). It is not Apple source text and does not add Apple policy. This import did not re-check live pages. English App Review Guidelines in the snapshot are dated 2026-10-16; the Simplified Chinese official page shows 2026-06-08.
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-11-10`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

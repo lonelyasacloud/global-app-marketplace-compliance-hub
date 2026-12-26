@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-11-10
 review_due: 2027-02-09
 regions: [global]
 topics: [review, submission, status, deadlines]
@@ -22,8 +23,8 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/overview-of-submitting-for-review)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-11-10` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/overview-of-submitting-for-review)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 This page summarizes official Help material on submission objects, statuses, and kinds of dates. Its evidence level is **operational**. It does not replace the current App Store Connect UI and does not guarantee a review duration.
@@ -140,6 +141,8 @@ This page is an operational summary of those Help pages.
 
 - `snapshot_package`: 2026-11-10
 - `editorial_note`: Imported from the snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. Dates below are the snapshot's recorded deadlines, not a new verification. review_due is the hub recheck date and is separate from Apple deadlines.
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-11-10`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

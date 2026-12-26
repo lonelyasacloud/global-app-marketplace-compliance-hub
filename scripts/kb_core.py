@@ -55,6 +55,8 @@ CANONICAL_FIELD_ORDER = (
     "authority",
     "status",
     "kb_checked_at",
+    "snapshot_checked_at",
+    "live_checked_at",
     "review_due",
     "effective_date",
     "regions",

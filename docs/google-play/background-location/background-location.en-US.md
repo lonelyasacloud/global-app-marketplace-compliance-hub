@@ -5,11 +5,12 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 regions: [global]
 topics: [background-location, location-permission, disclosure, permissions-declaration, foreground-service]
 source_url: https://support.google.com/googleplay/android-developer/answer/9799150?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/9799150?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9799150?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9799150?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9799150?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-23` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9799150?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9799150?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 23, 2026.** Google Play treats device location as personal and sensitive data. Background access is limited to use cases that deliver a significant user benefit and are directly relevant to core functionality. It requires a Play Console permissions declaration and review. Android runtime permission and Google Play policy approval are separate layers: a system grant does not establish Play policy approval.
@@ -192,12 +193,14 @@ This expands the direct descendants of the Android location overview; it does no
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.background-location`, reviewed 2026-10-23). It is not a verbatim copy of a Google page. The English official page is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot records that the current English article was opened. It does not record a failed `hl=zh-CN` fetch, or a Chinese-versus-English lag, for this primary Help article. The Chinese hub text is the snapshot’s structured paraphrase. Fetch errors on descendant routes, including a legacy User Data URL, are access limits recorded in the body and are not policy changes. Play’s removal of geofencing as an approved foreground-service use case is dated January 27, 2027 in the body and is not folded into the current background-location rules. Play location rules on this page are `normative`. Android location, foreground-service, and alarm material is an implementation note and does not by itself establish Play eligibility. A system permission grant is not Play policy approval.
+> **Import note (Google batch 2).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.background-location`, reviewed 2026-10-23). It is not a verbatim copy of a Google page. The English official page is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 topics or these seven batch 2 topics point at the hub files. The snapshot records that the current English article was opened. It does not record a failed `hl=zh-CN` fetch, or a Chinese-versus-English lag, for this primary Help article. The Chinese hub text is the snapshot’s structured paraphrase. Fetch errors on descendant routes, including a legacy User Data URL, are access limits recorded in the body and are not policy changes. Play’s removal of geofencing as an approved foreground-service use case is dated January 27, 2027 in the body and is not folded into the current background-location rules. Play location rules on this page are `normative`. Android location, foreground-service, and alarm material is an implementation note and does not by itself establish Play eligibility. A system permission grant is not Play policy approval.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.background-location
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-23`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

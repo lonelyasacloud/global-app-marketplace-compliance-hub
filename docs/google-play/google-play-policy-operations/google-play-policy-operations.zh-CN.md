@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-10
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-10
 effective_date: 2027-01-27 through 2027-08-25 upcoming deadlines tracked separately
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-10` · **下次复核：** `2027-03-10` · **生效日：** `2027-01-27 through 2027-08-25 upcoming deadlines tracked separately` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/table/12921780?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-10` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-10` · **生效日：** `2027-01-27 through 2027-08-25 upcoming deadlines tracked separately` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/table/12921780?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-12-10**
@@ -153,12 +154,14 @@ Payments/地区帮助主题列出以下 16 个页面。截至 2026-10-22，16 �
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 9）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.policy-operations`，核对日 2026-10-24）的改写控制总表，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–8 或本批八个专题的相对链接改为本仓库文件。核对日 2026-10-24。快照的两种语言文件都把合并版政策和 Policy Deadlines 表记为英文 `hl=en`。快照没有记录已核对的中文官方期限页，也没有记录该表 `hl=zh-CN` 抓取失败。中文正文是编辑改写。现行规则与未来日期分开。Policy Deadlines 上于 2027-01-27 生效的四行（联系人、精确位置、SMS/通话记录的电话验证，以及把地理围栏当作前台服务用例）是尚未生效的预告，不是核对日已经生效的规则。2026-10-27 是已宣布的工具推出日。2026-10-28 是尚未解释的 Newsletter 里程碑，不是已确认的强制截止日。2026-11-01 的延期、2026-12-01 的美国外部内容链接下载报告、2027-02-01 的 16 KB 页、2027-03-01 的计划日期、2027-03-15 的印度商户 KYC、2027-03-31 的日本外部支付、2027-09-30 的 Level Up，以及 2027/2028 年的 Billing Library 日期，都不是 2027-01-27 预告。`MANAGE_CONTACTS` 没有日历日，不改写成 2027-01-27。本页于 2026-12-10 实时复核后，当前表已列出 2027-01-27 订阅持续资格折扣、2027-02-15 Product Requirements、2027-04-14 AppFunctions，以及 2027-08-25 Local Network / Manage Contacts；以上实时条目优先于该历史快照。证据等级：Operational。开发者计划政策和分发协议仍是规范来源。
+> **导入说明（Google batch 9）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.policy-operations`，核对日 2026-10-24）的改写控制总表，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–8 或本批八个专题的相对链接改为本仓库文件。核对日 2026-10-24。快照的两种语言文件都把合并版政策和 Policy Deadlines 表记为英文 `hl=en`。快照没有记录已核对的中文官方期限页，也没有记录该表 `hl=zh-CN` 抓取失败。中文正文是编辑改写。现行规则与未来日期分开。Policy Deadlines 上于 2027-01-27 生效的四行（联系人、精确位置、SMS/通话记录的电话验证，以及把地理围栏当作前台服务用例）是尚未生效的预告，不是核对日已经生效的规则。2026-10-27 是已宣布的工具推出日。2026-10-28 是尚未解释的 Newsletter 里程碑，不是已确认的强制截止日。2026-11-01 的延期、2026-12-01 的美国外部内容链接下载报告、2027-02-01 的 16 KB 页、2027-03-01 的计划日期、2027-03-15 的印度商户 KYC、2027-03-31 的日本外部支付、2027-09-30 的 Level Up，以及 2027/2028 年的 Billing Library 日期，都不是 2027-01-27 预告。`MANAGE_CONTACTS` 没有日历日，不改写成 2027-01-27。本页于 2026-12-10 实时复核后，当前表已列出 2027-01-27 订阅持续资格折扣、2027-02-15 Product Requirements、2027-04-14 AppFunctions，以及 2027-08-25 Local Network / Manage Contacts；以上实时条目优先于该历史快照。证据等级：Operational。开发者计划政策和分发协议仍是规范来源。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.policy-operations
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

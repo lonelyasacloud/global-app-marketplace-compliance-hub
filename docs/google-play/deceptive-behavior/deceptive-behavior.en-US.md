@@ -5,6 +5,7 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-10
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-10
 effective_date: current-policy
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-10` · **Review due:** `2027-03-10` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/17006354?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-10` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-03-10` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/17006354?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 ## Scope
@@ -111,12 +112,14 @@ The current policy article and its direct policy directories were opened. The su
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.deceptive-behavior`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. The snapshot records the current English Help article, reviewed 2026-10-22. It does not record a checked Chinese official Deceptive Behavior page. The Chinese hub text is the snapshot’s editorial paraphrase of that English article, not Google’s published Chinese page text. The April 10, 2025 announcement cited in the source says its manipulated-media clarifications are not new or updated policy. The linked April 2026 permissions preview schedules Contacts and Location changes for 2027-01-27; that preview is not current Deceptive Behavior text, and the dates stay separate. This policy is `normative`. Misrepresentation, User Data, sensitive permissions, device abuse, and target API remain separate topics.
+> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.deceptive-behavior`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. The snapshot records the current English Help article, reviewed 2026-10-22. It does not record a checked Chinese official Deceptive Behavior page. The Chinese hub text is the snapshot’s editorial paraphrase of that English article, not Google’s published Chinese page text. The April 10, 2025 announcement cited in the source says its manipulated-media clarifications are not new or updated policy. The linked April 2026 permissions preview schedules Contacts and Location changes for 2027-01-27; that preview is not current Deceptive Behavior text, and the dates stay separate. This policy is `normative`. Misrepresentation, User Data, sensitive permissions, device abuse, and target API remain separate topics.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.deceptive-behavior
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

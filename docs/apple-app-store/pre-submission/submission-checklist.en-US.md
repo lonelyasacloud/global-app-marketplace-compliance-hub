@@ -5,6 +5,7 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-11-10
 review_due: 2027-02-09
 regions: [global]
 topics: [review, metadata, privacy, payments, age-rating, submission]
@@ -22,8 +23,8 @@ owner: platform-apple
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/news/?id=yxkh08us)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-11-10` · **Review due:** `2027-02-09` · **Official source:** [Primary Source](https://developer.apple.com/news/?id=yxkh08us)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 Check each item and record the evidence, owner, or review note in the team workflow. This checklist is an **implementation note**. It is not an Apple approval guarantee and it does not add Apple rules.
@@ -147,6 +148,8 @@ This checklist does not replace those official pages or the current App Store Co
 
 - `snapshot_package`: 2026-11-10
 - `editorial_note`: Imported from the snapshot checked 2026-11-09 (package 2026-11-10). No live re-check in this import. Checklist items are implementation notes derived from Apple guidelines and Help. Chinese wording for post-2026-06-08 English guideline changes is an editorial translation. The shorter cross-platform gate remains docs/operations/pre-submission/quick-check.
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-11-10`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

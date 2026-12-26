@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: current developer policy; Chinese Help cache miss; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `current developer policy; Chinese Help cache miss; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9898684?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-03-06` · **生效日：** `current developer policy; Chinese Help cache miss; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9898684?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** 本页逐段整理了 Play Console Help 的英文政策正文和 Key Considerations。简体中文帮助页 URL 在本次抓取中返回缓存未命中，因此中文内容是对已打开英文页面的双语改写，不代表中文页面也已逐字核验。政策摘要页面声明：发生冲突时以完整政策为准。
@@ -93,7 +94,7 @@ Help Center 页面里没有从评分政策正文指向 In-App Reviews API 的链
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.user-ratings-reviews-installs`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-22。英文政策正文和 Key Considerations 已打开。简体中文帮助 URL 返回缓存未命中。本仓库中文正文是编辑改写，没有对照中文官方正文核对。该缓存未命中不是政策变更。本源文件还记录相邻的内容分级中文 URL 缓存未命中；内容分级专题自己记录了语言差异。本页没有记录 2027-01-27。本页是面向开发者的 `normative` 政策。概述与完整政策冲突时，以完整政策为准。应用内评价 API 是 implementation note，不能授权本政策禁止的评分提示。消费者评价发布政策是独立专题。
+> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.user-ratings-reviews-installs`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-22。英文政策正文和 Key Considerations 已打开。简体中文帮助 URL 返回缓存未命中。本仓库中文正文是编辑改写，没有对照中文官方正文核对。该缓存未命中不是政策变更。本源文件还记录相邻的内容分级中文 URL 缓存未命中；内容分级专题自己记录了语言差异。本页没有记录 2027-01-27。本页是面向开发者的 `normative` 政策。概述与完整政策冲突时，以完整政策为准。应用内评价 API 是 implementation note，不能授权本政策禁止的评分提示。消费者评价发布政策是独立专题。
 
 **附加快照与子链接元数据：**
 
@@ -106,6 +107,8 @@ Help Center 页面里没有从评分政策正文指向 In-App Reviews API 的链
 - `source_url_store_listing_topic_zh`: [https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN](https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN)
 - `source_url_in_app_review_api_zh`: [https://developer.android.com/guide/playcore/in-app-review?hl=zh-cn](https://developer.android.com/guide/playcore/in-app-review?hl=zh-cn)
 - `source_url_in_app_review_kotlin_java_zh`: [https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=zh-cn](https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=zh-cn)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

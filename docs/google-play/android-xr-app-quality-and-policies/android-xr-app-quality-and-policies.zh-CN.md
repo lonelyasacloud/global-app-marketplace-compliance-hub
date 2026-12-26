@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27
 regions: [global]
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27` · **官方入口：** [主来源](https://developer.android.com/docs/quality-guidelines/android-xr) · [中文官方页](https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-03-06` · **生效日：** `Android XR app policies alongside general Play policy; pages last updated 2026-10-20 UTC; no separate effective date and no 2027-01-27` · **官方入口：** [主来源](https://developer.android.com/docs/quality-guidelines/android-xr) · [中文官方页](https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 英文 [Google Play Developer Policy Center](https://play.google/developer-content-policy/) 的 “Other Programs” 列出了 Android XR，并链接到 Android Developers 的质量指南；简体中文政策中心当前没有这个入口。指南同时包含设备形态质量清单和明确的 “Android XR App Policies”。它是 Play 政策目录指向的 Android XR 专项要求，不是合并版 Developer Program Policy 中新增的一篇独立政策。
@@ -113,7 +114,7 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-xr-policy`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。YAML 核对日是 2026-10-22，开篇写 2026-10-24。这两个快照日期不表示政策变更。英文开发者政策中心列出 Android XR。快照中的简体中文政策中心目录没有对应入口。沉浸式指南的英文和简体中文都已打开。增强体验指南的中文目标返回缓存未命中，因此该节中文依据英文官方页面。该缓存未命中不是政策变更。页面最后更新为 2026-10-20 UTC，没有单独的生效期限。没有 2027-01-27。Android XR App Policies 与全体 Play 政策并行适用。质量清单是操作指导和实现说明，不是合并版开发者计划政策里的新文章。证据等级：XR 应用政策为 Normative；质量和模拟器指导为 Operational 与实现说明。
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-xr-policy`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。YAML 核对日是 2026-10-22，开篇写 2026-10-24。这两个快照日期不表示政策变更。英文开发者政策中心列出 Android XR。快照中的简体中文政策中心目录没有对应入口。沉浸式指南的英文和简体中文都已打开。增强体验指南的中文目标返回缓存未命中，因此该节中文依据英文官方页面。该缓存未命中不是政策变更。页面最后更新为 2026-10-20 UTC，没有单独的生效期限。没有 2027-01-27。Android XR App Policies 与全体 Play 政策并行适用。质量清单是操作指导和实现说明，不是合并版开发者计划政策里的新文章。证据等级：XR 应用政策为 Normative；质量和模拟器指导为 Operational 与实现说明。
 
 **附加快照与子链接元数据：**
 
@@ -126,6 +127,8 @@ owner: platform-google
 - `source_url_devices`: [https://developer.android.com/develop/xr/devices](https://developer.android.com/develop/xr/devices)
 - `source_url_chinese_en`: [https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn](https://developer.android.com/docs/quality-guidelines/android-xr?hl=zh-cn)
 - `source_url_immersive_chinese_en`: [https://developer.android.com/docs/quality-guidelines/android-xr/immersive?hl=zh-cn](https://developer.android.com/docs/quality-guidelines/android-xr/immersive?hl=zh-cn)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

@@ -5,6 +5,7 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: current developer policy; Chinese Help cache miss; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `current developer policy; Chinese Help cache miss; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9898684?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-22` · **Review due:** `2027-03-06` · **Effective:** `current developer policy; Chinese Help cache miss; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9898684?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed: 2026-10-22.** This page summarizes the English Play Console Help policy body and Key Considerations. The Simplified Chinese Help URL returned a cache miss in this review, so the Chinese version is a bilingual paraphrase of the opened English page; it was not independently verified against a Chinese body. The Help Center states that the full policy controls if an overview conflicts with it.
@@ -93,7 +94,7 @@ This is a bilingual paraphrase and link analysis of the English official page, n
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.user-ratings-reviews-installs`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-22. The English policy body and Key Considerations were opened. The Simplified Chinese Help URL returned a cache miss. The Chinese hub text is an editorial paraphrase and was not checked against a Chinese official body. That cache miss is not a policy change. The adjacent Content Ratings Chinese URL also returned a cache miss in this source; the Content Ratings topic records its own language gap. No 2027-01-27 date is recorded. This page is a `normative` developer policy. If an overview conflicts with the full policy, the full policy controls. The in-app review API is an implementation note and does not authorize rating prompts that the policy prohibits. The consumer posting policy is a separate topic.
+> **Import note (Google batch 7).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.user-ratings-reviews-installs`, reviewed 2026-10-22). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–6 topics or these twelve batch 7 topics point at the hub files. Reviewed 2026-10-22. The English policy body and Key Considerations were opened. The Simplified Chinese Help URL returned a cache miss. The Chinese hub text is an editorial paraphrase and was not checked against a Chinese official body. That cache miss is not a policy change. The adjacent Content Ratings Chinese URL also returned a cache miss in this source; the Content Ratings topic records its own language gap. No 2027-01-27 date is recorded. This page is a `normative` developer policy. If an overview conflicts with the full policy, the full policy controls. The in-app review API is an implementation note and does not authorize rating prompts that the policy prohibits. The consumer posting policy is a separate topic.
 
 **Additional snapshot & sub-source metadata:**
 
@@ -106,6 +107,8 @@ This is a bilingual paraphrase and link analysis of the English official page, n
 - `source_url_store_listing_topic_zh`: [https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN](https://support.google.com/googleplay/android-developer/topic/9877064?hl=zh-CN)
 - `source_url_in_app_review_api_zh`: [https://developer.android.com/guide/playcore/in-app-review?hl=zh-cn](https://developer.android.com/guide/playcore/in-app-review?hl=zh-cn)
 - `source_url_in_app_review_kotlin_java_zh`: [https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=zh-cn](https://developer.android.com/guide/playcore/in-app-review/kotlin-java?hl=zh-cn)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-22`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

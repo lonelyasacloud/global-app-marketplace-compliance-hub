@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 regions: [global]
 topics: [child-safety, reporting, regional-hotlines, csam, ocsea]
@@ -22,8 +23,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/websearch/answer/148666?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/websearch/answer/148666?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** Google Search Help 的[Report child sexual abuse imagery](https://support.google.com/websearch/answer/148666?hl=en) 页面称，发现儿童性虐待内容时，可向 NCMEC 或下列地区组织举报；若儿童可能面临即时危险，应立即联系警方；若页面未列出所在国家/地区，可联系 INHOPE。页面列出 48 个国家/地区条目，其中 45 个地区组织网站有正文链接；NCMEC 与 INHOPE 是另列的国际/跨地区入口。个别国家条目只列组织名称或电话，没有单独的网站链接。
@@ -102,12 +103,14 @@ owner: platform-google
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.child-safety-regional-reporting`，核对日 2026-10-24），不是官方页面的逐字文本。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照记录的主要来源是英文 Google Search 帮助文章，并于 2026-10-24 打开全文。快照没有记录该目录的已核对中文官方页面。本中文页是快照的编辑改写。个别地区机构网站抓取失败是访问限制，不是政策变更，也没有记录未来生效的 Play 日期。本目录是 operational 的路径查找辅助，不是 Google Play 政策义务；列入第三方网站不表示每位 Play 开发者都受该司法辖区约束。
+> **导入说明（Google batch 3）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的对应语言改写（`play.child-safety-regional-reporting`，核对日 2026-10-24），不是官方页面的逐字文本。英文官方来源是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1、batch 2 或本批九个专题的相对链接已改到本仓库路径。快照记录的主要来源是英文 Google Search 帮助文章，并于 2026-10-24 打开全文。快照没有记录该目录的已核对中文官方页面。本中文页是快照的编辑改写。个别地区机构网站抓取失败是访问限制，不是政策变更，也没有记录未来生效的 Play 日期。本目录是 operational 的路径查找辅助，不是 Google Play 政策义务；列入第三方网站不表示每位 Play 开发者都受该司法辖区约束。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.child-safety-regional-reporting
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

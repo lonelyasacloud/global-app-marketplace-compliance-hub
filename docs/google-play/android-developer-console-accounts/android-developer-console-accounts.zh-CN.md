@@ -5,6 +5,7 @@ language: zh-CN
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: ADC ToS effective 2025-11-11, last updated 2026-03-27 UTC; 20-device and 50-device texts kept separate; no 2027-01-27
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `ADC ToS effective 2025-11-11, last updated 2026-03-27 UTC; 20-device and 50-device texts kept separate; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/android-developer-console/answer/16641416)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-24` · **下次复核：** `2027-03-06` · **生效日：** `ADC ToS effective 2025-11-11, last updated 2026-03-27 UTC; 20-device and 50-device texts kept separate; no 2027-01-27` · **官方入口：** [主来源](https://support.google.com/android-developer-console/answer/16641416)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-24。** 本专题整理 Android Developer Console（ADC）的建号、身份验证、包名登记和账号条款。它是 Android 开发者验证体系的一部分，和 Google Play 开发者账号及 Play 政策相关，但不是同一套制度。
@@ -160,7 +161,7 @@ Search Console 技术方法、帮助侧栏、Google 登录/Console 账号内页�
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`android.developer-console-accounts`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-24。两种语言文件引用的 Android Developer Console 帮助 URL 都不带语言参数。快照没有记录已核对的中文官方 ADC 帮助页，也没有记录这些帮助文章的 `hl=zh-CN` 抓取失败。本仓库中文正文是编辑改写。中文本地化的有限分发指南（`hl=zh-cn`，2026-09-30 更新）、指南总览和验证 FAQ 仍写 20 台设备。2026-10-23 更新的英文专用有限分发指南写 50 台。快照中的公开来源没有解释这一冲突。两个数字保持分开，也不能确认某个账号的实际上限。ADC 服务条款自 2025-11-11 起生效，最后更新于 2026-03-27 UTC。两个日期都已过去。本页没有记录 2027-01-27。早期访问入口当时无法公开读取。ADC 帮助是 operational。ADC 条款是使用 ADC 的合同。ADC 用于 Google Play 以外的分发。它不替代 Play Console 要求、Play 开发者分发协议、Play Console 条款或开发者计划政策。Android 开发者验证仍是快照中的独立专题，未导入本仓库。
+> **导入说明（Google batch 7）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`android.developer-console-accounts`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–6 或本批十二个专题的相对链接改为本仓库文件。核对日 2026-10-24。两种语言文件引用的 Android Developer Console 帮助 URL 都不带语言参数。快照没有记录已核对的中文官方 ADC 帮助页，也没有记录这些帮助文章的 `hl=zh-CN` 抓取失败。本仓库中文正文是编辑改写。中文本地化的有限分发指南（`hl=zh-cn`，2026-09-30 更新）、指南总览和验证 FAQ 仍写 20 台设备。2026-10-23 更新的英文专用有限分发指南写 50 台。快照中的公开来源没有解释这一冲突。两个数字保持分开，也不能确认某个账号的实际上限。ADC 服务条款自 2025-11-11 起生效，最后更新于 2026-03-27 UTC。两个日期都已过去。本页没有记录 2027-01-27。早期访问入口当时无法公开读取。ADC 帮助是 operational。ADC 条款是使用 ADC 的合同。ADC 用于 Google Play 以外的分发。它不替代 Play Console 要求、Play 开发者分发协议、Play Console 条款或开发者计划政策。Android 开发者验证仍是快照中的独立专题，未导入本仓库。
 
 **附加快照与子链接元数据：**
 
@@ -186,6 +187,8 @@ Search Console 技术方法、帮助侧栏、Google 登录/Console 账号内页�
 - `source_url_google_terms`: [https://policies.google.com/terms](https://policies.google.com/terms)
 - `source_url_dnb_lookup`: [https://my.dnb.com/lookup](https://my.dnb.com/lookup)
 - `source_url_dnb_expedited`: [https://www.dnb.com/en-us/marketing/dunsfile.html](https://www.dnb.com/en-us/marketing/dunsfile.html)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-24`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

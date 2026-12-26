@@ -5,12 +5,13 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27
 regions: [global]
 topics: [emoji, unicode, android, accessibility, compatibility]
 source_url: https://support.google.com/googleplay/android-developer/answer/11190644?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/11190644?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-CN)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-03-06` · **生效日：** `current Play emoji rule for Android 12+; derived four-month reminder around 2026-12-28 is not an account deadline and is not 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/11190644?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/11190644?hl=zh-Hans)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** Google Play 的 Android Emoji 政策要求所有运行 Android 12 或更高版本的应用支持最新 Unicode Emoji。采用 Android 默认 Emoji、没有自定义实现的应用，在 Android 12+ 上自动获得最新版本支持；使用自定义 Emoji 实现（包括第三方库）的应用，须在 Unicode 发布新 Emoji 后四个月内完整支持该版本。
@@ -73,7 +74,7 @@ Google 的 [Android Emoji2 指南](https://developer.android.com/develop/ui/view
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-emoji`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-22。中文文件把政策 URL 记为 `hl=zh-CN`。快照没有记录对该中文官方页的逐行核对，也没有记录该路由抓取失败。中文是编辑改写。Unicode 图表和 UTS #51 以英文打开。Play 规则要求 Android 12+ 支持最新 Unicode Emoji；自定义实现须在新版本发布后四个月内完成。UTS #51 把 Unicode Emoji 18.0 标为 2026-08-28。由此推算的四个月窗口大约落在 2026-12-28。这是推导出的提醒，不是账号专属 Play 截止日，也不是 2027-01-27。Emoji2 指南标注 2026-10-16 更新，是实现说明。它的示例停在 Unicode 16.0，并不降低 Play 要求。证据等级：Play Emoji 政策为 Normative；Android Emoji2 为实现说明；Unicode 是“最新 Unicode Emoji”的标准来源。
+> **导入说明（Google batch 8）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.android-emoji`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–7 或本批十三个专题的相对链接改为本仓库文件。核对日 2026-10-22。中文文件把政策 URL 记为 `hl=zh-CN`。快照没有记录对该中文官方页的逐行核对，也没有记录该路由抓取失败。中文是编辑改写。Unicode 图表和 UTS #51 以英文打开。Play 规则要求 Android 12+ 支持最新 Unicode Emoji；自定义实现须在新版本发布后四个月内完成。UTS #51 把 Unicode Emoji 18.0 标为 2026-08-28。由此推算的四个月窗口大约落在 2026-12-28。这是推导出的提醒，不是账号专属 Play 截止日，也不是 2027-01-27。Emoji2 指南标注 2026-10-16 更新，是实现说明。它的示例停在 Unicode 16.0，并不降低 Play 要求。证据等级：Play Emoji 政策为 Normative；Android Emoji2 为实现说明；Unicode 是“最新 Unicode Emoji”的标准来源。
 
 **附加快照与子链接元数据：**
 
@@ -83,6 +84,8 @@ Google 的 [Android Emoji2 指南](https://developer.android.com/develop/ui/view
 - `source_url_unicode_charts`: [https://www.unicode.org/emoji/charts/](https://www.unicode.org/emoji/charts/)
 - `source_url_unicode_standard`: [https://www.unicode.org/reports/tr51/](https://www.unicode.org/reports/tr51/)
 - `source_url_android_guide`: [https://developer.android.com/develop/ui/views/text-and-emoji/emoji2](https://developer.android.com/develop/ui/views/text-and-emoji/emoji2)
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

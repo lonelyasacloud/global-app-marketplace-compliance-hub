@@ -5,12 +5,13 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 effective_date: Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27
 regions: [global]
 topics: [country-requirements, distribution, age-signals, licensing, regional-compliance]
 source_url: https://support.google.com/googleplay/android-developer/answer/6223646?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -24,8 +25,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Effective:** `Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-23` · **Review due:** `2027-03-06` · **Effective:** `Help snapshot; India Act commencement is not asserted from Play Help alone; no 2027-01-27` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/6223646?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed October 23, 2026.** Google's [specific-country/region Help page](https://support.google.com/googleplay/android-developer/answer/6223646?hl=en) explicitly says it is not a complete list of legal requirements for publishing apps and should not be the sole basis for assessing legal or Play-policy compliance. The table below is a snapshot of the markets currently named by that page; country rules, Console forms, licenses, fees, age tools, and enforcement status may change.
@@ -82,7 +83,7 @@ This pass covers the Google country/region Help page, its listed requirements, m
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.country-specific-distribution`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-23. The English source URL is `hl=en`. The Chinese source URL is `hl=zh-CN`. The snapshot does not record a failed fetch of that `hl=zh-CN` Play Help route and does not record a line-by-line Chinese-versus-English check. The Chinese hub text is the snapshot’s editorial paraphrase. That gap is not a policy change. The Play Help page says it is not a complete list of legal requirements. The linked India Promotion and Regulation of Online Gaming Act, 2025 text says in §1(3) that it commences on a date separately appointed by Central Government notification. This page records the Play Help instruction and does not treat that Help page as proof that the Act is in force. Korea MOGEF returned a cache miss, the KCC request timed out, the GRAC guidance page was blocked, the Japan CAA link could not be opened, and the Vietnam ABEI main site returned an internal error. Those external-site limits are not a Play policy change. No 2027-01-27 date is recorded. This page is operational Play Help plus regulatory citations. A market row is not worldwide Play permission and is not a complete local-law opinion. Age Signals material is an implementation note.**
+> **Import note (Google batch 6).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.country-specific-distribution`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–5 topics or these nine batch 6 topics point at the hub files. Reviewed 2026-10-23. The English source URL is `hl=en`. The Chinese source URL is `hl=zh-CN`. The snapshot does not record a failed fetch of that `hl=zh-CN` Play Help route and does not record a line-by-line Chinese-versus-English check. The Chinese hub text is the snapshot’s editorial paraphrase. That gap is not a policy change. The Play Help page says it is not a complete list of legal requirements. The linked India Promotion and Regulation of Online Gaming Act, 2025 text says in §1(3) that it commences on a date separately appointed by Central Government notification. This page records the Play Help instruction and does not treat that Help page as proof that the Act is in force. Korea MOGEF returned a cache miss, the KCC request timed out, the GRAC guidance page was blocked, the Japan CAA link could not be opened, and the Vietnam ABEI main site returned an internal error. Those external-site limits are not a Play policy change. No 2027-01-27 date is recorded. This page is operational Play Help plus regulatory citations. A market row is not worldwide Play permission and is not a complete local-law opinion. Age Signals material is an implementation note.**
 
 **Additional snapshot & sub-source metadata:**
 
@@ -95,6 +96,8 @@ This pass covers the Google country/region Help page, its listed requirements, m
 - `source_url_korea_grac`: [https://www.grac.or.kr/english/](https://www.grac.or.kr/english/)
 - `source_url_india_online_gaming_act`: [https://www.meity.gov.in/static/uploads/2025/10/8a7f103cefc68ed8aaa2ebc9a2ed7c13.pdf](https://www.meity.gov.in/static/uploads/2025/10/8a7f103cefc68ed8aaa2ebc9a2ed7c13.pdf)
 - `source_url_vietnam_game_licensing`: [https://giayphep.abei.gov.vn/](https://giayphep.abei.gov.vn/)
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-23`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

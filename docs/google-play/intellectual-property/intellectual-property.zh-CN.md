@@ -5,6 +5,7 @@ language: zh-CN
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-22
 review_due: 2027-03-06
 effective_date: current-policy
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9888072?hl=en)
-> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
+> **证据等级：** `normative`（官方强制规则） · **状态：** `current` · **仓库更新 / Hub updated：** `2026-12-06` · **快照核对 / Snapshot checked：** `2026-10-22` · **下次复核：** `2027-03-06` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/9888072?hl=en)
+> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。 发布决策前请重新核对实时官方原文。
 <!-- kb-alert-end -->
 
 **核对日期：2026-10-22。** 本页依据 Google Play 知识产权政策及其直接帮助资源整理，是中文改写与操作导航，不是官方全文复制，也不构成法律意见。简体中文政策 URL 本轮未能由浏览工具读取；英文正文已打开。
@@ -111,12 +112,14 @@ Google Play 的[政府信息应用帮助页](https://support.google.com/googlepl
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.intellectual-property`，核对日 2026-10-22）。它不是官方页面的逐字文本，也不构成法律意见。英文官方来源是效力来源。`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照写明英文知识产权政策正文已打开，简体中文政策 URL 本轮不可读取。政府信息应用文章的英文正文已打开，简体中文 URL 本轮不可读取。健康应用声明指南和类别页的英文与中文正文已打开。这些抓取失败不表示政策已经变更。本中文页是快照的编辑改写，不是 Google 已发布中文政策页的逐字文本。本政策没有记录未来生效日。政府应用声明要求自 2023-01-31 起适用，该日期已经过去。合理使用页面被反爬拦截，不能据此假定其他司法辖区适用美国合理使用。知识产权政策是 `normative`。Advance Notice 只覆盖列出的提交场景，不是一般预审。Play Academy 课程不替代政策正文。
+> **导入说明（Google batch 4）。** 本页正文取自 2026-10-24 Google Play 知识库快照里已经分开的中文改写（`play.intellectual-property`，核对日 2026-10-22）。它不是官方页面的逐字文本，也不构成法律意见。英文官方来源是效力来源。`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”描述的是该快照知识库的覆盖范围，不是本仓库已经导入的页面清单。快照里指向尚未导入本仓库的专题、链接图、台账或 CSV 的相对链接，已改为文字提及；指向 Google batch 1–3 或本批十二个专题的相对链接已改到本仓库路径。快照写明英文知识产权政策正文已打开，简体中文政策 URL 本轮不可读取。政府信息应用文章的英文正文已打开，简体中文 URL 本轮不可读取。健康应用声明指南和类别页的英文与中文正文已打开。这些抓取失败不表示政策已经变更。本中文页是快照的编辑改写，不是 Google 已发布中文政策页的逐字文本。本政策没有记录未来生效日。政府应用声明要求自 2023-01-31 起适用，该日期已经过去。合理使用页面被反爬拦截，不能据此假定其他司法辖区适用美国合理使用。知识产权政策是 `normative`。Advance Notice 只覆盖列出的提交场景，不是一般预审。Play Academy 课程不替代政策正文。
 
 **附加快照与子链接元数据：**
 
 - `snapshot_id`: play.intellectual-property
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `2026-10-22`；`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。
 
 </details>
 <!-- kb-audit-end -->

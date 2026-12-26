@@ -25,6 +25,8 @@ KEEP_FRONT_MATTER_KEYS = {
     "authority",
     "status",
     "kb_checked_at",
+    "snapshot_checked_at",
+    "live_checked_at",
     "review_due",
     "effective_date",
     "regions",
@@ -73,6 +75,13 @@ DESCENDANT_SECTION_RE = re.compile(
 
 def _rel_link(from_dir: Path, target: Path) -> str:
     return os.path.relpath(target, start=from_dir).replace(os.sep, "/")
+
+
+def _normalize_google_source_url_zh(url: str) -> str:
+    """Use Google's readable Simplified Chinese locale only on the convenience field."""
+    if not re.match(r"^https?://support\.google\.com/", url, flags=re.IGNORECASE):
+        return url
+    return re.sub(r"([?&]hl=)zh-cn(?=(&|#|$))", r"\1zh-Hans", url, flags=re.IGNORECASE)
 
 
 def _section_map_for(path: Path, docs_root: Path, lang: str) -> tuple[str, Path]:
@@ -124,6 +133,8 @@ def _build_alert_banner(fields: dict[str, Any], lang: str) -> str:
 
     status = str(fields.get("status", "current"))
     checked = str(fields.get("kb_checked_at", ""))
+    snapshot_checked = str(fields.get("snapshot_checked_at", ""))
+    live_checked = str(fields.get("live_checked_at", ""))
     due = str(fields.get("review_due", ""))
     eff = str(fields.get("effective_date", ""))
     src = str(fields.get("source_url", ""))
@@ -146,12 +157,24 @@ def _build_alert_banner(fields: dict[str, Any], lang: str) -> str:
         if src_zh and src_zh != src:
             src_links.append(f"[中文官方页]({src_zh})")
         auth_desc = AUTHORITY_LABEL_ZH.get(authority, authority)
-        meta_parts = [
-            f"**证据等级：** `{authority}`（{auth_desc}）",
-            f"**状态：** `{status}`",
-            f"**核查日：** `{checked}`",
-            f"**下次复核：** `{due}`",
-        ]
+        if snapshot_checked:
+            meta_parts = [
+                f"**证据等级：** `{authority}`（{auth_desc}）",
+                f"**状态：** `{status}`",
+                f"**仓库更新 / Hub updated：** `{checked}`",
+                f"**快照核对 / Snapshot checked：** `{snapshot_checked}`",
+            ]
+            if live_checked:
+                meta_parts.append(f"**实时核查 / Live checked：** `{live_checked}`")
+        else:
+            meta_parts = [
+                f"**证据等级：** `{authority}`（{auth_desc}）",
+                f"**状态：** `{status}`",
+                f"**核查日：** `{checked}`",
+                f"**下次复核：** `{due}`",
+            ]
+        if snapshot_checked:
+            meta_parts.append(f"**下次复核：** `{due}`")
         if eff and eff != "current-policy":
             meta_parts.append(f"**生效日：** `{eff}`")
         if src_links:
@@ -163,6 +186,11 @@ def _build_alert_banner(fields: dict[str, Any], lang: str) -> str:
             note_line = "> 本页为**历史归档/已退役项目记录**，仅供变更追溯，不作为现行上架强制规则。"
         elif authority == "community":
             note_line = "> 本页包含**从业者/社区个案经验**，仅用于排查参考，不代表 Apple 或 Google 官方政策或豁免承诺。"
+        elif snapshot_checked:
+            note_line = (
+                "> 本页基于历史快照导入；**仓库更新 / Hub updated** 不等于整页实时官方页面重核。"
+                " 发布决策前请重新核对实时官方原文。"
+            )
         else:
             note_line = "> 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。"
     else:
@@ -173,12 +201,24 @@ def _build_alert_banner(fields: dict[str, Any], lang: str) -> str:
         if src_zh and src_zh != src:
             src_links.append(f"[Simplified Chinese]({src_zh})")
         auth_desc = AUTHORITY_LABEL_EN.get(authority, authority)
-        meta_parts = [
-            f"**Authority:** `{authority}` ({auth_desc})",
-            f"**Status:** `{status}`",
-            f"**Checked:** `{checked}`",
-            f"**Review due:** `{due}`",
-        ]
+        if snapshot_checked:
+            meta_parts = [
+                f"**Authority:** `{authority}` ({auth_desc})",
+                f"**Status:** `{status}`",
+                f"**Hub updated:** `{checked}`",
+                f"**Snapshot checked:** `{snapshot_checked}`",
+            ]
+            if live_checked:
+                meta_parts.append(f"**Live checked:** `{live_checked}`")
+        else:
+            meta_parts = [
+                f"**Authority:** `{authority}` ({auth_desc})",
+                f"**Status:** `{status}`",
+                f"**Checked:** `{checked}`",
+                f"**Review due:** `{due}`",
+            ]
+        if snapshot_checked:
+            meta_parts.append(f"**Review due:** `{due}`")
         if eff and eff != "current-policy":
             meta_parts.append(f"**Effective:** `{eff}`")
         if src_links:
@@ -190,6 +230,11 @@ def _build_alert_banner(fields: dict[str, Any], lang: str) -> str:
             note_line = "> This page is a **historical archive / retired program record** retained for audit history, not a current store requirement."
         elif authority == "community":
             note_line = "> This page records **practitioner/community evidence** for test discovery only; it is not official Apple or Google policy."
+        elif snapshot_checked:
+            note_line = (
+                "> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. "
+                "Re-verify the live official source before making a release decision."
+            )
         else:
             note_line = "> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision."
 
@@ -199,6 +244,73 @@ def _build_alert_banner(fields: dict[str, Any], lang: str) -> str:
         f"> {' · '.join(meta_parts)}\n"
         f"{note_line}\n"
         f"<!-- kb-alert-end -->"
+    )
+
+
+def _rewrite_snapshot_import_note(text: str, lang: str) -> str:
+    """Make an imported note distinguish the snapshot date from the Hub update date."""
+    if lang == "zh-CN":
+        replacements = {
+            "`kb_checked_at` 使用快照源文件记录的核对日；本次导入没有重新打开线上官方页面。":
+                "`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。",
+            "`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。":
+                "`snapshot_checked_at` 记录快照源文件的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。",
+            "`kb_checked_at` 使用 YAML 记录的核对日；本次导入没有重新打开线上官方页面。":
+                "`snapshot_checked_at` 记录快照 YAML 的核对日；`kb_checked_at` 表示仓库更新 / Hub updated，不代表本次完成整页线上重核；本次导入没有重新打开线上官方页面。",
+        }
+    else:
+        replacements = {
+            "`kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages.":
+                "`snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages.",
+            "`kb_checked_at` uses the YAML review date; this import did not re-open the live official pages.":
+                "`snapshot_checked_at` records the review date from the imported snapshot YAML; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages.",
+        }
+    for old, new in replacements.items():
+        text = text.replace(old, new)
+    if lang == "zh-CN":
+        text = text.replace(
+            "知识库核查日 `kb_checked_at` 使用快照核对日",
+            "快照核对日 `snapshot_checked_at`",
+        )
+        text = re.sub(
+            r"`kb_checked_at`[^。\n]*(?:快照|YAML|包)[^。\n]*。",
+            "`snapshot_checked_at` 记录导入快照的核对日；`kb_checked_at` 表示仓库更新 / Hub updated。",
+            text,
+        )
+    else:
+        text = re.sub(
+            r"`kb_checked_at`[^.\n]*(?:snapshot|YAML)[^.\n]*\.",
+            "`snapshot_checked_at` records the imported snapshot review date; `kb_checked_at` is the repository update / Hub updated date, not a full live reread.",
+            text,
+            flags=re.IGNORECASE,
+        )
+    return text
+
+
+def _build_snapshot_audit_note(fields: dict[str, Any], lang: str) -> str:
+    """Return one explicit audit note for pages imported from a historical snapshot."""
+    snapshot_checked = str(fields.get("snapshot_checked_at", ""))
+    live_checked = str(fields.get("live_checked_at", ""))
+    if lang == "zh-CN":
+        if live_checked:
+            return (
+                f"> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `{snapshot_checked}`；"
+                f"`kb_checked_at` 为仓库更新 / Hub updated 日期；完整实时官方页面复核记录为 `live_checked_at` `{live_checked}`。"
+            )
+        return (
+            f"> **日期轨道说明。** `snapshot_checked_at` 为导入快照核对日 `{snapshot_checked}`；"
+            "`kb_checked_at` 为仓库更新 / Hub updated 日期，不表示本次完成整页线上重核；"
+            "本页未记录 `live_checked_at`，因为本次导入没有重新打开线上官方页面。"
+        )
+    if live_checked:
+        return (
+            f"> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `{snapshot_checked}`; "
+            f"`kb_checked_at` is the repository update / Hub updated date; the complete live reread is recorded as `live_checked_at` `{live_checked}`."
+        )
+    return (
+        f"> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `{snapshot_checked}`; "
+        "`kb_checked_at` is the repository update / Hub updated date, not a full live reread; "
+        "this page has no `live_checked_at` because this import did not reopen the live official pages."
     )
 
 
@@ -237,6 +349,9 @@ def normalize_page_text(
         fields["owner"] = "release"
         fields["risk"] = "high"
 
+    if "source_url_zh" in fields:
+        fields["source_url_zh"] = _normalize_google_source_url_zh(str(fields["source_url_zh"]))
+
     # 2. Separate extra front-matter crawl metadata so top YAML stays sleek on GitHub
     extra_meta_lines: list[str] = []
     clean_fields: dict[str, Any] = {}
@@ -273,6 +388,10 @@ def normalize_page_text(
         extracted_import = imp_match.group(0).strip()
         head_slice = head_slice[: imp_match.start()] + head_slice[imp_match.end() :]
 
+    if clean_fields.get("snapshot_checked_at"):
+        existing_audit_inner = _rewrite_snapshot_import_note(existing_audit_inner, lang)
+        extracted_import = _rewrite_snapshot_import_note(extracted_import, lang)
+
     # Remove legacy standalone single-line switcher immediately after H1 if present
     head_slice = re.sub(
         r"(?m)^(#\s+.+\n+)\[(?:English|简体中文)[^\]]*\]\([^)]+\)\s*\n+",
@@ -281,7 +400,7 @@ def normalize_page_text(
         count=1,
     )
 
-    body = head_slice + tail_slice
+    body = _rewrite_snapshot_import_note(head_slice + tail_slice, lang) if clean_fields.get("snapshot_checked_at") else head_slice + tail_slice
 
     # 4. Fold huge descendant link-audit section into <details> if not already folded
     def _wrap_descendant_section(match: re.Match[str]) -> str:
@@ -322,6 +441,12 @@ def normalize_page_text(
         if new_lines:
             header = "**附加快照与子链接元数据：**" if lang == "zh-CN" else "**Additional snapshot & sub-source metadata:**"
             audit_parts.append(header + "\n\n" + "\n".join(new_lines))
+
+    if clean_fields.get("snapshot_checked_at"):
+        snapshot_note = _build_snapshot_audit_note(clean_fields, lang)
+        audit_text = "\n\n".join(audit_parts)
+        if "**日期轨道说明。**" not in audit_text and "**Date-track note.**" not in audit_text:
+            audit_parts.append(snapshot_note)
 
     body = body.rstrip() + "\n"
     if audit_parts:

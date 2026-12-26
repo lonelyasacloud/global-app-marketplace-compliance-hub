@@ -5,6 +5,7 @@ language: en-US
 authority: normative
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-24
 review_due: 2027-03-06
 effective_date: current-policy
 regions: [global]
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/13985936?hl=en)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `normative` (Official normative rule) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-24` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/13985936?hl=en)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed: 2026-10-24.** This topic summarizes Google Play's AI-generated content policy, its scope explainer, and safety best practices. It separates Play obligations from implementation references. This is a bilingual paraphrase, not a full-text mirror.
@@ -169,12 +170,14 @@ The best-practices article's Related Content also links AI-Generated Content, Re
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.ai-generated-content`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The policy, scope explainer, best-practices article, and August 25, 2026 safety post recorded in the snapshot are English official URLs. The snapshot does not record a checked Chinese official AI-generated-content page. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded for this policy. The blog restates current prohibitions and adds no compliance date or fixed review SLA. The October 20, 2026 date on OWASP GenAI Red Teaming Manual v1.0 is a source date, not a Play deadline. The blog’s older policy route `answer/13823020` returned 404. The snapshot uses the accessible current page `answer/13985936` and does not treat matching subject matter as proof the routes are equivalent. That failed fetch is not a policy change. In-app reporting, restricted-output prevention, and compliance with other Play policies are `normative`. SAIF, OWASP, model-provider documentation, and the Android prompt-injection guide are implementation or industry references, not Play obligations or certifications. The OWASP manual section keeps the snapshot’s CC BY-SA 4.0 paraphrase notice. That license note covers only the snapshot’s paraphrase of that manual.
+> **Import note (Google batch 4).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.ai-generated-content`, reviewed 2026-10-24). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1–3 topics or these twelve batch 4 topics point at the hub files. The policy, scope explainer, best-practices article, and August 25, 2026 safety post recorded in the snapshot are English official URLs. The snapshot does not record a checked Chinese official AI-generated-content page. The Chinese hub text is the snapshot’s editorial paraphrase, not Google’s published Chinese page text. No future-effective date is recorded for this policy. The blog restates current prohibitions and adds no compliance date or fixed review SLA. The October 20, 2026 date on OWASP GenAI Red Teaming Manual v1.0 is a source date, not a Play deadline. The blog’s older policy route `answer/13823020` returned 404. The snapshot uses the accessible current page `answer/13985936` and does not treat matching subject matter as proof the routes are equivalent. That failed fetch is not a policy change. In-app reporting, restricted-output prevention, and compliance with other Play policies are `normative`. SAIF, OWASP, model-provider documentation, and the Android prompt-injection guide are implementation or industry references, not Play obligations or certifications. The OWASP manual section keeps the snapshot’s CC BY-SA 4.0 paraphrase notice. That license note covers only the snapshot’s paraphrase of that manual.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.ai-generated-content
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-24`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

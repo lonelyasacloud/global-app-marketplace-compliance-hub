@@ -5,11 +5,12 @@ language: en-US
 authority: operational
 status: current
 kb_checked_at: 2026-12-06
+snapshot_checked_at: 2026-10-23
 review_due: 2027-03-06
 regions: [global]
 topics: [content-ratings, target-audience, ads, iarc, families, store-listing]
 source_url: https://support.google.com/googleplay/android-developer/answer/9859655?hl=en
-source_url_zh: https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-CN
+source_url_zh: https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-Hans
 coverage_status: detailed-summary
 risk: medium
 owner: platform-google
@@ -23,8 +24,8 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Checked:** `2026-12-06` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9859655?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-CN)
-> Original operational summary—the live English official page and current platform agreements control. Re-verify before making a release decision.
+> **Authority:** `operational` (Official operational guidance) · **Status:** `current` · **Hub updated:** `2026-12-06` · **Snapshot checked:** `2026-10-23` · **Review due:** `2027-03-06` · **Official source:** [Primary Source](https://support.google.com/googleplay/android-developer/answer/9859655?hl=en) · [Simplified Chinese](https://support.google.com/googleplay/android-developer/answer/9859655?hl=zh-Hans)
+> This page is imported from a historical snapshot; **Hub updated** does not mean the full live official page was reread. Re-verify the live official source before making a release decision.
 <!-- kb-alert-end -->
 
 **Reviewed: 2026-10-22.** This topic summarizes the English Play Console Help requirements for content ratings and their main policy/operational links. The Simplified Chinese page was inaccessible in this review; the Chinese topic is a paraphrase of the English source. Regional rating authorities independently assign ratings from the developer's questionnaire. One market's label cannot stand in for every territory, and a content rating does not replace a target-audience declaration or age restriction.
@@ -193,12 +194,14 @@ This is a bilingual paraphrase of the official pages, not a verbatim copy of eve
 <details>
 <summary>📋 View source snapshot, import batch notes & additional metadata (Click to expand)</summary>
 
-> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.content-ratings`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `kb_checked_at` is the review date recorded in the snapshot source file; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. The snapshot YAML `reviewed_on` is 2026-10-23. The English opening line says reviewed 2026-10-22, and the Chinese opening line says 2026-10-23. Those two snapshot dates are not treated as a policy change. The Simplified Chinese page was inaccessible in that review; the Chinese hub text is a paraphrase of the English source, not a checked Chinese official page. That access failure is not a policy change. No future-effective Play date is recorded for the rating rules. The IARC requirement on the policy-summary page is `normative`. The questionnaire, target-audience, and Console steps are operational and do not replace Families rules, age restriction, or ad suitability.
+> **Import note (Google batch 3).** The body is the paraphrased summary from the already separated 2026-10-24 Google Play knowledge-base snapshot (`play.content-ratings`, reviewed 2026-10-23). It is not a verbatim copy of an official page. The English official source is the source of truth. `snapshot_checked_at` records the review date from the imported snapshot; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this import did not re-open the live official pages. Phrases such as “this knowledge base,” “this library,” and “local topic” describe coverage inside that snapshot, not the set of pages imported into this repository. Relative snapshot links to topics, link graphs, ledgers, or CSVs that are not in this repository are kept as text mentions. Relative links that target the Google batch 1 and 2 topics or these nine batch 3 topics point at the hub files. The snapshot YAML `reviewed_on` is 2026-10-23. The English opening line says reviewed 2026-10-22, and the Chinese opening line says 2026-10-23. Those two snapshot dates are not treated as a policy change. The Simplified Chinese page was inaccessible in that review; the Chinese hub text is a paraphrase of the English source, not a checked Chinese official page. That access failure is not a policy change. No future-effective Play date is recorded for the rating rules. The IARC requirement on the policy-summary page is `normative`. The questionnaire, target-audience, and Console steps are operational and do not replace Families rules, age restriction, or ad suitability.
 
 **Additional snapshot & sub-source metadata:**
 
 - `snapshot_id`: play.content-ratings
 - `snapshot_package`: GooglePlay-KnowledgeBase-2026-10-24-review.zip
+
+> **Date-track note.** `snapshot_checked_at` is the imported snapshot review date `2026-10-23`; `kb_checked_at` is the repository update / Hub updated date, not a full live reread; this page has no `live_checked_at` because this import did not reopen the live official pages.
 
 </details>
 <!-- kb-audit-end -->

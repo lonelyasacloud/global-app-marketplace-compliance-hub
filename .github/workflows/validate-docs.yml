@@ -34,6 +34,9 @@ jobs:
       - name: Check local Markdown links & anchors
         run: python scripts/check_links.py --root .
 
+      - name: Check upstream policy watch in offline mode
+        run: python3 scripts/watch_upstream.py --offline-only --output-dir build/policy-watch
+
       - name: Build coverage & review-queue report
         run: python scripts/build_coverage_report.py --docs docs --output-dir build/coverage
 
