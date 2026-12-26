@@ -1,0 +1,89 @@
+{
+  "schema_version": "lonelycloud-dispatch-hub-crosswalk/v1",
+  "dispatch_revision": "371833a57c8621cb6a5ce7fe6cbf0cc935ee44eb",
+  "hub_revision": "64d8167e1fd7d0bf8620d5772859c3898d6541c6",
+  "reviewed_at": "2026-12-25",
+  "links": [
+    {
+      "dispatch_event_id": "apple-shared-location-dating-age-ratings-2026-11-02",
+      "hub_event_id": "apple-2027-01-12-age-rating-questionnaire",
+      "relation": "deadline",
+      "official_url": "https://developer.apple.com/news/?id=yxkh08us",
+      "date": "2027-01-12",
+      "month": "2027-01",
+      "precision": "day"
+    },
+    {
+      "dispatch_event_id": "apple-cn-app-compliance-page-2026-11-16",
+      "hub_event_id": "apple-2027-01-31-cn-app-compliance-verification",
+      "relation": "deadline",
+      "official_url": "https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/",
+      "date": "2027-01-31",
+      "month": "2027-01",
+      "precision": "day"
+    },
+    {
+      "dispatch_event_id": "google-play-global-trader-declaration-2026-10-29",
+      "hub_event_id": "gp-2027-02-01-trader-declaration-deadline",
+      "relation": "deadline",
+      "official_url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en",
+      "date": "2027-02-01",
+      "month": "2027-02",
+      "precision": "day"
+    },
+    {
+      "dispatch_event_id": "google-play-global-trader-declaration-2026-10-29",
+      "hub_event_id": "gp-2027-03-01-trader-public-contact-display",
+      "relation": "implementation",
+      "official_url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en",
+      "date": "2027-03-01",
+      "month": "2027-03",
+      "precision": "day"
+    },
+    {
+      "dispatch_event_id": "google-play-global-trader-declaration-2026-10-29",
+      "hub_event_id": "gp-2027-03-01-eea-uk-marketplace-mode",
+      "relation": "implementation",
+      "official_url": "https://support.google.com/googleplay/android-developer/answer/17594752?hl=en",
+      "date": "2027-03-01",
+      "month": "2027-03",
+      "precision": "day"
+    },
+    {
+      "dispatch_event_id": "google-play-memory-quality-requirement-2026-12-09",
+      "hub_event_id": "gp-2027-02-rss-swap-memory-threshold",
+      "relation": "obligation",
+      "official_url": "https://support.google.com/googleplay/android-developer/answer/19029379",
+      "date": "2027-02-15",
+      "month": "2027-02",
+      "precision": "day"
+    },
+    {
+      "dispatch_event_id": "google-play-memory-quality-requirement-2026-12-09",
+      "hub_event_id": "gp-2027-02-bitmap-memory-threshold",
+      "relation": "obligation",
+      "official_url": "https://support.google.com/googleplay/android-developer/answer/19029379",
+      "date": "2027-02-15",
+      "month": "2027-02",
+      "precision": "day"
+    },
+    {
+      "dispatch_event_id": "google-play-dex-optimization-requirement-2026-12-09",
+      "hub_event_id": "gp-2027-02-dex-shrinking-optimization",
+      "relation": "obligation",
+      "official_url": "https://support.google.com/googleplay/android-developer/answer/19029379",
+      "date": "2027-02-15",
+      "month": "2027-02",
+      "precision": "day"
+    },
+    {
+      "dispatch_event_id": "google-play-adaptive-quality-foldables-tier3-2026-11-18",
+      "hub_event_id": "gp-2027-04-general-app-foldable-tier3",
+      "relation": "month_preview",
+      "official_url": "https://developer.android.com/blog/posts/google-play-adaptive-quality-standards",
+      "date": null,
+      "month": "2027-04",
+      "precision": "month"
+    }
+  ]
+}

@@ -827,7 +827,8 @@ HTML_TEMPLATE = r'''<!doctype html>
       }
       function initialLanguage() {
         const queryLanguage = new URLSearchParams(window.location.search).get("lang");
-        if (queryLanguage === "en") return "en-US";
+        if (queryLanguage === "en" || queryLanguage === "en-US") return "en-US";
+        if (queryLanguage === "zh" || queryLanguage === "zh-CN") return "zh-CN";
         const storage = safeStorage();
         try { return storage && storage.getItem("calendar-language") === "en-US" ? "en-US" : "zh-CN"; } catch (_error) { return "zh-CN"; }
       }
@@ -886,6 +887,13 @@ HTML_TEMPLATE = r'''<!doctype html>
       function officialLinks(event) {
         return event.official_sources.map((source) => `<a href="${escapeHTML(source.url)}" target="_blank" rel="noreferrer">${escapeHTML(sourceLabel(source))}</a>`).join("");
       }
+      function dispatchLinks(event) {
+        const rows = (DATA.dispatch_links || {})[event.event_id] || [];
+        return rows.map((row) => {
+          const href = `https://news.lonelycloudlabs.com/${langKey()}/e/${encodeURIComponent(row.dispatch_event_id)}/`;
+          return `<a class="dispatch-link" href="${escapeHTML(href)}" target="_blank" rel="noopener noreferrer">${state.lang === "en-US" ? "Related news · LonelyCloud Dispatch" : "相关资讯 · 流云观察"}</a>`;
+        }).join("");
+      }
       function eventCard(event, compact = false) {
         const precisionLabel = event.precision === "day"
           ? (state.lang === "en-US" ? "Confirmed date" : "已定具体日")
@@ -901,7 +909,7 @@ HTML_TEMPLATE = r'''<!doctype html>
           <p class="card-field"><strong>${state.lang === "en-US" ? "Required action" : "核心动作"}</strong>${escapeHTML(textFor(event, "action"))}</p>
           <p class="card-field"><strong>${state.lang === "en-US" ? "Checked date" : "最近核验"}</strong>${escapeHTML(event.checked_at)}</p>
           <div class="source-links"><strong>${state.lang === "en-US" ? "Official sources" : "官方来源"}</strong>${officialLinks(event)}</div>
-          <div class="card-links"><a href="${escapeHTML(policyHref(event.kb_topic_stem))}" target="_blank" rel="noreferrer">${state.lang === "en-US" ? "Hub Policy Topic" : "政策专题"}</a>${event.playbook_stem ? `<a href="${escapeHTML(playbookHref(event.playbook_stem))}" target="_blank" rel="noreferrer">${state.lang === "en-US" ? "Field Playbook Sample" : "实战手册样章"}</a>` : ""}</div>
+          <div class="card-links"><a href="${escapeHTML(policyHref(event.kb_topic_stem))}" target="_blank" rel="noreferrer">${state.lang === "en-US" ? "Hub Policy Topic" : "政策专题"}</a>${event.playbook_stem ? `<a href="${escapeHTML(playbookHref(event.playbook_stem))}" target="_blank" rel="noreferrer">${state.lang === "en-US" ? "Field Playbook Sample" : "实战手册样章"}</a>` : ""}${dispatchLinks(event)}</div>
         </article>`;
       }
       function renderRibbon() {
@@ -1038,7 +1046,7 @@ HTML_TEMPLATE = r'''<!doctype html>
         const storage = safeStorage();
         try { if (storage) storage.setItem("calendar-language", state.lang); } catch (_error) { /* localStorage can be unavailable in file:// mode */ }
         const url = new URL(window.location.href);
-        if (state.lang === "en-US") url.searchParams.set("lang", "en"); else url.searchParams.delete("lang");
+        url.searchParams.set("lang", state.lang === "en-US" ? "en" : "zh");
         window.history.replaceState(null, "", `${url.pathname}${url.search}${window.location.hash}`);
         render();
       });
@@ -1063,6 +1071,32 @@ def _safe_json_for_script(payload: dict[str, Any]) -> str:
     return re.sub(r"</script", r"<\\/script", serialized, flags=re.IGNORECASE)
 
 
+def load_dispatch_crosswalk(events, path):
+    """Export only reviewed stable hyperlinks; fail closed on identity/date/source drift."""
+    if not path.exists():
+        return {}
+    doc = json.loads(path.read_text(encoding="utf-8"))
+    if set(doc) != {"schema_version", "dispatch_revision", "hub_revision", "reviewed_at", "links"} or doc["schema_version"] != "lonelycloud-dispatch-hub-crosswalk/v1":
+        raise ValueError("invalid crosswalk envelope")
+    by_id = {item["event_id"]: item for item in events}
+    out = {}
+    seen = set()
+    for row in doc["links"]:
+        if set(row) != {"dispatch_event_id", "hub_event_id", "relation", "official_url", "date", "month", "precision"}:
+            raise ValueError("invalid crosswalk fields")
+        d, h = row["dispatch_event_id"], row["hub_event_id"]
+        if not isinstance(d, str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]{2,160}", d) or h not in by_id or (d, h) in seen:
+            raise ValueError("invalid or duplicate crosswalk identity")
+        event = by_id[h]
+        if any(row[key] != event[key] for key in ("date", "month", "precision")) or row["official_url"] not in {source["url"] for source in event["official_sources"]}:
+            raise ValueError("crosswalk date or official-source drift")
+        if row["relation"] not in {"deadline", "implementation", "obligation", "month_preview"}:
+            raise ValueError("invalid crosswalk relation")
+        seen.add((d, h))
+        out.setdefault(h, []).append({"dispatch_event_id": d, "relation": row["relation"]})
+    return out
+
+
 def render_html(payload: dict[str, Any], docs_root: Path) -> str:
     """Render the self-contained interactive calendar from the validated payload."""
     validate_events(payload)
@@ -1077,6 +1111,7 @@ def render_html(payload: dict[str, Any], docs_root: Path) -> str:
         "repo_home": REPO_HOME,
         "events": payload["events"],
         "field_playbooks": FIELD_PLAYBOOKS,
+        "dispatch_links": load_dispatch_crosswalk(payload["events"], docs_root.parent / "data/calendar/dispatch-crosswalk.json"),
     }
     return HTML_TEMPLATE.replace("__CALENDAR_DATA__", _safe_json_for_script(embedded))
 
