@@ -6,7 +6,7 @@ authority: operational
 status: current
 kb_checked_at: 2026-12-06
 review_due: 2027-03-06
-effective_date: ECL terms effective 2025-12-09; other qualifying transactions from 2026-10-01; successful-download reporting deadline 2026-12-01 kept separate from 2027-01-27
+effective_date: ECL terms effective 2025-12-09; other qualifying transactions from 2026-10-01; successful-download reporting deadline 2027-02-01 kept separate from 2027-01-27
 regions: [US]
 topics: [us, external-content-links, billing, transaction-reporting, service-fees]
 source_url: https://support.google.com/googleplay/android-developer/answer/16470497?hl=en
@@ -24,11 +24,11 @@ owner: platform-google
 
 <!-- kb-alert-start -->
 > [!NOTE]
-> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `ECL terms effective 2025-12-09; other qualifying transactions from 2026-10-01; successful-download reporting deadline 2026-12-01 kept separate from 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16470497?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/16470497?hl=zh-CN)
+> **证据等级：** `operational`（官方操作指南） · **状态：** `current` · **核查日：** `2026-12-06` · **下次复核：** `2027-03-06` · **生效日：** `ECL terms effective 2025-12-09; other qualifying transactions from 2026-10-01; successful-download reporting deadline 2027-02-01 kept separate from 2027-01-27` · **官方入口：** [主来源](https://support.google.com/googleplay/android-developer/answer/16470497?hl=en) · [中文官方页](https://support.google.com/googleplay/android-developer/answer/16470497?hl=zh-CN)
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
-**核对日期：2026-10-22。** 本页把美国 External Content Links（ECL）计划条款与 Android / Play Billing 实现资料分开说明。ECL 是美国及领地的可选项目，允许符合资格并获批的 Play 应用链接到应用外的数字商品购买页或非 Play 管理的应用下载页；它不是全球通用的站外支付许可，也不替代其他地区的项目资格。
+**快照核对日期：2026-10-22；成功下载报告期限于 2027-01-02 专项复核。** 本页把美国 External Content Links（ECL）计划条款与 Android / Play Billing 实现资料分开说明。ECL 是美国及领地的可选项目，允许符合资格并获批的 Play 应用链接到应用外的数字商品购买页或非 Play 管理的应用下载页；它不是全球通用的站外支付许可，也不替代其他地区的项目资格。
 
 ## 1. 适用范围、地区与法律背景
 
@@ -84,7 +84,7 @@ owner: platform-google
 ### 期限口径
 
 - US ECL 参与者的交易报告和相关 Play 服务费从 **2026-10-01** 开始。
-- 成功应用下载事件的报告及相应费用截止日已延至 **2026-12-01**。这项延期明确针对成功下载；不要据此推迟 2026-10-01 起其他符合条件交易的报告与费用。
+- 已加入美国 ECL 计划的开发者，符合条件的成功应用下载须于 **2027-02-01** 前报告并支付相应服务费（[2026-10-21 政策更新](https://support.google.com/googleplay/android-developer/answer/15582165?hl=zh-Hans)）。这项延期明确针对成功下载；不要据此推迟 2026-10-01 起其他符合条件交易的报告与费用。
 - 对数字商品购买，项目 FAQ 要求报告外链后完成的所有交易，包括 $0 免费试用，以及新购买、租赁、续订、充值、升级和降级。
 
 ### 24 小时关联窗口与费率快照
@@ -135,7 +135,7 @@ Google Play Developer API 的 [`externaltransactions` REST 资源](https://devel
 - EEA External Offers 使用不同的 `externalOfferDetails`、`ExternalOfferLinkType` 和 `installedAppCategory` 字段。`appDownloadEventExternalTransactionId` 属于 EEA `ExternalOfferDetails`，不属于 US ECL 的 `ExternalContentLinkDetails`；不能把 EEA 后端示例原样复制为 US 请求。
 - 创建接口要求 `externalTransactionId` 在同一应用内唯一，长度 1–63 个字符且限 ASCII 字母、数字、下划线、连字符；不得放入 PII。请求使用 `androidpublisher` OAuth scope。常见必填交易字段还包括原始税前金额、原始税额、交易时间、用户税务地址和一次性/周期性交易对象；一次性交易 token 由客户端外部链接流程提供。
 - 查询接口按 `applications/{packageName}/externalTransactions/{externalTransactionId}` 读取交易且无请求体。退款接口按交易资源名 POST，要求 `refundTime`，并在 `fullRefund` 与 `partialRefund` 中二选一；部分退款要有该交易内唯一的 `refundId` 和低于剩余税前金额的退款额。
-- US ECL Help 要求记录符合条件的应用安装，并说明 app-download reporting 会申报外部应用类别；成功下载报告与相关费用的截止日为 **2026-12-01**，其他符合条件交易/费用从 **2026-10-01** 起。API 资源虽列出字段，但没有提供可确认 US 下载事件金额填法的端到端示例；因此本专题不从 EEA 示例推断下载事件应填零金额，也不推断 US ECL 后续外部应用内交易的关联字段。
+- US ECL Help 要求记录符合条件的应用安装，并说明 app-download reporting 会申报外部应用类别；成功下载报告与相关费用的截止日为 **2027-02-01**，其他符合条件交易/费用从 **2026-10-01** 起。API 资源虽列出字段，但没有提供可确认 US 下载事件金额填法的端到端示例；因此本专题不从 EEA 示例推断下载事件应填零金额，也不推断 US ECL 后续外部应用内交易的关联字段。
 
 逐项方法页：[createexternaltransaction](https://developers.google.com/android-publisher/api-ref/rest/v3/externaltransactions/createexternaltransaction) · [getexternaltransaction](https://developers.google.com/android-publisher/api-ref/rest/v3/externaltransactions/getexternaltransaction) · [refundexternaltransaction](https://developers.google.com/android-publisher/api-ref/rest/v3/externaltransactions/refundexternaltransaction)。方法和关键 ECL 类型已打开；Price、所有其他 API 类型成员、完整调用样例及账号内要求仍未全部遍历。
 
@@ -145,7 +145,7 @@ Google Play Developer API 的 [`externaltransactions` REST 资源](https://devel
 
 | 来源页/直链 | 与 ECL 的关系及核验状态 |
 | --- | --- |
-| ECL 正文中的“US policy update”和“District Court order” → 同一[美国政策更新页](https://support.google.com/googleplay/android-developer/answer/15582165?hl=en) → [2024 年永久禁令 PDF](https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/2024.10.07_Dkt._1017_Permanent_Injunction.pdf) | 正文两个锚文本实际指向同一更新页；PDF 是更新页的下一层链接，不是 ECL 正文直接链接。两页均已打开并在美国政策分支摘要。更新页记录 2026-03-04 的修订禁令请求、2026-07-22 费用与报告启动、2026-09-17 下载期限更新；命令和项目条款未来可能再变。 |
+| ECL 正文中的“US policy update”和“District Court order” → 同一[美国政策更新页](https://support.google.com/googleplay/android-developer/answer/15582165?hl=en) → [2024 年永久禁令 PDF](https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/2024.10.07_Dkt._1017_Permanent_Injunction.pdf) | 正文两个锚文本实际指向同一更新页；PDF 是更新页的下一层链接，不是 ECL 正文直接链接。两页均已打开并在美国政策分支摘要。更新页记录 2026-03-04 的修订禁令请求、2026-07-22 费用与报告启动、2026-10-21 进一步延长成功下载报告期限（2027-01-02 专项复核）；命令和项目条款未来可能再变。 |
 | [Developer Policy Center](https://play.google/developer-content-policy/)；[Payments policy](https://support.google.com/googleplay/android-developer/answer/9858738?hl=en) | Policy Center 正文已打开；其中各项政策在其他双语专题继续展开。Play 应用与链接的外部应用均受适用政策约束；Payments 政策对外部应用可能不适用的部分不应扩展成主 Play 应用的通用豁免。 |
 | [External Content Links API 概览](https://developer.android.com/google/play/billing/externalcontentlinks) → [Play Billing Library 版本说明](https://developer.android.com/google/play/billing/release-notes) → [应用内集成指南](https://developer.android.com/google/play/billing/externalcontentlinks/integration) → [后端报告指南](https://developer.android.com/google/play/billing/outside-gpb-backend) | 全文已打开。版本说明显示 PBL 8.2.0 引入外部内容链接 API、8.2.1 修复 eligibility/token 方法问题；当前版本说明页还列出 9.1.0。ECL 专用集成页确认最低 8.2.1+；概览确认 US 计划和 Console 外部应用审批；集成页说明 eligibility、token、linkout 和错误处理；后端页说明交易 ID、零金额事件、续订/退款及 API 配额。API 方法类型和全部示例后代仍未穷尽。 |
 | [External Content Links 声明表](https://support.google.com/googleplay/android-developer/contact/external_content_links) → [ECL Developer Terms of Service](https://support.google.com/googleplay/android-developer/answer/16471405) → [DDA](https://play.google.com/about/developer-distribution-agreement.html) | 声明表和 ECL 条款全文已打开。表单要求开发者账号 ID、注册实体/地址、包名、账单地址/公司域名邮箱、联系人、可用的用户支持联系方式、PCI DSS 或不处理卡数据的确认、未授权交易争议路径，以及代表实体签署的授权声明。专项条款 2025-12-09 生效并补充 DDA；按月开票、30 天付款、交易税、开发者对用户的直接责任、审计及退出机制已摘要。 |
@@ -173,7 +173,7 @@ Google Play Developer API 的 [`externaltransactions` REST 资源](https://devel
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
 
-> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.us-external-content-links`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-22。中文源文件把 `source_url` 记为 `hl=zh-CN`，并同时记录英文 URL。英文文件两者都有。中文结尾把英文 ECL 页面作为官方来源，并称中文是结构化摘要。快照没有记录对 `hl=zh-CN` 页面的逐行核对，也没有记录该路由抓取失败。ECL 开发者条款于 2025-12-09 生效。英文版本具有控制力，译文仅供参考。除成功下载以外的合格交易，其报告和费用自 2026-10-01 起。成功应用下载事件的报告及相关费用截止日是 2026-12-01。该下载报告延期不推迟其他合格交易自 2026-10-01 起的报告和费用。这两个日期都不是 2027-01-27 预告。本页没有记录 2027-01-27。2026-03-04 的和解请求在本快照中不替代现行计划条款。本页是 operational 计划说明。Android 计费 API 是 implementation note。美国 ECL、美国替代计费和 EEA External Offers 保持分开。抓取到的费率表没有把三个列标题和抽出的两个百分比可靠对齐，因此本页不推断哪个百分比属于哪一列。**
+> **导入说明（Google batch 6）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.us-external-content-links`，核对日 2026-10-22）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–5 或本批九个专题的相对链接改为本仓库文件。核对日 2026-10-22。中文源文件把 `source_url` 记为 `hl=zh-CN`，并同时记录英文 URL。英文文件两者都有。中文结尾把英文 ECL 页面作为官方来源，并称中文是结构化摘要。快照没有记录对 `hl=zh-CN` 页面的逐行核对，也没有记录该路由抓取失败。ECL 开发者条款于 2025-12-09 生效。英文版本具有控制力，译文仅供参考。除成功下载以外的合格交易，其报告和费用自 2026-10-01 起。原导入快照记载成功应用下载的报告及费用截止日为 2026-12-01；这一历史口径已被 2026-10-21 更新中的 2027-02-01 取代（2027-01-02 专项复核）。该下载报告延期不推迟其他合格交易自 2026-10-01 起的报告和费用。这两个日期都不是 2027-01-27 预告。本页没有记录 2027-01-27。2026-03-04 的和解请求在本快照中不替代现行计划条款。本页是 operational 计划说明。Android 计费 API 是 implementation note。美国 ECL、美国替代计费和 EEA External Offers 保持分开。抓取到的费率表没有把三个列标题和抽出的两个百分比可靠对齐，因此本页不推断哪个百分比属于哪一列。**
 
 **附加快照与子链接元数据：**
 

@@ -34,7 +34,7 @@ This map separates United States storefront and program entry points from genera
 
 ## Platform entry points
 
-- **Google Play:** Google’s US policy update describes communication about external availability/pricing, external content links, alternative billing programs, third-party US app stores, reporting, and service fees. The external content links program is limited to users in the United States and its territories, with a reporting/payment deadline shown as February 1, 2027 for the current program notice.
+- **Google Play:** Google’s US policy update describes communication about external availability/pricing, external content links, alternative billing programs, third-party US app stores, reporting, and service fees. The external content links program is limited to users in the United States and its territories. For enrolled US ECL developers, February 1, 2027 is the deadline for qualifying successful app downloads and their related service fees only; other qualifying transaction reporting and fees started October 1, 2026 ([program guidance](https://support.google.com/googleplay/android-developer/answer/16470497?hl=en); deadline rechecked January 2, 2027).
 - **Apple:** The current App Review Guidelines contain United States storefront-specific treatment for some buttons, external links, calls to action, and purchase methods. The exact rule depends on the product, entitlement, app category, and current agreement.
 - **Age assurance and APIs:** See the [US State Age Assurance & Apple DeclaredAgeRange / Google Play Age Signals crosswalk](state-age-assurance-and-apis.en-US.md) for statutory dates, litigation/injunction posture, and engineering boundaries on both stores.
 
