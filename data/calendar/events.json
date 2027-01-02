@@ -113,22 +113,16 @@
       "regions": ["global", "BR"],
       "title_zh": "Apple 年龄分级新问卷补填截止（共享位置、约会与恋爱关系）",
       "title_en": "Apple Age-Rating Questionnaire Update Deadline (Shared Location and Dating & Relationships)",
-      "applies_to_zh": "App Store 全部在架与待更新 App，尤其是社交、位置共享、约会和浪漫 AI 伴侣产品",
-      "applies_to_en": "All existing and newly updated App Store apps, especially social, location-sharing, dating, and romantic AI companion products",
+      "applies_to_zh": "App Store 全部 App，包括没有近期版本更新的现有 App；按真实功能填写新增两项声明。",
+      "applies_to_en": "All App Store apps, including existing apps without a planned update; answer both new questions based on actual features.",
       "action_zh": "在 App Store Connect 完成新增年龄问卷项；按产品真实功能判断共享位置与约会关系，涉及约会与恋爱关系时核对 18+ 下限及巴西 A16/A18 影响。",
       "action_en": "Complete the new age-rating questions in App Store Connect; assess Shared Location and Dating & Relationships from actual product behavior, including the 18+ floor and Brazil A16/A18 impact where applicable.",
-      "channel_note_zh": "Apple Developer News（yxkh08us）",
-      "channel_note_en": "Apple Developer News (yxkh08us)",
-      "official_sources": [
-        {
-          "label_zh": "Apple 官方公告",
-          "label_en": "Apple Developer News",
-          "url": "https://developer.apple.com/news/?id=yxkh08us"
-        }
-      ],
+      "channel_note_zh": "11月2日预告（原计划11月16日）；11月19日发布说明确认更新，1月12日截止不变。",
+      "channel_note_en": "Nov 2 preview (planned Nov 16); Nov 19 release notes confirm the update; January 12 deadline unchanged.",
+      "official_sources": [{"label_zh": "Apple 官方公告", "label_en": "Apple Developer News", "url": "https://developer.apple.com/news/?id=yxkh08us"}, {"label_zh": "App Store Connect 11月19日发布说明", "label_en": "App Store Connect November 19 release notes", "url": "https://developer.apple.com/help/app-store-connect/release-notes/"}, {"label_zh": "中文发布说明", "label_en": "Chinese release notes", "url": "https://developer.apple.com/cn/help/app-store-connect/release-notes/"}],
       "kb_topic_stem": "docs/apple-app-store/age-ratings/age-ratings",
       "playbook_stem": "docs/operations/field-playbooks/apple-age-rating-2027-playbook",
-      "checked_at": "2026-12-09",
+      "checked_at": "2027-01-02",
       "history": []
     },
     {
@@ -214,13 +208,13 @@
       "title_en": "Google Play ACCESS_FINE_LOCATION Declaration Baseline Takes Effect",
       "applies_to_zh": "申请精确位置权限的适用应用；API 37+ 的 Location Button 义务另行核对",
       "applies_to_en": "Eligible apps requesting fine location; audit the separate Location Button duty for API 37+",
-      "action_zh": "完成精确位置 Console 声明、技术必要性说明与 60 天自助延期判断；后台位置另行复核。",
-      "action_en": "Complete the fine-location declaration, technical justification, and 60-day extension assessment; review background location separately.",
+      "action_zh": "1 月 27 日为基准执行日。适用 Console 提供 60 天自助延期选项；是否可用及实际新日期以该应用时间线为准。核技术必要性，后台位置另审。",
+      "action_en": "January 27 is the baseline enforcement date. Check the applicable app’s Console for the 60-day self-extension option and actual revised date; assess technical necessity and background location separately.",
       "channel_note_zh": "Google Play 联系人与位置权限帮助页",
       "channel_note_en": "Google Play contacts and location permissions Help page",
       "official_sources": [{"label_zh": "位置权限要求", "label_en": "Location permissions requirements", "url": "https://support.google.com/googleplay/android-developer/answer/17033915?hl=en"}],
       "kb_topic_stem": "docs/google-play/contacts-location-permissions/contacts-location-permissions",
-      "checked_at": "2026-12-09",
+      "checked_at": "2027-01-02",
       "history": []
     },
     {
@@ -260,8 +254,8 @@
       "title_en": "Apple China Mainland Existing-App Compliance Information Verification Deadline",
       "applies_to_zh": "在中国大陆 App Store 上架的现有 App；新 App 自 2026-11-16 起已按新流程即时适用",
       "applies_to_en": "Existing apps available on the China mainland App Store; new apps are subject to the new flow immediately from 2026-11-16",
-      "action_zh": "无论是否需要单独 AIGC 申报，都要在 App Store Connect 的 App Compliance 区域完成全部 Yes/No 合规声明与必要的安全评估声明，并在下一版本提交前确认状态已通过验证。",
-      "action_en": "Complete all required Yes/No compliance declarations and any needed security assessment in App Store Connect App Compliance, even when a separate AIGC filing is not required, then confirm verification before the next version submission.",
+      "action_zh": "所有中国大陆现有 App 必须在 1 月 31 日前提交并完成两项合规声明验证，即使没有新版本或两项均为 No。验证失败后按 Apple 说明更正并在下一次版本审核时复审；不得将下一版本当作延期。",
+      "action_en": "All existing China mainland apps must complete and verify both compliance declarations by January 31, even without a planned update or when both answers are No. If verification fails, correct the information for review with the next app version; that review path does not extend the deadline.",
       "channel_note_zh": "Apple App Store Connect 官方帮助页",
       "channel_note_en": "Apple App Store Connect official Help page",
       "official_sources": [
@@ -273,7 +267,7 @@
       ],
       "kb_topic_stem": "docs/regions/china/apple-app-store-release",
       "playbook_stem": "docs/operations/field-playbooks/apple-cn-aigc-compliance-playbook",
-      "checked_at": "2026-12-09",
+      "checked_at": "2027-01-02",
       "history": []
     },
     {
@@ -814,19 +808,19 @@
       "month": "2026-12",
       "category": "questionnaire-declaration",
       "source_tier": "public-official",
-      "status": "upcoming",
+      "status": "recently-passed",
       "regions": ["global"],
-      "title_zh": "Google Play ACCESS_FINE_LOCATION Console 声明开放窗口",
-      "title_en": "Google Play ACCESS_FINE_LOCATION Console Declaration Opening Window",
+      "title_zh": "Google Play 精确位置声明开放（2026 年 12 月窗口）",
+      "title_en": "Google Play Precise Location Declaration (December 2026 Window)",
       "applies_to_zh": "申请精确位置权限且受新声明流程影响的应用",
       "applies_to_en": "Apps requesting fine location and entering the new declaration flow",
-      "action_zh": "核对 Console 实际开放时间，准备技术必要性、产品流程和权限最小化证据；具体日不公开。",
-      "action_en": "Verify the live Console opening timeline and prepare necessity, product-flow, and least-privilege evidence; no exact day is published.",
+      "action_zh": "官方 Help 列为 2026 年 12 月窗口，未注明首次开放日；在各 App Console 核实表单和申报状态。",
+      "action_en": "Official Help lists December 2026, without an exact initial opening date; verify the form and declaration status in each app’s Console.",
       "channel_note_zh": "Google Play 位置权限帮助页（月份窗口）",
       "channel_note_en": "Google Play location-permissions Help page (month window)",
       "official_sources": [{"label_zh": "位置权限要求", "label_en": "Location permissions requirements", "url": "https://support.google.com/googleplay/android-developer/answer/17033915?hl=en"}],
       "kb_topic_stem": "docs/google-play/contacts-location-permissions/contacts-location-permissions",
-      "checked_at": "2026-12-09",
+      "checked_at": "2027-01-02",
       "history": []
     },
     {

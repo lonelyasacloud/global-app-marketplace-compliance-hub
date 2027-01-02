@@ -27,7 +27,7 @@ owner: platform-google
 > 本页为原创合规摘要与执行核对清单，英文官方页面与当前开发者协议是效力基准；发布决策前请重新核对实时原文。
 <!-- kb-alert-end -->
 
-**核对日期：2026-10-24。** 本页归纳 2026 年 4 月公告涉及的联系人和前台位置新规则、官方替代 API 及实施时间。正式政策预览和 Policy Deadlines 表均列 **2027-01-27**；但 2026 年 4、6、7 月 Play Developers Newsletter 另写 **2026-10-28**，官方资料尚未解释两日期的关系。定位声明预计于 2026 年 11 月在 Play Console 开放。最小范围 Help 页 FAQ 另称预计在 2027 年 1 月下旬执行，并表示会根据开发者反馈进一步明确时间线；这是执行预期，不替代期限表中精确列出的 **2027-01-27**。日期差异和应对见下方时间线；还须查看账号内 Console 通知。
+**核对日期：2026-10-24。** 本页归纳 2026 年 4 月公告涉及的联系人和前台位置新规则、官方替代 API 及实施时间。正式政策预览和 Policy Deadlines 表均列 **2027-01-27**；但 2026 年 4、6、7 月 Play Developers Newsletter 另写 **2026-10-28**，官方资料尚未解释两日期的关系。现行位置帮助页将声明开放列为 2026 年 12 月（月精度，未给首次开放具体日）。本项时间线于2027-01-02复核。最小范围 Help 页 FAQ 另称预计在 2027 年 1 月下旬执行，并表示会根据开发者反馈进一步明确时间线；这是执行预期，不替代期限表中精确列出的 **2027-01-27**。日期差异和应对见下方时间线；还须查看账号内 Console 通知。
 
 简体中文为基于英文官方政策和 Android 开发者文档的结构化翻译/改写；如果中文页面的预览措辞不同，以生效时的正式政策及 Console 要求为准。
 
@@ -163,7 +163,7 @@ Google Play 的最小范围帮助页列出无需精确街道级位置的设计�
 
 ### `ACCESS_FINE_LOCATION` 声明与持续精确访问
 
-Google Play 的[最小范围前台位置帮助页](https://support.google.com/googleplay/android-developer/answer/17033915?hl=en)明确要求所有申请 `ACCESS_FINE_LOCATION` 的应用完成 Play Console 声明；预计 2026 年 11 月开放，期限表目前列出的强制执行日为 2027-01-27。帮助页称届时 Console 会提供 30 天自行延期选项，实际资格应查看账号状态。FAQ 另将执行时间描述为预计在 2027 年 1 月下旬，并称时间线可能根据开发者反馈进一步明确；应将此预期与期限表的精确日期分开记录。
+Google Play 的[最小范围前台位置帮助页](https://support.google.com/googleplay/android-developer/answer/17033915?hl=en)明确要求所有申请 `ACCESS_FINE_LOCATION` 的应用完成 Play Console 声明；列为 2026 年 12 月开放窗口，未注明首次开放日；期限表目前列出的强制执行日为 2027-01-27。帮助页称届时 Console 会提供 60 天自行延期选项，实际资格应查看账号状态。FAQ 另将执行时间描述为预计在 2027 年 1 月下旬，并称时间线可能根据开发者反馈进一步明确；应将此预期与期限表的精确日期分开记录。
 
 **Location Button 不是 `ACCESS_FINE_LOCATION` 的申报豁免。** Android [按钮实现指南](https://developer.android.com/guide/topics/permissions/private-alternatives/location-button)给出的按钮专用 Manifest 仍声明 `ACCESS_FINE_LOCATION`，并以 `onlyForLocationButton` 将它限制为只能通过按钮使用，同时声明 `USE_LOCATION_BUTTON`。该标志缩小 Android 访问路径；现行 Play 帮助页没有说明它可以免除 Play Console 声明。上线前应按实际 Manifest 和 Console 表单核验，不要把会话级授权误读成无权限/无申报路径。
 
@@ -179,7 +179,7 @@ Google Play 的[最小范围前台位置帮助页](https://support.google.com/go
 4. 位置：先区分粗略/精确、一次性/持续、前台/后台；一次性会话精确位置改用 Location Button；持续精确位置准备技术理由和声明。
 5. 设计权限被拒绝、撤回或暂时不可用时的合理替代路径，不施压用户授权。
 6. 同步更新隐私政策、Data safety、应用内显著披露和 SDK 供应商核对结果。
-7. 在 2026 年 11 月和 2027-01-27 前再次查看政策截止日期及 Console 表单，因为预览页、申报字段和执行状态可能变更。
+7. 现在及 2027-01-27 前再次查看政策截止日期及 Console 表单，因为预览页、申报字段和执行状态可能变更。
 
 ## 来源与关联
 
@@ -200,10 +200,10 @@ Google Play 的[最小范围前台位置帮助页](https://support.google.com/go
 | `READ_CONTACTS` 声明提示 | [最小范围权限帮助页](https://support.google.com/googleplay/android-developer/answer/16935362?hl=en)称 Play Console 自 **2026 年 9 月**开始提示含该权限的开发者提交声明或移除权限。 | 这是联系人声明提示；实际应用是否收到提示仍须在账号中核实。联系人政策对 Android 17/API 37+ 应用的强制生效日为 2027-01-27。 |
 | 联系人申报的操作提醒 | Play 官方开发者社区 2026-10-05 的[合规提醒](https://support.google.com/googleplay/android-developer/thread/471472559/mandatory-steps-for-contacts-permissions-policy-compliance-by-january-27-2027?hl=en-GB)称联系人声明现已开放，并列出申报、申请 30 天自动自行延期，或删除 `READ_CONTACTS` 并改用 Contact Picker 三种操作。 | 目标为 Android 17/API 37+ 且带 `READ_CONTACTS` 的应用须在 2027-01-27 前完成处理。提醒给出的 Console 路径为 Monitor and improve → Policy and programs → App content → Contacts Permission；移除权限时应检查本次提交中的所有版本代码，包括生产和测试轨道。社区帖是操作提醒；适用范围和日期仍以正式帮助页及期限表为准。该帖直开正文未能读取，细节来自官方搜索索引摘录，目标页链接及其后代尚未审计。 |
 | 联系人/位置政策公告中的 10 月 28 日 | Google 官方 Play Developers Newsletter 的 2026 年 4、6、7 月版本都写：从 **2026-10-28** 起，不需要广泛联系人访问的应用必须使用 Android Contact Picker。 | 这句没有说明 API 37+ 范围，也没有解释它和专门政策预览/期限表所列 **2027-01-27** 的关系。两者均为 Google 官方来源，不能擅自把其中一个改写成另一个的生效日。对仅需偶尔或选择性访问的应用，建议尽早迁移并以 10 月 28 日作为保守的准备节点；广泛访问仍须准备声明，正式 Help 页目前列出的强制期限为 2027-01-27。此项准备建议是基于两种官方措辞的风险控制推断，不是新增政策条款；发版前核对当前 Console。 |
-| `ACCESS_FINE_LOCATION` 声明 | [前台位置政策帮助页](https://support.google.com/googleplay/android-developer/answer/17033915?hl=en)目前称精确位置声明预计于 **2026 年 11 月**开放。 | 这是位置权限申报表单，不等于预审检查。政策计划于 2027-01-27 强制执行；资格和可用的 30 天自行延期须看 Console。 |
+| `ACCESS_FINE_LOCATION` 声明 | [前台位置政策帮助页](https://support.google.com/googleplay/android-developer/answer/17033915?hl=en)列明精确位置声明开放窗口为 **2026 年 12 月**（月精度）。 | 这是位置权限申报表单，不等于预审检查。政策计划于 2027-01-27 强制执行；资格及可用的 60 天自行延期须看各 App Console。 |
 | 联系人/位置预审检查 | 4 月博客称新的 Play Console 预审检查计划从 **2026-10-27** 开始提供。2026-10-23 重开通用[预审检查帮助页](https://support.google.com/googleplay/android-developer/answer/14807773?hl=en)：检查在有未送审变更时自动运行，关键问题须先解决，部分其他问题可选择继续；通过预检不保证通过正式审核。帮助页没有列举或确认联系人/位置专属检查。 | 10 月 27 日是工具计划上线日，不是政策生效/申报截止日。通用流程说明不能证明专属检查已上线；截至 2026-10-23，计划日期尚未来到，且未读取账号内 Console 状态。应在 10 月 27 日后由开发者账号实查。 |
 
-博客较早写称联系人和位置声明表单将在“10 月前”开放。现行联系人帮助页已称联系人声明提示自 9 月开始；现行精确位置帮助页仍称位置表单预计 11 月。2026-10-24 另行打开 [Android Developers 的 Google Play 政策期限页](https://developer.android.com/distribute/play-policies)：当前日期清单也把联系人、位置、短信/通话记录和前台服务地理围栏变化列在 **2027-01-27**，并链接到政策与 Contact Picker 资料；它与 Play Help 期限表一致，但没有解释 Newsletter 所写 10 月 28 日。位置表单时间存在公告与现行帮助页之间的表述差异，按现行帮助页准备，并以账号实际 Console 状态为准。这里的 **10 月 27 日是独立的预审检查计划日期**，不能用来消解或替代表单时间差异。
+博客较早写称联系人和位置声明表单将在“10 月前”开放。现行联系人帮助页已称联系人声明提示自 9 月开始；现行精确位置帮助页已改为 2026 年 12 月。2026-10-24 另行打开 [Android Developers 的 Google Play 政策期限页](https://developer.android.com/distribute/play-policies)：当前日期清单也把联系人、位置、短信/通话记录和前台服务地理围栏变化列在 **2027-01-27**，并链接到政策与 Contact Picker 资料；它与 Play Help 期限表一致，但没有解释 Newsletter 所写 10 月 28 日。位置表单时间存在公告与现行帮助页之间的表述差异，按现行帮助页准备，并以账号实际 Console 状态为准。这里的 **10 月 27 日是独立的预审检查计划日期**，不能用来消解或替代表单时间差异。
 
 ### 2026-10-05 联系人合规提醒：直接子链核对
 
@@ -294,7 +294,7 @@ Android 17 Contact Picker 指南最后更新于 2026-10-16。正文三处示例�
 | [Android permissions overview 旧地址](https://developer.android.com/training/basics/permissions) → [现行 Android permissions overview](https://developer.android.com/guide/topics/permissions/overview) | 旧地址跳转至现行页面并已打开；涵盖 Android 权限声明、运行时请求和用户选择的一般流程。具体 API 示例及版本分支未全量递归。 |
 | [Access location in the background](https://support.google.com/googleplay/android-developer/answer/9799150?hl=en)、[敏感权限政策旧地址](https://support.google.com/googleplay/android-developer/answer/9888170) → [现行合并政策](https://support.google.com/googleplay/android-developer/answer/16558241?hl=en#location-permissions)、[Foreground Services policy](https://support.google.com/googleplay/android-developer/answer/16559646?hl=en) | 后台位置和现行合并政策正文已打开并在对应专题中关联；旧敏感权限地址已确认跳转到现行页。本轮从前台位置页点击 FGS 政策返回 HTTP 500，但该现行规范目标已有独立正文审计。后台位置、位置前台服务与会话级前台精确位置是不同审查路径；Location Button 不替代后台位置申报。 |
 | [Android privacy checklist 旧地址](https://developer.android.com/privacy/best-practices) → [现行 Android privacy checklist](https://developer.android.com/privacy-and-security/about)、[User Data 原始地址](https://support.google.com/googleplay/android-developer/answer/9888076) → [现行 User Data policy](https://support.google.com/googleplay/android-developer/answer/10144311?hl=en) | 两组旧链接均重定向并规范化到现行正文；技术隐私清单与 Play 数据处理政策补充位置用途、披露、SDK 共享和安全义务。 |
-| [Play Console location declaration](https://support.google.com/googleplay/android-developer/answer/17033915?hl=en) | 正文指出 2026 年 11 月预计开放，2027-01-27 生效并提供 30 天自行延期。此类 Console 声明和延期状态须登录后按账号验证。 |
+| [Play Console location declaration](https://support.google.com/googleplay/android-developer/answer/17033915?hl=en) | 正文列明 2026 年 12 月开放窗口、2027-01-27 执行及 60 天自行延期选项。此类 Console 声明和延期状态须登录后按账号验证。 |
 | [Play Academy：Declare your use of device location data](https://playacademy.exceedlms.com/student/path/64266/activity/88785) | 公开课程页显示 2023-04-11 发布、11 分钟、中级；介绍 Google Play 如何结合应用功能与商店资料核验位置用途及政策合规，并提示需登录才能启动课程。正文课件不可见，不能据此推断额外规则。 |
 | [Play Academy：Understand Google Play's location permissions policies](https://playacademy.exceedlms.com/student/path/64266) | 已解析并打开公开学习路径。介绍其课程帮助开发者遵守位置政策、最小化权限并正确回应申报；列出 4 门课：位置数据最小化（10 分钟）、位置数据申报（11 分钟）、后台位置审核（4 分钟）、已申报权限与应用内披露（2 分钟）。四个课页均已尝试：申报课的公开简介可读（2023-04-11 发布、中级，说明审核会结合应用功能和商店详情），其余三页返回 Cache miss；课程启动/课件须登录。属于培训材料，不新增政策条款。 |
 | Play Academy 相关课程：[Minimize your use of location data to protect user privacy](https://playacademy.exceedlms.com/student/path/64266/activity/85882) | 课程页点击返回缓存未命中；只登记标题与关联关系，不推断课件内容。 |
@@ -348,11 +348,14 @@ Android 17 Contact Picker 指南最后更新于 2026-10-16。正文三处示例�
 
 短信/通话政策预览 [answer/17225965](https://support.google.com/googleplay/android-developer/answer/17225965) 的直接目标页、替代 API 与状态见[SMS/通话权限专题](../sms-call-log/sms-call-log.zh-CN.md)和递归链接图（快照：`../google-play-policy-link-graph.md`，未导入本仓库）第 4.1 节；预览页、现行政策和 2027-01-27 生效差异均已分别登记。帮助页侧栏另有 Use of app permissions and APIs 主题 12 项导航；它们与正文直接链接分开记录，不能把侧栏数当作正文子链接数。
 
-本页是政策结构化改写，不是政策逐字副本。作为 Android 17/API 37 新规，执行日期前应再次核对官方页面，特别是 Console 声明开放时间、30 天延期资格和 Location Button Jetpack 库的稳定性。
+本页是政策结构化改写，不是政策逐字副本。作为 Android 17/API 37 新规，执行日期前应再次核对官方页面，特别是 Console 声明开放时间、适用位置权限的 60 天延期资格（联系人另行判断）和 Location Button Jetpack 库的稳定性。
 
 <!-- kb-audit-start -->
 <details>
 <summary>📋 查看来源快照、批次说明与附加元数据（点击展开）</summary>
+
+
+> **2027-01-02 位置权限补充：** 10月导入快照的11月预计开放与30天位置延期已被上方现行帮助页口径替代；保留原始导入说明作溯源。
 
 > **导入说明（Google batch 5）。** 正文来自已经分开的 2026-10-24 Google Play 知识库快照（`play.contacts-location-minimum-scope`，核对日 2026-10-24）的改写摘要，不是官方页面的逐字副本。英文官方页面是效力来源。`kb_checked_at` 是快照源文件记录的核对日；本次导入没有重新打开线上官方页面。文中“本知识库”“本库”“本地专题”等说法描述的是该快照库的覆盖范围，不是本仓库已经导入的页面。指向本仓库没有收录的专题、链接图、台账或 CSV 的相对链接改为文字提及。指向 Google batch 1–4 或本批八个专题的相对链接改为本仓库文件。 中文源文件写明，简体中文是基于英文官方政策和 Android 开发者文档的结构化翻译与改写。两种语言文件记录的 Play 帮助政策地址都是英文 `hl=en`。快照没有记录已逐项核对的中文官方联系人或前台位置政策页面。本仓库中文正文是该快照改写，不是 Google 已发布的中文页面文本。如果中文预览页面措辞不同，快照要求以生效时的正式政策及 Console 要求为准。联系人与前台位置的最小范围规则是预定生效的政策预告，在快照核对日还不是已经生效的现行规则。正式政策预览和 Policy Deadlines 表都列 2027-01-27。2026 年 4、6、7 月 Play Developers Newsletter 另写 2026-10-28，快照称 Google 没有解释这两个日期的关系。精确位置的 Play Console 声明在快照中预计于 2026 年 11 月开放。最小范围帮助页 FAQ 另预计 2027 年 1 月下旬执行，并称时间线可能按开发者反馈再确定；该预期与精确的 2027-01-27 分开。写入联系人和 `MANAGE_CONTACTS` 是另一条分支：博客把 Play 声明和政策合规日期写成“2027 年，不早于即将发布的 Android 版本”，没有给出具体日历日，并把这项特殊访问权限安排在 Android 17 QPR2（2026 年第四季度）。不要把这些日期并入现行 `READ_CONTACTS` 或位置规则，也不要把抓取失败或未完成的抓取当成政策变更。Play 政策文本是 `normative`。Contact Picker、Location Button 和 People Directory 是 Android 实现说明。Manifest 声明或系统选择器不等于 Play 批准。
 

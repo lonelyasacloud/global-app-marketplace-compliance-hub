@@ -62,7 +62,7 @@ The table summarizes content signals. The final rating comes from the full quest
 
 The dates and rating effects below summarize Apple’s English notice [Upcoming: New age rating content descriptors](https://developer.apple.com/news/?id=yxkh08us) (November 2, 2026). **Chinese wording of this section on the paired page is an editorial summary of that English notice, not a claim that Apple published this Chinese text.**
 
-App Store Connect adds **Shared Location** and **Dating and Relationships** to the age-rating questionnaire on **November 16, 2026**. The declarations are required when submitting an app update or changing the age-rating questionnaire. Every app must complete them by **January 12, 2027**.
+Apple’s November 2 preview planned November 16. The [November 19 release notes](https://developer.apple.com/help/app-store-connect/release-notes/) record the addition of Shared Location and Dating and Relationships on November 19, 2026. Answer both when submitting updates or changing the questionnaire; **all apps must complete them by January 12, 2027**, even if no update is planned. Scoped date recheck: January 2, 2027.
 
 - **Dating and Relationships** triggers a minimum **18+** rating.
 - **Shared Location** has a region-dependent minimum. In Brazil, Apple states **A16** for Shared Location and **A18** for Dating and Relationships. **Region-sensitive.**

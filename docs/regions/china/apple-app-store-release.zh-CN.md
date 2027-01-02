@@ -39,7 +39,7 @@ owner: platform-apple
 
 ## 1. 中国大陆 AIGC 与安全评估声明（2027-01-31 节点）
 
-Apple 的[查看中国大陆合规信息](https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/)帮助页将入口放在 App Store Connect 的 **App Compliance** 侧栏：所有在中国大陆提供服务的 App 都要声明是否提供受规制功能；新 App 自 **2026-11-16** 起即时适用，现有 App 须在 **2027-01-31** 前完成并通过验证，才能继续在中国大陆店面提供。
+Apple 的[查看中国大陆合规信息](https://developer.apple.com/help/app-store-connect/manage-compliance-information/view-china-mainland-compliance-information/)帮助页将入口放在 App Store Connect 的 **App Compliance** 侧栏：所有在中国大陆提供服务的 App 都要声明是否提供受规制功能；新 App 自 **2026-11-16** 起即时适用，现有 App 须在 **2027-01-31** 前完成并通过验证，才能继续在中国大陆店面提供。即使近期没有新版本或两项声明均为 No，也必须完成并通过验证；失败后的下一版本复审路径不等于延期。本项期限于2027-01-02复核。
 
 - **AIGC / 合成内容**：选择是否提供相关服务；若选择“是”，准备获批的 LLM 或算法备案信息。使用第三方技术时，还要提交技术所有者出具、明确授权主体与备案信息的授权或使用协议。
 - **安全评估**：若在中国大陆分发 AI 生成/合成内容，或提供端到端加密即时通信（EIM）等需要安全评估的功能，准备通过证明截图和完整评估报告。

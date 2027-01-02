@@ -62,7 +62,7 @@ owner: platform-apple
 
 以下日期和分级效果概括 Apple 的英文公告 [Upcoming: New age rating content descriptors](https://developer.apple.com/news/?id=yxkh08us)（2026-11-02）。**本节中文是该英文公告的编辑摘要，不是 Apple 已发布的中文公告正文。**
 
-App Store Connect 将于 **2026-11-16** 在年龄分级问卷中新增“共享位置”和“约会与恋爱关系”声明。提交 App 更新或修改年龄分级问卷时必须填写。所有 App 必须在 **2027-01-12** 前完成。
+Apple 11月2日预告原计划11月16日上线， [11月19日发布说明](https://developer.apple.com/cn/help/app-store-connect/release-notes/)记录新增共享位置与约会及恋爱关系两项声明的日期为 2026-11-19。提交更新或修改问卷时须填写；即使近期没有新版本，**所有 App 也须在 2027-01-12 前完成**。本项日期于2027-01-02复核。
 
 - **约会与恋爱关系：** 触发最低 **18+**。
 - **共享位置：** 最低分级按地区而异。在巴西，Apple 规定共享位置为 **A16**，约会与恋爱关系为 **A18**。**地区敏感。**
